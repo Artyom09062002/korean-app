@@ -263,7 +263,7 @@
    "size": "1024x1024",
    "ko": "아파트",
    "ru": "многоквартирный дом",
-   "unit": "h",
+   "unit": "t11",
    "prompt": "Korean apartment tower. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   },
   {
@@ -319,7 +319,7 @@
    "size": "1024x1024",
    "ko": "쓰레기",
    "ru": "мусор",
-   "unit": "h",
+   "unit": "t11",
    "prompt": "trash bag. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   },
   {
@@ -575,7 +575,7 @@
    "size": "1024x1024",
    "ko": "문",
    "ru": "дверь",
-   "unit": "h",
+   "unit": "t11",
    "prompt": "door. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   },
   {
@@ -1657,6 +1657,102 @@
    "ru": "часы работы",
    "unit": "t10",
    "prompt": "a shop door with an opening hours sign. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/12f697573e0992.webp",
+   "size": "1024x1024",
+   "ko": "원룸",
+   "ru": "студия, однокомнатная квартира",
+   "unit": "t11",
+   "prompt": "A small Korean one-room studio apartment interior with a bed, a desk and a kitchenette. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0dd6b29ecaadb9.webp",
+   "size": "1024x1024",
+   "ko": "고시원",
+   "ru": "косивон, крошечная комната с общей кухней",
+   "unit": "t11",
+   "prompt": "A very narrow Korean goshiwon room with a single bed and a tiny desk. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/189efd0aa44de2.webp",
+   "size": "1024x1024",
+   "ko": "부동산",
+   "ru": "агентство недвижимости",
+   "unit": "t11",
+   "prompt": "A small Korean real estate office storefront with listings taped to the window. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0e1ae89a991f69.webp",
+   "size": "1024x1024",
+   "ko": "창문",
+   "ru": "окно",
+   "unit": "t11",
+   "prompt": "A sliding window in a Korean apartment with daylight coming in. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0e50b07311b5ca.webp",
+   "size": "1024x1024",
+   "ko": "침대",
+   "ru": "кровать",
+   "unit": "t11",
+   "prompt": "A neatly made single bed in a small bedroom. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/02c436928690bb.webp",
+   "size": "1024x1024",
+   "ko": "냉장고",
+   "ru": "холодильник",
+   "unit": "t11",
+   "prompt": "A white refrigerator in a small kitchen. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0d7484f5c04cf0.webp",
+   "size": "1024x1024",
+   "ko": "세탁기",
+   "ru": "стиральная машина",
+   "unit": "t11",
+   "prompt": "A front-loading washing machine in a small utility corner. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0aaffdb5a8ff1e.webp",
+   "size": "1024x1024",
+   "ko": "에어컨",
+   "ru": "кондиционер",
+   "unit": "t11",
+   "prompt": "A wall-mounted air conditioner above a window. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/068c79804afd14.webp",
+   "size": "1024x1024",
+   "ko": "보일러",
+   "ru": "бойлер, отопление",
+   "unit": "t11",
+   "prompt": "A wall-mounted boiler thermostat control panel in a Korean apartment. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/02a528961dac4b.webp",
+   "size": "1024x1024",
+   "ko": "변기",
+   "ru": "унитаз",
+   "unit": "t11",
+   "prompt": "A clean white toilet in a small bathroom. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/14bb31954e8263.webp",
+   "size": "1024x1024",
+   "ko": "분리수거",
+   "ru": "раздельный сбор мусора",
+   "unit": "t11",
+   "prompt": "Colour-coded recycling bins for plastic, glass, cans and paper outside an apartment building. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/091b7027647499.webp",
+   "size": "1024x1024",
+   "ko": "음식물 쓰레기",
+   "ru": "пищевые отходы",
+   "unit": "t11",
+   "prompt": "A small food waste bin with a lid next to an apartment building. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   }
  ],
  "scenes": [
@@ -1819,6 +1915,22 @@
    "title": "До скольки вы работаете?",
    "unit": "t10",
    "prompt": "A foreign customer asking a clerk at a service counter, a wall clock and an opening hours sign behind. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/scene-t11d1.webp",
+   "size": "1536x1024",
+   "dialogue": "t11d1",
+   "title": "Ищем комнату",
+   "unit": "t11",
+   "prompt": "A foreign tenant and a Korean real estate agent looking at a studio apartment listing on a desk in a small office. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/scene-t11d2.webp",
+   "size": "1536x1024",
+   "dialogue": "t11d2",
+   "title": "Нет горячей воды",
+   "unit": "t11",
+   "prompt": "A tenant on the phone standing next to a wall-mounted boiler panel in a small apartment, looking worried. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   }
  ],
  "audio": [
@@ -9161,6 +9273,846 @@
    "file": "audio/04ac9acd254290.mp3",
    "text": "다음 주에 만나요",
    "where": "t10 шпаргалка"
+  },
+  {
+   "file": "audio/12f697573e0992.mp3",
+   "text": "원룸",
+   "where": "t11"
+  },
+  {
+   "file": "audio/1a2acbc9f4046b.mp3",
+   "text": "원룸을 찾아요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/1f1f091232eaae.mp3",
+   "text": "저는 아파트에 살아요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/0dd6b29ecaadb9.mp3",
+   "text": "고시원",
+   "where": "t11"
+  },
+  {
+   "file": "audio/0b51d93f8c9284.mp3",
+   "text": "고시원은 월세가 싸요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/191b7db6e7d942.mp3",
+   "text": "방이 있어요?",
+   "where": "t11"
+  },
+  {
+   "file": "audio/189efd0aa44de2.mp3",
+   "text": "부동산",
+   "where": "t11"
+  },
+  {
+   "file": "audio/0784508ee2cf0d.mp3",
+   "text": "부동산에 가요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/017bcab78be504.mp3",
+   "text": "집주인",
+   "where": "t11"
+  },
+  {
+   "file": "audio/0bbd3a6a297071.mp3",
+   "text": "집주인이 누구예요?",
+   "where": "t11"
+  },
+  {
+   "file": "audio/05b60a58990e80.mp3",
+   "text": "월세",
+   "where": "t11"
+  },
+  {
+   "file": "audio/1d0cd3d38fa6a9.mp3",
+   "text": "월세가 얼마예요?",
+   "where": "t11"
+  },
+  {
+   "file": "audio/1fee76dac69cf0.mp3",
+   "text": "보증금",
+   "where": "t11"
+  },
+  {
+   "file": "audio/10c6842292cfc0.mp3",
+   "text": "보증금이 오백만 원이에요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/0f00fb035b4ce1.mp3",
+   "text": "관리비",
+   "where": "t11"
+  },
+  {
+   "file": "audio/0dc827a0c778ba.mp3",
+   "text": "관리비는 오만 원이에요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/0a39f8cade262e.mp3",
+   "text": "전세",
+   "where": "t11"
+  },
+  {
+   "file": "audio/1b7ca948467404.mp3",
+   "text": "전세예요, 월세예요?",
+   "where": "t11"
+  },
+  {
+   "file": "audio/13b3b247d1fb2f.mp3",
+   "text": "계약",
+   "where": "t11"
+  },
+  {
+   "file": "audio/1d204e5c8a8001.mp3",
+   "text": "오늘 계약해요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/1d9a0c2f8e9226.mp3",
+   "text": "내요",
+   "where": "t11"
+  },
+  {
+   "file": "audio/089f7ab0654fce.mp3",
+   "text": "월세를 내요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/068f1ad60adbf8.mp3",
+   "text": "살아요",
+   "where": "t11"
+  },
+  {
+   "file": "audio/193af2d1bef95a.mp3",
+   "text": "저는 서울에 살아요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/158eb8896f0df5.mp3",
+   "text": "이사",
+   "where": "t11"
+  },
+  {
+   "file": "audio/00e1241beee542.mp3",
+   "text": "다음 주에 이사해요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/0e007c372e0b4f.mp3",
+   "text": "넓어요",
+   "where": "t11"
+  },
+  {
+   "file": "audio/17be7218efb1a7.mp3",
+   "text": "방이 넓어요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/196cb1bebb3614.mp3",
+   "text": "좁아요",
+   "where": "t11"
+  },
+  {
+   "file": "audio/1380a5bcfcb18f.mp3",
+   "text": "방이 조금 좁아요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/07edaf5b4f535c.mp3",
+   "text": "깨끗해요",
+   "where": "t11"
+  },
+  {
+   "file": "audio/1ff2b80505b17f.mp3",
+   "text": "화장실이 깨끗해요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/180f02c18b7bd5.mp3",
+   "text": "조용해요",
+   "where": "t11"
+  },
+  {
+   "file": "audio/08bb17a852e7ba.mp3",
+   "text": "이 방은 조용해요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/128ab43aab6db6.mp3",
+   "text": "문을 열어요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/0e1ae89a991f69.mp3",
+   "text": "창문",
+   "where": "t11"
+  },
+  {
+   "file": "audio/19a15684dfab82.mp3",
+   "text": "창문을 닫아요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/0e50b07311b5ca.mp3",
+   "text": "침대",
+   "where": "t11"
+  },
+  {
+   "file": "audio/0c603486479ded.mp3",
+   "text": "방에 침대가 있어요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/02c436928690bb.mp3",
+   "text": "냉장고",
+   "where": "t11"
+  },
+  {
+   "file": "audio/121385780258a3.mp3",
+   "text": "냉장고에 물이 있어요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/0d7484f5c04cf0.mp3",
+   "text": "세탁기",
+   "where": "t11"
+  },
+  {
+   "file": "audio/007f46c7a30088.mp3",
+   "text": "세탁기가 있어요?",
+   "where": "t11"
+  },
+  {
+   "file": "audio/0aaffdb5a8ff1e.mp3",
+   "text": "에어컨",
+   "where": "t11"
+  },
+  {
+   "file": "audio/0b5808b8be74d4.mp3",
+   "text": "에어컨을 켜요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/0596075c4df36b.mp3",
+   "text": "전기",
+   "where": "t11"
+  },
+  {
+   "file": "audio/19c5497064e2fd.mp3",
+   "text": "전기 요금을 내요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/02401305f21f87.mp3",
+   "text": "가스",
+   "where": "t11"
+  },
+  {
+   "file": "audio/02a86641f8dd6f.mp3",
+   "text": "가스 요금이 비싸요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/068c79804afd14.mp3",
+   "text": "보일러",
+   "where": "t11"
+  },
+  {
+   "file": "audio/122c457b7a7083.mp3",
+   "text": "보일러를 켜요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/1d16756e0e42df.mp3",
+   "text": "온수",
+   "where": "t11"
+  },
+  {
+   "file": "audio/15552f068a1d9e.mp3",
+   "text": "온수가 안 나와요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/17af16d67f5380.mp3",
+   "text": "켜요",
+   "where": "t11"
+  },
+  {
+   "file": "audio/0b649f9aac0460.mp3",
+   "text": "불을 켜요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/138db4b391a58b.mp3",
+   "text": "꺼요",
+   "where": "t11"
+  },
+  {
+   "file": "audio/019b9ebeb77259.mp3",
+   "text": "에어컨을 꺼요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/177ff5931144b5.mp3",
+   "text": "고장 났어요",
+   "where": "t11"
+  },
+  {
+   "file": "audio/0a02b90a443f2e.mp3",
+   "text": "세탁기가 고장 났어요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/1dc0cd346c2762.mp3",
+   "text": "새요",
+   "where": "t11"
+  },
+  {
+   "file": "audio/1f345e23557d5e.mp3",
+   "text": "물이 새요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/00959e11198704.mp3",
+   "text": "막혔어요",
+   "where": "t11"
+  },
+  {
+   "file": "audio/0fe5f2ba870376.mp3",
+   "text": "변기가 막혔어요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/02a528961dac4b.mp3",
+   "text": "변기",
+   "where": "t11"
+  },
+  {
+   "file": "audio/08866225ad78de.mp3",
+   "text": "변기가 고장 났어요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/17c1755efb3f77.mp3",
+   "text": "고쳐 주세요",
+   "where": "t11"
+  },
+  {
+   "file": "audio/089b55c1fd09a6.mp3",
+   "text": "에어컨을 고쳐 주세요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/1845088b319716.mp3",
+   "text": "수리",
+   "where": "t11"
+  },
+  {
+   "file": "audio/021785474552a6.mp3",
+   "text": "수리 기사님이 와요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/123d2e21fa0255.mp3",
+   "text": "쓰레기를 버려요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/14bb31954e8263.mp3",
+   "text": "분리수거",
+   "where": "t11"
+  },
+  {
+   "file": "audio/059a904980d3c9.mp3",
+   "text": "분리수거를 해야 돼요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/091b7027647499.mp3",
+   "text": "음식물 쓰레기",
+   "where": "t11"
+  },
+  {
+   "file": "audio/016c7d8d75db0e.mp3",
+   "text": "음식물 쓰레기는 여기에 버려요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/092e2edbc3a710.mp3",
+   "text": "재활용",
+   "where": "t11"
+  },
+  {
+   "file": "audio/078219fc6fae05.mp3",
+   "text": "병은 재활용이에요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/17845db48efbac.mp3",
+   "text": "일반 쓰레기",
+   "where": "t11"
+  },
+  {
+   "file": "audio/0f2d33e6b889bc.mp3",
+   "text": "일반 쓰레기는 쓰레기봉투에 버려요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/02bd81e0d19fbe.mp3",
+   "text": "버려요",
+   "where": "t11"
+  },
+  {
+   "file": "audio/14fc8b8decff29.mp3",
+   "text": "여기에 쓰레기를 버리지 마세요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/03d3d60895bb3b.mp3",
+   "text": "저는 201호에 살아요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/1454f0b9065875.mp3",
+   "text": "비밀번호",
+   "where": "t11"
+  },
+  {
+   "file": "audio/1c369f4d15172e.mp3",
+   "text": "문 비밀번호가 뭐예요?",
+   "where": "t11"
+  },
+  {
+   "file": "audio/0efe2f74da39cc.mp3",
+   "text": "이웃",
+   "where": "t11"
+  },
+  {
+   "file": "audio/0aaef70c4dea29.mp3",
+   "text": "이웃이 시끄러워요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/0492c864452b81.mp3",
+   "text": "시끄러워요",
+   "where": "t11"
+  },
+  {
+   "file": "audio/1aaf8570fd7844.mp3",
+   "text": "밤에 시끄러워요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/0401b71224e24a.mp3",
+   "text": "청소해요",
+   "where": "t11"
+  },
+  {
+   "file": "audio/145109806ca8c8.mp3",
+   "text": "토요일에 방을 청소해요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/14d2da8e500879.mp3",
+   "text": "빨래해요",
+   "where": "t11"
+  },
+  {
+   "file": "audio/0efdbb439a8987.mp3",
+   "text": "오늘 빨래해야 돼요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/07c55bb46091b8.mp3",
+   "text": "월세를 내야 돼요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/199bb2ad1e4de3.mp3",
+   "text": "내일 부동산에 가야 돼요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/1592737da28a89.mp3",
+   "text": "쓰레기는 여기에 버려야 돼요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/034f08b61bce1a.mp3",
+   "text": "언제까지 내야 돼요?",
+   "where": "t11"
+  },
+  {
+   "file": "audio/1851aa24f4d3f8.mp3",
+   "text": "에어컨이 안 돼요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/16b1a3f38f847c.mp3",
+   "text": "화장실에서 물이 새요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/0732727f6ff5c7.mp3",
+   "text": "내일 월세를 낼게요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/0a9d3ce7a6844f.mp3",
+   "text": "제가 청소할게요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/094a9046a06a6a.mp3",
+   "text": "내일 기사님을 부를게요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/1c9466476c8bd0.mp3",
+   "text": "조금 기다릴게요.",
+   "where": "t11"
+  },
+  {
+   "file": "audio/0336eab93fad1b.mp3",
+   "text": "안녕하세요. 원룸을 찾아요.",
+   "where": "t11 t11d1"
+  },
+  {
+   "file": "audio/043a2b5ff16489.mp3",
+   "text": "어서 오세요. 이 방 어때요? 역에서 걸어서 오 분이에요.",
+   "where": "t11 t11d1"
+  },
+  {
+   "file": "audio/1a07e7f8c67be4.mp3",
+   "text": "보증금 오백만 원에 월세 오십만 원이에요.",
+   "where": "t11 t11d1"
+  },
+  {
+   "file": "audio/0823e1da2a2fbc.mp3",
+   "text": "관리비도 내야 돼요?",
+   "where": "t11 t11d1"
+  },
+  {
+   "file": "audio/0a3a90a0387962.mp3",
+   "text": "네, 관리비는 오만 원이에요.",
+   "where": "t11 t11d1"
+  },
+  {
+   "file": "audio/1abe7bf6b20d33.mp3",
+   "text": "세탁기하고 에어컨 있어요?",
+   "where": "t11 t11d1"
+  },
+  {
+   "file": "audio/0d2686ffa42a2f.mp3",
+   "text": "네, 모두 있어요. 냉장고도 있어요.",
+   "where": "t11 t11d1"
+  },
+  {
+   "file": "audio/03a3d0272abb3b.mp3",
+   "text": "좋아요. 다음 주에 이사하고 싶어요.",
+   "where": "t11 t11d1"
+  },
+  {
+   "file": "audio/1f33ea360f5bd0.mp3",
+   "text": "네, 괜찮아요. 그럼 오늘 계약해요.",
+   "where": "t11 t11d1"
+  },
+  {
+   "file": "audio/10e02a9e2c0551.mp3",
+   "text": "안녕하세요. 201호예요.",
+   "where": "t11 t11d2"
+  },
+  {
+   "file": "audio/095bc897e89213.mp3",
+   "text": "네, 안녕하세요. 무슨 일이에요?",
+   "where": "t11 t11d2"
+  },
+  {
+   "file": "audio/1abf2367701fca.mp3",
+   "text": "어제부터 온수가 안 나와요.",
+   "where": "t11 t11d2"
+  },
+  {
+   "file": "audio/153b2665258dde.mp3",
+   "text": "그래요? 보일러를 켰어요?",
+   "where": "t11 t11d2"
+  },
+  {
+   "file": "audio/1a79ae316fe06f.mp3",
+   "text": "네, 켰어요. 보일러가 고장 났어요.",
+   "where": "t11 t11d2"
+  },
+  {
+   "file": "audio/146e0101840ae0.mp3",
+   "text": "알겠어요. 내일 수리 기사님을 부를게요.",
+   "where": "t11 t11d2"
+  },
+  {
+   "file": "audio/0a04edc286da36.mp3",
+   "text": "내일 몇 시에 와요?",
+   "where": "t11 t11d2"
+  },
+  {
+   "file": "audio/1ac14eb0ea0c77.mp3",
+   "text": "오후 두 시쯤 갈 거예요. 집에 있어야 돼요.",
+   "where": "t11 t11d2"
+  },
+  {
+   "file": "audio/0f5687a210b6d3.mp3",
+   "text": "네, 집에 있을게요. 감사합니다.",
+   "where": "t11 t11d2"
+  },
+  {
+   "file": "audio/04290d398db221.mp3",
+   "text": "방이 좁아요.",
+   "where": "t11s4"
+  },
+  {
+   "file": "audio/16924c1cdc1656.mp3",
+   "text": "저는 서울에 살아요",
+   "where": "t11s4"
+  },
+  {
+   "file": "audio/07477048d7ad32.mp3",
+   "text": "가야 돼요",
+   "where": "t11s5"
+  },
+  {
+   "file": "audio/1d68c66b8a1cfe.mp3",
+   "text": "계약해야 돼요",
+   "where": "t11s5"
+  },
+  {
+   "file": "audio/0235ca9ae5c02c.mp3",
+   "text": "월세를 내야 돼요",
+   "where": "t11s5"
+  },
+  {
+   "file": "audio/0751ba232f54c4.mp3",
+   "text": "내야",
+   "where": "t11s5"
+  },
+  {
+   "file": "audio/09fe95894c4e6f.mp3",
+   "text": "오늘 계약해야 돼요.",
+   "where": "t11s5"
+  },
+  {
+   "file": "audio/02eb810dc6824d.mp3",
+   "text": "오늘은 바빠요. 내일 올 거예요.",
+   "where": "t11s5"
+  },
+  {
+   "file": "audio/0346ac840c8fbd.mp3",
+   "text": "어떤 방을 찾으세요?",
+   "where": "t11s6"
+  },
+  {
+   "file": "audio/07fd99edc1480f.mp3",
+   "text": "역 근처 원룸을 찾아요.",
+   "where": "t11s6"
+  },
+  {
+   "file": "audio/1807aaa782235d.mp3",
+   "text": "보증금이 얼마예요?",
+   "where": "t11s6"
+  },
+  {
+   "file": "audio/1cefc69a64e66b.mp3",
+   "text": "보증금 삼백만 원에 월세 사십만 원이에요.",
+   "where": "t11s6"
+  },
+  {
+   "file": "audio/11e015545b7578.mp3",
+   "text": "다음 주에 이사하고 싶어요",
+   "where": "t11s6"
+  },
+  {
+   "file": "audio/0e39276ffdcf1b.mp3",
+   "text": "창문을 닫아 주세요.",
+   "where": "t11s7"
+  },
+  {
+   "file": "audio/154ba4f0fcc5f3.mp3",
+   "text": "에어컨을 꺼 주세요.",
+   "where": "t11s8"
+  },
+  {
+   "file": "audio/18ec94792d8887.mp3",
+   "text": "세탁기를 고쳐 주세요",
+   "where": "t11s9"
+  },
+  {
+   "file": "audio/039499133b1807.mp3",
+   "text": "보일러가 고장 났어요.",
+   "where": "t11s10"
+  },
+  {
+   "file": "audio/09546e2d64633d.mp3",
+   "text": "화장실에서 물이 새요",
+   "where": "t11s10"
+  },
+  {
+   "file": "audio/066ca4dc154a71.mp3",
+   "text": "냉장고가 고장 났어요.",
+   "where": "t11s10"
+  },
+  {
+   "file": "audio/17541f3fa764af.mp3",
+   "text": "무슨 일이에요?",
+   "where": "t11s10"
+  },
+  {
+   "file": "audio/1949d4cfdf2e7a.mp3",
+   "text": "세탁기가 안 돼요.",
+   "where": "t11s10"
+  },
+  {
+   "file": "audio/02b76354754a4f.mp3",
+   "text": "내일 낼게요.",
+   "where": "t11s12"
+  },
+  {
+   "file": "audio/1ab5184f87be59.mp3",
+   "text": "있을게요",
+   "where": "t11s12"
+  },
+  {
+   "file": "audio/1a19cf741bb3c2.mp3",
+   "text": "집에 있을게요",
+   "where": "t11s12"
+  },
+  {
+   "file": "audio/15da29e9c8249f.mp3",
+   "text": "기다릴",
+   "where": "t11s12"
+  },
+  {
+   "file": "audio/1b6a10e1c91931.mp3",
+   "text": "내일 다시 올게요.",
+   "where": "t11s12"
+  },
+  {
+   "file": "audio/10acdb89c089f7.mp3",
+   "text": "기사님이 내일 올 거예요.",
+   "where": "t11s12"
+  },
+  {
+   "file": "audio/0efcaa1712bc56.mp3",
+   "text": "저는 삼백이 호에 살아요.",
+   "where": "t11s14"
+  },
+  {
+   "file": "audio/06f532173e8e1b.mp3",
+   "text": "오늘 빨래해야 돼요",
+   "where": "t11s14"
+  },
+  {
+   "file": "audio/12beef889d49d5.mp3",
+   "text": "밤에 너무 시끄러워요. 조용히 해 주세요.",
+   "where": "t11s15"
+  },
+  {
+   "file": "audio/139c126b8dc8f3.mp3",
+   "text": "죄송합니다. 조용히 할게요.",
+   "where": "t11s15"
+  },
+  {
+   "file": "audio/0232834b447223.mp3",
+   "text": "변기가 막혔어요. 고쳐 주세요.",
+   "where": "t11s16"
+  },
+  {
+   "file": "audio/1c56131deedcf2.mp3",
+   "text": "내일 오후에 기사님이 갈 거예요. 집에 있어야 돼요.",
+   "where": "t11s16"
+  },
+  {
+   "file": "audio/0315c4950ef247.mp3",
+   "text": "네, 집에 있을게요.",
+   "where": "t11s16"
+  },
+  {
+   "file": "audio/10f89e9416a5da.mp3",
+   "text": "에어컨을 고쳐 주세요",
+   "where": "t11s16"
+  },
+  {
+   "file": "audio/18eacaaf31aa95.mp3",
+   "text": "월세는 내일 낼게요.",
+   "where": "t11s16"
+  },
+  {
+   "file": "audio/04f9614b579c48.mp3",
+   "text": "이 방은 보증금 오백만 원에 월세 사십오만 원이에요.",
+   "where": "t11s17"
+  },
+  {
+   "file": "audio/14a63e7597e27a.mp3",
+   "text": "내일 오전에 기사님이 갈 거예요.",
+   "where": "t11s17"
+  },
+  {
+   "file": "audio/18edeb83766280.mp3",
+   "text": "오전에는 일해요. 오후에 와 주세요.",
+   "where": "t11s17"
+  },
+  {
+   "file": "audio/1fb6edfaa3ca4c.mp3",
+   "text": "낼",
+   "where": "t11s17"
+  },
+  {
+   "file": "audio/089e548aef6045.mp3",
+   "text": "다음 주에 이사해야 돼요.",
+   "where": "t11s17"
+  },
+  {
+   "file": "audio/1bdfe0e9699e54.mp3",
+   "text": "원룸을 찾아요",
+   "where": "t11 шпаргалка"
+  },
+  {
+   "file": "audio/0e38f221490bf0.mp3",
+   "text": "방을 보고 싶어요",
+   "where": "t11 шпаргалка"
+  },
+  {
+   "file": "audio/1c709d2faba1f9.mp3",
+   "text": "에어컨이 안 돼요",
+   "where": "t11 шпаргалка"
+  },
+  {
+   "file": "audio/037d6c813e46fe.mp3",
+   "text": "온수가 안 나와요",
+   "where": "t11 шпаргалка"
+  },
+  {
+   "file": "audio/0b248962ca4e8d.mp3",
+   "text": "물이 새요",
+   "where": "t11 шпаргалка"
+  },
+  {
+   "file": "audio/19f750478164b1.mp3",
+   "text": "몇 시에 와요?",
+   "where": "t11 шпаргалка"
+  },
+  {
+   "file": "audio/1ebcd8797cb34b.mp3",
+   "text": "쓰레기는 어디에 버려요?",
+   "where": "t11 шпаргалка"
+  },
+  {
+   "file": "audio/02c9a1f6abd6f4.mp3",
+   "text": "조용히 해 주세요",
+   "where": "t11 шпаргалка"
   }
  ]
 }
