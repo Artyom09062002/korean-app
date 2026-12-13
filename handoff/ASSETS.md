@@ -1,6 +1,6 @@
 # Ассеты для генерации
 
-Картинок к словам: 422. Иллюстраций к диалогам: 42. Фраз для озвучки: 3234.
+Картинок к словам: 463. Иллюстраций к диалогам: 44. Фраз для озвучки: 3406.
 
 Полный список с готовыми промптами лежит в `handoff/assets-manifest.json`.
 
@@ -58,3 +58,5 @@ Flat vector illustration, soft rounded shapes, calm limited palette, light backg
 - `img/scene-t20d2.webp` · В гостях у семьи друга: A foreign guest bowing at the door of a Korean home while the friend's mother welcomes him to a table full of dishes. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
 - `img/scene-t21d1.webp` · Переписка с другом: A chat screen on a phone with a friend's messages inviting to come out, city night lights in the background. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
 - `img/scene-t21d2.webp` · Переходим на «ты»: Two young people at a cafe table laughing after discovering they are the same age, coffee cups between them. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
+- `img/scene-t22d1.webp` · Планы на Чхусок: Two coworkers talking near a window with an autumn view, one holding a train ticket and a gift set box. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
+- `img/scene-t22d2.webp` · Соллаль в гостях: A foreign guest in hanbok bowing to the friend's elderly father in a living room with a low table and bowls of rice cake soup. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.

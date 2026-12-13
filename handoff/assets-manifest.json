@@ -63,7 +63,7 @@
    "size": "1024x1024",
    "ko": "나라",
    "ru": "страна",
-   "unit": "h",
+   "unit": "t22",
    "prompt": "country on a map. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   },
   {
@@ -3377,6 +3377,334 @@
    "ru": "беспокойство, тревога",
    "unit": "t21",
    "prompt": "A worried person biting nails while looking at a phone. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0591bd0b0ab153.webp",
+   "size": "1024x1024",
+   "ko": "명절",
+   "ru": "традиционный праздник",
+   "unit": "t22",
+   "prompt": "A Korean family in traditional clothes gathered around a low table full of holiday food. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0e547eed700862.webp",
+   "size": "1024x1024",
+   "ko": "설날",
+   "ru": "Соллаль, Новый год по лунному календарю",
+   "unit": "t22",
+   "prompt": "Children in hanbok bowing deeply to grandparents on a winter morning. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/078ecabad9a4c7.webp",
+   "size": "1024x1024",
+   "ko": "추석",
+   "ru": "Чхусок, праздник урожая",
+   "unit": "t22",
+   "prompt": "A full autumn moon over a table with rice cakes, pears and persimmons. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/03cfdc7cd6ac67.webp",
+   "size": "1024x1024",
+   "ko": "새해",
+   "ru": "новый год",
+   "unit": "t22",
+   "prompt": "A sunrise over the sea on the first morning of the year with people watching. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/12056c57fe2337.webp",
+   "size": "1024x1024",
+   "ko": "연휴",
+   "ru": "праздничные выходные (несколько дней подряд)",
+   "unit": "t22",
+   "prompt": "A calendar with three red holiday dates in a row circled. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1f52752eecc75b.webp",
+   "size": "1024x1024",
+   "ko": "휴일",
+   "ru": "выходной день",
+   "unit": "t22",
+   "prompt": "A closed office door with a calendar showing a red date. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0ed8021ffd93b5.webp",
+   "size": "1024x1024",
+   "ko": "고향",
+   "ru": "родной город, родина",
+   "unit": "t22",
+   "prompt": "A small hometown street with an old house and a person arriving with a suitcase. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/06ed158c6d0155.webp",
+   "size": "1024x1024",
+   "ko": "모여요",
+   "ru": "собираться (вместе)",
+   "unit": "t22",
+   "prompt": "Relatives of all ages arriving and gathering in one living room. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/131a34bf023444.webp",
+   "size": "1024x1024",
+   "ko": "준비해요",
+   "ru": "готовить, готовиться",
+   "unit": "t22",
+   "prompt": "A person in an apron arranging many dishes on a table before guests arrive. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/129de46358716f.webp",
+   "size": "1024x1024",
+   "ko": "음식",
+   "ru": "еда, блюдо",
+   "unit": "t22",
+   "prompt": "A table with many small Korean dishes, rice and soup. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0702ee84d77a55.webp",
+   "size": "1024x1024",
+   "ko": "인사",
+   "ru": "приветствие, поклон",
+   "unit": "t22",
+   "prompt": "A young person bowing politely to an elderly woman at the door. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0badb4ead96a12.webp",
+   "size": "1024x1024",
+   "ko": "용돈",
+   "ru": "карманные деньги; деньги родителям",
+   "unit": "t22",
+   "prompt": "An adult child handing a white envelope with money to smiling elderly parents. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/119376b6b9d3d5.webp",
+   "size": "1024x1024",
+   "ko": "한복",
+   "ru": "ханбок, традиционная одежда",
+   "unit": "t22",
+   "prompt": "A man and a woman in colorful traditional Korean hanbok. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/089da212b10556.webp",
+   "size": "1024x1024",
+   "ko": "세배",
+   "ru": "новогодний поклон старшим",
+   "unit": "t22",
+   "prompt": "A child kneeling in a deep traditional bow before seated grandparents. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/16c289d41bd3ee.webp",
+   "size": "1024x1024",
+   "ko": "세뱃돈",
+   "ru": "деньги за новогодний поклон",
+   "unit": "t22",
+   "prompt": "A child happily holding a small decorated envelope with money. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0ed659f1c830b7.webp",
+   "size": "1024x1024",
+   "ko": "떡국",
+   "ru": "токкук, суп с рисовыми клёцками",
+   "unit": "t22",
+   "prompt": "A bowl of white rice cake soup with egg and seaweed garnish. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0fbb0149cd346e.webp",
+   "size": "1024x1024",
+   "ko": "송편",
+   "ru": "сонпхён, рисовые пирожки",
+   "unit": "t22",
+   "prompt": "Half-moon shaped colorful rice cakes on pine needles in a bamboo steamer. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/08e8b001b9e100.webp",
+   "size": "1024x1024",
+   "ko": "전통",
+   "ru": "традиция; традиционный",
+   "unit": "t22",
+   "prompt": "A traditional Korean drum, a fan and a mask arranged together. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/11d0bfa850401e.webp",
+   "size": "1024x1024",
+   "ko": "축하해요",
+   "ru": "поздравляю",
+   "unit": "t22",
+   "prompt": "Friends clapping and throwing confetti for a happy person. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/192473177aa2ba.webp",
+   "size": "1024x1024",
+   "ko": "복",
+   "ru": "счастье, удача",
+   "unit": "t22",
+   "prompt": "A red lucky pouch with a golden ribbon. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/117c1c3c9e1b58.webp",
+   "size": "1024x1024",
+   "ko": "소원",
+   "ru": "желание, мечта",
+   "unit": "t22",
+   "prompt": "A person with closed eyes making a wish under a full moon. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/08de537807e62d.webp",
+   "size": "1024x1024",
+   "ko": "건강",
+   "ru": "здоровье",
+   "unit": "t22",
+   "prompt": "A cheerful elderly couple doing morning exercises in a park. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/03ad8167703264.webp",
+   "size": "1024x1024",
+   "ko": "올해",
+   "ru": "этот год",
+   "unit": "t22",
+   "prompt": "A desk calendar with the current year highlighted. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/10ea460a9b3a75.webp",
+   "size": "1024x1024",
+   "ko": "내년",
+   "ru": "следующий год",
+   "unit": "t22",
+   "prompt": "A calendar page being turned to the next year. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/05474c9ecf413b.webp",
+   "size": "1024x1024",
+   "ko": "행복해요",
+   "ru": "счастлив",
+   "unit": "t22",
+   "prompt": "A person with a wide peaceful smile hugging their family. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1558574842c996.webp",
+   "size": "1024x1024",
+   "ko": "즐거워요",
+   "ru": "весело, приятно",
+   "unit": "t22",
+   "prompt": "Friends laughing and playing a traditional board game together. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1b4aa68c363909.webp",
+   "size": "1024x1024",
+   "ko": "기뻐요",
+   "ru": "рад, радостно",
+   "unit": "t22",
+   "prompt": "A person jumping with joy holding a gift box. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0e57522bf2041f.webp",
+   "size": "1024x1024",
+   "ko": "슬퍼요",
+   "ru": "грустно",
+   "unit": "t22",
+   "prompt": "A person with tears in the eyes watching a sad film. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/111c89c27c9aaf.webp",
+   "size": "1024x1024",
+   "ko": "외로워요",
+   "ru": "одиноко",
+   "unit": "t22",
+   "prompt": "A person sitting alone by a window on a festive evening. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/05134757964e44.webp",
+   "size": "1024x1024",
+   "ko": "그리워요",
+   "ru": "скучаю, тоскую (по дому, по прошлому)",
+   "unit": "t22",
+   "prompt": "A person looking at an old photo of their hometown with a nostalgic smile. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0015077e9c76d2.webp",
+   "size": "1024x1024",
+   "ko": "문화",
+   "ru": "культура",
+   "unit": "t22",
+   "prompt": "A collage of Korean culture: a palace roof, a drum, calligraphy and a K-pop microphone. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/19c393308c6f67.webp",
+   "size": "1024x1024",
+   "ko": "역사",
+   "ru": "история",
+   "unit": "t22",
+   "prompt": "An old scroll and an ancient crown displayed in a glass case. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1a7aec448d76f3.webp",
+   "size": "1024x1024",
+   "ko": "박물관",
+   "ru": "музей",
+   "unit": "t22",
+   "prompt": "A large museum building with columns and visitors on the stairs. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/07683bfe885158.webp",
+   "size": "1024x1024",
+   "ko": "궁",
+   "ru": "дворец",
+   "unit": "t22",
+   "prompt": "A Korean royal palace gate with colorful painted eaves and guards. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0d24db872efe4d.webp",
+   "size": "1024x1024",
+   "ko": "한옥",
+   "ru": "ханок, традиционный дом",
+   "unit": "t22",
+   "prompt": "A traditional Korean wooden house with a curved tiled roof and a courtyard. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0980779c611e3d.webp",
+   "size": "1024x1024",
+   "ko": "축제",
+   "ru": "фестиваль, праздник",
+   "unit": "t22",
+   "prompt": "A lively street festival with lanterns, food stalls and a crowd. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1d88c565570940.webp",
+   "size": "1024x1024",
+   "ko": "결혼식",
+   "ru": "свадьба (церемония)",
+   "unit": "t22",
+   "prompt": "A bride and a groom walking down the aisle in a wedding hall with guests clapping. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/09c3476ca7801e.webp",
+   "size": "1024x1024",
+   "ko": "크리스마스",
+   "ru": "Рождество",
+   "unit": "t22",
+   "prompt": "A decorated Christmas tree with lights on a city square and couples walking. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1fdc4fe46ecca2.webp",
+   "size": "1024x1024",
+   "ko": "불꽃놀이",
+   "ru": "фейерверк",
+   "unit": "t22",
+   "prompt": "Fireworks exploding over a river at night with a crowd watching from the bank. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/06b30413a4d08d.webp",
+   "size": "1024x1024",
+   "ko": "구경해요",
+   "ru": "осматривать, разглядывать",
+   "unit": "t22",
+   "prompt": "A tourist looking around a palace courtyard with a camera. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1bfb13e66fcb06.webp",
+   "size": "1024x1024",
+   "ko": "달",
+   "ru": "луна; месяц (срок)",
+   "unit": "t22",
+   "prompt": "A large bright full moon over a tiled roof. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   }
  ],
  "scenes": [
@@ -3715,6 +4043,22 @@
    "title": "Переходим на «ты»",
    "unit": "t21",
    "prompt": "Two young people at a cafe table laughing after discovering they are the same age, coffee cups between them. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/scene-t22d1.webp",
+   "size": "1536x1024",
+   "dialogue": "t22d1",
+   "title": "Планы на Чхусок",
+   "unit": "t22",
+   "prompt": "Two coworkers talking near a window with an autumn view, one holding a train ticket and a gift set box. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/scene-t22d2.webp",
+   "size": "1536x1024",
+   "dialogue": "t22d2",
+   "title": "Соллаль в гостях",
+   "unit": "t22",
+   "prompt": "A foreign guest in hanbok bowing to the friend's elderly father in a living room with a low table and bowls of rice cake soup. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   }
  ],
  "audio": [
@@ -19887,6 +20231,866 @@
    "file": "audio/1d634c5a1dfc39.mp3",
    "text": "카톡 아이디가 뭐예요?",
    "where": "t21 шпаргалка"
+  },
+  {
+   "file": "audio/0591bd0b0ab153.mp3",
+   "text": "명절",
+   "where": "t22"
+  },
+  {
+   "file": "audio/1107faed08ac94.mp3",
+   "text": "명절에 고향에 가요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/0e547eed700862.mp3",
+   "text": "설날",
+   "where": "t22"
+  },
+  {
+   "file": "audio/12520040917c4e.mp3",
+   "text": "설날에 떡국을 먹어요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/078ecabad9a4c7.mp3",
+   "text": "추석",
+   "where": "t22"
+  },
+  {
+   "file": "audio/085aff7d6945b5.mp3",
+   "text": "추석에 송편을 먹어요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/03cfdc7cd6ac67.mp3",
+   "text": "새해",
+   "where": "t22"
+  },
+  {
+   "file": "audio/0540ae53b815c4.mp3",
+   "text": "새해 복 많이 받으세요!",
+   "where": "t22"
+  },
+  {
+   "file": "audio/12056c57fe2337.mp3",
+   "text": "연휴",
+   "where": "t22"
+  },
+  {
+   "file": "audio/111bf0028706e2.mp3",
+   "text": "추석 연휴가 길어요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/1f52752eecc75b.mp3",
+   "text": "휴일",
+   "where": "t22"
+  },
+  {
+   "file": "audio/1205dcd76d3d00.mp3",
+   "text": "오늘은 휴일이에요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/0ed8021ffd93b5.mp3",
+   "text": "고향",
+   "where": "t22"
+  },
+  {
+   "file": "audio/04f814c032475f.mp3",
+   "text": "제 고향은 모스크바예요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/06ed158c6d0155.mp3",
+   "text": "모여요",
+   "where": "t22"
+  },
+  {
+   "file": "audio/1cbc1b72c8cbcb.mp3",
+   "text": "명절에 가족이 모여요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/131a34bf023444.mp3",
+   "text": "준비해요",
+   "where": "t22"
+  },
+  {
+   "file": "audio/0c6c63f5d31261.mp3",
+   "text": "음식을 준비해요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/129de46358716f.mp3",
+   "text": "음식",
+   "where": "t22"
+  },
+  {
+   "file": "audio/11b542ff3e0b05.mp3",
+   "text": "명절 음식이 맛있어요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/0702ee84d77a55.mp3",
+   "text": "인사",
+   "where": "t22"
+  },
+  {
+   "file": "audio/0aa637e77c17c9.mp3",
+   "text": "할머니한테 인사해요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/0badb4ead96a12.mp3",
+   "text": "용돈",
+   "where": "t22"
+  },
+  {
+   "file": "audio/1cca6d1f472cc6.mp3",
+   "text": "부모님한테 용돈을 드려요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/119376b6b9d3d5.mp3",
+   "text": "한복",
+   "where": "t22"
+  },
+  {
+   "file": "audio/05852b89ca1fab.mp3",
+   "text": "설날에 한복을 입어요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/089da212b10556.mp3",
+   "text": "세배",
+   "where": "t22"
+  },
+  {
+   "file": "audio/1223d31d06eb12.mp3",
+   "text": "할아버지한테 세배를 해요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/16c289d41bd3ee.mp3",
+   "text": "세뱃돈",
+   "where": "t22"
+  },
+  {
+   "file": "audio/1f449ee90d5e80.mp3",
+   "text": "세뱃돈을 받았어요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/0ed659f1c830b7.mp3",
+   "text": "떡국",
+   "where": "t22"
+  },
+  {
+   "file": "audio/190f0605d27c25.mp3",
+   "text": "떡국이 맛있어요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/0fbb0149cd346e.mp3",
+   "text": "송편",
+   "where": "t22"
+  },
+  {
+   "file": "audio/0550f56d85c4fa.mp3",
+   "text": "가족하고 송편을 만들어요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/08e8b001b9e100.mp3",
+   "text": "전통",
+   "where": "t22"
+  },
+  {
+   "file": "audio/15f9ff99e7eedb.mp3",
+   "text": "한국 전통 음식이에요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/11d0bfa850401e.mp3",
+   "text": "축하해요",
+   "where": "t22"
+  },
+  {
+   "file": "audio/1fbbc257a6563a.mp3",
+   "text": "생일 축하해요!",
+   "where": "t22"
+  },
+  {
+   "file": "audio/192473177aa2ba.mp3",
+   "text": "복",
+   "where": "t22"
+  },
+  {
+   "file": "audio/081a7724b701d4.mp3",
+   "text": "새해 복 많이 받으세요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/117c1c3c9e1b58.mp3",
+   "text": "소원",
+   "where": "t22"
+  },
+  {
+   "file": "audio/1c94ca48773182.mp3",
+   "text": "새해 소원이 뭐예요?",
+   "where": "t22"
+  },
+  {
+   "file": "audio/08de537807e62d.mp3",
+   "text": "건강",
+   "where": "t22"
+  },
+  {
+   "file": "audio/1eaf8dc7282fc3.mp3",
+   "text": "올해도 건강하세요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/03ad8167703264.mp3",
+   "text": "올해",
+   "where": "t22"
+  },
+  {
+   "file": "audio/0f6c0cc9ac4463.mp3",
+   "text": "올해 한국에 왔어요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/10ea460a9b3a75.mp3",
+   "text": "내년",
+   "where": "t22"
+  },
+  {
+   "file": "audio/17a11138a4dd00.mp3",
+   "text": "내년에 고향에 갈 거예요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/05474c9ecf413b.mp3",
+   "text": "행복해요",
+   "where": "t22"
+  },
+  {
+   "file": "audio/1bebdead79a5c1.mp3",
+   "text": "가족하고 있어서 행복해요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/1558574842c996.mp3",
+   "text": "즐거워요",
+   "where": "t22"
+  },
+  {
+   "file": "audio/1d4a0a531f6124.mp3",
+   "text": "즐거운 추석 보내세요!",
+   "where": "t22"
+  },
+  {
+   "file": "audio/1b4aa68c363909.mp3",
+   "text": "기뻐요",
+   "where": "t22"
+  },
+  {
+   "file": "audio/15f74e4c65a7e3.mp3",
+   "text": "선물을 받아서 기뻐요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/0e57522bf2041f.mp3",
+   "text": "슬퍼요",
+   "where": "t22"
+  },
+  {
+   "file": "audio/033666d4a003d7.mp3",
+   "text": "영화가 너무 슬퍼요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/111c89c27c9aaf.mp3",
+   "text": "외로워요",
+   "where": "t22"
+  },
+  {
+   "file": "audio/191aca5f2f400e.mp3",
+   "text": "명절에 혼자 있어서 외로워요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/05134757964e44.mp3",
+   "text": "그리워요",
+   "where": "t22"
+  },
+  {
+   "file": "audio/03ffc76a7b9fa7.mp3",
+   "text": "고향이 그리워요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/0015077e9c76d2.mp3",
+   "text": "문화",
+   "where": "t22"
+  },
+  {
+   "file": "audio/0876be58c3602a.mp3",
+   "text": "한국 문화를 배우고 있어요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/19c393308c6f67.mp3",
+   "text": "역사",
+   "where": "t22"
+  },
+  {
+   "file": "audio/1536a8cd35991e.mp3",
+   "text": "한국 역사가 재미있어요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/1a7aec448d76f3.mp3",
+   "text": "박물관",
+   "where": "t22"
+  },
+  {
+   "file": "audio/1b22e16871a6b3.mp3",
+   "text": "주말에 박물관에 갔어요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/07683bfe885158.mp3",
+   "text": "궁",
+   "where": "t22"
+  },
+  {
+   "file": "audio/01ac80c02bb0bc.mp3",
+   "text": "경복궁은 서울에 있는 궁이에요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/0d24db872efe4d.mp3",
+   "text": "한옥",
+   "where": "t22"
+  },
+  {
+   "file": "audio/11095b86b554a7.mp3",
+   "text": "한옥에서 자 봤어요?",
+   "where": "t22"
+  },
+  {
+   "file": "audio/0980779c611e3d.mp3",
+   "text": "축제",
+   "where": "t22"
+  },
+  {
+   "file": "audio/052e125c65eda3.mp3",
+   "text": "봄에 벚꽃 축제가 있어요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/1d88c565570940.mp3",
+   "text": "결혼식",
+   "where": "t22"
+  },
+  {
+   "file": "audio/10416ac6acf685.mp3",
+   "text": "토요일에 친구 결혼식에 가요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/09c3476ca7801e.mp3",
+   "text": "크리스마스",
+   "where": "t22"
+  },
+  {
+   "file": "audio/1440d988115b27.mp3",
+   "text": "크리스마스에 뭐 해요?",
+   "where": "t22"
+  },
+  {
+   "file": "audio/1fdc4fe46ecca2.mp3",
+   "text": "불꽃놀이",
+   "where": "t22"
+  },
+  {
+   "file": "audio/1a93e2bf6c324a.mp3",
+   "text": "한강에서 불꽃놀이를 봤어요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/06b30413a4d08d.mp3",
+   "text": "구경해요",
+   "where": "t22"
+  },
+  {
+   "file": "audio/018d0221968a1a.mp3",
+   "text": "궁을 구경했어요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/1bfb13e66fcb06.mp3",
+   "text": "달",
+   "where": "t22"
+  },
+  {
+   "file": "audio/14855698b70cdf.mp3",
+   "text": "추석에는 달이 정말 커요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/1a66878394cb01.mp3",
+   "text": "길이 막혀서 늦었어요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/1e8d103ddab311.mp3",
+   "text": "명절이라서 가게가 문을 닫았어요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/0cbcf539abb234.mp3",
+   "text": "너무 멀어서 못 가요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/19cb543b31bca4.mp3",
+   "text": "송편을 만들어서 먹어요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/10601f71e95991.mp3",
+   "text": "고향에 가서 부모님을 만났어요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/18afb22574f1bd.mp3",
+   "text": "여기 앉아서 기다리세요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/1bce648c7d070e.mp3",
+   "text": "선물을 사서 친구한테 줬어요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/1ac3e516eb546b.mp3",
+   "text": "연휴이기 때문에 은행이 문을 닫아요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/19fbe1deedae28.mp3",
+   "text": "가족이 멀리 있기 때문에 자주 못 만나요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/0d2763ace9cb31.mp3",
+   "text": "비 때문에 축제가 취소됐어요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/0f47d8285078cb.mp3",
+   "text": "일 때문에 고향에 못 갔어요.",
+   "where": "t22"
+  },
+  {
+   "file": "audio/0554afcf778d53.mp3",
+   "text": "추석 연휴에 뭐 할 거예요?",
+   "where": "t22 t22d1"
+  },
+  {
+   "file": "audio/0229785fca72fc.mp3",
+   "text": "아직 계획이 없어요. 민지 씨는 고향에 가요?",
+   "where": "t22 t22d1"
+  },
+  {
+   "file": "audio/164dca5bcd7252.mp3",
+   "text": "네, 부산에 가요. 명절이라서 가족이 다 모여요.",
+   "where": "t22 t22d1"
+  },
+  {
+   "file": "audio/0a391c2e3d66b9.mp3",
+   "text": "길이 많이 막혀요?",
+   "where": "t22 t22d1"
+  },
+  {
+   "file": "audio/057a41e287116c.mp3",
+   "text": "네, 길이 막혀서 기차로 가요. 표를 미리 샀어요.",
+   "where": "t22 t22d1"
+  },
+  {
+   "file": "audio/067798fe42ac70.mp3",
+   "text": "추석에는 뭐 먹어요?",
+   "where": "t22 t22d1"
+  },
+  {
+   "file": "audio/18b42475313446.mp3",
+   "text": "송편을 만들어서 먹어요. 먹어 봤어요?",
+   "where": "t22 t22d1"
+  },
+  {
+   "file": "audio/1897ac30e236da.mp3",
+   "text": "아직 못 먹어 봤어요. 먹어 보고 싶어요.",
+   "where": "t22 t22d1"
+  },
+  {
+   "file": "audio/06e2567602ec55.mp3",
+   "text": "그럼 연휴 후에 좀 가져올게요.",
+   "where": "t22 t22d1"
+  },
+  {
+   "file": "audio/12ed5e9c383e0a.mp3",
+   "text": "와, 감사합니다! 잘 다녀오세요.",
+   "where": "t22 t22d1"
+  },
+  {
+   "file": "audio/062c49181facaa.mp3",
+   "text": "사샤 씨도 새해 복 많이 받아요. 떡국 먹었어요?",
+   "where": "t22 t22d2"
+  },
+  {
+   "file": "audio/074532f9196eeb.mp3",
+   "text": "아니요, 아직 안 먹었어요.",
+   "where": "t22 t22d2"
+  },
+  {
+   "file": "audio/192c54aac11cf2.mp3",
+   "text": "설날에는 떡국을 먹어야 돼요. 많이 드세요.",
+   "where": "t22 t22d2"
+  },
+  {
+   "file": "audio/170f74674c888c.mp3",
+   "text": "잘 먹겠습니다. 정말 맛있어요!",
+   "where": "t22 t22d2"
+  },
+  {
+   "file": "audio/0842b01d62acc9.mp3",
+   "text": "한국 설날은 처음이에요?",
+   "where": "t22 t22d2"
+  },
+  {
+   "file": "audio/12371ec74735bc.mp3",
+   "text": "네, 처음이에요. 한복도 처음 입어 봤어요.",
+   "where": "t22 t22d2"
+  },
+  {
+   "file": "audio/0cf939cfbb94d6.mp3",
+   "text": "가족이 보고 싶어요?",
+   "where": "t22 t22d2"
+  },
+  {
+   "file": "audio/087192d59b86b1.mp3",
+   "text": "네, 멀리 있기 때문에 자주 못 만나요. 그래서 조금 외로워요.",
+   "where": "t22 t22d2"
+  },
+  {
+   "file": "audio/1722ee54b5c9b7.mp3",
+   "text": "오늘은 우리 가족하고 같이 놀아요. 올해도 건강하세요!",
+   "where": "t22 t22d2"
+  },
+  {
+   "file": "audio/1f788947008a22.mp3",
+   "text": "휴일에 집에서 쉬어요",
+   "where": "t22s2"
+  },
+  {
+   "file": "audio/073cec3c406d5c.mp3",
+   "text": "명절 음식을 준비해요",
+   "where": "t22s3"
+  },
+  {
+   "file": "audio/03ac14e0fe3d7c.mp3",
+   "text": "인사해요",
+   "where": "t22s3"
+  },
+  {
+   "file": "audio/0cfe92acbca8b5.mp3",
+   "text": "길이 막혀서 기차로 가요.",
+   "where": "t22s4"
+  },
+  {
+   "file": "audio/1c3e92854dfa34.mp3",
+   "text": "명절이라서 가족이 다 모여요.",
+   "where": "t22s4"
+  },
+  {
+   "file": "audio/16b521db4159a3.mp3",
+   "text": "라서",
+   "where": "t22s4"
+  },
+  {
+   "file": "audio/1f0a47f9e952f3.mp3",
+   "text": "늦어서 죄송합니다",
+   "where": "t22s4"
+  },
+  {
+   "file": "audio/096dea35ef19be.mp3",
+   "text": "피곤해서 집에서 쉬었어요.",
+   "where": "t22s4"
+  },
+  {
+   "file": "audio/0a499b46483484.mp3",
+   "text": "비가 오니까 우산을 쓰세요.",
+   "where": "t22s4"
+  },
+  {
+   "file": "audio/0c117ce377027d.mp3",
+   "text": "왜 고향에 안 가요?",
+   "where": "t22s4"
+  },
+  {
+   "file": "audio/0c5359527bf071.mp3",
+   "text": "도와주셔서 감사합니다.",
+   "where": "t22s4"
+  },
+  {
+   "file": "audio/16272e2349e58b.mp3",
+   "text": "가족하고 송편을 만들어요",
+   "where": "t22s5"
+  },
+  {
+   "file": "audio/0e80d74103f3fc.mp3",
+   "text": "내년에 고향에 갈 거예요",
+   "where": "t22s6"
+  },
+  {
+   "file": "audio/0f47b3da7c2b9a.mp3",
+   "text": "저 취업했어요!",
+   "where": "t22s6"
+  },
+  {
+   "file": "audio/07ee18b57b0435.mp3",
+   "text": "와, 축하해요!",
+   "where": "t22s6"
+  },
+  {
+   "file": "audio/176a4c755492aa.mp3",
+   "text": "집에 가서 쉬었어요.",
+   "where": "t22s7"
+  },
+  {
+   "file": "audio/1f72082d74722d.mp3",
+   "text": "친구를 만나서 같이 영화를 봤어요.",
+   "where": "t22s7"
+  },
+  {
+   "file": "audio/1380a487f1459b.mp3",
+   "text": "여기 앉아서 기다리세요",
+   "where": "t22s7"
+  },
+  {
+   "file": "audio/1e879427de050e.mp3",
+   "text": "시장에 가서 선물을 샀어요.",
+   "where": "t22s7"
+  },
+  {
+   "file": "audio/0b799924861968.mp3",
+   "text": "추석에 뭐 했어요?",
+   "where": "t22s7"
+  },
+  {
+   "file": "audio/127e23da474f1a.mp3",
+   "text": "친구 집에 가서 송편을 먹었어요.",
+   "where": "t22s7"
+  },
+  {
+   "file": "audio/17486ab29185bb.mp3",
+   "text": "길이 막혀서 기차로 가요",
+   "where": "t22s8"
+  },
+  {
+   "file": "audio/0c6ce52cc848d9.mp3",
+   "text": "송편 먹어 봤어요?",
+   "where": "t22s8"
+  },
+  {
+   "file": "audio/155f325de54d08.mp3",
+   "text": "잘 다녀오세요.",
+   "where": "t22s8"
+  },
+  {
+   "file": "audio/1a0a91b4bbd9e0.mp3",
+   "text": "다녀",
+   "where": "t22s8"
+  },
+  {
+   "file": "audio/1da53ce2bfed5f.mp3",
+   "text": "즐거운 명절 보내세요!",
+   "where": "t22s9"
+  },
+  {
+   "file": "audio/1fdbdee1f8b2ae.mp3",
+   "text": "선물을 받아서 기뻐요",
+   "where": "t22s9"
+  },
+  {
+   "file": "audio/11a138d2654ef6.mp3",
+   "text": "요즘 어때요?",
+   "where": "t22s9"
+  },
+  {
+   "file": "audio/0fac1feaa1f7a9.mp3",
+   "text": "친구가 많아서 행복해요.",
+   "where": "t22s9"
+  },
+  {
+   "file": "audio/124e65e4c38b2c.mp3",
+   "text": "한국 문화를 배우고 있어요",
+   "where": "t22s10"
+  },
+  {
+   "file": "audio/0756a932453b7d.mp3",
+   "text": "멀기 때문에",
+   "where": "t22s12"
+  },
+  {
+   "file": "audio/19bd7ba8f238c7.mp3",
+   "text": "때문에",
+   "where": "t22s12"
+  },
+  {
+   "file": "audio/076df9d87e3cfc.mp3",
+   "text": "일 때문에 고향에 못 갔어요",
+   "where": "t22s12"
+  },
+  {
+   "file": "audio/187182d5f3f59d.mp3",
+   "text": "시간이 없기 때문에 빨리 오세요.",
+   "where": "t22s12"
+  },
+  {
+   "file": "audio/14df49d385aa9b.mp3",
+   "text": "한국은 재미있는 나라예요",
+   "where": "t22s13"
+  },
+  {
+   "file": "audio/1ddf74317f9870.mp3",
+   "text": "새해 복 많이 받아요.",
+   "where": "t22s15"
+  },
+  {
+   "file": "audio/1ab828c789ed78.mp3",
+   "text": "설날에는 떡국을 먹어야 돼요.",
+   "where": "t22s15"
+  },
+  {
+   "file": "audio/0bcdfa1ef7bae9.mp3",
+   "text": "한복도 처음 입어 봤어요",
+   "where": "t22s15"
+  },
+  {
+   "file": "audio/036d2c4a6c00ca.mp3",
+   "text": "멀리 있기 때문에 자주 못 만나요.",
+   "where": "t22s15"
+  },
+  {
+   "file": "audio/0d66c9349939cd.mp3",
+   "text": "네, 그래서 조금 외로워요.",
+   "where": "t22s15"
+  },
+  {
+   "file": "audio/03a390e9a5dbb1.mp3",
+   "text": "추석 잘 보냈어요?",
+   "where": "t22s16"
+  },
+  {
+   "file": "audio/059f262872fefb.mp3",
+   "text": "네, 고향에 가서 가족을 만났어요.",
+   "where": "t22s16"
+  },
+  {
+   "file": "audio/15c0f71f1eb414.mp3",
+   "text": "명절이라서 가게가 문을 닫았어요",
+   "where": "t22s16"
+  },
+  {
+   "file": "audio/0d5bb5fe30c0aa.mp3",
+   "text": "즐거운 설날 보내세요!",
+   "where": "t22s16"
+  },
+  {
+   "file": "audio/02a28a1fead5f1.mp3",
+   "text": "잘 다녀오세요!",
+   "where": "t22s16"
+  },
+  {
+   "file": "audio/0683530d2c5abd.mp3",
+   "text": "왜 한국에 왔어요?",
+   "where": "t22s16"
+  },
+  {
+   "file": "audio/0b3fe44a315e57.mp3",
+   "text": "한국 문화를 좋아해서 왔어요.",
+   "where": "t22s16"
+  },
+  {
+   "file": "audio/12eed1c93f999d.mp3",
+   "text": "새해 복 많이 받으세요",
+   "where": "t22 шпаргалка"
+  },
+  {
+   "file": "audio/16b42ef479aed9.mp3",
+   "text": "즐거운 추석 보내세요",
+   "where": "t22 шпаргалка"
+  },
+  {
+   "file": "audio/0a769d58562d86.mp3",
+   "text": "즐거운 명절 보내세요",
+   "where": "t22 шпаргалка"
+  },
+  {
+   "file": "audio/179345936bc546.mp3",
+   "text": "연휴에 뭐 할 거예요?",
+   "where": "t22 шпаргалка"
+  },
+  {
+   "file": "audio/16f3f45135c6fb.mp3",
+   "text": "고향에 가요?",
+   "where": "t22 шпаргалка"
+  },
+  {
+   "file": "audio/0920509b6bdb9f.mp3",
+   "text": "잘 다녀오세요",
+   "where": "t22 шпаргалка"
+  },
+  {
+   "file": "audio/00c3e35afba834.mp3",
+   "text": "잘 다녀왔어요?",
+   "where": "t22 шпаргалка"
+  },
+  {
+   "file": "audio/0992ec096b6d3a.mp3",
+   "text": "생일 축하해요",
+   "where": "t22 шпаргалка"
+  },
+  {
+   "file": "audio/115616eac6bcaf.mp3",
+   "text": "결혼 축하해요",
+   "where": "t22 шпаргалка"
+  },
+  {
+   "file": "audio/067720309263cb.mp3",
+   "text": "올해도 건강하세요",
+   "where": "t22 шпаргалка"
+  },
+  {
+   "file": "audio/14fa414a74e2e0.mp3",
+   "text": "도와주셔서 감사합니다",
+   "where": "t22 шпаргалка"
+  },
+  {
+   "file": "audio/0298bc5fe39581.mp3",
+   "text": "초대해 주셔서 감사합니다",
+   "where": "t22 шпаргалка"
+  },
+  {
+   "file": "audio/01dfe44e28d3f6.mp3",
+   "text": "고향이 그리워요",
+   "where": "t22 шпаргалка"
   }
  ]
 }
