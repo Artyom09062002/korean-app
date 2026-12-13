@@ -47,7 +47,7 @@
    "size": "1024x1024",
    "ko": "머리",
    "ru": "голова",
-   "unit": "h",
+   "unit": "t7",
    "prompt": "head. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   },
   {
@@ -103,7 +103,7 @@
    "size": "1024x1024",
    "ko": "버스",
    "ru": "автобус",
-   "unit": "h",
+   "unit": "t5",
    "prompt": "city bus. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   },
   {
@@ -151,7 +151,7 @@
    "size": "1024x1024",
    "ko": "지도",
    "ru": "карта (местности)",
-   "unit": "h",
+   "unit": "t6",
    "prompt": "folded city map. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   },
   {
@@ -455,7 +455,7 @@
    "size": "1024x1024",
    "ko": "의사",
    "ru": "врач",
-   "unit": "h",
+   "unit": "t8",
    "prompt": "doctor in a white coat. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   },
   {
@@ -551,7 +551,7 @@
    "size": "1024x1024",
    "ko": "집",
    "ru": "дом",
-   "unit": "h",
+   "unit": "t5",
    "prompt": "house. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   },
   {
@@ -567,7 +567,7 @@
    "size": "1024x1024",
    "ko": "약",
    "ru": "лекарство",
-   "unit": "h",
+   "unit": "t7",
    "prompt": "pills. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   },
   {
@@ -615,7 +615,7 @@
    "size": "1024x1024",
    "ko": "병원",
    "ru": "больница, клиника",
-   "unit": "h",
+   "unit": "t8",
    "prompt": "hospital building with a cross. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   },
   {
@@ -623,7 +623,7 @@
    "size": "1024x1024",
    "ko": "약국",
    "ru": "аптека",
-   "unit": "h",
+   "unit": "t7",
    "prompt": "Korean pharmacy storefront. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   },
   {
@@ -647,7 +647,7 @@
    "size": "1024x1024",
    "ko": "출구",
    "ru": "выход",
-   "unit": "h",
+   "unit": "t5",
    "prompt": "exit sign. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   },
   {
@@ -655,7 +655,7 @@
    "size": "1024x1024",
    "ko": "입구",
    "ru": "вход",
-   "unit": "h",
+   "unit": "t6",
    "prompt": "entrance sign. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   },
   {
@@ -671,7 +671,7 @@
    "size": "1024x1024",
    "ko": "지하철",
    "ru": "метро",
-   "unit": "h",
+   "unit": "t5",
    "prompt": "subway train. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   },
   {
@@ -679,7 +679,7 @@
    "size": "1024x1024",
    "ko": "역",
    "ru": "станция",
-   "unit": "h",
+   "unit": "t5",
    "prompt": "subway station entrance. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   },
   {
@@ -1185,6 +1185,318 @@
    "ru": "счёт, пожалуйста; я заплачу",
    "unit": "t4",
    "prompt": "customer paying at a restaurant counter near the exit. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/05bb2c5de563af.webp",
+   "size": "1024x1024",
+   "ko": "학교",
+   "ru": "школа, университет",
+   "unit": "t5",
+   "prompt": "a school building with a clock. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1cf4b7a0063124.webp",
+   "size": "1024x1024",
+   "ko": "공항",
+   "ru": "аэропорт",
+   "unit": "t5",
+   "prompt": "an airport terminal with a plane taking off. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/14824624807b25.webp",
+   "size": "1024x1024",
+   "ko": "정류장",
+   "ru": "остановка",
+   "unit": "t5",
+   "prompt": "a bus stop with a shelter and a route board. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/094e74fe655b87.webp",
+   "size": "1024x1024",
+   "ko": "기차",
+   "ru": "поезд",
+   "unit": "t5",
+   "prompt": "a KTX high-speed train at a station. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/18d1fa86e99077.webp",
+   "size": "1024x1024",
+   "ko": "표",
+   "ru": "билет",
+   "unit": "t5",
+   "prompt": "a paper train ticket. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/034798ad3d4be6.webp",
+   "size": "1024x1024",
+   "ko": "교통카드",
+   "ru": "транспортная карта",
+   "unit": "t5",
+   "prompt": "a transit card being tapped on a card reader. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/162a1705f97627.webp",
+   "size": "1024x1024",
+   "ko": "택시",
+   "ru": "такси",
+   "unit": "t5",
+   "prompt": "an orange Seoul taxi on a city street. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/13c37de249bae7.webp",
+   "size": "1024x1024",
+   "ko": "기사님",
+   "ru": "водитель (вежливое обращение)",
+   "unit": "t5",
+   "prompt": "a friendly taxi driver at the wheel. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/18b4345ae2215d.webp",
+   "size": "1024x1024",
+   "ko": "막혀요",
+   "ru": "пробка, дорога забита",
+   "unit": "t5",
+   "prompt": "a traffic jam on a wide city road. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/194ff51e6398d5.webp",
+   "size": "1024x1024",
+   "ko": "노약자석",
+   "ru": "места для пожилых и беременных",
+   "unit": "t5",
+   "prompt": "priority seats at the end of a subway car. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1b3bec776b8ceb.webp",
+   "size": "1024x1024",
+   "ko": "건물",
+   "ru": "здание",
+   "unit": "t6",
+   "prompt": "a modern mid-rise office building on a city street. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1222787cd832a0.webp",
+   "size": "1024x1024",
+   "ko": "길",
+   "ru": "дорога, улица, путь",
+   "unit": "t6",
+   "prompt": "a quiet Korean residential street with small shops. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/16a25657c55f4c.webp",
+   "size": "1024x1024",
+   "ko": "사거리",
+   "ru": "перекрёсток",
+   "unit": "t6",
+   "prompt": "a four-way street intersection seen from above. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0258c36ebb8d00.webp",
+   "size": "1024x1024",
+   "ko": "횡단보도",
+   "ru": "пешеходный переход",
+   "unit": "t6",
+   "prompt": "a zebra crosswalk with pedestrians crossing. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/06b665feb92718.webp",
+   "size": "1024x1024",
+   "ko": "신호등",
+   "ru": "светофор",
+   "unit": "t6",
+   "prompt": "a traffic light at a pedestrian crossing. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1728e3baea4dfe.webp",
+   "size": "1024x1024",
+   "ko": "골목",
+   "ru": "переулок",
+   "unit": "t6",
+   "prompt": "a narrow alley between low Korean houses. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1778e47e39b9fe.webp",
+   "size": "1024x1024",
+   "ko": "공원",
+   "ru": "парк",
+   "unit": "t6",
+   "prompt": "a city park with trees and a bench. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/02338e617bbe2e.webp",
+   "size": "1024x1024",
+   "ko": "우체국",
+   "ru": "почта",
+   "unit": "t6",
+   "prompt": "a Korean post office with a red sign. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0ac786693cc550.webp",
+   "size": "1024x1024",
+   "ko": "주차장",
+   "ru": "парковка",
+   "unit": "t6",
+   "prompt": "an underground parking lot with a few cars. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/162eda3d50c6c9.webp",
+   "size": "1024x1024",
+   "ko": "엘리베이터",
+   "ru": "лифт",
+   "unit": "t6",
+   "prompt": "an elevator with open doors in a lobby. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0cf80c853a2530.webp",
+   "size": "1024x1024",
+   "ko": "계단",
+   "ru": "лестница",
+   "unit": "t6",
+   "prompt": "a staircase inside a building. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/16f66b780fe1f3.webp",
+   "size": "1024x1024",
+   "ko": "길을 잃었어요",
+   "ru": "я заблудился",
+   "unit": "t6",
+   "prompt": "a confused traveller looking at a phone map on a street corner. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/02b78a3accfd55.webp",
+   "size": "1024x1024",
+   "ko": "배",
+   "ru": "живот",
+   "unit": "t7",
+   "prompt": "a person holding their stomach in discomfort. Accent color #0E6E8C. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/148bd3fffc68ff.webp",
+   "size": "1024x1024",
+   "ko": "목",
+   "ru": "горло; шея",
+   "unit": "t7",
+   "prompt": "a person touching a sore throat. Accent color #0E6E8C. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/00a40fa449ba3b.webp",
+   "size": "1024x1024",
+   "ko": "허리",
+   "ru": "поясница, спина",
+   "unit": "t7",
+   "prompt": "a person holding their lower back. Accent color #0E6E8C. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0e3d6c263a5805.webp",
+   "size": "1024x1024",
+   "ko": "눈",
+   "ru": "глаз",
+   "unit": "t7",
+   "prompt": "a close-up of a tired red eye. Accent color #0E6E8C. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/14eaed2bf126f1.webp",
+   "size": "1024x1024",
+   "ko": "감기",
+   "ru": "простуда",
+   "unit": "t7",
+   "prompt": "a person with a cold wrapped in a blanket holding tissues. Accent color #0E6E8C. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/19cac6438ad914.webp",
+   "size": "1024x1024",
+   "ko": "열이 나요",
+   "ru": "у меня температура",
+   "unit": "t7",
+   "prompt": "a thermometer showing a fever. Accent color #0E6E8C. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0df435c6194c0e.webp",
+   "size": "1024x1024",
+   "ko": "밴드",
+   "ru": "пластырь",
+   "unit": "t7",
+   "prompt": "an adhesive bandage on a finger. Accent color #0E6E8C. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0a8c0d15721e0c.webp",
+   "size": "1024x1024",
+   "ko": "연고",
+   "ru": "мазь",
+   "unit": "t7",
+   "prompt": "a small tube of ointment. Accent color #0E6E8C. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0b63899bcbbbe1.webp",
+   "size": "1024x1024",
+   "ko": "약사",
+   "ru": "фармацевт",
+   "unit": "t7",
+   "prompt": "a pharmacist in a white coat behind a counter. Accent color #0E6E8C. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0b492adc1683b6.webp",
+   "size": "1024x1024",
+   "ko": "처방전",
+   "ru": "рецепт",
+   "unit": "t7",
+   "prompt": "a printed prescription slip. Accent color #0E6E8C. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1e20f7a8266b54.webp",
+   "size": "1024x1024",
+   "ko": "외국인등록증",
+   "ru": "карта иностранца (ARC)",
+   "unit": "t8",
+   "prompt": "a Korean residence card for foreigners lying on a counter. Accent color #B3261E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/035319347ac00d.webp",
+   "size": "1024x1024",
+   "ko": "간호사",
+   "ru": "медсестра, медбрат",
+   "unit": "t8",
+   "prompt": "a nurse in scrubs holding a clipboard. Accent color #B3261E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/142257ce643884.webp",
+   "size": "1024x1024",
+   "ko": "번호표",
+   "ru": "талон с номером очереди",
+   "unit": "t8",
+   "prompt": "a queue number ticket from a dispenser. Accent color #B3261E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1e857b418ddb28.webp",
+   "size": "1024x1024",
+   "ko": "검사",
+   "ru": "анализ, обследование",
+   "unit": "t8",
+   "prompt": "a lab technician with test tubes. Accent color #B3261E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1b17b7347ee24f.webp",
+   "size": "1024x1024",
+   "ko": "주사",
+   "ru": "укол",
+   "unit": "t8",
+   "prompt": "a nurse preparing a syringe. Accent color #B3261E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/01769d74d82d43.webp",
+   "size": "1024x1024",
+   "ko": "엑스레이",
+   "ru": "рентген",
+   "unit": "t8",
+   "prompt": "an X-ray image of a hand on a light box. Accent color #B3261E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1670190d9843a4.webp",
+   "size": "1024x1024",
+   "ko": "입원",
+   "ru": "госпитализация",
+   "unit": "t8",
+   "prompt": "a hospital ward with a patient bed. Accent color #B3261E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   }
  ],
  "scenes": [
@@ -1251,6 +1563,70 @@
    "title": "Обед на двоих",
    "unit": "t4",
    "prompt": "Friendly restaurant server in an apron bringing side dishes to two guests at a Korean restaurant table. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/scene-t5d1.webp",
+   "size": "1536x1024",
+   "dialogue": "t5d1",
+   "title": "Как доехать до Кёнбоккуна?",
+   "unit": "t5",
+   "prompt": "A subway station employee in uniform explaining the route on a subway map to a foreign passenger. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/scene-t5d2.webp",
+   "size": "1536x1024",
+   "dialogue": "t5d2",
+   "title": "На такси до вокзала",
+   "unit": "t5",
+   "prompt": "A foreign passenger in the back seat of a Seoul taxi talking to the driver, city traffic outside. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/scene-t6d1.webp",
+   "size": "1536x1024",
+   "dialogue": "t6d1",
+   "title": "Где здесь аптека?",
+   "unit": "t6",
+   "prompt": "A friendly Korean woman on a street pointing the way for a foreign man, small shops and a crossroads behind them. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/scene-t6d2.webp",
+   "size": "1536x1024",
+   "dialogue": "t6d2",
+   "title": "Я заблудился",
+   "unit": "t6",
+   "prompt": "A foreign man showing an address on his phone to a Korean passerby at a crosswalk. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/scene-t7d1.webp",
+   "size": "1536x1024",
+   "dialogue": "t7d1",
+   "title": "Лекарство от простуды",
+   "unit": "t7",
+   "prompt": "A Korean pharmacist in a white coat handing a small paper bag of medicine to a foreign customer with a scarf. Accent color #0E6E8C. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/scene-t7d2.webp",
+   "size": "1536x1024",
+   "dialogue": "t7d2",
+   "title": "Болит живот",
+   "unit": "t7",
+   "prompt": "A foreign customer holding their stomach while a pharmacist shows a box of digestive medicine at the counter. Accent color #0E6E8C. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/scene-t8d1.webp",
+   "size": "1536x1024",
+   "dialogue": "t8d1",
+   "title": "В регистратуре",
+   "unit": "t8",
+   "prompt": "A receptionist at a small Korean clinic front desk checking a foreign patient's ID card. Accent color #B3261E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/scene-t8d2.webp",
+   "size": "1536x1024",
+   "dialogue": "t8d2",
+   "title": "У врача",
+   "unit": "t8",
+   "prompt": "A Korean doctor examining a foreign patient's throat with a small light in a consultation room. Accent color #B3261E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   }
  ],
  "audio": [
@@ -4328,6 +4704,2751 @@
    "file": "audio/0aa29664f012cc.mp3",
    "text": "메뉴 좀 주세요",
    "where": "t4 шпаргалка"
+  },
+  {
+   "file": "audio/1365a747507481.mp3",
+   "text": "지하철을 타요.",
+   "where": "t5"
+  },
+  {
+   "file": "audio/0ee2bf0e54a5aa.mp3",
+   "text": "역이 어디에 있어요?",
+   "where": "t5"
+  },
+  {
+   "file": "audio/11e307dac9a2ce.mp3",
+   "text": "호선",
+   "where": "t5"
+  },
+  {
+   "file": "audio/141b1e78447dd5.mp3",
+   "text": "2호선을 타요.",
+   "where": "t5"
+  },
+  {
+   "file": "audio/1716808c5446d9.mp3",
+   "text": "몇 번 출구예요?",
+   "where": "t5"
+  },
+  {
+   "file": "audio/15148d63d356af.mp3",
+   "text": "타요",
+   "where": "t5"
+  },
+  {
+   "file": "audio/1cc683b97f9b1f.mp3",
+   "text": "버스를 타요.",
+   "where": "t5"
+  },
+  {
+   "file": "audio/1dba6703e3f3e5.mp3",
+   "text": "내려요",
+   "where": "t5"
+  },
+  {
+   "file": "audio/030bcb5406f3bc.mp3",
+   "text": "다음 역에서 내려요.",
+   "where": "t5"
+  },
+  {
+   "file": "audio/0b8214fe9ec5d4.mp3",
+   "text": "갈아타요",
+   "where": "t5"
+  },
+  {
+   "file": "audio/0b3e5ff0cee29d.mp3",
+   "text": "교대역에서 갈아타요.",
+   "where": "t5"
+  },
+  {
+   "file": "audio/054dfdaaa02ab6.mp3",
+   "text": "환승",
+   "where": "t5"
+  },
+  {
+   "file": "audio/10ab2bbb11fc87.mp3",
+   "text": "환승입니다.",
+   "where": "t5"
+  },
+  {
+   "file": "audio/111c4aa1cee8d9.mp3",
+   "text": "방면",
+   "where": "t5"
+  },
+  {
+   "file": "audio/12a0e1dece73ca.mp3",
+   "text": "잠실 방면",
+   "where": "t5"
+  },
+  {
+   "file": "audio/1ffa119cb9b26b.mp3",
+   "text": "다음",
+   "where": "t5"
+  },
+  {
+   "file": "audio/05fff36b694929.mp3",
+   "text": "다음 역은 서울역입니다.",
+   "where": "t5"
+  },
+  {
+   "file": "audio/1e599a2dc1d5d1.mp3",
+   "text": "이번",
+   "where": "t5"
+  },
+  {
+   "file": "audio/09fb9a3ee2de8e.mp3",
+   "text": "이번 역에서 내려요.",
+   "where": "t5"
+  },
+  {
+   "file": "audio/1478b87cd04eaf.mp3",
+   "text": "가요",
+   "where": "t5"
+  },
+  {
+   "file": "audio/0febc1355508e5.mp3",
+   "text": "집에 가요.",
+   "where": "t5"
+  },
+  {
+   "file": "audio/0c89502718806c.mp3",
+   "text": "와요",
+   "where": "t5"
+  },
+  {
+   "file": "audio/152136d74a73c7.mp3",
+   "text": "친구가 집에 와요.",
+   "where": "t5"
+  },
+  {
+   "file": "audio/05bb2c5de563af.mp3",
+   "text": "학교",
+   "where": "t5"
+  },
+  {
+   "file": "audio/1eeec40c86be05.mp3",
+   "text": "학교에 가요.",
+   "where": "t5"
+  },
+  {
+   "file": "audio/1cf4b7a0063124.mp3",
+   "text": "공항",
+   "where": "t5"
+  },
+  {
+   "file": "audio/1cd298fe282353.mp3",
+   "text": "공항에 어떻게 가요?",
+   "where": "t5"
+  },
+  {
+   "file": "audio/014c2689b0ed85.mp3",
+   "text": "어떻게",
+   "where": "t5"
+  },
+  {
+   "file": "audio/0283d2c47d48a8.mp3",
+   "text": "어떻게 가요?",
+   "where": "t5"
+  },
+  {
+   "file": "audio/14824624807b25.mp3",
+   "text": "정류장",
+   "where": "t5"
+  },
+  {
+   "file": "audio/0e63a94240e515.mp3",
+   "text": "버스 정류장이 어디에 있어요?",
+   "where": "t5"
+  },
+  {
+   "file": "audio/09639d6b5aa94b.mp3",
+   "text": "번",
+   "where": "t5"
+  },
+  {
+   "file": "audio/077d099cd6b4e5.mp3",
+   "text": "몇 번 버스예요?",
+   "where": "t5"
+  },
+  {
+   "file": "audio/094e74fe655b87.mp3",
+   "text": "기차",
+   "where": "t5"
+  },
+  {
+   "file": "audio/15b83c9457e9ef.mp3",
+   "text": "기차로 부산에 가요.",
+   "where": "t5"
+  },
+  {
+   "file": "audio/18d1fa86e99077.mp3",
+   "text": "표",
+   "where": "t5"
+  },
+  {
+   "file": "audio/14b27a60d2d932.mp3",
+   "text": "표 한 장 주세요.",
+   "where": "t5"
+  },
+  {
+   "file": "audio/034798ad3d4be6.mp3",
+   "text": "교통카드",
+   "where": "t5"
+  },
+  {
+   "file": "audio/02260487356cca.mp3",
+   "text": "교통카드 있어요?",
+   "where": "t5"
+  },
+  {
+   "file": "audio/1d72cf8309ecd6.mp3",
+   "text": "티머니 카드 주세요.",
+   "where": "t5"
+  },
+  {
+   "file": "audio/0927e7c6846347.mp3",
+   "text": "충전",
+   "where": "t5"
+  },
+  {
+   "file": "audio/0382963a4a873c.mp3",
+   "text": "만 원 충전해 주세요.",
+   "where": "t5"
+  },
+  {
+   "file": "audio/153ace36932726.mp3",
+   "text": "요금",
+   "where": "t5"
+  },
+  {
+   "file": "audio/04d4ae343509c8.mp3",
+   "text": "버스 요금이 얼마예요?",
+   "where": "t5"
+  },
+  {
+   "file": "audio/143baaf5311aeb.mp3",
+   "text": "잔액",
+   "where": "t5"
+  },
+  {
+   "file": "audio/10f96b829c5c07.mp3",
+   "text": "잔액이 없어요.",
+   "where": "t5"
+  },
+  {
+   "file": "audio/054c88d1d8d741.mp3",
+   "text": "부족",
+   "where": "t5"
+  },
+  {
+   "file": "audio/00c19957398786.mp3",
+   "text": "잔액이 부족합니다.",
+   "where": "t5"
+  },
+  {
+   "file": "audio/162a1705f97627.mp3",
+   "text": "택시",
+   "where": "t5"
+  },
+  {
+   "file": "audio/16febbebd902c2.mp3",
+   "text": "택시를 타요.",
+   "where": "t5"
+  },
+  {
+   "file": "audio/13c37de249bae7.mp3",
+   "text": "기사님",
+   "where": "t5"
+  },
+  {
+   "file": "audio/11e15260abb29a.mp3",
+   "text": "기사님, 여기에서 세워 주세요.",
+   "where": "t5"
+  },
+  {
+   "file": "audio/0efcd005e56062.mp3",
+   "text": "여기에서 내려요.",
+   "where": "t5"
+  },
+  {
+   "file": "audio/197b10e4e76393.mp3",
+   "text": "저기",
+   "where": "t5"
+  },
+  {
+   "file": "audio/1afd562788ea11.mp3",
+   "text": "저기에서 세워 주세요.",
+   "where": "t5"
+  },
+  {
+   "file": "audio/00f8543633a096.mp3",
+   "text": "가 주세요",
+   "where": "t5"
+  },
+  {
+   "file": "audio/1e845633655a61.mp3",
+   "text": "공항으로 가 주세요.",
+   "where": "t5"
+  },
+  {
+   "file": "audio/19658b170d5cba.mp3",
+   "text": "세워 주세요",
+   "where": "t5"
+  },
+  {
+   "file": "audio/15ab103c13e07d.mp3",
+   "text": "여기에서 세워 주세요.",
+   "where": "t5"
+  },
+  {
+   "file": "audio/12818a75b80983.mp3",
+   "text": "얼마나",
+   "where": "t5"
+  },
+  {
+   "file": "audio/06eb52e4f2aac1.mp3",
+   "text": "얼마나 걸려요?",
+   "where": "t5"
+  },
+  {
+   "file": "audio/0d16d061e15d11.mp3",
+   "text": "걸려요",
+   "where": "t5"
+  },
+  {
+   "file": "audio/0a0cdc6dfd6961.mp3",
+   "text": "십 분 걸려요.",
+   "where": "t5"
+  },
+  {
+   "file": "audio/196f4c91120e5b.mp3",
+   "text": "분",
+   "where": "t5"
+  },
+  {
+   "file": "audio/0c4554a575c464.mp3",
+   "text": "오 분 걸려요.",
+   "where": "t5"
+  },
+  {
+   "file": "audio/1800a0af09eb94.mp3",
+   "text": "쯤",
+   "where": "t5"
+  },
+  {
+   "file": "audio/08b2099b7f8d7a.mp3",
+   "text": "삼십 분쯤 걸려요.",
+   "where": "t5"
+  },
+  {
+   "file": "audio/18b4345ae2215d.mp3",
+   "text": "막혀요",
+   "where": "t5"
+  },
+  {
+   "file": "audio/024e5a77d32096.mp3",
+   "text": "길이 막혀요.",
+   "where": "t5"
+  },
+  {
+   "file": "audio/148d3dfc6af40d.mp3",
+   "text": "도착",
+   "where": "t5"
+  },
+  {
+   "file": "audio/120e184a0124fe.mp3",
+   "text": "곧 도착합니다.",
+   "where": "t5"
+  },
+  {
+   "file": "audio/0e6e3444a4d1c2.mp3",
+   "text": "타는 곳",
+   "where": "t5"
+  },
+  {
+   "file": "audio/1c48fd072f8886.mp3",
+   "text": "타는 곳이 어디예요?",
+   "where": "t5"
+  },
+  {
+   "file": "audio/13414af4f60b45.mp3",
+   "text": "나가는 곳",
+   "where": "t5"
+  },
+  {
+   "file": "audio/01d69ad8b90fc2.mp3",
+   "text": "나가는 곳은 저기에 있어요.",
+   "where": "t5"
+  },
+  {
+   "file": "audio/0648f3b388a347.mp3",
+   "text": "막차",
+   "where": "t5"
+  },
+  {
+   "file": "audio/188e197bf8c0ad.mp3",
+   "text": "막차가 몇 시예요?",
+   "where": "t5"
+  },
+  {
+   "file": "audio/194ff51e6398d5.mp3",
+   "text": "노약자석",
+   "where": "t5"
+  },
+  {
+   "file": "audio/06a3b84edc40aa.mp3",
+   "text": "여기는 노약자석이에요.",
+   "where": "t5"
+  },
+  {
+   "file": "audio/1c4ac37345ee21.mp3",
+   "text": "어디에 가요?",
+   "where": "t5"
+  },
+  {
+   "file": "audio/12d0f7bbe995a0.mp3",
+   "text": "서울역에 어떻게 가요?",
+   "where": "t5"
+  },
+  {
+   "file": "audio/010c5709b4da1a.mp3",
+   "text": "친구가 한국에 와요.",
+   "where": "t5"
+  },
+  {
+   "file": "audio/1883c0c5ea0dd7.mp3",
+   "text": "카페에서 커피를 마셔요.",
+   "where": "t5"
+  },
+  {
+   "file": "audio/077721309c56a9.mp3",
+   "text": "여기에서 공항까지 얼마나 걸려요?",
+   "where": "t5"
+  },
+  {
+   "file": "audio/1cdd26b0200d35.mp3",
+   "text": "택시로 가요.",
+   "where": "t5"
+  },
+  {
+   "file": "audio/14e65068ead03a.mp3",
+   "text": "서울역으로 가 주세요.",
+   "where": "t5"
+  },
+  {
+   "file": "audio/0dedcb13c21966.mp3",
+   "text": "5번 출구로 나가세요.",
+   "where": "t5"
+  },
+  {
+   "file": "audio/17c35d34eb144e.mp3",
+   "text": "어디로 가세요?",
+   "where": "t5"
+  },
+  {
+   "file": "audio/12bc28b9244e38.mp3",
+   "text": "저기요, 경복궁에 어떻게 가요?",
+   "where": "t5 t5d1"
+  },
+  {
+   "file": "audio/0892ce5bc467fa.mp3",
+   "text": "여기에서 2호선을 타세요. 그리고 교대역에서 3호선으로 갈아타세요.",
+   "where": "t5 t5d1"
+  },
+  {
+   "file": "audio/18d1a1f8764dcc.mp3",
+   "text": "교대역에서 3호선으로 갈아타요?",
+   "where": "t5 t5d1"
+  },
+  {
+   "file": "audio/14f7262e0c128a.mp3",
+   "text": "네. 그리고 경복궁역에서 내리세요.",
+   "where": "t5 t5d1"
+  },
+  {
+   "file": "audio/17a39086f78633.mp3",
+   "text": "감사합니다.",
+   "where": "t5 t5d1"
+  },
+  {
+   "file": "audio/06f5bcf9780c09.mp3",
+   "text": "어서 오세요. 어디로 가세요?",
+   "where": "t5 t5d2"
+  },
+  {
+   "file": "audio/0d68cfa94f857d.mp3",
+   "text": "안녕하세요. 서울역으로 가 주세요.",
+   "where": "t5 t5d2"
+  },
+  {
+   "file": "audio/07fe5f86197989.mp3",
+   "text": "기사님, 얼마나 걸려요?",
+   "where": "t5 t5d2"
+  },
+  {
+   "file": "audio/088bf7fed59118.mp3",
+   "text": "길이 막혀요. 이십 분쯤 걸려요.",
+   "where": "t5 t5d2"
+  },
+  {
+   "file": "audio/1e8d8622b723a6.mp3",
+   "text": "여기요?",
+   "where": "t5 t5d2"
+  },
+  {
+   "file": "audio/0eae8f5314d16a.mp3",
+   "text": "네, 여기에서 세워 주세요. 얼마예요?",
+   "where": "t5 t5d2"
+  },
+  {
+   "file": "audio/03bbf8e1fed652.mp3",
+   "text": "만 이천 원입니다.",
+   "where": "t5 t5d2"
+  },
+  {
+   "file": "audio/118c7e47ef4a03.mp3",
+   "text": "네, 돼요.",
+   "where": "t5 t5d2"
+  },
+  {
+   "file": "audio/1bea4bef0c25b3.mp3",
+   "text": "영수증 주세요. 감사합니다.",
+   "where": "t5 t5d2"
+  },
+  {
+   "file": "audio/007e72b480740a.mp3",
+   "text": "2호선",
+   "where": "t5s2"
+  },
+  {
+   "file": "audio/1e65f2e3aa81f7.mp3",
+   "text": "몇 호선이에요?",
+   "where": "t5s2"
+  },
+  {
+   "file": "audio/13867c33d5560b.mp3",
+   "text": "이번 역은 강남역입니다.",
+   "where": "t5s3"
+  },
+  {
+   "file": "audio/01a66ccbcdd284.mp3",
+   "text": "다음 역은 교대역입니다.",
+   "where": "t5s3"
+  },
+  {
+   "file": "audio/0ba9959e927736.mp3",
+   "text": "저는 공항에 가요",
+   "where": "t5s5"
+  },
+  {
+   "file": "audio/192690751223a6.mp3",
+   "text": "카페에 가요",
+   "where": "t5s5"
+  },
+  {
+   "file": "audio/17919f6710d1ac.mp3",
+   "text": "경복궁에 가요.",
+   "where": "t5s6"
+  },
+  {
+   "file": "audio/12d5ba3637ca00.mp3",
+   "text": "경복궁에 어떻게 가요?",
+   "where": "t5s6"
+  },
+  {
+   "file": "audio/15630b8bbebe26.mp3",
+   "text": "교대역에서 3호선으로 갈아타세요.",
+   "where": "t5s6"
+  },
+  {
+   "file": "audio/0553d11efb3869.mp3",
+   "text": "교대역에서 갈아타요?",
+   "where": "t5s6"
+  },
+  {
+   "file": "audio/048ef3dc499828.mp3",
+   "text": "3호선으로 갈아타세요.",
+   "where": "t5s6"
+  },
+  {
+   "file": "audio/0045c88b579581.mp3",
+   "text": "이 버스 서울역에 가요?",
+   "where": "t5s7"
+  },
+  {
+   "file": "audio/0d4c745bf8abad.mp3",
+   "text": "몇 번 버스를 타요?",
+   "where": "t5s7"
+  },
+  {
+   "file": "audio/003237211019f0.mp3",
+   "text": "다음 정류장에서 내려요.",
+   "where": "t5s7"
+  },
+  {
+   "file": "audio/17466dccab31a7.mp3",
+   "text": "강남역에서 내려요.",
+   "where": "t5s8"
+  },
+  {
+   "file": "audio/0fd56ea4fb6ebb.mp3",
+   "text": "에서",
+   "where": "t5s8"
+  },
+  {
+   "file": "audio/07ef4e89130f5e.mp3",
+   "text": "화장실이 어디에 있어요?",
+   "where": "t5s8"
+  },
+  {
+   "file": "audio/02a28a2e606308.mp3",
+   "text": "교대역에서 갈아타요",
+   "where": "t5s8"
+  },
+  {
+   "file": "audio/182eac21cd3ad8.mp3",
+   "text": "만 원 충전해 주세요",
+   "where": "t5s9"
+  },
+  {
+   "file": "audio/055d9ca79dc083.mp3",
+   "text": "여기에서 세워 주세요",
+   "where": "t5s11"
+  },
+  {
+   "file": "audio/11f8efa770e3f2.mp3",
+   "text": "버스로 가요.",
+   "where": "t5s12"
+  },
+  {
+   "file": "audio/18367394cdb955.mp3",
+   "text": "로",
+   "where": "t5s12"
+  },
+  {
+   "file": "audio/17becb3124c312.mp3",
+   "text": "지하철로 가요.",
+   "where": "t5s12"
+  },
+  {
+   "file": "audio/042b2446ff951f.mp3",
+   "text": "3호선으로 갈아타요.",
+   "where": "t5s12"
+  },
+  {
+   "file": "audio/029daef59878ae.mp3",
+   "text": "으로",
+   "where": "t5s12"
+  },
+  {
+   "file": "audio/1ba09ad7f5d1d5.mp3",
+   "text": "서울역으로 가 주세요",
+   "where": "t5s12"
+  },
+  {
+   "file": "audio/11ad5bd68e14d1.mp3",
+   "text": "택시로 집에 가요",
+   "where": "t5s12"
+  },
+  {
+   "file": "audio/0d1a4978a91321.mp3",
+   "text": "이십 분쯤 걸려요.",
+   "where": "t5s13"
+  },
+  {
+   "file": "audio/0b137ef6d4a1bb.mp3",
+   "text": "공항까지 얼마나 걸려요?",
+   "where": "t5s16"
+  },
+  {
+   "file": "audio/1374863872b873.mp3",
+   "text": "네, 여기에서 세워 주세요.",
+   "where": "t5s16"
+  },
+  {
+   "file": "audio/00a1a52dffa66b.mp3",
+   "text": "교대역에서 3호선으로 갈아타요.",
+   "where": "t5s16"
+  },
+  {
+   "file": "audio/18a8486c6fa5ee.mp3",
+   "text": "저는 버스로 학교에 가요.",
+   "where": "t5s16"
+  },
+  {
+   "file": "audio/1c2f64f5e189f3.mp3",
+   "text": "어디에서 갈아타요?",
+   "where": "t5 шпаргалка"
+  },
+  {
+   "file": "audio/1de0c91b0a24b8.mp3",
+   "text": "다음 정류장에서 내려요",
+   "where": "t5 шпаргалка"
+  },
+  {
+   "file": "audio/1e70012533ca4a.mp3",
+   "text": "내릴게요!",
+   "where": "t5 шпаргалка"
+  },
+  {
+   "file": "audio/1098060eabcf3f.mp3",
+   "text": "공항으로 가 주세요",
+   "where": "t5 шпаргалка"
+  },
+  {
+   "file": "audio/062a42bf880b65.mp3",
+   "text": "앞에",
+   "where": "t6"
+  },
+  {
+   "file": "audio/1ed31be0b5d13b.mp3",
+   "text": "역 앞에 있어요.",
+   "where": "t6"
+  },
+  {
+   "file": "audio/1f0e09c018e79a.mp3",
+   "text": "뒤에",
+   "where": "t6"
+  },
+  {
+   "file": "audio/0d51d4a94c3ca6.mp3",
+   "text": "건물 뒤에 주차장이 있어요.",
+   "where": "t6"
+  },
+  {
+   "file": "audio/0ba754afb96f72.mp3",
+   "text": "옆에",
+   "where": "t6"
+  },
+  {
+   "file": "audio/069e4108e627bb.mp3",
+   "text": "은행 옆에 있어요.",
+   "where": "t6"
+  },
+  {
+   "file": "audio/12db56d13f848d.mp3",
+   "text": "안에",
+   "where": "t6"
+  },
+  {
+   "file": "audio/1f63eec4a13070.mp3",
+   "text": "카페 안에 화장실이 있어요.",
+   "where": "t6"
+  },
+  {
+   "file": "audio/1b65e8133dc122.mp3",
+   "text": "위에",
+   "where": "t6"
+  },
+  {
+   "file": "audio/150195093978b6.mp3",
+   "text": "의자 위에 있어요.",
+   "where": "t6"
+  },
+  {
+   "file": "audio/1ea806efc80380.mp3",
+   "text": "밑에",
+   "where": "t6"
+  },
+  {
+   "file": "audio/06c0dcdd27b99d.mp3",
+   "text": "의자 밑에 있어요.",
+   "where": "t6"
+  },
+  {
+   "file": "audio/1189df895a88bd.mp3",
+   "text": "건너편",
+   "where": "t6"
+  },
+  {
+   "file": "audio/1713da4d7c39a1.mp3",
+   "text": "길 건너편에 있어요.",
+   "where": "t6"
+  },
+  {
+   "file": "audio/1725663d393791.mp3",
+   "text": "근처",
+   "where": "t6"
+  },
+  {
+   "file": "audio/08fb0c8895354e.mp3",
+   "text": "이 근처에 편의점 있어요?",
+   "where": "t6"
+  },
+  {
+   "file": "audio/1b3bec776b8ceb.mp3",
+   "text": "건물",
+   "where": "t6"
+  },
+  {
+   "file": "audio/12f9fbb7e46b3a.mp3",
+   "text": "저 건물이에요.",
+   "where": "t6"
+  },
+  {
+   "file": "audio/18913389e072a0.mp3",
+   "text": "층",
+   "where": "t6"
+  },
+  {
+   "file": "audio/042e0ec8b34539.mp3",
+   "text": "화장실은 2층에 있어요.",
+   "where": "t6"
+  },
+  {
+   "file": "audio/0bece55b9fccd2.mp3",
+   "text": "주차장은 지하 1층에 있어요.",
+   "where": "t6"
+  },
+  {
+   "file": "audio/0f5ff6035283e5.mp3",
+   "text": "오른쪽",
+   "where": "t6"
+  },
+  {
+   "file": "audio/1d759cb5ce60db.mp3",
+   "text": "오른쪽으로 가세요.",
+   "where": "t6"
+  },
+  {
+   "file": "audio/0f16f3460107df.mp3",
+   "text": "왼쪽",
+   "where": "t6"
+  },
+  {
+   "file": "audio/1f3f5b20cf7d4e.mp3",
+   "text": "왼쪽에 있어요.",
+   "where": "t6"
+  },
+  {
+   "file": "audio/06c58bead0f738.mp3",
+   "text": "쭉",
+   "where": "t6"
+  },
+  {
+   "file": "audio/0bbe4199296a94.mp3",
+   "text": "쭉 가세요.",
+   "where": "t6"
+  },
+  {
+   "file": "audio/0aff8c7905a690.mp3",
+   "text": "이쪽",
+   "where": "t6"
+  },
+  {
+   "file": "audio/0ac35d98a32028.mp3",
+   "text": "이쪽으로 오세요.",
+   "where": "t6"
+  },
+  {
+   "file": "audio/1adcdb1da36baf.mp3",
+   "text": "저쪽",
+   "where": "t6"
+  },
+  {
+   "file": "audio/09a5d308a3bce9.mp3",
+   "text": "화장실은 저쪽에 있어요.",
+   "where": "t6"
+  },
+  {
+   "file": "audio/1222787cd832a0.mp3",
+   "text": "길",
+   "where": "t6"
+  },
+  {
+   "file": "audio/17c5a0b089798d.mp3",
+   "text": "이 길로 쭉 가세요.",
+   "where": "t6"
+  },
+  {
+   "file": "audio/16a25657c55f4c.mp3",
+   "text": "사거리",
+   "where": "t6"
+  },
+  {
+   "file": "audio/19f0c66798c839.mp3",
+   "text": "사거리에서 오른쪽으로 가세요.",
+   "where": "t6"
+  },
+  {
+   "file": "audio/0258c36ebb8d00.mp3",
+   "text": "횡단보도",
+   "where": "t6"
+  },
+  {
+   "file": "audio/1d0b8e644ed522.mp3",
+   "text": "횡단보도를 건너세요.",
+   "where": "t6"
+  },
+  {
+   "file": "audio/06b665feb92718.mp3",
+   "text": "신호등",
+   "where": "t6"
+  },
+  {
+   "file": "audio/1ecabce9637b29.mp3",
+   "text": "신호등 앞에서 세워 주세요.",
+   "where": "t6"
+  },
+  {
+   "file": "audio/1728e3baea4dfe.mp3",
+   "text": "골목",
+   "where": "t6"
+  },
+  {
+   "file": "audio/0f3f6de06c5b7e.mp3",
+   "text": "이 골목 안에 있어요.",
+   "where": "t6"
+  },
+  {
+   "file": "audio/12bb6e057c21cb.mp3",
+   "text": "가세요",
+   "where": "t6"
+  },
+  {
+   "file": "audio/173be444aa9fcd.mp3",
+   "text": "도세요",
+   "where": "t6"
+  },
+  {
+   "file": "audio/10ec15e852e169.mp3",
+   "text": "오른쪽으로 도세요.",
+   "where": "t6"
+  },
+  {
+   "file": "audio/0ba25009e23ca6.mp3",
+   "text": "건너세요",
+   "where": "t6"
+  },
+  {
+   "file": "audio/1bf48fc5b42594.mp3",
+   "text": "길을 건너세요.",
+   "where": "t6"
+  },
+  {
+   "file": "audio/0e54bebf173e5f.mp3",
+   "text": "보여요",
+   "where": "t6"
+  },
+  {
+   "file": "audio/13cb55e57669ad.mp3",
+   "text": "은행이 보여요.",
+   "where": "t6"
+  },
+  {
+   "file": "audio/1d9b79a1719e6e.mp3",
+   "text": "나와요",
+   "where": "t6"
+  },
+  {
+   "file": "audio/04fdb5803b0e3c.mp3",
+   "text": "쭉 가세요. 편의점이 나와요.",
+   "where": "t6"
+  },
+  {
+   "file": "audio/127b8ef0c32b18.mp3",
+   "text": "멀어요",
+   "where": "t6"
+  },
+  {
+   "file": "audio/0d6d028837a8da.mp3",
+   "text": "여기에서 멀어요.",
+   "where": "t6"
+  },
+  {
+   "file": "audio/188ab82ac97815.mp3",
+   "text": "가까워요",
+   "where": "t6"
+  },
+  {
+   "file": "audio/021ca32d6ca742.mp3",
+   "text": "역이 가까워요.",
+   "where": "t6"
+  },
+  {
+   "file": "audio/197c483395b91e.mp3",
+   "text": "걸어서",
+   "where": "t6"
+  },
+  {
+   "file": "audio/12ff6a75ea0d0a.mp3",
+   "text": "걸어서 가요.",
+   "where": "t6"
+  },
+  {
+   "file": "audio/190adc8e355e87.mp3",
+   "text": "까지",
+   "where": "t6"
+  },
+  {
+   "file": "audio/0e227279ed24d0.mp3",
+   "text": "역까지 걸어서 가요.",
+   "where": "t6"
+  },
+  {
+   "file": "audio/1de5560c1dd751.mp3",
+   "text": "금방",
+   "where": "t6"
+  },
+  {
+   "file": "audio/148e814d459710.mp3",
+   "text": "금방이에요.",
+   "where": "t6"
+  },
+  {
+   "file": "audio/1778e47e39b9fe.mp3",
+   "text": "공원",
+   "where": "t6"
+  },
+  {
+   "file": "audio/1475b7770b2817.mp3",
+   "text": "공원에 가요.",
+   "where": "t6"
+  },
+  {
+   "file": "audio/02338e617bbe2e.mp3",
+   "text": "우체국",
+   "where": "t6"
+  },
+  {
+   "file": "audio/156941e9d93215.mp3",
+   "text": "우체국이 어디에 있어요?",
+   "where": "t6"
+  },
+  {
+   "file": "audio/0ac786693cc550.mp3",
+   "text": "주차장",
+   "where": "t6"
+  },
+  {
+   "file": "audio/07d6cd4f09f31c.mp3",
+   "text": "주차장은 지하에 있어요.",
+   "where": "t6"
+  },
+  {
+   "file": "audio/1b39bcb5a1603f.mp3",
+   "text": "입구가 어디예요?",
+   "where": "t6"
+  },
+  {
+   "file": "audio/162eda3d50c6c9.mp3",
+   "text": "엘리베이터",
+   "where": "t6"
+  },
+  {
+   "file": "audio/18a2d1fd173f99.mp3",
+   "text": "엘리베이터는 저쪽에 있어요.",
+   "where": "t6"
+  },
+  {
+   "file": "audio/0cf80c853a2530.mp3",
+   "text": "계단",
+   "where": "t6"
+  },
+  {
+   "file": "audio/0d344e4c31f349.mp3",
+   "text": "계단으로 가세요.",
+   "where": "t6"
+  },
+  {
+   "file": "audio/16f66b780fe1f3.mp3",
+   "text": "길을 잃었어요",
+   "where": "t6"
+  },
+  {
+   "file": "audio/0d72178b4c9d66.mp3",
+   "text": "저기요, 길을 잃었어요.",
+   "where": "t6"
+  },
+  {
+   "file": "audio/1e994045a6e314.mp3",
+   "text": "지도 있어요?",
+   "where": "t6"
+  },
+  {
+   "file": "audio/14998872c5f955.mp3",
+   "text": "주소",
+   "where": "t6"
+  },
+  {
+   "file": "audio/13571cfa4f5027.mp3",
+   "text": "이 주소가 어디예요?",
+   "where": "t6"
+  },
+  {
+   "file": "audio/09011ec365bd66.mp3",
+   "text": "맞아요",
+   "where": "t6"
+  },
+  {
+   "file": "audio/162895342b3dea.mp3",
+   "text": "네, 맞아요.",
+   "where": "t6"
+  },
+  {
+   "file": "audio/00f6218b642261.mp3",
+   "text": "거기",
+   "where": "t6"
+  },
+  {
+   "file": "audio/1536fb8066141f.mp3",
+   "text": "거기에서 기다려 주세요.",
+   "where": "t6"
+  },
+  {
+   "file": "audio/1ce7e5f84f8418.mp3",
+   "text": "편의점은 은행 옆에 있어요.",
+   "where": "t6"
+  },
+  {
+   "file": "audio/12998537b4dfdd.mp3",
+   "text": "화장실은 카페 안에 있어요.",
+   "where": "t6"
+  },
+  {
+   "file": "audio/09275b42224c3e.mp3",
+   "text": "버스 정류장은 역 앞에 있어요.",
+   "where": "t6"
+  },
+  {
+   "file": "audio/0ce8a940134a5a.mp3",
+   "text": "주차장은 건물 뒤에 있어요.",
+   "where": "t6"
+  },
+  {
+   "file": "audio/092766224e13ae.mp3",
+   "text": "저 건물이 병원이에요.",
+   "where": "t6"
+  },
+  {
+   "file": "audio/14a184f735b045.mp3",
+   "text": "이쪽으로 가세요.",
+   "where": "t6"
+  },
+  {
+   "file": "audio/1654fb424979f0.mp3",
+   "text": "여기에서 역까지 걸어서 오 분 걸려요.",
+   "where": "t6"
+  },
+  {
+   "file": "audio/13aede3c67ec45.mp3",
+   "text": "집에서 학교까지 멀어요.",
+   "where": "t6"
+  },
+  {
+   "file": "audio/154934efbae25b.mp3",
+   "text": "공원까지 어떻게 가요?",
+   "where": "t6"
+  },
+  {
+   "file": "audio/0147f90e4ea605.mp3",
+   "text": "약국은 여기에서 가까워요.",
+   "where": "t6"
+  },
+  {
+   "file": "audio/1acfe02031b78c.mp3",
+   "text": "저기요, 이 근처에 약국 있어요?",
+   "where": "t6 t6d1"
+  },
+  {
+   "file": "audio/103efb37b8d7b1.mp3",
+   "text": "네, 있어요. 은행 옆에 있어요.",
+   "where": "t6 t6d1"
+  },
+  {
+   "file": "audio/11465cdbfe771b.mp3",
+   "text": "은행이 어디에 있어요?",
+   "where": "t6 t6d1"
+  },
+  {
+   "file": "audio/0620757b145bc6.mp3",
+   "text": "이 길로 쭉 가세요. 그리고 사거리에서 오른쪽으로 가세요.",
+   "where": "t6 t6d1"
+  },
+  {
+   "file": "audio/0103336aa8946f.mp3",
+   "text": "사거리에서 오른쪽이요?",
+   "where": "t6 t6d1"
+  },
+  {
+   "file": "audio/159ec657cadaa6.mp3",
+   "text": "네, 맞아요. 은행이 보여요. 약국은 그 옆에 있어요.",
+   "where": "t6 t6d1"
+  },
+  {
+   "file": "audio/123a2fe2c6b73b.mp3",
+   "text": "여기에서 멀어요?",
+   "where": "t6 t6d1"
+  },
+  {
+   "file": "audio/0099c6b07b76f9.mp3",
+   "text": "아니요, 가까워요. 걸어서 오 분쯤 걸려요.",
+   "where": "t6 t6d1"
+  },
+  {
+   "file": "audio/09d73fd6dbae41.mp3",
+   "text": "저기요, 길을 잃었어요. 이 주소가 어디예요?",
+   "where": "t6 t6d2"
+  },
+  {
+   "file": "audio/1f92dd27cf97a3.mp3",
+   "text": "잠시만요. 아, 이 건물은 길 건너편에 있어요.",
+   "where": "t6 t6d2"
+  },
+  {
+   "file": "audio/1bad604e3d2640.mp3",
+   "text": "건너편이요?",
+   "where": "t6 t6d2"
+  },
+  {
+   "file": "audio/09de816a01e210.mp3",
+   "text": "네. 저 횡단보도를 건너세요. 그리고 왼쪽으로 가세요.",
+   "where": "t6 t6d2"
+  },
+  {
+   "file": "audio/0dd38141cf64f8.mp3",
+   "text": "횡단보도를 건너요. 그리고 왼쪽으로 가요. 맞아요?",
+   "where": "t6 t6d2"
+  },
+  {
+   "file": "audio/0865acb3b97f46.mp3",
+   "text": "네, 맞아요. 편의점 뒤에 있어요. 금방이에요.",
+   "where": "t6 t6d2"
+  },
+  {
+   "file": "audio/122597404ce03c.mp3",
+   "text": "감사합니다!",
+   "where": "t6 t6d2"
+  },
+  {
+   "file": "audio/1c298cbd0ab6c3.mp3",
+   "text": "은행 앞에",
+   "where": "t6s2"
+  },
+  {
+   "file": "audio/0bf588faa845cb.mp3",
+   "text": "돈이 의자 위에 있어요.",
+   "where": "t6s2"
+  },
+  {
+   "file": "audio/00bb0ece80a0c6.mp3",
+   "text": "카페는 은행 건너편에 있어요.",
+   "where": "t6s3"
+  },
+  {
+   "file": "audio/110006599ecdfe.mp3",
+   "text": "약국은 병원 옆에 있어요",
+   "where": "t6s4"
+  },
+  {
+   "file": "audio/0a959eb5f635b6.mp3",
+   "text": "은행은 편의점 뒤에 있어요.",
+   "where": "t6s4"
+  },
+  {
+   "file": "audio/1a666a0d0b7a83.mp3",
+   "text": "건물 안에",
+   "where": "t6s4"
+  },
+  {
+   "file": "audio/0a58dda510963c.mp3",
+   "text": "화장실은 이 건물 2층에 있어요.",
+   "where": "t6s4"
+  },
+  {
+   "file": "audio/0e36f55d6f4c81.mp3",
+   "text": "저 건물",
+   "where": "t6s7"
+  },
+  {
+   "file": "audio/0c1c28713d70c8.mp3",
+   "text": "이 길로",
+   "where": "t6s7"
+  },
+  {
+   "file": "audio/100f9253079482.mp3",
+   "text": "이 근처에 약국 있어요?",
+   "where": "t6s7"
+  },
+  {
+   "file": "audio/16ce721a8728a4.mp3",
+   "text": "이 길로 쭉 가세요",
+   "where": "t6s7"
+  },
+  {
+   "file": "audio/00c8d59945d59f.mp3",
+   "text": "저쪽으로 가세요.",
+   "where": "t6s7"
+  },
+  {
+   "file": "audio/19b9dc8fedd5ba.mp3",
+   "text": "왼쪽으로 도세요.",
+   "where": "t6s8"
+  },
+  {
+   "file": "audio/13f884cd5927b7.mp3",
+   "text": "여기에서 멀어요. 버스를 타세요.",
+   "where": "t6s9"
+  },
+  {
+   "file": "audio/12a306f571ac71.mp3",
+   "text": "여기에서 역까지 얼마나 걸려요?",
+   "where": "t6s10"
+  },
+  {
+   "file": "audio/0b1aacd67348f6.mp3",
+   "text": "집에서 학교까지 걸어서 가요.",
+   "where": "t6s10"
+  },
+  {
+   "file": "audio/1d0d53aa646e0e.mp3",
+   "text": "여기에서 역까지 걸어서 오 분 걸려요",
+   "where": "t6s10"
+  },
+  {
+   "file": "audio/1ba85321903749.mp3",
+   "text": "역까지 어떻게 가요?",
+   "where": "t6s10"
+  },
+  {
+   "file": "audio/15b0ee79bf6f7b.mp3",
+   "text": "이 길로 쭉 가세요. 사거리에서 오른쪽으로 가세요.",
+   "where": "t6s11"
+  },
+  {
+   "file": "audio/19be928baf3cfb.mp3",
+   "text": "은행이 보여요. 약국은 그 옆에 있어요.",
+   "where": "t6s11"
+  },
+  {
+   "file": "audio/04a4c9162ff7c4.mp3",
+   "text": "걸어서 십 분쯤 걸려요.",
+   "where": "t6s11"
+  },
+  {
+   "file": "audio/05225768ddefca.mp3",
+   "text": "저기요, 길을 잃었어요",
+   "where": "t6s14"
+  },
+  {
+   "file": "audio/1995f035a5d786.mp3",
+   "text": "어디에 가세요?",
+   "where": "t6s14"
+  },
+  {
+   "file": "audio/1624aea9d9498e.mp3",
+   "text": "맞아요?",
+   "where": "t6s14"
+  },
+  {
+   "file": "audio/1412811f7c0d4b.mp3",
+   "text": "화장실은 이 층에 없어요. 3층에 있어요.",
+   "where": "t6s15"
+  },
+  {
+   "file": "audio/08e71be5b19e96.mp3",
+   "text": "저기요, 지하철역이 어디에 있어요?",
+   "where": "t6s16"
+  },
+  {
+   "file": "audio/11d74713edb5a0.mp3",
+   "text": "이 길로 쭉 가세요. 신호등에서 왼쪽으로 도세요.",
+   "where": "t6s16"
+  },
+  {
+   "file": "audio/002db21aebab14.mp3",
+   "text": "약국은 은행 옆에 있어요.",
+   "where": "t6s16"
+  },
+  {
+   "file": "audio/1761e3b1fcad33.mp3",
+   "text": "여기에서 역까지 걸어서 십 분 걸려요.",
+   "where": "t6s16"
+  },
+  {
+   "file": "audio/0e880960a441a7.mp3",
+   "text": "횡단보도를 건너세요. 그리고 오른쪽으로 가세요.",
+   "where": "t6s16"
+  },
+  {
+   "file": "audio/00609200ce3d72.mp3",
+   "text": "여기에서 가까워요. 금방이에요.",
+   "where": "t6s16"
+  },
+  {
+   "file": "audio/06b6edfceb70c8.mp3",
+   "text": "길을 잃었어요. 이 주소가 어디예요?",
+   "where": "t6s16"
+  },
+  {
+   "file": "audio/163c1ea0f4cbd3.mp3",
+   "text": "걸어서 얼마나 걸려요?",
+   "where": "t6 шпаргалка"
+  },
+  {
+   "file": "audio/0d01f38c0ea666.mp3",
+   "text": "오른쪽이요?",
+   "where": "t6 шпаргалка"
+  },
+  {
+   "file": "audio/063e011f542528.mp3",
+   "text": "왼쪽이요?",
+   "where": "t6 шпаргалка"
+  },
+  {
+   "file": "audio/0d41964f450d6e.mp3",
+   "text": "쭉 가요?",
+   "where": "t6 шпаргалка"
+  },
+  {
+   "file": "audio/16852877e3d5bf.mp3",
+   "text": "지도에서 보여 주세요",
+   "where": "t6 шпаргалка"
+  },
+  {
+   "file": "audio/073ce76d70100c.mp3",
+   "text": "몇 층이에요?",
+   "where": "t6 шпаргалка"
+  },
+  {
+   "file": "audio/152179c4d008be.mp3",
+   "text": "아파요",
+   "where": "t7"
+  },
+  {
+   "file": "audio/085a6ff8121262.mp3",
+   "text": "머리가 아파요.",
+   "where": "t7"
+  },
+  {
+   "file": "audio/1848894629a592.mp3",
+   "text": "배가 아파요.",
+   "where": "t7"
+  },
+  {
+   "file": "audio/148bd3fffc68ff.mp3",
+   "text": "목",
+   "where": "t7"
+  },
+  {
+   "file": "audio/12f42598111ee4.mp3",
+   "text": "목이 아파요.",
+   "where": "t7"
+  },
+  {
+   "file": "audio/00a40fa449ba3b.mp3",
+   "text": "허리",
+   "where": "t7"
+  },
+  {
+   "file": "audio/0e36caa090a47a.mp3",
+   "text": "허리가 아파요.",
+   "where": "t7"
+  },
+  {
+   "file": "audio/0e3d6c263a5805.mp3",
+   "text": "눈",
+   "where": "t7"
+  },
+  {
+   "file": "audio/0c6910da7d9b82.mp3",
+   "text": "눈이 아파요.",
+   "where": "t7"
+  },
+  {
+   "file": "audio/14eaed2bf126f1.mp3",
+   "text": "감기",
+   "where": "t7"
+  },
+  {
+   "file": "audio/097530e6dc7caf.mp3",
+   "text": "감기에 걸렸어요.",
+   "where": "t7"
+  },
+  {
+   "file": "audio/19cac6438ad914.mp3",
+   "text": "열이 나요",
+   "where": "t7"
+  },
+  {
+   "file": "audio/1789af79890b85.mp3",
+   "text": "어제부터 열이 나요.",
+   "where": "t7"
+  },
+  {
+   "file": "audio/1acbbdf9d0989b.mp3",
+   "text": "기침",
+   "where": "t7"
+  },
+  {
+   "file": "audio/042c198bcf19fe.mp3",
+   "text": "기침을 해요.",
+   "where": "t7"
+  },
+  {
+   "file": "audio/1c595a42a37c2c.mp3",
+   "text": "콧물",
+   "where": "t7"
+  },
+  {
+   "file": "audio/1855abb7b9f982.mp3",
+   "text": "콧물이 나요.",
+   "where": "t7"
+  },
+  {
+   "file": "audio/1ca172cfae4f8a.mp3",
+   "text": "두통",
+   "where": "t7"
+  },
+  {
+   "file": "audio/1055db7546211d.mp3",
+   "text": "두통이 심해요.",
+   "where": "t7"
+  },
+  {
+   "file": "audio/19b2ac1980c088.mp3",
+   "text": "약을 먹어요.",
+   "where": "t7"
+  },
+  {
+   "file": "audio/0411f4d51ca47f.mp3",
+   "text": "감기약",
+   "where": "t7"
+  },
+  {
+   "file": "audio/12d2fb033e6d3b.mp3",
+   "text": "감기약 주세요.",
+   "where": "t7"
+  },
+  {
+   "file": "audio/06bc36f80f33da.mp3",
+   "text": "진통제",
+   "where": "t7"
+  },
+  {
+   "file": "audio/1585f884b2f80b.mp3",
+   "text": "진통제 있어요?",
+   "where": "t7"
+  },
+  {
+   "file": "audio/142fb977997a13.mp3",
+   "text": "소화제",
+   "where": "t7"
+  },
+  {
+   "file": "audio/0cc316e3e617cc.mp3",
+   "text": "소화제 주세요.",
+   "where": "t7"
+  },
+  {
+   "file": "audio/0df435c6194c0e.mp3",
+   "text": "밴드",
+   "where": "t7"
+  },
+  {
+   "file": "audio/175447506be6f5.mp3",
+   "text": "밴드 있어요?",
+   "where": "t7"
+  },
+  {
+   "file": "audio/0a8c0d15721e0c.mp3",
+   "text": "연고",
+   "where": "t7"
+  },
+  {
+   "file": "audio/1ebdaecdfd2b89.mp3",
+   "text": "이 연고를 바르세요.",
+   "where": "t7"
+  },
+  {
+   "file": "audio/09f58959b5c17a.mp3",
+   "text": "하루 세 번",
+   "where": "t7"
+  },
+  {
+   "file": "audio/1e16f6078a3432.mp3",
+   "text": "하루 세 번 드세요.",
+   "where": "t7"
+  },
+  {
+   "file": "audio/115ad89701c5a3.mp3",
+   "text": "식후",
+   "where": "t7"
+  },
+  {
+   "file": "audio/1547dbb36075b6.mp3",
+   "text": "식후에 드세요.",
+   "where": "t7"
+  },
+  {
+   "file": "audio/00ed3e0cf4fa3a.mp3",
+   "text": "식전",
+   "where": "t7"
+  },
+  {
+   "file": "audio/16b80aa6d7f762.mp3",
+   "text": "식전에 드세요.",
+   "where": "t7"
+  },
+  {
+   "file": "audio/14e5bca14a0a8f.mp3",
+   "text": "알",
+   "where": "t7"
+  },
+  {
+   "file": "audio/0f4ae49ad10797.mp3",
+   "text": "두 알 드세요.",
+   "where": "t7"
+  },
+  {
+   "file": "audio/0f24d22b135943.mp3",
+   "text": "드세요",
+   "where": "t7"
+  },
+  {
+   "file": "audio/1c5d3024445e87.mp3",
+   "text": "이 약을 드세요.",
+   "where": "t7"
+  },
+  {
+   "file": "audio/10d3fc91363929.mp3",
+   "text": "많이",
+   "where": "t7"
+  },
+  {
+   "file": "audio/078511620fba07.mp3",
+   "text": "많이 아파요.",
+   "where": "t7"
+  },
+  {
+   "file": "audio/0a2b19d8c20cc9.mp3",
+   "text": "심해요",
+   "where": "t7"
+  },
+  {
+   "file": "audio/1e56d3617af135.mp3",
+   "text": "기침이 심해요.",
+   "where": "t7"
+  },
+  {
+   "file": "audio/021d3ad7abb8e3.mp3",
+   "text": "어제",
+   "where": "t7"
+  },
+  {
+   "file": "audio/005213923ccc68.mp3",
+   "text": "어제 약을 먹었어요.",
+   "where": "t7"
+  },
+  {
+   "file": "audio/1c7f7745692f84.mp3",
+   "text": "오늘",
+   "where": "t7"
+  },
+  {
+   "file": "audio/02d3fad6c20414.mp3",
+   "text": "오늘 병원에 가요.",
+   "where": "t7"
+  },
+  {
+   "file": "audio/0b2d0b45de4f0e.mp3",
+   "text": "부터",
+   "where": "t7"
+  },
+  {
+   "file": "audio/17c5bb10917e1f.mp3",
+   "text": "어제부터 아파요.",
+   "where": "t7"
+  },
+  {
+   "file": "audio/1f1d003d1b0c2f.mp3",
+   "text": "어지러워요",
+   "where": "t7"
+  },
+  {
+   "file": "audio/131a86cb14c6fe.mp3",
+   "text": "조금 어지러워요.",
+   "where": "t7"
+  },
+  {
+   "file": "audio/08fc755a61cf5d.mp3",
+   "text": "피곤해요",
+   "where": "t7"
+  },
+  {
+   "file": "audio/1fc1449b314b66.mp3",
+   "text": "오늘 피곤해요.",
+   "where": "t7"
+  },
+  {
+   "file": "audio/05fe77126a89c2.mp3",
+   "text": "속이 안 좋아요",
+   "where": "t7"
+  },
+  {
+   "file": "audio/11448ef4cb4b65.mp3",
+   "text": "어제부터 속이 안 좋아요.",
+   "where": "t7"
+  },
+  {
+   "file": "audio/18a11f8a323da6.mp3",
+   "text": "설사",
+   "where": "t7"
+  },
+  {
+   "file": "audio/0246543f17c7db.mp3",
+   "text": "설사를 해요.",
+   "where": "t7"
+  },
+  {
+   "file": "audio/17f5bdfed97fa5.mp3",
+   "text": "알레르기",
+   "where": "t7"
+  },
+  {
+   "file": "audio/00714a7d959252.mp3",
+   "text": "알레르기가 있어요.",
+   "where": "t7"
+  },
+  {
+   "file": "audio/0ce8f35cad95c3.mp3",
+   "text": "약국이 어디에 있어요?",
+   "where": "t7"
+  },
+  {
+   "file": "audio/0b63899bcbbbe1.mp3",
+   "text": "약사",
+   "where": "t7"
+  },
+  {
+   "file": "audio/0bce4cfa88d5eb.mp3",
+   "text": "약사가 약을 줘요.",
+   "where": "t7"
+  },
+  {
+   "file": "audio/0b492adc1683b6.mp3",
+   "text": "처방전",
+   "where": "t7"
+  },
+  {
+   "file": "audio/16772453967ac7.mp3",
+   "text": "처방전 있으세요?",
+   "where": "t7"
+  },
+  {
+   "file": "audio/08b5d4ff516e8d.mp3",
+   "text": "어디가 아프세요?",
+   "where": "t7"
+  },
+  {
+   "file": "audio/18aed6f20b2c49.mp3",
+   "text": "어서 오세요. 어디가 아프세요?",
+   "where": "t7"
+  },
+  {
+   "file": "audio/11eae0168f95a9.mp3",
+   "text": "언제",
+   "where": "t7"
+  },
+  {
+   "file": "audio/0145cce418f6db.mp3",
+   "text": "언제부터 아파요?",
+   "where": "t7"
+  },
+  {
+   "file": "audio/0286ba30cc9296.mp3",
+   "text": "성인",
+   "where": "t7"
+  },
+  {
+   "file": "audio/0bbc9f20ba437b.mp3",
+   "text": "성인 2정",
+   "where": "t7"
+  },
+  {
+   "file": "audio/189ed72d4098b3.mp3",
+   "text": "어린이",
+   "where": "t7"
+  },
+  {
+   "file": "audio/0bf110c4d23501.mp3",
+   "text": "어린이 1정",
+   "where": "t7"
+  },
+  {
+   "file": "audio/1a6fbdc2ba940e.mp3",
+   "text": "1일 3회",
+   "where": "t7"
+  },
+  {
+   "file": "audio/16ce0a207cf21c.mp3",
+   "text": "정",
+   "where": "t7"
+  },
+  {
+   "file": "audio/07d7825d604d06.mp3",
+   "text": "1회 2정",
+   "where": "t7"
+  },
+  {
+   "file": "audio/0ba4fcd4394113.mp3",
+   "text": "저는 배가 아파요.",
+   "where": "t7"
+  },
+  {
+   "file": "audio/0ad7c80aff791a.mp3",
+   "text": "어디가 아파요?",
+   "where": "t7"
+  },
+  {
+   "file": "audio/1050e42db6698b.mp3",
+   "text": "어지러워요.",
+   "where": "t7"
+  },
+  {
+   "file": "audio/0b33d52fc79f89.mp3",
+   "text": "속이 안 좋아요.",
+   "where": "t7"
+  },
+  {
+   "file": "audio/03fab7701eee2e.mp3",
+   "text": "아플 때 드세요.",
+   "where": "t7"
+  },
+  {
+   "file": "audio/0720349cfdc4c2.mp3",
+   "text": "열이 날 때 이 약을 드세요.",
+   "where": "t7"
+  },
+  {
+   "file": "audio/15b97ef16e663f.mp3",
+   "text": "기침할 때 목이 아파요.",
+   "where": "t7"
+  },
+  {
+   "file": "audio/0b48cf98587a19.mp3",
+   "text": "밥 먹을 때 물을 마셔요.",
+   "where": "t7"
+  },
+  {
+   "file": "audio/041bed51746a4c.mp3",
+   "text": "안녕하세요. 목이 아파요. 그리고 기침을 해요.",
+   "where": "t7 t7d1"
+  },
+  {
+   "file": "audio/044e5de421859b.mp3",
+   "text": "열이 나요?",
+   "where": "t7 t7d1"
+  },
+  {
+   "file": "audio/1eb4f8291bafa9.mp3",
+   "text": "네, 조금 나요.",
+   "where": "t7 t7d1"
+  },
+  {
+   "file": "audio/02cfecb2c475ac.mp3",
+   "text": "언제부터 아프세요?",
+   "where": "t7 t7d1"
+  },
+  {
+   "file": "audio/096b5c97fec8ea.mp3",
+   "text": "이 감기약을 드세요. 하루 세 번, 식후에 두 알 드세요.",
+   "where": "t7 t7d1"
+  },
+  {
+   "file": "audio/042799da80c032.mp3",
+   "text": "하루 세 번, 두 알이요?",
+   "where": "t7 t7d1"
+  },
+  {
+   "file": "audio/068fc2b56954f9.mp3",
+   "text": "네, 맞아요. 삼천 원입니다.",
+   "where": "t7 t7d1"
+  },
+  {
+   "file": "audio/0d1c0042218f9d.mp3",
+   "text": "여기요. 감사합니다.",
+   "where": "t7 t7d1"
+  },
+  {
+   "file": "audio/07fc322a8e40a4.mp3",
+   "text": "안녕하세요. 배가 아파요. 속이 안 좋아요.",
+   "where": "t7 t7d2"
+  },
+  {
+   "file": "audio/1bdf5c284fd69f.mp3",
+   "text": "설사를 해요?",
+   "where": "t7 t7d2"
+  },
+  {
+   "file": "audio/0c6d2c5f04d010.mp3",
+   "text": "아니요, 설사는 안 해요.",
+   "where": "t7 t7d2"
+  },
+  {
+   "file": "audio/040ba1941ad5bc.mp3",
+   "text": "많이 아프세요?",
+   "where": "t7 t7d2"
+  },
+  {
+   "file": "audio/1a907d9c403fa6.mp3",
+   "text": "아니요, 조금 아파요.",
+   "where": "t7 t7d2"
+  },
+  {
+   "file": "audio/0095347c6d65b7.mp3",
+   "text": "이 소화제를 드세요. 식후에 한 알 드세요.",
+   "where": "t7 t7d2"
+  },
+  {
+   "file": "audio/0d6e35a1acd2ea.mp3",
+   "text": "얼마예요?",
+   "where": "t7 t7d2"
+  },
+  {
+   "file": "audio/171fdc6d42913d.mp3",
+   "text": "사천 원입니다. 많이 아플 때는 병원에 가세요.",
+   "where": "t7 t7d2"
+  },
+  {
+   "file": "audio/059df5ded68f69.mp3",
+   "text": "저는 머리가 아파요",
+   "where": "t7s2"
+  },
+  {
+   "file": "audio/08b795cfef373b.mp3",
+   "text": "목이 아파요",
+   "where": "t7s2"
+  },
+  {
+   "file": "audio/0468f1568ad2a7.mp3",
+   "text": "열이 나요.",
+   "where": "t7s3"
+  },
+  {
+   "file": "audio/19753fd45774b6.mp3",
+   "text": "감기예요. 기침을 해요.",
+   "where": "t7s3"
+  },
+  {
+   "file": "audio/1b4d19270cec90.mp3",
+   "text": "안 아파요",
+   "where": "t7s4"
+  },
+  {
+   "file": "audio/12d8a3a363dcbc.mp3",
+   "text": "감기약 주세요",
+   "where": "t7s5"
+  },
+  {
+   "file": "audio/00bea22051ebc8.mp3",
+   "text": "밴드 주세요",
+   "where": "t7s5"
+  },
+  {
+   "file": "audio/1f81e55b747e7a.mp3",
+   "text": "식후에 두 알 드세요",
+   "where": "t7s6"
+  },
+  {
+   "file": "audio/037a68f1f69e3d.mp3",
+   "text": "어제부터 아파요",
+   "where": "t7s7"
+  },
+  {
+   "file": "audio/1a15d1bd05a90f.mp3",
+   "text": "하루 세 번, 식후에 두 알 드세요.",
+   "where": "t7s8"
+  },
+  {
+   "file": "audio/17bdb638fc05cc.mp3",
+   "text": "이 감기약을 드세요.",
+   "where": "t7s8"
+  },
+  {
+   "file": "audio/04829357328975.mp3",
+   "text": "저는 알레르기가 있어요",
+   "where": "t7s9"
+  },
+  {
+   "file": "audio/0e1551112d9371.mp3",
+   "text": "이 약은 비싸요.",
+   "where": "t7s10"
+  },
+  {
+   "file": "audio/0287bf568b423e.mp3",
+   "text": "오늘 많이 피곤해요",
+   "where": "t7s10"
+  },
+  {
+   "file": "audio/12556ed4a2efbd.mp3",
+   "text": "배가 안 아파요.",
+   "where": "t7s10"
+  },
+  {
+   "file": "audio/0c75fa621782bb.mp3",
+   "text": "아플 때",
+   "where": "t7s13"
+  },
+  {
+   "file": "audio/1818cd0409c0f9.mp3",
+   "text": "먹을 때",
+   "where": "t7s13"
+  },
+  {
+   "file": "audio/1dfe4fe1076a3c.mp3",
+   "text": "아플 때 한 알 드세요.",
+   "where": "t7s13"
+  },
+  {
+   "file": "audio/006c7eb7e54bec.mp3",
+   "text": "날",
+   "where": "t7s13"
+  },
+  {
+   "file": "audio/0b13bfbf077df7.mp3",
+   "text": "많이 아플 때는 병원에 가세요",
+   "where": "t7s13"
+  },
+  {
+   "file": "audio/05a26e5a6049c3.mp3",
+   "text": "아니요, 안 해요.",
+   "where": "t7s16"
+  },
+  {
+   "file": "audio/093dac56f866a1.mp3",
+   "text": "어제부터 열이 나요",
+   "where": "t7s16"
+  },
+  {
+   "file": "audio/00843f3e41030f.mp3",
+   "text": "하루 두 번, 식후에 한 알 드세요.",
+   "where": "t7s16"
+  },
+  {
+   "file": "audio/0cbff3296f6c4f.mp3",
+   "text": "머리가 많이 아파요.",
+   "where": "t7s16"
+  },
+  {
+   "file": "audio/09508018b58133.mp3",
+   "text": "진통제 주세요",
+   "where": "t7s16"
+  },
+  {
+   "file": "audio/15ac89210ead5f.mp3",
+   "text": "많이 아플 때는 병원에 가세요.",
+   "where": "t7s16"
+  },
+  {
+   "file": "audio/0f5f3d24c920f1.mp3",
+   "text": "머리가 아파요",
+   "where": "t7 шпаргалка"
+  },
+  {
+   "file": "audio/07119de20d5b65.mp3",
+   "text": "배가 아파요",
+   "where": "t7 шпаргалка"
+  },
+  {
+   "file": "audio/0e21b899850805.mp3",
+   "text": "기침을 해요",
+   "where": "t7 шпаргалка"
+  },
+  {
+   "file": "audio/146127cc07d538.mp3",
+   "text": "어떻게 먹어요?",
+   "where": "t7 шпаргалка"
+  },
+  {
+   "file": "audio/19aeb22aed0f69.mp3",
+   "text": "하루에 몇 번 먹어요?",
+   "where": "t7 шпаргалка"
+  },
+  {
+   "file": "audio/0a97b35d69943c.mp3",
+   "text": "알레르기가 있어요",
+   "where": "t7 шпаргалка"
+  },
+  {
+   "file": "audio/1d8d6c291beee0.mp3",
+   "text": "병원에 가요.",
+   "where": "t8"
+  },
+  {
+   "file": "audio/10e6b9057132ea.mp3",
+   "text": "접수",
+   "where": "t8"
+  },
+  {
+   "file": "audio/1badd091824a32.mp3",
+   "text": "접수하고 싶어요.",
+   "where": "t8"
+  },
+  {
+   "file": "audio/12b74e5c5e0b3a.mp3",
+   "text": "처음",
+   "where": "t8"
+  },
+  {
+   "file": "audio/0a0185e8a94249.mp3",
+   "text": "이 병원은 처음이에요.",
+   "where": "t8"
+  },
+  {
+   "file": "audio/1a12a4ec2b630b.mp3",
+   "text": "신분증",
+   "where": "t8"
+  },
+  {
+   "file": "audio/07fde0a23c6330.mp3",
+   "text": "신분증 있으세요?",
+   "where": "t8"
+  },
+  {
+   "file": "audio/1e20f7a8266b54.mp3",
+   "text": "외국인등록증",
+   "where": "t8"
+  },
+  {
+   "file": "audio/0c729fe60da57c.mp3",
+   "text": "외국인등록증 있어요.",
+   "where": "t8"
+  },
+  {
+   "file": "audio/0af5e93e869d51.mp3",
+   "text": "보험",
+   "where": "t8"
+  },
+  {
+   "file": "audio/028184a94f6029.mp3",
+   "text": "보험 있으세요?",
+   "where": "t8"
+  },
+  {
+   "file": "audio/197826aa8b6c24.mp3",
+   "text": "의사 선생님, 감사합니다.",
+   "where": "t8"
+  },
+  {
+   "file": "audio/035319347ac00d.mp3",
+   "text": "간호사",
+   "where": "t8"
+  },
+  {
+   "file": "audio/1d1eb99642b482.mp3",
+   "text": "간호사가 이름을 불러요.",
+   "where": "t8"
+  },
+  {
+   "file": "audio/149cbbfdb09d8c.mp3",
+   "text": "진료",
+   "where": "t8"
+  },
+  {
+   "file": "audio/098fd2c858e5db.mp3",
+   "text": "진료 시간이 몇 시예요?",
+   "where": "t8"
+  },
+  {
+   "file": "audio/142257ce643884.mp3",
+   "text": "번호표",
+   "where": "t8"
+  },
+  {
+   "file": "audio/092595b3c6365a.mp3",
+   "text": "번호표를 뽑으세요.",
+   "where": "t8"
+  },
+  {
+   "file": "audio/069b0ece9fc240.mp3",
+   "text": "성함",
+   "where": "t8"
+  },
+  {
+   "file": "audio/1461a326ee13bb.mp3",
+   "text": "성함이 어떻게 되세요?",
+   "where": "t8"
+  },
+  {
+   "file": "audio/074190ba05a3c4.mp3",
+   "text": "기다리세요",
+   "where": "t8"
+  },
+  {
+   "file": "audio/0d11b69c1b3383.mp3",
+   "text": "조금 기다리세요.",
+   "where": "t8"
+  },
+  {
+   "file": "audio/00cf5a63d3d55b.mp3",
+   "text": "다쳤어요",
+   "where": "t8"
+  },
+  {
+   "file": "audio/00cece35f369cc.mp3",
+   "text": "다리를 다쳤어요.",
+   "where": "t8"
+  },
+  {
+   "file": "audio/1f08ba09876eb6.mp3",
+   "text": "넘어졌어요",
+   "where": "t8"
+  },
+  {
+   "file": "audio/08976d48b7569b.mp3",
+   "text": "길에서 넘어졌어요.",
+   "where": "t8"
+  },
+  {
+   "file": "audio/09a453ed521c49.mp3",
+   "text": "감기에 걸렸어요",
+   "where": "t8"
+  },
+  {
+   "file": "audio/07adec34a4455d.mp3",
+   "text": "감기에 걸렸어요. 목이 아파요.",
+   "where": "t8"
+  },
+  {
+   "file": "audio/18974d0e33b23c.mp3",
+   "text": "토했어요",
+   "where": "t8"
+  },
+  {
+   "file": "audio/137f30cd148d55.mp3",
+   "text": "어제 토했어요.",
+   "where": "t8"
+  },
+  {
+   "file": "audio/1f5fd6f1e3dee1.mp3",
+   "text": "못 잤어요",
+   "where": "t8"
+  },
+  {
+   "file": "audio/047138ab155c46.mp3",
+   "text": "어제 못 잤어요.",
+   "where": "t8"
+  },
+  {
+   "file": "audio/0ad49f54c596c9.mp3",
+   "text": "앉으세요",
+   "where": "t8"
+  },
+  {
+   "file": "audio/040d14292c8ce4.mp3",
+   "text": "여기에 앉으세요.",
+   "where": "t8"
+  },
+  {
+   "file": "audio/0da87ad6259072.mp3",
+   "text": "누우세요",
+   "where": "t8"
+  },
+  {
+   "file": "audio/086a03929d0575.mp3",
+   "text": "여기에 누우세요.",
+   "where": "t8"
+  },
+  {
+   "file": "audio/0765727ea4c42f.mp3",
+   "text": "입을 벌리세요",
+   "where": "t8"
+  },
+  {
+   "file": "audio/15b8323db9c51d.mp3",
+   "text": "입을 벌리세요. 아 하세요.",
+   "where": "t8"
+  },
+  {
+   "file": "audio/1219ee787006a4.mp3",
+   "text": "보여 주세요",
+   "where": "t8"
+  },
+  {
+   "file": "audio/06c3879e6ce1ed.mp3",
+   "text": "신분증을 보여 주세요.",
+   "where": "t8"
+  },
+  {
+   "file": "audio/101833814716c0.mp3",
+   "text": "숨을 쉬세요",
+   "where": "t8"
+  },
+  {
+   "file": "audio/016703c42d7341.mp3",
+   "text": "숨을 크게 쉬세요.",
+   "where": "t8"
+  },
+  {
+   "file": "audio/1e857b418ddb28.mp3",
+   "text": "검사",
+   "where": "t8"
+  },
+  {
+   "file": "audio/0755445eb47ddb.mp3",
+   "text": "피 검사를 해요.",
+   "where": "t8"
+  },
+  {
+   "file": "audio/1b17b7347ee24f.mp3",
+   "text": "주사",
+   "where": "t8"
+  },
+  {
+   "file": "audio/1d8522c41e9da7.mp3",
+   "text": "주사를 맞았어요.",
+   "where": "t8"
+  },
+  {
+   "file": "audio/01769d74d82d43.mp3",
+   "text": "엑스레이",
+   "where": "t8"
+  },
+  {
+   "file": "audio/17dc7c2673fe5a.mp3",
+   "text": "엑스레이를 찍어요.",
+   "where": "t8"
+  },
+  {
+   "file": "audio/1723c6ede30154.mp3",
+   "text": "피가 나요.",
+   "where": "t8"
+  },
+  {
+   "file": "audio/1d0acc1490d19a.mp3",
+   "text": "수술",
+   "where": "t8"
+  },
+  {
+   "file": "audio/189a12b1f31ce7.mp3",
+   "text": "수술을 했어요.",
+   "where": "t8"
+  },
+  {
+   "file": "audio/1670190d9843a4.mp3",
+   "text": "입원",
+   "where": "t8"
+  },
+  {
+   "file": "audio/10ce97b334a058.mp3",
+   "text": "입원해야 돼요?",
+   "where": "t8"
+  },
+  {
+   "file": "audio/03ed0ab654f54d.mp3",
+   "text": "수납",
+   "where": "t8"
+  },
+  {
+   "file": "audio/1923f3348b2ca4.mp3",
+   "text": "수납은 일 층에 있어요.",
+   "where": "t8"
+  },
+  {
+   "file": "audio/1e097f6aaa25d9.mp3",
+   "text": "진료비",
+   "where": "t8"
+  },
+  {
+   "file": "audio/18388bfd12e94e.mp3",
+   "text": "진료비가 얼마예요?",
+   "where": "t8"
+  },
+  {
+   "file": "audio/1925bd6ea6a4d5.mp3",
+   "text": "예약",
+   "where": "t8"
+  },
+  {
+   "file": "audio/0f9fc0dacd87bf.mp3",
+   "text": "예약했어요.",
+   "where": "t8"
+  },
+  {
+   "file": "audio/17c4bdb104c5f2.mp3",
+   "text": "진단서",
+   "where": "t8"
+  },
+  {
+   "file": "audio/1331324a428c2b.mp3",
+   "text": "진단서 주세요.",
+   "where": "t8"
+  },
+  {
+   "file": "audio/1a261e2f3e4cf8.mp3",
+   "text": "내과",
+   "where": "t8"
+  },
+  {
+   "file": "audio/062fc18fe3b886.mp3",
+   "text": "내과에 가요.",
+   "where": "t8"
+  },
+  {
+   "file": "audio/01c3fa3897e347.mp3",
+   "text": "이비인후과",
+   "where": "t8"
+  },
+  {
+   "file": "audio/08abd2b193d976.mp3",
+   "text": "이비인후과가 어디에 있어요?",
+   "where": "t8"
+  },
+  {
+   "file": "audio/1c4094596a4a6d.mp3",
+   "text": "치과",
+   "where": "t8"
+  },
+  {
+   "file": "audio/1c10a2dbf25e8d.mp3",
+   "text": "치과에 갔어요.",
+   "where": "t8"
+  },
+  {
+   "file": "audio/141e4d3050a751.mp3",
+   "text": "피부과",
+   "where": "t8"
+  },
+  {
+   "file": "audio/1b30df31bc1357.mp3",
+   "text": "피부과는 삼 층에 있어요.",
+   "where": "t8"
+  },
+  {
+   "file": "audio/0d67b155bf646f.mp3",
+   "text": "정형외과",
+   "where": "t8"
+  },
+  {
+   "file": "audio/177c57f324e298.mp3",
+   "text": "허리를 다쳤어요. 정형외과에 가요.",
+   "where": "t8"
+  },
+  {
+   "file": "audio/1a284323c6e249.mp3",
+   "text": "안과",
+   "where": "t8"
+  },
+  {
+   "file": "audio/02961b4e88013f.mp3",
+   "text": "눈이 아파요. 안과에 가요.",
+   "where": "t8"
+  },
+  {
+   "file": "audio/02424f00fe2389.mp3",
+   "text": "술",
+   "where": "t8"
+  },
+  {
+   "file": "audio/1f9283314a1000.mp3",
+   "text": "술을 마시지 마세요.",
+   "where": "t8"
+  },
+  {
+   "file": "audio/08cf7d8866931a.mp3",
+   "text": "담배",
+   "where": "t8"
+  },
+  {
+   "file": "audio/07fad95bbb4680.mp3",
+   "text": "담배를 피우지 마세요.",
+   "where": "t8"
+  },
+  {
+   "file": "audio/0a2e90982ae1f4.mp3",
+   "text": "쉬세요",
+   "where": "t8"
+  },
+  {
+   "file": "audio/0d59e4b50cadf6.mp3",
+   "text": "집에서 푹 쉬세요.",
+   "where": "t8"
+  },
+  {
+   "file": "audio/1057845e48fb49.mp3",
+   "text": "운동",
+   "where": "t8"
+  },
+  {
+   "file": "audio/1029334fa8363f.mp3",
+   "text": "오늘은 운동하지 마세요.",
+   "where": "t8"
+  },
+  {
+   "file": "audio/09d4787a9cb1d2.mp3",
+   "text": "며칠",
+   "where": "t8"
+  },
+  {
+   "file": "audio/0212ce2de63a1a.mp3",
+   "text": "며칠 쉬세요.",
+   "where": "t8"
+  },
+  {
+   "file": "audio/0a7c09f438198a.mp3",
+   "text": "병원에 갔어요.",
+   "where": "t8"
+  },
+  {
+   "file": "audio/1f7e475fbb1e71.mp3",
+   "text": "어제부터 아팠어요.",
+   "where": "t8"
+  },
+  {
+   "file": "audio/00b3b6311dd809.mp3",
+   "text": "푹 쉬세요.",
+   "where": "t8"
+  },
+  {
+   "file": "audio/0c0d05778e6296.mp3",
+   "text": "걱정하지 마세요.",
+   "where": "t8"
+  },
+  {
+   "file": "audio/10cb985b3fae42.mp3",
+   "text": "여기에 앉지 마세요.",
+   "where": "t8"
+  },
+  {
+   "file": "audio/1f9fc28ca8c1b0.mp3",
+   "text": "안녕하세요. 어떻게 오셨어요?",
+   "where": "t8 t8d1"
+  },
+  {
+   "file": "audio/0a8376e3e3f13b.mp3",
+   "text": "감기에 걸렸어요. 접수하고 싶어요.",
+   "where": "t8 t8d1"
+  },
+  {
+   "file": "audio/15d89463bc8c9b.mp3",
+   "text": "저희 병원은 처음이세요?",
+   "where": "t8 t8d1"
+  },
+  {
+   "file": "audio/054d464f73b527.mp3",
+   "text": "네, 처음이에요.",
+   "where": "t8 t8d1"
+  },
+  {
+   "file": "audio/164c35a1adfb95.mp3",
+   "text": "네, 외국인등록증 있어요. 여기요.",
+   "where": "t8 t8d1"
+  },
+  {
+   "file": "audio/1bfaa63035f871.mp3",
+   "text": "여기에 성함하고 전화번호를 써 주세요.",
+   "where": "t8 t8d1"
+  },
+  {
+   "file": "audio/00ed1d0511f19b.mp3",
+   "text": "네. 여기요.",
+   "where": "t8 t8d1"
+  },
+  {
+   "file": "audio/0b5ea52ceeefcd.mp3",
+   "text": "감사합니다. 저기에 앉으세요. 조금 기다리세요.",
+   "where": "t8 t8d1"
+  },
+  {
+   "file": "audio/032472bb17050b.mp3",
+   "text": "어제부터 목이 많이 아파요. 그리고 열이 나요.",
+   "where": "t8 t8d2"
+  },
+  {
+   "file": "audio/17c43677813e44.mp3",
+   "text": "기침을 해요?",
+   "where": "t8 t8d2"
+  },
+  {
+   "file": "audio/049244b7df497f.mp3",
+   "text": "네. 어제 못 잤어요.",
+   "where": "t8 t8d2"
+  },
+  {
+   "file": "audio/14efe9ae07911f.mp3",
+   "text": "약을 먹었어요?",
+   "where": "t8 t8d2"
+  },
+  {
+   "file": "audio/1cb7b992d0f01e.mp3",
+   "text": "네, 감기약을 먹었어요.",
+   "where": "t8 t8d2"
+  },
+  {
+   "file": "audio/0c1f7d4f180c49.mp3",
+   "text": "입을 벌리세요. 목이 많이 부었어요. 감기예요.",
+   "where": "t8 t8d2"
+  },
+  {
+   "file": "audio/1b929a6792ce14.mp3",
+   "text": "검사를 해요?",
+   "where": "t8 t8d2"
+  },
+  {
+   "file": "audio/0c1d96bb4c75f7.mp3",
+   "text": "아니요, 괜찮아요. 약을 드세요. 그리고 푹 쉬세요.",
+   "where": "t8 t8d2"
+  },
+  {
+   "file": "audio/147b6fea9a1561.mp3",
+   "text": "술은 괜찮아요?",
+   "where": "t8 t8d2"
+  },
+  {
+   "file": "audio/05deee1b5018e3.mp3",
+   "text": "아니요, 술은 마시지 마세요. 삼 일 후에 다시 오세요.",
+   "where": "t8 t8d2"
+  },
+  {
+   "file": "audio/0921771d2d83e6.mp3",
+   "text": "네, 알겠습니다. 감사합니다.",
+   "where": "t8 t8d2"
+  },
+  {
+   "file": "audio/1057c64e193e61.mp3",
+   "text": "네, 외국인등록증 있어요.",
+   "where": "t8s2"
+  },
+  {
+   "file": "audio/0eff15a9b00fe6.mp3",
+   "text": "여기에 앉으세요",
+   "where": "t8s4"
+  },
+  {
+   "file": "audio/14ab939a34d05c.mp3",
+   "text": "여기에서 기다리세요.",
+   "where": "t8s4"
+  },
+  {
+   "file": "audio/1c3ec686e0ebff.mp3",
+   "text": "허리를 다쳤어요",
+   "where": "t8s5"
+  },
+  {
+   "file": "audio/0befcedbe998fb.mp3",
+   "text": "먹었어요",
+   "where": "t8s6"
+  },
+  {
+   "file": "audio/1acff77dc6be29.mp3",
+   "text": "갔어요",
+   "where": "t8s6"
+  },
+  {
+   "file": "audio/0dc00be8850c90.mp3",
+   "text": "아팠어요",
+   "where": "t8s6"
+  },
+  {
+   "file": "audio/0ae412d3c5186e.mp3",
+   "text": "어제 병원에 갔어요.",
+   "where": "t8s6"
+  },
+  {
+   "file": "audio/14dd0518362424.mp3",
+   "text": "어제 약을 먹었어요",
+   "where": "t8s6"
+  },
+  {
+   "file": "audio/056d9a03f8421e.mp3",
+   "text": "입을 벌리세요.",
+   "where": "t8s7"
+  },
+  {
+   "file": "audio/1d10819481f4ec.mp3",
+   "text": "어떻게 오셨어요?",
+   "where": "t8s8"
+  },
+  {
+   "file": "audio/050731b1c08cf1.mp3",
+   "text": "저기에 앉으세요. 조금 기다리세요.",
+   "where": "t8s8"
+  },
+  {
+   "file": "audio/11ac28a4150d12.mp3",
+   "text": "저는 처음이에요",
+   "where": "t8s8"
+  },
+  {
+   "file": "audio/09683db9ca4b7d.mp3",
+   "text": "주사를 맞으세요.",
+   "where": "t8s9"
+  },
+  {
+   "file": "audio/17bd475fcaea8a.mp3",
+   "text": "예약하고 싶어요",
+   "where": "t8s11"
+  },
+  {
+   "file": "audio/08f440a5a0794b.mp3",
+   "text": "며칠 푹 쉬세요.",
+   "where": "t8s13"
+  },
+  {
+   "file": "audio/13129132f1827a.mp3",
+   "text": "마시지 마세요",
+   "where": "t8s14"
+  },
+  {
+   "file": "audio/027442890e7099.mp3",
+   "text": "술을 마시지 마세요",
+   "where": "t8s14"
+  },
+  {
+   "file": "audio/159900830556cf.mp3",
+   "text": "어제부터 목이 많이 아파요.",
+   "where": "t8s16"
+  },
+  {
+   "file": "audio/1c9a1602e89390.mp3",
+   "text": "못",
+   "where": "t8s16"
+  },
+  {
+   "file": "audio/1fbdd9e0bb8b4a.mp3",
+   "text": "감기에 걸렸어요. 접수하고 싶어요",
+   "where": "t8s16"
+  },
+  {
+   "file": "audio/0fb201ef793b91.mp3",
+   "text": "술은 마시지 마세요. 그리고 푹 쉬세요.",
+   "where": "t8s16"
+  },
+  {
+   "file": "audio/043e9334797b27.mp3",
+   "text": "접수하고 싶어요",
+   "where": "t8 шпаргалка"
+  },
+  {
+   "file": "audio/006baf8af726d5.mp3",
+   "text": "처음이에요",
+   "where": "t8 шпаргалка"
+  },
+  {
+   "file": "audio/15884e6322cade.mp3",
+   "text": "외국인등록증 있어요",
+   "where": "t8 шпаргалка"
+  },
+  {
+   "file": "audio/0a8726c74eb75d.mp3",
+   "text": "보험 없어요",
+   "where": "t8 шпаргалка"
+  },
+  {
+   "file": "audio/1d7d657f8d4638.mp3",
+   "text": "여기가 아파요",
+   "where": "t8 шпаргалка"
+  },
+  {
+   "file": "audio/1afdbb83c41569.mp3",
+   "text": "처방전 주세요",
+   "where": "t8 шпаргалка"
+  },
+  {
+   "file": "audio/1418507ce80c3e.mp3",
+   "text": "진단서 주세요",
+   "where": "t8 шпаргалка"
   }
  ]
 }

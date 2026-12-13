@@ -44,6 +44,8 @@ for (const l of hangul.lessons) {
 // ---------- темы ----------
 const topicIds = new Set();
 const stepIds = new Set();
+/** слово → файл темы, где оно описано: одно слово принадлежит одной теме */
+const ownedBy = new Map();
 let totalWords = 0;
 let totalSteps = 0;
 let totalExercises = 0;
@@ -73,6 +75,8 @@ for (const t of topics) {
     if (!isStr(x.ru) || !CYR.test(x.ru)) err(w, `у слова ${x.ko} нет русского перевода`);
     if (own.has(x.ko)) err(w, `слово ${x.ko} описано дважды`);
     own.add(x.ko);
+    if (ownedBy.has(x.ko)) err(w, `слово ${x.ko} уже есть в теме ${ownedBy.get(x.ko)}`);
+    else ownedBy.set(x.ko, t.file);
     if (x.ex) {
       if (!Array.isArray(x.ex) || x.ex.length !== 2 || !HANGUL.test(x.ex[0]) || !isStr(x.ex[1])) err(w, `плохой пример у слова ${x.ko}`);
     } else warn(w, `у слова ${x.ko} нет примера`);
