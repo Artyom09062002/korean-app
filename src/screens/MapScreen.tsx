@@ -4,7 +4,7 @@ import { HANGUL_UNIT, hasContent, PRIORITIES, ROADMAP, TOPIC_UNITS, unitLabel } 
 import { kvSet } from '../db';
 import { nextStepFor, unitProgress } from '../engine';
 import { starsOf } from '../game';
-import { useDone, useKv, useStepRows } from '../hooks';
+import { useDone, useKv, useSettings, useStepRows } from '../hooks';
 import type { RoadmapTopic, Unit } from '../types';
 import { plural, Sheet } from '../ui/common';
 import { Stars } from '../ui/Game';
@@ -15,6 +15,7 @@ type Block = { key: string; sign: string; name: string; color: string; unit?: Un
 
 export function MapScreen({ go }: { go: Go }) {
   const done = useDone();
+  const {scores}=useSettings();
   const focus = useKv<string | null>('focus', null);
   const rows = useStepRows();
   const [open, setOpen] = useState<Block | null>(null);
@@ -124,11 +125,14 @@ export function MapScreen({ go }: { go: Go }) {
               </div>
               <p style={{ fontSize: 14, lineHeight: 1.45 }}>{sheetUnit.summary}</p>
               <p className="sub">Грамматика: {sheetUnit.grammarLine}.</p>
-              {sheetStars > 0 && (
+              {scores && sheetStars > 0 && (
                 <p className="sub">
                   Звёзд: {sheetStars} из {sheetProg.total * 3}. Нажмите на пройденный шаг, чтобы пройти его ещё раз и добрать звёзды.
                 </p>
               )}
+              {sheetUnit.dialogues.length > 0 && <button type="button" className="btn ghost small" onClick={()=>go({name:'rehearse',id:sheetUnit.dialogues[0].id})}>
+                 <Icon name="headphones"/>Репетиция без ключа
+              </button>}
               {sheetProg.complete && sheetUnit.dialogues.length > 0 && (
                 <button className="btn small" type="button" onClick={()=>go({name:'practice', unitId:sheetUnit.id})}>
                   <Icon name="mic"/> Диалог с ИИ
@@ -143,7 +147,7 @@ export function MapScreen({ go }: { go: Go }) {
                     <>
                       <span className="dot">{isDone && <Icon name="check" size={14} stroke={3} />}</span>
                       <span>{s.title}</span>
-                      {row && !row.skipped && <Stars n={starsOf(row.correct, row.total)} size={14} />}
+                      {scores && row && !row.skipped && <Stars n={starsOf(row.correct, row.total)} size={14} />}
                     </>
                   );
                   return isDone ? (

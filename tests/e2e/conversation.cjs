@@ -1,4 +1,4 @@
-// Два хода без нажатий. Реальный Web Audio с записями курса вместо человека.
+// Обмен репликами без нажатий. Реальный Web Audio с записями курса вместо человека.
 // OpenAI и системный синтез для новых ответов подменены, внешних запросов нет.
 const { chromium } = require('playwright');
 const assert = require('node:assert/strict');
@@ -53,6 +53,8 @@ const url = process.env.URL || 'http://127.0.0.1:4173/';
         ko: history.length === 1 ? '반가워요. 지금 학생이세요?' : '그럼 회사가 집 근처예요?',
         ru: history.length === 1 ? 'Приятно познакомиться. Вы сейчас учитесь?' : 'Тогда ваша работа рядом с домом?',
         hint: history.length === 1 ? 'Расскажите о себе.' : 'Скажите, далеко ли работа.',
+        fixKo: history.length === 2 ? '저는 회사원이에요.' : '',
+        fixRu: history.length === 2 ? 'Я работаю в компании.' : '',
         correction: history.length === 2 ? 'Короткий ответ можно дополнить. Например, 저는 회사원이에요.' : '',
       });
       return reply({ output: [{ type: 'message', content: [{ type: 'output_text', text }] }] });
@@ -107,10 +109,16 @@ const url = process.env.URL || 'http://127.0.0.1:4173/';
     await page.goto(url + '#openai');
     await page.fill('#practice-key', key);
     await click('Применить');
-    await page.getByText('Ключ сохранён', { exact: true }).waitFor();
+    await page.getByText('На этот сеанс', { exact: true }).waitFor();
+    assert.equal(await readKv(page, 'private.openai'), null);
     await click('Назад');
     await page.locator('.quick-talk').click();
     await button('Начать разговор').waitFor();
+    await click('Перевод');
+    await page.getByText('Показать перевод').first().waitFor();
+    assert.equal(await page.locator('.talk-example').count(), 0);
+    await click('Перевод');
+    await page.locator('.translation').first().waitFor();
     await page.locator('.talk-place img').evaluate((el) => el.decode());
     for (const [width, height] of [
       [320, 568],
@@ -155,6 +163,14 @@ const url = process.env.URL || 'http://127.0.0.1:4173/';
     await stopped();
     await page.getByText('Что повторить').waitFor();
     await page.locator('.talk-fix').waitFor();
+    assert.equal(await readKv(page, 'practice.phrases.v1'), null);
+    await click('Повторить завтра');
+    await button('В повторе на завтра').waitFor();
+    const lines = await readKv(page, 'practice.phrases.v1');
+    assert.equal(lines.length, 1);
+    assert.equal(lines[0].ko, '저는 회사원이에요.');
+    assert.equal(lines[0].origin, 'chat');
+    assert(!JSON.stringify(lines).includes(key) && !JSON.stringify(lines).includes('안녕하세요'));
     await photo('recap');
     assert.equal(await readKv(page, 'lastScene'), first.id);
     await click('Продолжить');
@@ -216,6 +232,47 @@ const url = process.env.URL || 'http://127.0.0.1:4173/';
     await page.getByText(/15 секунд/).waitFor({ timeout: 24000 });
     await stopped();
     assert.equal(sent.length, 7);
+    await page.reload();
+    await page.locator('.hero').waitFor();
+    assert.equal(await page.locator('.quick-talk').count(), 0);
+    await click('Настройки');
+    await page.locator('#practice-key').waitFor();
+    assert.equal(await readKv(page, 'private.openai'), null);
+    failed = false;
+    await page.getByRole('switch', { name: 'Больше времени на ответ' }).click();
+    await page.fill('#practice-key', key);
+    await click('Применить');
+    await page.getByText('На этот сеанс', { exact: true }).waitFor();
+    await click('Назад');
+    for (const [n, title] of [first.title, 'Где здесь аптека?'].entries()) {
+      if (n === 0) await page.locator('.quick-talk').click();
+      else {
+        await page.locator('.practice-stats').click();
+        await page.locator('.role-option', { hasText: title }).click();
+        await click('Свободный диалог с ИИ');
+        await page.getByText(/Вы начинаете разговор/).waitFor();
+      }
+      await page.locator('.talk-caption', { hasText: '2,5' }).first().waitFor();
+      const start = sent.length;
+      await click('Начать разговор');
+      await state('waiting');
+      for (let i = 0; i < 5; i++) {
+        await page.evaluate((file) => window.say(file), clip(i % 2 ? 3 : 1));
+        await state('hearing');
+        await state('speaking');
+        await state('waiting');
+        assert.equal(await page.locator('.message.user').count(), i + 1);
+      }
+      assert.equal(sent.length, start + 10);
+      await click('Остановить разговор');
+      await stopped();
+      if (!n) {
+        await click('Назад');
+        await click('Назад');
+      }
+    }
+    assert.equal(await page.evaluate(() => window.requests), 2);
+    console.log('По пять обменов с паузой 2,5 с. В одной сцене начинает собеседник, в другой ученик.');
     assert.deepEqual(errors, []);
     console.log('Сбой ответа сохраняет черновик. Обрыв сети и 15 секунд тишины останавливают микрофон без отправки.');
   } finally {

@@ -30,6 +30,17 @@ async function loadIndex(): Promise<Set<string>> {
   return fileIndex;
 }
 
+function clipPath(index: Set<string> | null, text: string, speaker?: Speaker) {
+  const hash = hashText(text);
+  if (!index?.has(hash)) return undefined;
+  const name = speaker && index.has(hash + '-' + speaker) ? hash + '-' + speaker : hash;
+  return `audio/${name}.mp3`;
+}
+
+export async function lineFile(text: string, speaker: Speaker) {
+  return clipPath(await loadIndex(),text,speaker);
+}
+
 function pickVoice(): SpeechSynthesisVoice | null {
   if (typeof speechSynthesis === 'undefined') return null;
   const voices = speechSynthesis.getVoices().filter((v) => v.lang.toLowerCase().startsWith('ko'));
@@ -112,10 +123,9 @@ function playClip(text: string, rate?: number, onEnd?: () => void, speaker?: Spe
   }
   const r = rate ?? userRate;
   stopClip();
-  const hash = hashText(clean);
-  if (fileIndex?.has(hash)) {
-    const name = speaker && fileIndex.has(hash + '-' + speaker) ? hash + '-' + speaker : hash;
-    const audio = new Audio(`audio/${name}.mp3`);
+  const path = clipPath(fileIndex,clean,speaker);
+  if (path) {
+    const audio = new Audio(path);
     audio.playbackRate = r;
     current = audio;
     audio.onended = () => {

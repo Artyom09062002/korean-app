@@ -18,6 +18,10 @@ const text = async (loc) => (await loc.innerText()).replace(/\s*\n+\s*/g, ' | ')
 
   await page.goto(URL, { waitUntil: 'networkidle' });
   await page.waitForSelector('.hero');
+  if(await page.locator('.level-card').count()) problems.push('очки включены без выбора пользователя');
+  await page.getByRole('button',{name:'Настройки'}).click();
+  await page.getByRole('switch',{name:'Показывать очки, звёзды и серии'}).click();
+  await page.getByRole('button',{name:'Назад'}).click();
   console.log('Старт:', await text(page.locator('.level-card')));
   await page.getByRole('button', { name: 'Я уже знаю хангыль, пропустить' }).click();
   await page.getByRole('button', { name: 'Пропустить, слова в карточки' }).click();

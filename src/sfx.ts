@@ -9,7 +9,7 @@ const SOUNDS: Record<string, Tone[]> = {
     { f: 660, at: 0, len: 0.09 },
     { f: 990, at: 0.08, len: 0.14 },
   ],
-  bad: [{ f: 196, at: 0, len: 0.2, type: 'triangle', gain: 0.16 }],
+  bad: [{ f: 392, at: 0, len: 0.13, type: 'sine', gain: 0.06 }],
   tap: [{ f: 520, at: 0, len: 0.05, gain: 0.08 }],
   combo: [
     { f: 784, at: 0, len: 0.08 },

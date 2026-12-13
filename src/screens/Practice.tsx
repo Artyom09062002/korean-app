@@ -1,19 +1,21 @@
+import { SaveLine } from './Repeat';
 import { createPortal } from 'react-dom';
-import { useLiveQuery } from 'dexie-react-hooks';
+import { useKeyState, useKv, useSettings } from '../hooks';
+import { applyKey, keyForRequest } from '../key';
 import { useEffect, useRef, useState } from 'react';
 import type { Go } from '../App';
 import { checkKey, compareSpeech, explainMistake, messageOf, transcribe, type Mistake } from '../ai';
 import { stopSpeaking } from '../audio';
 import { canTalk, maxTurns, type Stage } from '../conversation';
 import { useConversation } from './useConversation';
-import { AI_KEY, kvDel, kvGet, kvSet } from '../db';
+import { kvSet } from '../db';
 import type { Dialogue, Unit } from '../types';
 import { Art, Sheet, SpeakButton, plural } from '../ui/common';
 import { sceneImage } from '../images';
 import { Icon } from '../ui/Icon';
 
 function useAccess() {
-  const connected = useLiveQuery(async () => !!(await kvGet(AI_KEY, '')), []);
+  const { connected, temporary } = useKeyState();
   const [online, setOnline] = useState(navigator.onLine);
   useEffect(() => {
     const sync = () => setOnline(navigator.onLine);
@@ -24,11 +26,12 @@ function useAccess() {
       window.removeEventListener('offline', sync);
     };
   }, []);
-  return { connected, online };
+  return { connected, online, temporary };
 }
 
 export function KeySettings({ onChat }: { onChat: () => void }) {
-  const { connected, online } = useAccess();
+  const { connected, online, temporary } = useAccess();
+  const [persist, setPersist] = useState(false);
   const field = useRef<HTMLInputElement>(null);
   const pending = useRef<AbortController | null>(null);
   const [editing, setEditing] = useState(false);
@@ -58,7 +61,7 @@ export function KeySettings({ onChat }: { onChat: () => void }) {
       const info = await checkKey(key, controller.signal);
       if (controller.signal.aborted) return;
       saving = true;
-      await kvSet(AI_KEY, key);
+      await applyKey(key, persist);
       reset();
       setNotice(info || 'Ключ проверен. Можно начинать практику.');
     } catch (e) {
@@ -73,7 +76,8 @@ export function KeySettings({ onChat }: { onChat: () => void }) {
     if (pending.current) return;
     setBusy(true);
     try {
-      await kvDel(AI_KEY);
+      await applyKey('');
+      setPersist(false);
       reset();
       setNotice('Ключ удалён с этого устройства.');
     } catch {
@@ -88,7 +92,15 @@ export function KeySettings({ onChat }: { onChat: () => void }) {
         <h2 className="h2 grow">OpenAI</h2>
         <span className={'key-state' + (connected && online ? ' active' : '')}>
           {connected && online && <Icon name="check" size={16} stroke={3} />}
-          {!online ? 'Без сети' : connected === undefined ? 'Загрузка…' : connected ? 'Ключ сохранён' : 'По желанию'}
+          {!online
+            ? 'Без сети'
+            : connected === undefined
+              ? 'Загрузка…'
+              : connected
+                ? temporary
+                  ? 'На этот сеанс'
+                  : 'Ключ сохранён'
+                : 'По желанию'}
         </span>
       </div>
       <p className="sub">Для диалогов, проверки произношения и разбора ошибок. Записи курса доступны всем без ключа.</p>
@@ -123,9 +135,15 @@ export function KeySettings({ onChat }: { onChat: () => void }) {
               setNotice('');
             }}
           />
+          <label className="key-opt">
+            <input type="checkbox" checked={persist} disabled={busy} onChange={(e) => setPersist(e.target.checked)} />
+            Запомнить на этом устройстве
+          </label>
           <p className="sub">
-            Ключ останется в этом браузере и не попадёт в копию прогресса. Используйте личное устройство. ИИ-запросы оплачиваются с вашего
-            баланса API.
+            {persist
+              ? 'Ключ сохранится в браузере без шифрования. Используйте только личное устройство.'
+              : 'Ключ будет действовать в этой вкладке до перезагрузки или закрытия.'}{' '}
+            В копию прогресса ключ не попадёт. ИИ-запросы оплачиваются с вашего баланса API.
           </p>
           <div className="row">
             <button className="btn small grow" type="button" disabled={busy || !online || !filled} onClick={apply}>
@@ -165,6 +183,7 @@ export function KeySettings({ onChat }: { onChat: () => void }) {
               disabled={busy}
               onClick={() => {
                 reset();
+                setPersist(!temporary);
                 setEditing(true);
               }}
             >
@@ -179,8 +198,8 @@ export function KeySettings({ onChat }: { onChat: () => void }) {
       <details className="sub">
         <summary>Как используются данные</summary>
         <p>
-          Ключ хранится без шифрования. Его могут прочитать другие страницы на этом домене. Каждый профиль браузера использует свой ключ. На
-          общем устройстве удалите ключ после занятия.
+          Сохранённый ключ могут прочитать другие страницы на этом домене. В одном профиле браузера его могут использовать все, у кого есть
+          доступ к приложению. На общем устройстве удалите ключ после занятия.
         </p>
         <p>
           При применении приложение запрашивает список моделей OpenAI. Проверка не расходует токены и не проверяет баланс. Аудиозаписи,
@@ -205,7 +224,7 @@ export function MistakeHelp({ mistake }: { mistake: Mistake }) {
     setBusy(true);
     setError('');
     try {
-      const key = await kvGet(AI_KEY, '');
+      const key = await keyForRequest();
       if (controller.signal.aborted) return;
       const reply = await explainMistake(key, mistake, controller.signal);
       if (!controller.signal.aborted) setHelp(reply);
@@ -322,7 +341,7 @@ function Recorder({
         setState('sending');
         try {
           const blob = new Blob(parts, { type: recorder.mimeType || parts[0]?.type });
-          const key = await kvGet(AI_KEY, '');
+          const key = await keyForRequest();
           if (ref.current !== rec) return;
           const heard = await transcribe(blob, key, rec.request.signal);
           if (ref.current === rec) onResult(heard);
@@ -479,9 +498,11 @@ const stageText: Record<Stage, string> = {
   speaking: 'Собеседник говорит',
 };
 
-function Chat({ unit, scene }: { unit: Unit; scene: Dialogue }) {
+function Chat({ unit, scene, translate }: { unit: Unit; scene: Dialogue; translate: boolean }) {
   const { connected, online } = useAccess();
-  const chat = useConversation(unit, scene, !!connected && online);
+  const { longPause } = useSettings();
+  const pauseText = longPause ? '2,5' : '1,5';
+  const chat = useConversation(unit, scene, !!connected && online, longPause);
   const { messages, stage, active, draft, manual, pending, setDraft } = chat;
   const [recording, setRecording] = useState(false);
   const busy = !!pending;
@@ -489,7 +510,9 @@ function Chat({ unit, scene }: { unit: Unit; scene: Dialogue }) {
   const hint = scene.lines.find((l) => l.who === 'me');
   const end = useRef<HTMLDivElement>(null);
   const listening = stage === 'waiting' || stage === 'hearing';
-  const fixes = messages.flatMap((m, i) => (m.correction ? [{ original: messages[i - 1]?.text, correction: m.correction }] : []));
+  const fixes = messages.flatMap((m, i) =>
+    m.correction ? [{ original: messages[i - 1]?.text, correction: m.correction, ko: m.fixKo, ru: m.fixRu }] : []
+  );
   useEffect(() => {
     if (count || busy || active) end.current?.scrollIntoView({ block: 'nearest' });
   }, [count, busy, active, manual, chat.notice]);
@@ -504,7 +527,12 @@ function Chat({ unit, scene }: { unit: Unit; scene: Dialogue }) {
         {messages.length === 0 && !pending && <p className="note">Вы начинаете разговор. {hint?.ru}</p>}
         {messages.map((m, i) => (
           <div key={i} className={'message ' + m.role}>
-            {m.correction && manual && <div className="correction">{m.correction}</div>}
+            {m.correction && manual && (
+              <div className="correction">
+                {m.correction}
+                {m.fixKo && m.fixRu && <SaveLine preview unit={unit.id} ko={m.fixKo} ru={m.fixRu} origin="chat" />}
+              </div>
+            )}
             <div className="row">
               <span lang="ko" className="ko grow">
                 {m.text}
@@ -513,7 +541,15 @@ function Chat({ unit, scene }: { unit: Unit; scene: Dialogue }) {
                 <SpeakButton speaker={m.role === 'user' ? 'me' : 'partner'} text={m.text} label="Слушать реплику" />
               )}
             </div>
-            {m.ru && <div className="sub translation">{m.ru}</div>}
+            {m.ru &&
+              (translate ? (
+                <div className="sub translation">{m.ru}</div>
+              ) : (
+                <details>
+                  <summary>Показать перевод</summary>
+                  {m.ru}
+                </details>
+              ))}
             {m.hint && (manual || i === messages.length - 1) && (
               <details
                 onToggle={(e) => {
@@ -526,7 +562,7 @@ function Chat({ unit, scene }: { unit: Unit; scene: Dialogue }) {
             )}
           </div>
         ))}
-        {!count && !pending && hint && (
+        {!count && !pending && hint && translate && (
           <div className="talk-example">
             <span className="eyebrow">Пример ответа</span>
             <div className="ko" lang="ko">
@@ -556,6 +592,7 @@ function Chat({ unit, scene }: { unit: Unit; scene: Dialogue }) {
                       {fix.original}
                     </span>
                     <p>{fix.correction}</p>
+                    {fix.ko && fix.ru && <SaveLine preview unit={unit.id} ko={fix.ko} ru={fix.ru} origin="chat" />}
                   </div>
                 ))}
               </div>
@@ -583,7 +620,7 @@ function Chat({ unit, scene }: { unit: Unit; scene: Dialogue }) {
                   {listening
                     ? chat.silent
                       ? 'Ответ на экране. Говорите по-корейски.'
-                      : 'После паузы в 1,5 с фраза уйдёт в чат'
+                      : `После паузы в ${pauseText} с фраза уйдёт в чат`
                     : stage === 'permission'
                       ? 'Нужен доступ к микрофону'
                       : 'Запись на паузе'}
@@ -639,7 +676,8 @@ function Chat({ unit, scene }: { unit: Unit; scene: Dialogue }) {
         ) : (
           <>
             <p className="talk-caption">
-              После паузы в 1,5 с запись уйдёт в OpenAI. Ответ прозвучит вслух. До {maxTurns} ваших реплик за раз, оплата с баланса API.
+              После паузы в {pauseText} с запись уйдёт в OpenAI. Ответ прозвучит вслух. До {maxTurns} ваших реплик за раз, оплата с баланса
+              API.
             </p>
             <div className="row talk-controls">
               <button className="btn grow" type="button" disabled={!online || !connected} onClick={chat.start}>
@@ -662,6 +700,7 @@ export function Practice({ unit, go, initialScene }: { unit: Unit; go: Go; initi
   const { connected, online } = useAccess();
   const [scene, setScene] = useState<Dialogue | undefined>(() => unit.dialogues.find((d) => d.id === initialScene));
   const chatting = !!connected && !!scene;
+  const translate = useKv('chat.translate', true) ?? true;
   return (
     <div className={'screen practice' + (chatting ? ' in-talk' : '')} style={{ ['--topic' as string]: unit.color }}>
       <div className="row talk-head">
@@ -677,16 +716,28 @@ export function Practice({ unit, go, initialScene }: { unit: Unit; go: Go; initi
           <div className="eyebrow">Диалог с ИИ · {unit.short}</div>
           <h1 className="h2">{scene?.title ?? 'Выберите ситуацию'}</h1>
         </div>
+        {chatting && (
+          <button type="button" className="translation-switch" aria-pressed={translate} onClick={() => kvSet('chat.translate', !translate)}>
+            Перевод
+          </button>
+        )}
       </div>
       {connected === false ? (
         <section className="card">
-          <p>Для разговора добавьте свой ключ OpenAI. После этого в словах и фразах появится кнопка микрофона.</p>
+          <button
+            type="button"
+            className="btn ghost small"
+            onClick={() => go({ name: 'rehearse', id: scene?.id ?? unit.dialogues[0]?.id })}
+          >
+            Репетиция без ключа
+          </button>
+          <p>Для свободного разговора добавьте свой ключ OpenAI. После этого в словах и фразах появится кнопка микрофона.</p>
           <button type="button" className="btn small" onClick={() => go({ name: 'settings', practiceUnit: unit.id })}>
             Открыть настройки
           </button>
         </section>
       ) : chatting ? (
-        <Chat key={scene.id} unit={unit} scene={scene} />
+        <Chat key={scene.id} unit={unit} scene={scene} translate={translate} />
       ) : (
         <>
           <p className="sub">

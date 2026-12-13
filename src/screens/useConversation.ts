@@ -1,8 +1,10 @@
+import { focusPhrases } from '../recall';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { converse, messageOf, transcribe, type Turn, type TutorReply } from '../ai';
 import { stopSpeaking } from '../audio';
 import { canTalk, maxTurns, openConversation, type Stage, VoiceIssue } from '../conversation';
-import { AI_KEY, db, kvGet, kvSet } from '../db';
+import { keyForRequest } from '../key';
+import { db, kvSet } from '../db';
 import type { Dialogue, Unit } from '../types';
 
 type Bubble = Turn & Partial<TutorReply>;
@@ -11,7 +13,7 @@ const firstMessages = (scene: Dialogue): Bubble[] => {
   return first.who === 'me' ? [] : [{ role: 'assistant', text: first.ko, ru: first.ru }];
 };
 
-export function useConversation(unit: Unit, scene: Dialogue, available: boolean) {
+export function useConversation(unit: Unit, scene: Dialogue, available: boolean, longPause: boolean) {
   const [messages, setMessages] = useState(() => firstMessages(scene));
   const [draft, setDraft] = useState('');
   const [manual, setManual] = useState(!canTalk());
@@ -70,9 +72,9 @@ export function useConversation(unit: Unit, scene: Dialogue, available: boolean)
     if (text.length > 350) throw new VoiceIssue('Сократите реплику до 350 знаков.');
     setPending(text);
     const next: Bubble[] = [...history, { role: 'user', text }];
-    const rows = await db.steps.toArray();
+    const [rows, focus] = await Promise.all([db.steps.toArray(), focusPhrases(unit.id)]);
     signal.throwIfAborted();
-    const reply = await converse(key, unit, scene, rows, next, signal);
+    const reply = await converse(key, unit, scene, rows, next, signal, focus);
     signal.throwIfAborted();
     const updated: Bubble[] = [...next, { ...reply, role: 'assistant', text: reply.ko }];
     setMessages(updated);
@@ -86,7 +88,7 @@ export function useConversation(unit: Unit, scene: Dialogue, available: boolean)
     const signal = begin();
     if (!signal) return;
     try {
-      const key = await kvGet(AI_KEY, '');
+      const key = await keyForRequest();
       signal.throwIfAborted();
       await respond(messages, text, key, signal);
       if (!signal.aborted) {
@@ -106,7 +108,7 @@ export function useConversation(unit: Unit, scene: Dialogue, available: boolean)
     let heard = '';
     let history = messages;
     try {
-      const mic = await openConversation(signal, stop);
+      const mic = await openConversation(signal, stop, longPause);
       signal.throwIfAborted();
       const play = async (text: string) => {
         setStage('speaking');
@@ -121,7 +123,7 @@ export function useConversation(unit: Unit, scene: Dialogue, available: boolean)
         const audio = await mic.listen(() => setStage('hearing'));
         signal.throwIfAborted();
         setStage('recognizing');
-        const key = await kvGet(AI_KEY, '');
+        const key = await keyForRequest();
         signal.throwIfAborted();
         heard = await transcribe(audio, key, signal);
         signal.throwIfAborted();

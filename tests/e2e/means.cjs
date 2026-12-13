@@ -69,7 +69,7 @@ const problems = [];
         await noOverflow('урок, правило');
       },
     });
-    await page.waitForSelector('.xp-pill');
+    await page.waitForSelector('.done-mark');
     await page.getByRole('button', { name: 'Ещё один шаг' }).click();
   }
   if (!shot) problems.push('не дошли до правила в уроке');

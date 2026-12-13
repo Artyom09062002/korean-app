@@ -6,6 +6,7 @@ const frames = (ms: number) => Math.round(ms / frameMs);
 export type Detection = 'waiting' | 'hearing' | 'finished' | 'quiet' | 'limit';
 
 export class Phrase {
+  constructor(private waitMs = pauseMs) {}
   private samples: Float32Array[] = [];
   private elapsed = 0;
   private attacks = 0;
@@ -38,7 +39,7 @@ export class Phrase {
     } else if (rms >= threshold) {
       this.lastVoice = this.elapsed;
     }
-    if (this.elapsed - this.lastVoice >= frames(pauseMs)) return 'finished';
+    if (this.elapsed - this.lastVoice >= frames(this.waitMs)) return 'finished';
     // Шум или слишком длинное предложение не отправляем по таймеру.
     if (this.samples.length >= frames(20000)) return 'limit';
     return 'hearing';

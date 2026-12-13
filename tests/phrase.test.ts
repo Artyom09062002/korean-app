@@ -59,3 +59,12 @@ describe('Пауза в разговоре', () => {
     expect((clip.size - 44) / rate / 2).toBeCloseTo(1);
   });
 });
+
+it('в режиме длинных пауз ждёт 2,5 секунды после последнего слова', () => {
+  const p = new Phrase(2500);
+  expect(feed(p, 200, 0.09)).toBe('hearing');
+  expect(feed(p, 2000)).toBe('hearing');
+  expect(feed(p, 300, 0.06)).toBe('hearing');
+  expect(feed(p, 2480)).toBe('hearing');
+  expect(feed(p, 20)).toBe('finished');
+});

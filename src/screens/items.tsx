@@ -36,12 +36,12 @@ function Feedback({ ok, answer, why, hear, mistake }: { ok: boolean; answer?: st
   return (
     <div className={`feedback ${ok ? 'ok' : 'bad'}`} role="status">
       <div className="row">
-        <b className="grow">{ok ? 'Верно' : 'Не совсем'}</b>
+        <b className="grow">{ok ? 'Получилось!' : 'Попробуем ещё раз чуть позже'}</b>
         {hear && <SpeakButton text={hear} label="Слушать правильный ответ" />}
       </div>
       {!ok && answer && (
         <p>
-          Правильно: <span className="ko">{answer}</span>
+          Подходит <span className="ko">{answer}</span>
         </p>
       )}
       {why && <p>{why}</p>}

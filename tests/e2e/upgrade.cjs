@@ -43,6 +43,7 @@ const oldUrl = process.env.OLD_URL || url;
         json: { data: [{ id: 'gpt-5.4-mini' }, { id: 'gpt-transcribe' }] },
       })
     );
+    await page.getByLabel('Запомнить на этом устройстве').check();
     await page.fill('#practice-key', 'test-only-on-destination');
     await click(page, 'Применить');
     await page.getByText('Ключ сохранён', { exact: true }).waitFor();

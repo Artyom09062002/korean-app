@@ -1,4 +1,5 @@
 const PATHS: Record<string, string[]> = {
+  bag: ['M4 8h16l1 13H3L4 8z','M8 10V6a4 4 0 0 1 8 0v4','M9 14c.7 3 5.3 3 6 0'],
   today: ['M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z'],
   map: ['M4 21V9l5-4 5 4v12', 'M14 21V5h6v16', 'M2 21h20', 'M8 12h2M8 16h2M17 9h.01M17 13h.01M17 17h.01'],
   cards: ['M7 4h11a2 2 0 0 1 2 2v11', 'M4 8h11a2 2 0 0 1 2 2v9a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z'],
@@ -9,6 +10,10 @@ const PATHS: Record<string, string[]> = {
   send: ['M12 20V4M5 11l7-7 7 7'],
   mic: ['M9 5a3 3 0 0 1 6 0v6a3 3 0 1 1-6 0z', 'M5 10v1a7 7 0 0 0 14 0v-1M12 18v4M9 22h6'],
   speaker: ['M4 10v4h4l5 4V6L8 10z', 'M16 9a4 4 0 0 1 0 6'],
+  replay: ['M4 10a8 8 0 1 1 1 7M4 4v6h6'],
+  next: ['M5 5l10 7-10 7zM19 5v14'],
+  pause: ['M8 5v14M16 5v14'],
+  headphones: ['M3 14v-2a9 9 0 0 1 18 0v2M3 14a2 2 0 0 1 2-2h2v8H5a2 2 0 0 1-2-2zM21 14a2 2 0 0 0-2-2h-2v8h2a2 2 0 0 0 2-2z'],
   play: ['M8 5l11 7-11 7z'],
   stop: ['M7 7h10v10H7z'],
   chevron: ['M9 5l7 7-7 7'],

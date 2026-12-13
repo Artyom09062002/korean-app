@@ -124,6 +124,7 @@ const url = process.env.URL || 'http://127.0.0.1:4173/';
     await click('Открыть настройки');
     await photo('openai-start');
     assert.equal(await page.locator('#practice-key').getAttribute('type'), 'password');
+    await page.getByLabel('Запомнить на этом устройстве').check();
     await page.fill('#practice-key', 'test-wrong');
     await click('Применить');
     await page.getByText(/не принял ключ/).waitFor();

@@ -14,7 +14,7 @@ const lostMic = 'Микрофон отключился. Проверьте до�
 
 // Одна сессия получает поток ровно один раз. Отмена действует и при открытом
 // системном запросе разрешения, и во время запроса к модели или воспроизведения.
-export async function openConversation(signal: AbortSignal, onLost: (reason: string) => void) {
+export async function openConversation(signal: AbortSignal, onLost: (reason: string) => void, longPause=false) {
   signal.throwIfAborted();
   const context = new AudioContext();
   let stream: MediaStream | undefined;
@@ -55,7 +55,7 @@ export async function openConversation(signal: AbortSignal, onLost: (reason: str
     const tracks = stream.getAudioTracks();
     function listen(hearing: () => void): Promise<Blob> {
       signal.throwIfAborted();
-      const phrase = new Phrase();
+      const phrase = new Phrase(longPause?2500:undefined);
       const node = new AudioWorkletNode(context, 'korean-microphone', { channelCount: 1, channelCountMode: 'explicit' });
       return new Promise((resolve, reject) => {
         let done = false;

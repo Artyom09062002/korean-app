@@ -1,6 +1,7 @@
 import { useLiveQuery } from 'dexie-react-hooks';
-import { useEffect, useState } from 'react';
-import { db, DEFAULT_SETTINGS, startOfDay, type CardRow, type Settings, type StepRow } from './db';
+import { useEffect, useState, useSyncExternalStore } from 'react';
+import { hasTemporaryKey, watchKey } from './key';
+import { AI_KEY, kvGet, db, withDefaults, startOfDay, type CardRow, type Settings, type StepRow } from './db';
 import { EMPTY_GAME, type GameState } from './game';
 
 /** Множество пройденных шагов; undefined, пока база читается */
@@ -18,7 +19,7 @@ export function useKv<T>(k: string, fallback: T): T | undefined {
 
 export function useSettings(): Settings {
   const stored = useKv<Partial<Settings>>('settings', {});
-  return { ...DEFAULT_SETTINGS, ...(stored ?? {}) };
+  return withDefaults(stored);
 }
 
 export function useCards(): CardRow[] | undefined {
@@ -47,7 +48,15 @@ export function useDueCards(now: number): CardRow[] | undefined {
 
 /** Сколько шагов хангыля отмечено пропущенными */
 export function useHangulSkipped(): number | undefined {
-  return useLiveQuery(() => db.steps.where('unit').equals('h').filter((r) => r.skipped === true).count(), []);
+  return useLiveQuery(
+    () =>
+      db.steps
+        .where('unit')
+        .equals('h')
+        .filter((r) => r.skipped === true)
+        .count(),
+    []
+  );
 }
 
 /** Пройденные шаги с результатами: для звёзд на карте тем */
@@ -59,5 +68,18 @@ export function useStepRows(): Map<string, StepRow> | undefined {
 /** Игровое состояние: очки, серия ответов, достижения, рекорды */
 export function useGame(): GameState {
   const stored = useKv<GameState | null>('game', null);
-  return stored ? { ...EMPTY_GAME, ...stored, records: { ...EMPTY_GAME.records, ...stored.records }, counts: { ...EMPTY_GAME.counts, ...stored.counts } } : EMPTY_GAME;
+  return stored
+    ? {
+        ...EMPTY_GAME,
+        ...stored,
+        records: { ...EMPTY_GAME.records, ...stored.records },
+        counts: { ...EMPTY_GAME.counts, ...stored.counts },
+      }
+    : EMPTY_GAME;
+}
+
+export function useKeyState() {
+  const temporary = useSyncExternalStore(watchKey, hasTemporaryKey);
+  const saved = useLiveQuery(async () => !!(await kvGet(AI_KEY, '')), []);
+  return { temporary, connected: temporary || saved };
 }

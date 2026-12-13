@@ -39,6 +39,7 @@ const url = process.env.URL || 'http://127.0.0.1:4173/';
       });
     });
     await page.goto(url + '#openai');
+    await page.getByLabel('Запомнить на этом устройстве').check();
     await page.fill('#practice-key', key);
     await click('Применить');
     await page.getByText('Ключ сохранён', { exact: true }).waitFor();

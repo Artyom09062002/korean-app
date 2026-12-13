@@ -1,3 +1,4 @@
+import {Picnic} from './Picnic';
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { speak, stopSpeaking } from '../audio';
 import { WORDS } from '../content';
@@ -12,7 +13,7 @@ import { plural, sizeClass, wordsN } from '../ui/common';
 import { AwardSummary, Confetti, pointsN } from '../ui/Game';
 import { Icon } from '../ui/Icon';
 
-type Mode = 'menu' | 'sprint' | 'pairs' | 'listen';
+type Mode = 'picnic' | 'menu' | 'sprint' | 'pairs' | 'listen';
 type GameProps = { pool: Word[]; record: number; onAgain: () => void; onMenu: () => void };
 
 /** Мини-игры на слова из карточек: спринт, пары на скорость, на слух */
@@ -26,6 +27,7 @@ export function Games({ onExit }: { onExit: () => void }) {
   if (!cards) return <div className="learn" />;
 
   const common = { pool, onAgain: () => setRound((r) => r + 1), onMenu: () => setMode('menu') };
+  if (mode === 'picnic') return <Picnic onExit={()=>setMode('menu')}/>;
   if (mode === 'sprint') return <Sprint key={round} record={game.records.sprint} {...common} />;
   if (mode === 'pairs') return <PairsRush key={round} record={game.records.pairs} {...common} />;
   if (mode === 'listen') return <Listen key={round} record={game.records.listen} {...common} />;
@@ -68,12 +70,16 @@ export function Games({ onExit }: { onExit: () => void }) {
         <h1 className="h1 grow" style={{ fontSize: 24 }}>Игры</h1>
       </div>
       <div className="learn-body">
+        <button type="button" className="link-card picnic-entry" onClick={()=>start('picnic')}>
+         <Icon name="bag"/><span className="grow"><b>На пикник</b><span>Соберите сумку по картинкам. Без таймера.</span></span><Icon name="play"/>
+        </button>
+
         <div className="sub">
           {ready
-            ? `Игры берут только слова из ваших карточек: сейчас их ${pool.length}. На расписание повторений игры не влияют, за раунд дают очки.`
-            : `Игры откроются, когда в карточках будет ${wordsN(MIN_POOL)}. Сейчас: ${pool.length}. Слова попадают в карточки после шагов со словами.`}
+            ? `Ещё три игры используют ваши карточки, сейчас их ${pool.length}. На расписание повторений игры не влияют, за раунд дают очки.`
+            : `Ещё три игры откроются, когда в карточках будет ${wordsN(MIN_POOL)}. Сейчас: ${pool.length}. Слова попадают в карточки после шагов со словами.`}
         </div>
-        {list.map((g) => (
+        {ready && list.map((g) => (
           <div className="game-card" key={g.mode}>
             <div className="row">
               <span className="emoji" aria-hidden="true">

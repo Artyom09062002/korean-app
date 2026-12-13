@@ -26,7 +26,7 @@ const problems = [];
     await page.waitForSelector('.building');
     await page.locator('.building', { hasText: topic }).first().click();
     await page.waitForSelector('.sheet .btn');
-    await page.locator('.sheet .btn').first().click();
+    await page.locator('.sheet').getByRole('button', {name: /^(Начать|Открыть вне очереди|Продолжить тему|Пройти ещё раз)$/}).click();
     let steps = 0, exercises = 0, rules = 0, shot = false;
     for (let s = 0; s < 16; s += 1) {
       await page.waitForSelector('.learn[data-step]', { timeout: 15000 });
@@ -43,7 +43,7 @@ const problems = [];
       });
       if (!r.finished) { problems.push(`${topic}: шаг ${s + 1} не дошёл до конца`); break; }
       steps += 1; exercises += r.exercises;
-      await page.waitForSelector('.xp-pill');
+      await page.waitForSelector('.done-mark');
       if (s === 15) { await page.waitForTimeout(400); await page.screenshot({ path: SHOTS + `d-${topic}-done.png` }); }
       const more = page.getByRole('button', { name: 'Ещё один шаг' });
       if (s < 15 && await more.count()) await more.click();
