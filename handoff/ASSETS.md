@@ -1,6 +1,6 @@
 # Ассеты для генерации
 
-Картинок к словам: 310. Иллюстраций к диалогам: 36. Фраз для озвучки: 2754.
+Картинок к словам: 343. Иллюстраций к диалогам: 38. Фраз для озвучки: 2916.
 
 Полный список с готовыми промптами лежит в `handoff/assets-manifest.json`.
 
@@ -52,3 +52,5 @@ Flat vector illustration, soft rounded shapes, calm limited palette, light backg
 - `img/scene-t17d2.webp` · Не хватает документа: An immigration officer pointing at a checklist of documents while a worried foreigner looks through a folder. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
 - `img/scene-t18d1.webp` · Утро у лифта: Two neighbours in winter coats chatting by an apartment elevator on a cold morning, one pointing at the window. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
 - `img/scene-t18d2.webp` · Ливень за окном: Two coworkers looking out of an office window at heavy summer rain, one with wet hair and clothes. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
+- `img/scene-t19d1.webp` · Планы на субботу: Two coworkers chatting by their desks on a Friday evening, one showing a photo of a mountain on the phone. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
+- `img/scene-t19d2.webp` · Сходим в кино?: A person on the phone at home in the evening, smiling, with a movie poster visible on a laptop screen. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.

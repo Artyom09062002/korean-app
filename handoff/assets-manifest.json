@@ -175,7 +175,7 @@
    "size": "1024x1024",
    "ko": "바다",
    "ru": "море",
-   "unit": "h",
+   "unit": "t19",
    "prompt": "sea. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   },
   {
@@ -2481,6 +2481,270 @@
    "ru": "люблю, нравится",
    "unit": "t18",
    "prompt": "A happy person with a heart above their head looking at autumn leaves. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1bb43285f45a4c.webp",
+   "size": "1024x1024",
+   "ko": "주말",
+   "ru": "выходные",
+   "unit": "t19",
+   "prompt": "A calendar with Saturday and Sunday highlighted and a relaxed person on a sofa. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0e2b5afc8750c5.webp",
+   "size": "1024x1024",
+   "ko": "취미",
+   "ru": "хобби, увлечение",
+   "unit": "t19",
+   "prompt": "A table with a camera, a guitar, a book and hiking boots. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/027cda101d4b30.webp",
+   "size": "1024x1024",
+   "ko": "계획",
+   "ru": "план",
+   "unit": "t19",
+   "prompt": "A notebook page with a weekend plan and checkboxes. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1366d2710621ff.webp",
+   "size": "1024x1024",
+   "ko": "혼자",
+   "ru": "один, в одиночку",
+   "unit": "t19",
+   "prompt": "A single person sitting alone at a cafe table by the window. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0490420b6c7a0d.webp",
+   "size": "1024x1024",
+   "ko": "영화",
+   "ru": "фильм, кино",
+   "unit": "t19",
+   "prompt": "A cinema screen with an audience and popcorn. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/12176545604d9c.webp",
+   "size": "1024x1024",
+   "ko": "봐요",
+   "ru": "смотрю, вижу",
+   "unit": "t19",
+   "prompt": "A person watching something on a screen with interest. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/141ed7f3011a32.webp",
+   "size": "1024x1024",
+   "ko": "음악",
+   "ru": "музыка",
+   "unit": "t19",
+   "prompt": "Headphones and musical notes. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/063dad6dc94d44.webp",
+   "size": "1024x1024",
+   "ko": "들어요",
+   "ru": "слушаю",
+   "unit": "t19",
+   "prompt": "A person listening to music in earphones on the subway. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0090a8388b610d.webp",
+   "size": "1024x1024",
+   "ko": "책",
+   "ru": "книга",
+   "unit": "t19",
+   "prompt": "An open book on a desk. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0c6d0620109677.webp",
+   "size": "1024x1024",
+   "ko": "읽어요",
+   "ru": "читаю",
+   "unit": "t19",
+   "prompt": "A person reading a book in bed with a lamp on. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0a339985766e8d.webp",
+   "size": "1024x1024",
+   "ko": "운동해요",
+   "ru": "занимаюсь спортом, тренируюсь",
+   "unit": "t19",
+   "prompt": "A person working out in a gym. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/09221aebe54aa7.webp",
+   "size": "1024x1024",
+   "ko": "산책",
+   "ru": "прогулка",
+   "unit": "t19",
+   "prompt": "A person strolling in a park along a river. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/11d2cbde7e307b.webp",
+   "size": "1024x1024",
+   "ko": "등산",
+   "ru": "поход в горы",
+   "unit": "t19",
+   "prompt": "Hikers in bright jackets walking up a mountain trail in Korea. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/02240d55812e82.webp",
+   "size": "1024x1024",
+   "ko": "수영",
+   "ru": "плавание",
+   "unit": "t19",
+   "prompt": "A swimmer in a pool lane. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/08bb22e1a97fe7.webp",
+   "size": "1024x1024",
+   "ko": "축구",
+   "ru": "футбол",
+   "unit": "t19",
+   "prompt": "Friends playing football on a small field. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/10a1d1ab6802fd.webp",
+   "size": "1024x1024",
+   "ko": "자전거",
+   "ru": "велосипед",
+   "unit": "t19",
+   "prompt": "A bicycle on a riverside bike path. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0d9557a5e4b631.webp",
+   "size": "1024x1024",
+   "ko": "영화관",
+   "ru": "кинотеатр",
+   "unit": "t19",
+   "prompt": "The entrance of a multiplex cinema with posters. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0440863a5b2f05.webp",
+   "size": "1024x1024",
+   "ko": "노래방",
+   "ru": "караоке",
+   "unit": "t19",
+   "prompt": "A karaoke room with a screen, microphones and a tambourine. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/184a499cf78961.webp",
+   "size": "1024x1024",
+   "ko": "산",
+   "ru": "гора",
+   "unit": "t19",
+   "prompt": "A green mountain with a rocky peak near a city. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/18dda46b445304.webp",
+   "size": "1024x1024",
+   "ko": "여행",
+   "ru": "путешествие, поездка",
+   "unit": "t19",
+   "prompt": "A traveller with a suitcase and a map at a train station. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/04a376e9756879.webp",
+   "size": "1024x1024",
+   "ko": "맛집",
+   "ru": "место, где вкусно кормят",
+   "unit": "t19",
+   "prompt": "A popular small restaurant with a line of people waiting outside. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1d871e5dc14928.webp",
+   "size": "1024x1024",
+   "ko": "놀아요",
+   "ru": "гуляю, развлекаюсь, провожу время",
+   "unit": "t19",
+   "prompt": "Friends laughing and having fun together in the city. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1f1232ad12ccb7.webp",
+   "size": "1024x1024",
+   "ko": "초대",
+   "ru": "приглашение",
+   "unit": "t19",
+   "prompt": "A hand holding an invitation card. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/068b9d55d9c41d.webp",
+   "size": "1024x1024",
+   "ko": "파티",
+   "ru": "вечеринка",
+   "unit": "t19",
+   "prompt": "A birthday party with balloons and a cake. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1f0473f9da3f03.webp",
+   "size": "1024x1024",
+   "ko": "선물",
+   "ru": "подарок",
+   "unit": "t19",
+   "prompt": "A wrapped gift box with a ribbon. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/051a354e4a15a4.webp",
+   "size": "1024x1024",
+   "ko": "예매",
+   "ru": "покупка билета заранее, бронь",
+   "unit": "t19",
+   "prompt": "A phone screen showing a movie ticket booking with seats. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1138fbef8b8590.webp",
+   "size": "1024x1024",
+   "ko": "치킨",
+   "ru": "жареная курица",
+   "unit": "t19",
+   "prompt": "A box of Korean fried chicken with a glass of beer. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/029a3992607c1a.webp",
+   "size": "1024x1024",
+   "ko": "미안해요",
+   "ru": "простите, извините (между равными)",
+   "unit": "t19",
+   "prompt": "A person apologising with hands pressed together. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/15e54a04d07e2c.webp",
+   "size": "1024x1024",
+   "ko": "심심해요",
+   "ru": "скучно (нечем заняться)",
+   "unit": "t19",
+   "prompt": "A bored person lying on a sofa staring at the ceiling. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/07e7da53ba2b0c.webp",
+   "size": "1024x1024",
+   "ko": "일찍",
+   "ru": "рано",
+   "unit": "t19",
+   "prompt": "An alarm clock showing six in the morning at sunrise. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/04efd919dc0064.webp",
+   "size": "1024x1024",
+   "ko": "늦게",
+   "ru": "поздно",
+   "unit": "t19",
+   "prompt": "A clock showing two at night with a moon in the window. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0c2b47e1b06167.webp",
+   "size": "1024x1024",
+   "ko": "나가요",
+   "ru": "выхожу (из дома), ухожу",
+   "unit": "t19",
+   "prompt": "A person stepping out of an apartment door with a bag. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1923206ad3ed81.webp",
+   "size": "1024x1024",
+   "ko": "늦잠",
+   "ru": "долгий утренний сон",
+   "unit": "t19",
+   "prompt": "A person sleeping late in bed with sunlight in the room. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   }
  ],
  "scenes": [
@@ -2771,6 +3035,22 @@
    "title": "Ливень за окном",
    "unit": "t18",
    "prompt": "Two coworkers looking out of an office window at heavy summer rain, one with wet hair and clothes. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/scene-t19d1.webp",
+   "size": "1536x1024",
+   "dialogue": "t19d1",
+   "title": "Планы на субботу",
+   "unit": "t19",
+   "prompt": "Two coworkers chatting by their desks on a Friday evening, one showing a photo of a mountain on the phone. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/scene-t19d2.webp",
+   "size": "1536x1024",
+   "dialogue": "t19d2",
+   "title": "Сходим в кино?",
+   "unit": "t19",
+   "prompt": "A person on the phone at home in the evening, smiling, with a movie poster visible on a laptop screen. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   }
  ],
  "audio": [
@@ -16543,6 +16823,816 @@
    "file": "audio/0d1ff03c5a26b2.mp3",
    "text": "좋은 하루 되세요",
    "where": "t18 шпаргалка"
+  },
+  {
+   "file": "audio/1bb43285f45a4c.mp3",
+   "text": "주말",
+   "where": "t19"
+  },
+  {
+   "file": "audio/174a49cd227a55.mp3",
+   "text": "주말에 뭐 해요?",
+   "where": "t19"
+  },
+  {
+   "file": "audio/0e2b5afc8750c5.mp3",
+   "text": "취미",
+   "where": "t19"
+  },
+  {
+   "file": "audio/156667715b8529.mp3",
+   "text": "취미가 뭐예요?",
+   "where": "t19"
+  },
+  {
+   "file": "audio/027cda101d4b30.mp3",
+   "text": "계획",
+   "where": "t19"
+  },
+  {
+   "file": "audio/0174f8718587b9.mp3",
+   "text": "주말 계획이 있어요?",
+   "where": "t19"
+  },
+  {
+   "file": "audio/0bce707f6dac5a.mp3",
+   "text": "보통",
+   "where": "t19"
+  },
+  {
+   "file": "audio/14b8b644e446bf.mp3",
+   "text": "보통 집에서 쉬어요.",
+   "where": "t19"
+  },
+  {
+   "file": "audio/17b6e6f5f1160f.mp3",
+   "text": "자주",
+   "where": "t19"
+  },
+  {
+   "file": "audio/049e18d2270d0e.mp3",
+   "text": "카페에 자주 가요.",
+   "where": "t19"
+  },
+  {
+   "file": "audio/1366d2710621ff.mp3",
+   "text": "혼자",
+   "where": "t19"
+  },
+  {
+   "file": "audio/1d97c18afcf51b.mp3",
+   "text": "혼자 살아요.",
+   "where": "t19"
+  },
+  {
+   "file": "audio/0490420b6c7a0d.mp3",
+   "text": "영화",
+   "where": "t19"
+  },
+  {
+   "file": "audio/1c4c3a2d3c39c5.mp3",
+   "text": "한국 영화를 좋아해요.",
+   "where": "t19"
+  },
+  {
+   "file": "audio/12176545604d9c.mp3",
+   "text": "봐요",
+   "where": "t19"
+  },
+  {
+   "file": "audio/0455b22476a743.mp3",
+   "text": "주말에 영화를 봐요.",
+   "where": "t19"
+  },
+  {
+   "file": "audio/141ed7f3011a32.mp3",
+   "text": "음악",
+   "where": "t19"
+  },
+  {
+   "file": "audio/153626b442efd5.mp3",
+   "text": "음악을 좋아해요?",
+   "where": "t19"
+  },
+  {
+   "file": "audio/063dad6dc94d44.mp3",
+   "text": "들어요",
+   "where": "t19"
+  },
+  {
+   "file": "audio/0ef036f6aba3e7.mp3",
+   "text": "지하철에서 음악을 들어요.",
+   "where": "t19"
+  },
+  {
+   "file": "audio/0090a8388b610d.mp3",
+   "text": "책",
+   "where": "t19"
+  },
+  {
+   "file": "audio/03ca0121c6ce9f.mp3",
+   "text": "책을 사고 싶어요.",
+   "where": "t19"
+  },
+  {
+   "file": "audio/0c6d0620109677.mp3",
+   "text": "읽어요",
+   "where": "t19"
+  },
+  {
+   "file": "audio/1ce660a2611fc7.mp3",
+   "text": "자기 전에 책을 읽어요.",
+   "where": "t19"
+  },
+  {
+   "file": "audio/0a339985766e8d.mp3",
+   "text": "운동해요",
+   "where": "t19"
+  },
+  {
+   "file": "audio/07405fec702259.mp3",
+   "text": "매일 운동해요.",
+   "where": "t19"
+  },
+  {
+   "file": "audio/09221aebe54aa7.mp3",
+   "text": "산책",
+   "where": "t19"
+  },
+  {
+   "file": "audio/107a4abf176774.mp3",
+   "text": "공원에서 산책해요.",
+   "where": "t19"
+  },
+  {
+   "file": "audio/11d2cbde7e307b.mp3",
+   "text": "등산",
+   "where": "t19"
+  },
+  {
+   "file": "audio/1ce2ce564a161a.mp3",
+   "text": "주말에 등산을 가요.",
+   "where": "t19"
+  },
+  {
+   "file": "audio/02240d55812e82.mp3",
+   "text": "수영",
+   "where": "t19"
+  },
+  {
+   "file": "audio/0710808eb0722f.mp3",
+   "text": "수영할 줄 알아요?",
+   "where": "t19"
+  },
+  {
+   "file": "audio/08bb22e1a97fe7.mp3",
+   "text": "축구",
+   "where": "t19"
+  },
+  {
+   "file": "audio/0863d064caf5dc.mp3",
+   "text": "친구하고 축구를 해요.",
+   "where": "t19"
+  },
+  {
+   "file": "audio/10a1d1ab6802fd.mp3",
+   "text": "자전거",
+   "where": "t19"
+  },
+  {
+   "file": "audio/1b4357e70ffc87.mp3",
+   "text": "자전거를 타요.",
+   "where": "t19"
+  },
+  {
+   "file": "audio/0d9557a5e4b631.mp3",
+   "text": "영화관",
+   "where": "t19"
+  },
+  {
+   "file": "audio/163f5c2419841b.mp3",
+   "text": "영화관 앞에서 만나요.",
+   "where": "t19"
+  },
+  {
+   "file": "audio/0440863a5b2f05.mp3",
+   "text": "노래방",
+   "where": "t19"
+  },
+  {
+   "file": "audio/0dac4719c05f09.mp3",
+   "text": "회식 후에 노래방에 갔어요.",
+   "where": "t19"
+  },
+  {
+   "file": "audio/1b44a5dbf5de10.mp3",
+   "text": "여름에 바다에 가고 싶어요.",
+   "where": "t19"
+  },
+  {
+   "file": "audio/184a499cf78961.mp3",
+   "text": "산",
+   "where": "t19"
+  },
+  {
+   "file": "audio/1f37705fae09f3.mp3",
+   "text": "한국에는 산이 많아요.",
+   "where": "t19"
+  },
+  {
+   "file": "audio/18dda46b445304.mp3",
+   "text": "여행",
+   "where": "t19"
+  },
+  {
+   "file": "audio/032302cd0491e3.mp3",
+   "text": "부산으로 여행을 가요.",
+   "where": "t19"
+  },
+  {
+   "file": "audio/04a376e9756879.mp3",
+   "text": "맛집",
+   "where": "t19"
+  },
+  {
+   "file": "audio/0eaf11afccdf4e.mp3",
+   "text": "이 근처에 맛집이 있어요?",
+   "where": "t19"
+  },
+  {
+   "file": "audio/1d871e5dc14928.mp3",
+   "text": "놀아요",
+   "where": "t19"
+  },
+  {
+   "file": "audio/0c8f2c944f32c9.mp3",
+   "text": "친구하고 놀았어요.",
+   "where": "t19"
+  },
+  {
+   "file": "audio/1f1232ad12ccb7.mp3",
+   "text": "초대",
+   "where": "t19"
+  },
+  {
+   "file": "audio/13160e7534277b.mp3",
+   "text": "친구를 집에 초대했어요.",
+   "where": "t19"
+  },
+  {
+   "file": "audio/068b9d55d9c41d.mp3",
+   "text": "파티",
+   "where": "t19"
+  },
+  {
+   "file": "audio/1fc1da918d721d.mp3",
+   "text": "생일 파티를 해요.",
+   "where": "t19"
+  },
+  {
+   "file": "audio/1f0473f9da3f03.mp3",
+   "text": "선물",
+   "where": "t19"
+  },
+  {
+   "file": "audio/07d999936030f4.mp3",
+   "text": "선물을 샀어요.",
+   "where": "t19"
+  },
+  {
+   "file": "audio/051a354e4a15a4.mp3",
+   "text": "예매",
+   "where": "t19"
+  },
+  {
+   "file": "audio/072526aaedd4a5.mp3",
+   "text": "표를 예매했어요.",
+   "where": "t19"
+  },
+  {
+   "file": "audio/1138fbef8b8590.mp3",
+   "text": "치킨",
+   "where": "t19"
+  },
+  {
+   "file": "audio/0a201a8f0d877a.mp3",
+   "text": "치킨을 시켜요.",
+   "where": "t19"
+  },
+  {
+   "file": "audio/0d899acda36dc1.mp3",
+   "text": "물론",
+   "where": "t19"
+  },
+  {
+   "file": "audio/0e649fe7ec9241.mp3",
+   "text": "물론이죠!",
+   "where": "t19"
+  },
+  {
+   "file": "audio/029a3992607c1a.mp3",
+   "text": "미안해요",
+   "where": "t19"
+  },
+  {
+   "file": "audio/097e6895076a88.mp3",
+   "text": "미안해요. 오늘은 안 돼요.",
+   "where": "t19"
+  },
+  {
+   "file": "audio/093e21e0fae65c.mp3",
+   "text": "아쉬워요",
+   "where": "t19"
+  },
+  {
+   "file": "audio/1fbb6fd280fdaf.mp3",
+   "text": "같이 못 가요. 아쉬워요.",
+   "where": "t19"
+  },
+  {
+   "file": "audio/1b9607ed29be86.mp3",
+   "text": "다음에",
+   "where": "t19"
+  },
+  {
+   "file": "audio/0ee9f297cc98c8.mp3",
+   "text": "다음에 같이 가요.",
+   "where": "t19"
+  },
+  {
+   "file": "audio/11c64df9bbba87.mp3",
+   "text": "나중에",
+   "where": "t19"
+  },
+  {
+   "file": "audio/02007e3c332668.mp3",
+   "text": "나중에 전화할게요.",
+   "where": "t19"
+  },
+  {
+   "file": "audio/15e54a04d07e2c.mp3",
+   "text": "심심해요",
+   "where": "t19"
+  },
+  {
+   "file": "audio/1f770a910ea7d6.mp3",
+   "text": "주말에 혼자 있으면 심심해요.",
+   "where": "t19"
+  },
+  {
+   "file": "audio/1f6ae323b7d769.mp3",
+   "text": "항상",
+   "where": "t19"
+  },
+  {
+   "file": "audio/07ce885c18b624.mp3",
+   "text": "주말에는 항상 운동해요.",
+   "where": "t19"
+  },
+  {
+   "file": "audio/07e7da53ba2b0c.mp3",
+   "text": "일찍",
+   "where": "t19"
+  },
+  {
+   "file": "audio/1a36fcda4cdc4a.mp3",
+   "text": "내일은 일찍 일어나야 돼요.",
+   "where": "t19"
+  },
+  {
+   "file": "audio/04efd919dc0064.mp3",
+   "text": "늦게",
+   "where": "t19"
+  },
+  {
+   "file": "audio/115a99f3897443.mp3",
+   "text": "어제 늦게 잤어요.",
+   "where": "t19"
+  },
+  {
+   "file": "audio/16f5c2eb742f52.mp3",
+   "text": "오래",
+   "where": "t19"
+  },
+  {
+   "file": "audio/18d11a25610a8a.mp3",
+   "text": "오래 기다렸어요?",
+   "where": "t19"
+  },
+  {
+   "file": "audio/0c2b47e1b06167.mp3",
+   "text": "나가요",
+   "where": "t19"
+  },
+  {
+   "file": "audio/001a9062841974.mp3",
+   "text": "비가 오면 안 나가요.",
+   "where": "t19"
+  },
+  {
+   "file": "audio/1923206ad3ed81.mp3",
+   "text": "늦잠",
+   "where": "t19"
+  },
+  {
+   "file": "audio/116fc04784bafe.mp3",
+   "text": "일요일에는 늦잠을 자요.",
+   "where": "t19"
+  },
+  {
+   "file": "audio/19a3f883f03a81.mp3",
+   "text": "같이 영화 볼까요?",
+   "where": "t19"
+  },
+  {
+   "file": "audio/0c3237f60aa9f9.mp3",
+   "text": "뭐 먹을까요?",
+   "where": "t19"
+  },
+  {
+   "file": "audio/0c766aa87dc206.mp3",
+   "text": "몇 시에 만날까요?",
+   "where": "t19"
+  },
+  {
+   "file": "audio/0ca59423d94749.mp3",
+   "text": "제가 표를 예매할까요?",
+   "where": "t19"
+  },
+  {
+   "file": "audio/13f8d59feddaa2.mp3",
+   "text": "아홉 시에 만납시다.",
+   "where": "t19"
+  },
+  {
+   "file": "audio/0fa5d289346d49.mp3",
+   "text": "점심 먹으러 갑시다.",
+   "where": "t19"
+  },
+  {
+   "file": "audio/12565b061aeefd.mp3",
+   "text": "조금 쉽시다.",
+   "where": "t19"
+  },
+  {
+   "file": "audio/0ffea28a93c94e.mp3",
+   "text": "오늘은 일찍 퇴근합시다.",
+   "where": "t19"
+  },
+  {
+   "file": "audio/1333ed3b89e517.mp3",
+   "text": "영화를 보러 가요.",
+   "where": "t19"
+  },
+  {
+   "file": "audio/1d6c2690e3134a.mp3",
+   "text": "점심 먹으러 갈까요?",
+   "where": "t19"
+  },
+  {
+   "file": "audio/06d5299864385b.mp3",
+   "text": "친구를 만나러 왔어요.",
+   "where": "t19"
+  },
+  {
+   "file": "audio/0e98ef95efd73e.mp3",
+   "text": "주말에 바다에 놀러 갔어요.",
+   "where": "t19"
+  },
+  {
+   "file": "audio/03666fc2b67b9a.mp3",
+   "text": "이번 주말에 뭐 할 거예요?",
+   "where": "t19 t19d1"
+  },
+  {
+   "file": "audio/0b25b833c4d339.mp3",
+   "text": "아직 계획이 없어요. 보통 집에서 쉬어요.",
+   "where": "t19 t19d1"
+  },
+  {
+   "file": "audio/1527c494dc287b.mp3",
+   "text": "그럼 토요일에 같이 등산 갈까요?",
+   "where": "t19 t19d1"
+  },
+  {
+   "file": "audio/1ae9296d2b3521.mp3",
+   "text": "좋아요! 어디로 갈까요?",
+   "where": "t19 t19d1"
+  },
+  {
+   "file": "audio/0eceb982bc530d.mp3",
+   "text": "북한산이 어때요? 가을에는 정말 예뻐요.",
+   "where": "t19 t19d1"
+  },
+  {
+   "file": "audio/10953f05461b94.mp3",
+   "text": "아침 아홉 시에 지하철역에서 만납시다.",
+   "where": "t19 t19d1"
+  },
+  {
+   "file": "audio/1c1d048357074b.mp3",
+   "text": "네. 등산한 후에 뭐 할까요?",
+   "where": "t19 t19d1"
+  },
+  {
+   "file": "audio/049f0458f4ca79.mp3",
+   "text": "맛집에 점심 먹으러 갑시다.",
+   "where": "t19 t19d1"
+  },
+  {
+   "file": "audio/1d519e04a00af1.mp3",
+   "text": "좋아요. 그럼 토요일에 봐요!",
+   "where": "t19 t19d1"
+  },
+  {
+   "file": "audio/1b8451f918b8a3.mp3",
+   "text": "오늘 저녁에 시간 있어요? 같이 영화 보러 갈까요?",
+   "where": "t19 t19d2"
+  },
+  {
+   "file": "audio/17a267b58b4a98.mp3",
+   "text": "미안해요. 오늘은 약속이 있어요.",
+   "where": "t19 t19d2"
+  },
+  {
+   "file": "audio/08412f2a74d41e.mp3",
+   "text": "아쉬워요. 그럼 내일은 어때요?",
+   "where": "t19 t19d2"
+  },
+  {
+   "file": "audio/0ad667d3df3ff3.mp3",
+   "text": "내일은 괜찮아요. 무슨 영화를 볼까요?",
+   "where": "t19 t19d2"
+  },
+  {
+   "file": "audio/163dcf842e267f.mp3",
+   "text": "한국 영화가 어때요? 요즘 한국 영화가 재미있어요.",
+   "where": "t19 t19d2"
+  },
+  {
+   "file": "audio/01be0a5da18558.mp3",
+   "text": "좋아요. 제가 표를 예매할게요.",
+   "where": "t19 t19d2"
+  },
+  {
+   "file": "audio/13cb0383d3032a.mp3",
+   "text": "감사합니다. 영화 본 후에 치킨 먹으러 가요.",
+   "where": "t19 t19d2"
+  },
+  {
+   "file": "audio/025aedd218e718.mp3",
+   "text": "물론이죠! 몇 시에 만날까요?",
+   "where": "t19 t19d2"
+  },
+  {
+   "file": "audio/0eb729c5382fcc.mp3",
+   "text": "일곱 시에 영화관 앞에서 만납시다.",
+   "where": "t19 t19d2"
+  },
+  {
+   "file": "audio/091e19d5ea489f.mp3",
+   "text": "보통 집에서 쉬어요",
+   "where": "t19s2"
+  },
+  {
+   "file": "audio/18876626064e09.mp3",
+   "text": "주말에 영화를 봐요",
+   "where": "t19s3"
+  },
+  {
+   "file": "audio/0c0484257471fb.mp3",
+   "text": "같이 갈까요?",
+   "where": "t19s4"
+  },
+  {
+   "file": "audio/1779424afdbda9.mp3",
+   "text": "을까요",
+   "where": "t19s4"
+  },
+  {
+   "file": "audio/02fb462096d024.mp3",
+   "text": "주말에 뭐 할까요?",
+   "where": "t19s4"
+  },
+  {
+   "file": "audio/0391cf0cd3a2ff.mp3",
+   "text": "같이 영화를 볼까요?",
+   "where": "t19s4"
+  },
+  {
+   "file": "audio/0e5c026e31bd14.mp3",
+   "text": "창문을 열까요?",
+   "where": "t19s4"
+  },
+  {
+   "file": "audio/19792bfb91ac51.mp3",
+   "text": "매일 자전거를 타요",
+   "where": "t19s5"
+  },
+  {
+   "file": "audio/1cec2926c062db.mp3",
+   "text": "부산으로 여행을 가요",
+   "where": "t19s6"
+  },
+  {
+   "file": "audio/17edf66a3a4f2e.mp3",
+   "text": "갑시다",
+   "where": "t19s7"
+  },
+  {
+   "file": "audio/0976df0a594d36.mp3",
+   "text": "먹읍시다",
+   "where": "t19s7"
+  },
+  {
+   "file": "audio/0c3e7d8d433076.mp3",
+   "text": "토요일에 만납시다",
+   "where": "t19s7"
+  },
+  {
+   "file": "audio/055408360552fb.mp3",
+   "text": "늦지 맙시다.",
+   "where": "t19s7"
+  },
+  {
+   "file": "audio/023bf51f9d68e3.mp3",
+   "text": "맙시다",
+   "where": "t19s7"
+  },
+  {
+   "file": "audio/078b4e3dd826ee.mp3",
+   "text": "아직 계획이 없어요.",
+   "where": "t19s8"
+  },
+  {
+   "file": "audio/0bfd89e64d83e0.mp3",
+   "text": "토요일에 같이 등산 갈까요?",
+   "where": "t19s8"
+  },
+  {
+   "file": "audio/04a688de8f1881.mp3",
+   "text": "지하철역에서 만납시다",
+   "where": "t19s8"
+  },
+  {
+   "file": "audio/0131ee7c1cf14b.mp3",
+   "text": "등산한 후에 뭐 할까요?",
+   "where": "t19s8"
+  },
+  {
+   "file": "audio/15d66d2a0b19c8.mp3",
+   "text": "표를 예매했어요",
+   "where": "t19s9"
+  },
+  {
+   "file": "audio/167f4486b3bebf.mp3",
+   "text": "으러",
+   "where": "t19s10"
+  },
+  {
+   "file": "audio/197686c6a25a04.mp3",
+   "text": "친구를 만나러 왔어요",
+   "where": "t19s10"
+  },
+  {
+   "file": "audio/059d2b9068898f.mp3",
+   "text": "어디 가요?",
+   "where": "t19s10"
+  },
+  {
+   "file": "audio/14f43695782db6.mp3",
+   "text": "선물을 사러 가요.",
+   "where": "t19s10"
+  },
+  {
+   "file": "audio/015aa2c7da53e1.mp3",
+   "text": "책을 사러 공부해요.",
+   "where": "t19s10"
+  },
+  {
+   "file": "audio/1a6a8ed39af4f3.mp3",
+   "text": "미안해요.",
+   "where": "t19s12"
+  },
+  {
+   "file": "audio/1198fe7779df6c.mp3",
+   "text": "나중에 전화할게요",
+   "where": "t19s12"
+  },
+  {
+   "file": "audio/1f19bfcafc1f8e.mp3",
+   "text": "같이 못 가요? 아쉬워요.",
+   "where": "t19s12"
+  },
+  {
+   "file": "audio/14a50588336b30.mp3",
+   "text": "내일은 일찍 일어나야 돼요",
+   "where": "t19s13"
+  },
+  {
+   "file": "audio/12b97fe256bcc0.mp3",
+   "text": "오늘 저녁에 같이 영화 보러 갈까요?",
+   "where": "t19s15"
+  },
+  {
+   "file": "audio/0f9d183e2185e9.mp3",
+   "text": "그럼 내일은 어때요?",
+   "where": "t19s15"
+  },
+  {
+   "file": "audio/10d4713b8c7ccb.mp3",
+   "text": "제가 표를 예매할게요",
+   "where": "t19s15"
+  },
+  {
+   "file": "audio/18ea1a794f3300.mp3",
+   "text": "영화 본 후에 치킨 먹으러 가요.",
+   "where": "t19s15"
+  },
+  {
+   "file": "audio/09320c2278efae.mp3",
+   "text": "본",
+   "where": "t19s15"
+  },
+  {
+   "file": "audio/1f818c03c36c6c.mp3",
+   "text": "주말에 뭐 할 거예요?",
+   "where": "t19s16"
+  },
+  {
+   "file": "audio/0f5d7f6b2dd34e.mp3",
+   "text": "바다에 놀러 갈 거예요.",
+   "where": "t19s16"
+  },
+  {
+   "file": "audio/009386d2c0aaf3.mp3",
+   "text": "같이 저녁 먹을까요?",
+   "where": "t19s16"
+  },
+  {
+   "file": "audio/1ee803770553ae.mp3",
+   "text": "친구를 만나러 카페에 가요.",
+   "where": "t19s16"
+  },
+  {
+   "file": "audio/0db8aea88d8f23.mp3",
+   "text": "러",
+   "where": "t19s16"
+  },
+  {
+   "file": "audio/07eb6eb6437bb1.mp3",
+   "text": "비가 오면 집에서 영화를 봅시다.",
+   "where": "t19s16"
+  },
+  {
+   "file": "audio/1600d1ed995ac0.mp3",
+   "text": "같이 점심 먹으러 갈까요?",
+   "where": "t19s16"
+  },
+  {
+   "file": "audio/06dd1cc0f73c7c.mp3",
+   "text": "내일 같이 등산 갈까요?",
+   "where": "t19s16"
+  },
+  {
+   "file": "audio/06668c1f31eeb8.mp3",
+   "text": "미안해요. 다음에 같이 가요.",
+   "where": "t19s16"
+  },
+  {
+   "file": "audio/1604b6df5fe13d.mp3",
+   "text": "영화 보러 가요",
+   "where": "t19 шпаргалка"
+  },
+  {
+   "file": "audio/17561dbef0205b.mp3",
+   "text": "좋아요, 그래요",
+   "where": "t19 шпаргалка"
+  },
+  {
+   "file": "audio/0dc4383af782a3.mp3",
+   "text": "미안해요. 오늘은 약속이 있어요",
+   "where": "t19 шпаргалка"
+  },
+  {
+   "file": "audio/04cfd85faccb2c.mp3",
+   "text": "다음에 같이 가요",
+   "where": "t19 шпаргалка"
+  },
+  {
+   "file": "audio/1b37fc9b5754e8.mp3",
+   "text": "제가 예매할게요",
+   "where": "t19 шпаргалка"
+  },
+  {
+   "file": "audio/105177bbdfddea.mp3",
+   "text": "그럼 토요일에 봐요",
+   "where": "t19 шпаргалка"
+  },
+  {
+   "file": "audio/06b691b2e5cf5e.mp3",
+   "text": "우리 집에 놀러 오세요",
+   "where": "t19 шпаргалка"
   }
  ]
 }
