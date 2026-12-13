@@ -11,3 +11,6 @@ dev-dist
 # Seed illustrations are restored from content/art. New or edited WebP
 # overrides can be committed individually with git add -f public/img/<name>.webp.
 /public/img/*.webp
+
+# MP3s are unpacked from the versioned course recordings in public/audio/packs.
+/public/audio/*.mp3

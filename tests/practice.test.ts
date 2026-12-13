@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { compareSpeech, converse, messageOf, studied, syllables, transcribe, type Turn } from '../src/ai';
+import { checkKey, explainMistake, compareSpeech, converse, messageOf, studied, syllables, transcribe, type Turn } from '../src/ai';
 import { HANGUL_UNIT, TOPIC_UNITS, UNITS, WORDS } from '../src/content';
 import { AI_KEY, db, exportBackup, importBackup, kvGet, kvSet, resetAll, type StepRow } from '../src/db';
 import { buildItems, distinctMeaning, estimateMinutes } from '../src/engine';
@@ -39,6 +39,59 @@ describe('личные данные', () => {
     backup.kv.push({ k: 'session', v: { items: [], idx: 4 } });
     await expect(importBackup(backup)).rejects.toThrow();
     expect(await db.steps.count()).toBe(1);
+  });
+});
+
+describe('подключение OpenAI и разбор ошибок', () => {
+  it('при применении проверяет только список моделей без генерации и передачи прогресса', async () => {
+    const fetch = vi.fn().mockResolvedValue(Response.json({ data: [{ id: 'gpt-transcribe' }, { id: 'gpt-5.4-mini' }] }));
+    vi.stubGlobal('fetch', fetch);
+    await expect(checkKey(' ' + fake + ' ', signal())).resolves.toBe('');
+    expect(fetch).toHaveBeenCalledTimes(1);
+    const [url, opts] = fetch.mock.calls[0];
+    expect(url).toBe('https://api.openai.com/v1/models');
+    expect(opts).toMatchObject({
+      method: 'GET',
+      credentials: 'omit',
+      redirect: 'error',
+      cache: 'no-store',
+      referrerPolicy: 'no-referrer',
+    });
+    expect(opts.body).toBeUndefined();
+    expect(opts.headers.Authorization).toBe('Bearer ' + fake);
+  });
+  it('проверяет сеть и формат до отправки, не принимает сбой или пустой ответ за успех', async () => {
+    const fetch = vi.fn();
+    vi.stubGlobal('fetch', fetch);
+    await expect(checkKey('test word', signal())).rejects.toThrow('целиком');
+    const stop = new AbortController();
+    stop.abort();
+    await expect(checkKey(fake, stop.signal)).rejects.toThrow();
+    expect(fetch).not.toHaveBeenCalled();
+    fetch
+      .mockResolvedValueOnce(new Response(fake, { status: 401 }))
+      .mockResolvedValueOnce(Response.json({}))
+      .mockResolvedValueOnce(Response.json({ data: [] }))
+      .mockResolvedValueOnce(Response.json({ data: [{ id: 'gpt-5.4-mini' }] }));
+    await expect(checkKey(fake, signal())).rejects.toThrow('не принял');
+    await expect(checkKey(fake, signal())).rejects.toThrow('проверить');
+    await expect(checkKey(fake, signal())).rejects.toThrow('нет доступных');
+    await expect(checkKey(fake, signal())).resolves.toMatch('gpt-transcribe');
+  });
+  it('объясняет конкретный ответ, без истории, ключа в тексте и сохранения диалога', async () => {
+    const text = 'Здесь нужен глагол движения. Например, 학교에 가요 — я иду в школу.';
+    const fetch = vi
+      .fn()
+      .mockResolvedValueOnce(Response.json({ output: [{ type: 'message', content: [{ type: 'output_text', text }] }] }))
+      .mockResolvedValueOnce(Response.json({ output: [] }));
+    vi.stubGlobal('fetch', fetch);
+    const q = { task: 'Выберите слово', context: '학교에 ...', chosen: '먹어요', answer: '가요' };
+    await expect(explainMistake(fake, q, signal())).resolves.toBe(text);
+    const body = JSON.parse(fetch.mock.calls[0][1].body);
+    expect(body.store).toBe(false);
+    expect(JSON.parse(body.input)).toEqual(q);
+    expect(JSON.stringify(body)).not.toContain(fake);
+    await expect(explainMistake(fake, q, signal())).rejects.toThrow('объяснение');
   });
 });
 
@@ -121,7 +174,10 @@ describe('контекст диалога', () => {
     expect(body.text.format.strict).toBe(true);
   });
   it('не принимает отказ или неполную структуру за ответ', async () => {
-    vi.stubGlobal('fetch', vi.fn().mockResolvedValue(Response.json({ output: [{ type: 'message', content: [{ type: 'refusal' }] }] })));
+    vi.stubGlobal(
+      'fetch',
+      vi.fn().mockResolvedValue(Response.json({ output: [{ type: 'message', content: [{ type: 'refusal' }] }] }))
+    );
     await expect(converse(fake, unit, unit.dialogues[0], [], [], signal())).rejects.toThrow('разобрать');
   });
 });

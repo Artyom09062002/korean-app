@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
-import { Pronounce } from './Practice';
+import type { Mistake } from '../ai';
+import { MistakeHelp, Pronounce } from './Practice';
 import { speak, speakAll, stopSpeaking } from '../audio';
 import { getDialogue, getGrammar, HANGUL_LESSONS, WORDS } from '../content';
 import { shuffle } from '../engine';
@@ -31,7 +32,7 @@ function Next({ onClick, label = 'Дальше', disabled }: { onClick: () => vo
   );
 }
 
-function Feedback({ ok, answer, why, hear }: { ok: boolean; answer?: string; why?: string; hear?: string }) {
+function Feedback({ ok, answer, why, hear, mistake }: { ok: boolean; answer?: string; why?: string; hear?: string; mistake?: Mistake }) {
   return (
     <div className={`feedback ${ok ? 'ok' : 'bad'}`} role="status">
       <div className="row">
@@ -44,6 +45,7 @@ function Feedback({ ok, answer, why, hear }: { ok: boolean; answer?: string; why
         </p>
       )}
       {why && <p>{why}</p>}
+      {!ok && mistake && <MistakeHelp mistake={mistake} />}
     </div>
   );
 }
@@ -189,7 +191,7 @@ export function DialogueView({ item, onDone }: { item: Extract<Item, { k: 'dialo
       return;
     }
     stopRef.current = speakAll(
-      d.lines.map((l) => l.ko),
+      d.lines,
       setPlaying,
       () => {
         stopRef.current = null;
@@ -228,7 +230,7 @@ export function DialogueView({ item, onDone }: { item: Extract<Item, { k: 'dialo
               <div className="row" style={{ gap: 8 }}>
                 <div className="ko grow">{line.ko}</div>
                 <div className="col">
-                  <SpeakButton text={line.ko} label="Слушать реплику" />
+                  <SpeakButton text={line.ko} speaker={me ? "me" : "partner"} label="Слушать реплику" />
                   {me && playing < 0 && <Pronounce text={line.ko}/>}
                 </div>
               </div>
@@ -304,7 +306,7 @@ function StemView({ item, checked }: { item: ChoiceItem; checked: boolean }) {
         <div className="bubble">
           <div className="row" style={{ gap: 8 }}>
             <div className="ko grow">{stem.said}</div>
-            <SpeakButton text={stem.said} label="Слушать реплику" />
+            <SpeakButton speaker="partner" text={stem.said} label="Слушать реплику" />
           </div>
           {(showRu || checked) && <div className="ru">{stem.saidRu}</div>}
           {!showRu && !checked && (
@@ -327,9 +329,11 @@ export function ChoiceView({ item, onDone }: { item: ChoiceItem; onDone: Done })
   const stem = item.stem;
   useEffect(() => {
     if (stem.s === 'listen') speak(stem.ko);
-    if (stem.s === 'chat') speak(stem.said);
+    if (stem.s === 'chat') speak(stem.said, undefined, undefined, 'partner');
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+  const context = stem.s === 'chat' ? stem.said : stem.s === 'gap' ? stem.q + ' · ' + stem.ru :
+    stem.s === 'sign' ? stem.sign : stem.s === 'text' ? item.word ?? '' : stem.ko;
   const pick = (i: number) => {
     if (checked) return;
     setPicked(i);
@@ -343,7 +347,8 @@ export function ChoiceView({ item, onDone }: { item: ChoiceItem; onDone: Done })
       label={item.label}
       foot={
         <>
-          {checked && <Feedback ok={ok} answer={item.options[item.answer]} why={item.why} hear={hear} />}
+          {checked && <Feedback ok={ok} answer={item.options[item.answer]} why={item.why} hear={hear}
+            mistake={{ task: item.prompt, context, chosen: item.options[picked], answer: item.options[item.answer], rule: item.why }} />}
           <Next onClick={() => onDone(ok)} disabled={!checked} />
         </>
       }
@@ -382,7 +387,8 @@ export function BuildView({ item, onDone }: { item: Extract<Item, { k: 'build' }
       label={item.label}
       foot={
         <>
-          {checked && <Feedback ok={ok} answer={target} why={item.why} hear={target} />}
+          {checked && <Feedback ok={ok} answer={target} why={item.why} hear={target}
+            mistake={{ task: 'Соберите фразу', context: item.ru, chosen: built.join(' '), answer: target, rule: item.why }} />}
           {checked ? <Next onClick={() => onDone(ok)} /> : <Next onClick={check} label="Проверить" disabled={built.length === 0} />}
         </>
       }

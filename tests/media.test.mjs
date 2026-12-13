@@ -4,10 +4,10 @@ import { mkdtemp, readFile, readdir, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import sharp from 'sharp';
-import { hashText } from '../src/hash';
-import { TOPIC_UNITS } from '../src/content';
+import { hashText, normalizeText } from '../src/hash';
+import { GRAMMAR_VERBS, TOPIC_UNITS } from '../src/content';
 import { speak, speakAll, stopSpeaking } from '../src/audio';
-import { generate, realtime, speech } from '../scripts/generate-audio.mjs';
+import { generate, realtime, speech, mp3 } from '../scripts/generate-audio.mjs';
 
 const read = async (path) => JSON.parse(await readFile(path, 'utf8'));
 const manifest = await read('handoff/assets-manifest.json');
@@ -57,6 +57,30 @@ describe('медиа уроков', () => {
         for (const line of d.lines) expect(['me', 'partner']).toContain(rows.get('audio/' + hashText(line.ko) + '.mp3')?.speaker);
     }
   });
+  it('весь курс, варианты обеих ролей и формы глаголов воспроизводятся из готовых MP3', async () => {
+    const rows = [...audio, ...manifest.variants];
+    const files = new Set(rows.map((r) => r.file.slice(6, -4)));
+    const index = await read('public/audio/index.json');
+    const catalog = await read('public/audio/offline.json');
+    expect([...files].sort()).toEqual(index);
+    expect(files.size).toBe(rows.length);
+    expect(catalog.reduce((n, s) => n + s.count, 0)).toBe(files.size);
+    for (const pack of catalog) {
+      const subset = index.filter((id) => id + '.mp3' >= pack.first && id + '.mp3' <= pack.last);
+      expect(subset).toHaveLength(pack.count);
+    }
+    for (const group of GRAMMAR_VERBS.groups)
+      for (const row of group.rows) for (const form of row.f) expect(files.has(hashText(form)), form).toBe(true);
+    const byRole = new Set(rows.filter((r) => r.speaker).map((r) => r.text + '|' + r.speaker));
+    for (const unit of TOPIC_UNITS)
+      for (const scene of unit.dialogues)
+        for (const line of scene.lines)
+          expect(byRole.has(normalizeText(line.ko) + '|' + (line.who === 'me' ? 'me' : 'partner')), line.ko).toBe(true);
+    for (const row of rows) {
+      const buf = await readFile('public/' + row.file);
+      expect(mp3(buf), row.file).toBe(true);
+    }
+  }, 30000);
   it('отдельное слово останавливает сцену даже во время паузы между репликами', () => {
     vi.useFakeTimers();
     vi.stubGlobal('window', globalThis);

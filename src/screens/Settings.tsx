@@ -1,3 +1,4 @@
+import { OfflineAudio } from './OfflineAudio';
 import { useEffect, useRef, useState } from 'react';
 import { KeySettings } from './Practice';
 import type { Go } from '../App';
@@ -23,7 +24,7 @@ const RATES: { v: number; label: string }[] = [
   { v: 0.5, label: 'Медленно' },
 ];
 
-export function SettingsScreen({ go }: { go: Go }) {
+export function SettingsScreen({ go, practiceUnit }: { go: Go; practiceUnit?: string }) {
   const settings = useSettings();
   const done = useDone();
   const cards = useCards();
@@ -112,11 +113,13 @@ export function SettingsScreen({ go }: { go: Go }) {
     <>
     <div className="screen">
       <div className="row">
-        <button type="button" className="icon-btn" aria-label="Назад" onClick={() => go({ name: 'today' })}>
+        <button type="button" className="icon-btn" aria-label="Назад" onClick={() => go(practiceUnit ? {name:'practice', unitId:practiceUnit} : { name: 'today' })}>
           <Icon name="back" size={22} stroke={2.5} />
         </button>
         <h1 className="h1">Настройки</h1>
       </div>
+
+      <KeySettings onChat={() => go({name:'practice', unitId:practiceUnit ?? TOPIC_UNITS[0].id})} />
 
       <div className="card">
         <h2 className="h2">Игра</h2>
@@ -141,7 +144,7 @@ export function SettingsScreen({ go }: { go: Go }) {
 
       <div className="card">
         <h2 className="h2">Звук</h2>
-        <div className="sub">Если для фразы есть запись, созданная ИИ, вы услышите её. Остальные фразы читает встроенный голос устройства.</div>
+        <div className="sub">Голоса курса созданы ИИ заранее. Слушайте без ключа и оплаты за воспроизведение.</div>
         <div className="seg">
           {RATES.map((r) => (
             <button type="button" key={r.v} className={settings.rate === r.v ? 'on' : ''} aria-pressed={settings.rate === r.v} onClick={() => update({ rate: r.v })}>
@@ -159,16 +162,16 @@ export function SettingsScreen({ go }: { go: Go }) {
           <Icon name="speaker" size={20} />
           Проверить звук
         </button>
+        <OfflineAudio />
         <div className="sub">
           {!voice.supported
-            ? 'Этот браузер не умеет озвучивать текст. Откройте приложение в Safari.'
+            ? 'Для фраз без записи нужен браузер с поддержкой синтеза речи.'
             : voice.name
               ? `Для фраз без записи используется голос устройства ${voice.name}.`
-              : 'Корейский голос не найден. На iPhone: Настройки → Универсальный доступ → Устный контент → Голоса → Корейский. Если звука нет, проверьте беззвучный режим.'}
+              : 'Для новых фраз вне курса можно добавить голос на iPhone. Настройки → Универсальный доступ → Устный контент → Голоса → Корейский. Если звука нет, проверьте беззвучный режим.'}
         </div>
       </div>
 
-      <KeySettings />
       <div className="card">
         <h2 className="h2">Резервная копия</h2>
         <div className="sub">Прогресс хранится только на этом телефоне. Раз в пару недель сохраняйте копию: она пригодится при смене телефона или переустановке.</div>
@@ -214,7 +217,7 @@ export function SettingsScreen({ go }: { go: Go }) {
         <div className="kv"><span>Готовый контент</span><span>хангыль и темы 1–{TOPIC_UNITS.length}</span></div>
         <div className="kv"><span>Защита данных от очистки</span><span>{persisted === null ? 'неизвестно' : persisted ? 'включена' : 'не включена'}</span></div>
         <div className="kv"><span>Заметок об ошибках в уроках</span><span>{reports}</span></div>
-        <div className="kv"><span>Версия</span><span>0.4 · разговорная практика</span></div>
+        <div className="kv"><span>Версия</span><span>0.5 · озвучка курса</span></div>
       </div>
 
       <div className="card">

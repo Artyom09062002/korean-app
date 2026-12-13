@@ -50,7 +50,12 @@ export default defineConfig({
         globIgnores: ['img/*.webp', 'audio/*.mp3'],
         runtimeCaching: [
           {
-            urlPattern: ({ url, sameOrigin }) => sameOrigin && /\/(audio\/[^/]+\.mp3|img\/[^/]+\.webp)$/.test(url.pathname),
+            urlPattern: ({ url, sameOrigin }) => sameOrigin && /\/audio\/[a-f0-9]{14}(-me|-partner)?\.mp3$/.test(url.pathname),
+            handler: 'CacheFirst',
+            options: { cacheName: 'korean-course-v1', rangeRequests: true, cacheableResponse: { statuses: [200] } }
+          },
+          {
+            urlPattern: ({ url, sameOrigin }) => sameOrigin && /\/img\/[^/]+\.webp$/.test(url.pathname),
             handler: 'CacheFirst',
             options: { cacheName: 'korean-media-v1', rangeRequests: true, cacheableResponse: { statuses: [200] }, expiration: { maxEntries: 6000 } }
           }
