@@ -1,6 +1,6 @@
 # Ассеты для генерации
 
-Картинок к словам: 187. Иллюстраций к диалогам: 16. Фраз для озвучки: 1164.
+Картинок к словам: 200. Иллюстраций к диалогам: 18. Фраз для озвучки: 1307.
 
 Полный список с готовыми промптами лежит в `handoff/assets-manifest.json`.
 
@@ -32,3 +32,5 @@ Flat vector illustration, soft rounded shapes, calm limited palette, light backg
 - `img/scene-t7d2.webp` · Болит живот: A foreign customer holding their stomach while a pharmacist shows a box of digestive medicine at the counter. Accent color #0E6E8C. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
 - `img/scene-t8d1.webp` · В регистратуре: A receptionist at a small Korean clinic front desk checking a foreign patient's ID card. Accent color #B3261E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
 - `img/scene-t8d2.webp` · У врача: A Korean doctor examining a foreign patient's throat with a small light in a consultation room. Accent color #B3261E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
+- `img/scene-t9d1.webp` · Звонок в 119: A worried foreign man on the phone kneeling next to a person lying on the pavement near a subway exit. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
+- `img/scene-t9d2.webp` · Потерял кошелёк: A foreign man explaining a lost wallet to a Korean police officer at a small police station desk. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.

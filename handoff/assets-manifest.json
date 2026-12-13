@@ -1497,6 +1497,110 @@
    "ru": "госпитализация",
    "unit": "t8",
    "prompt": "a hospital ward with a patient bed. Accent color #B3261E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1f456363bc06c7.webp",
+   "size": "1024x1024",
+   "ko": "구급차",
+   "ru": "скорая помощь (машина)",
+   "unit": "t9",
+   "prompt": "a Korean ambulance with flashing lights on a street. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0cef341694fecf.webp",
+   "size": "1024x1024",
+   "ko": "경찰",
+   "ru": "полиция; полицейский",
+   "unit": "t9",
+   "prompt": "a Korean police officer standing next to a patrol car. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0156728dc35553.webp",
+   "size": "1024x1024",
+   "ko": "응급실",
+   "ru": "отделение неотложной помощи",
+   "unit": "t9",
+   "prompt": "an emergency room entrance of a hospital at night. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1891efeab002e4.webp",
+   "size": "1024x1024",
+   "ko": "교통사고",
+   "ru": "дорожная авария",
+   "unit": "t9",
+   "prompt": "two cars after a minor collision at an intersection. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/111f3bca8f6e3d.webp",
+   "size": "1024x1024",
+   "ko": "불이 났어요",
+   "ru": "пожар! загорелось",
+   "unit": "t9",
+   "prompt": "smoke coming out of a building window. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0e55846ff493b8.webp",
+   "size": "1024x1024",
+   "ko": "지갑",
+   "ru": "кошелёк, бумажник",
+   "unit": "t9",
+   "prompt": "a leather wallet with cards sticking out. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/116ec5f2d4b6c9.webp",
+   "size": "1024x1024",
+   "ko": "가방",
+   "ru": "сумка, рюкзак",
+   "unit": "t9",
+   "prompt": "a backpack left on a subway seat. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/10bc240eda3e1b.webp",
+   "size": "1024x1024",
+   "ko": "여권",
+   "ru": "паспорт",
+   "unit": "t9",
+   "prompt": "a passport lying on a table. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/04a300df71fd1d.webp",
+   "size": "1024x1024",
+   "ko": "열쇠",
+   "ru": "ключ",
+   "unit": "t9",
+   "prompt": "a set of keys on a key ring. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/08c9794723116f.webp",
+   "size": "1024x1024",
+   "ko": "경찰서",
+   "ru": "полицейский участок",
+   "unit": "t9",
+   "prompt": "a Korean police station building. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/181fc1650a906c.webp",
+   "size": "1024x1024",
+   "ko": "대사관",
+   "ru": "посольство",
+   "unit": "t9",
+   "prompt": "an embassy building with a flag at the gate. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1ec3aff186173a.webp",
+   "size": "1024x1024",
+   "ko": "비상구",
+   "ru": "аварийный выход",
+   "unit": "t9",
+   "prompt": "a green emergency exit sign with a running figure. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/15e5bb7002a12d.webp",
+   "size": "1024x1024",
+   "ko": "소화기",
+   "ru": "огнетушитель",
+   "unit": "t9",
+   "prompt": "a red fire extinguisher mounted on a wall. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   }
  ],
  "scenes": [
@@ -1627,6 +1731,22 @@
    "title": "У врача",
    "unit": "t8",
    "prompt": "A Korean doctor examining a foreign patient's throat with a small light in a consultation room. Accent color #B3261E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/scene-t9d1.webp",
+   "size": "1536x1024",
+   "dialogue": "t9d1",
+   "title": "Звонок в 119",
+   "unit": "t9",
+   "prompt": "A worried foreign man on the phone kneeling next to a person lying on the pavement near a subway exit. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/scene-t9d2.webp",
+   "size": "1536x1024",
+   "dialogue": "t9d2",
+   "title": "Потерял кошелёк",
+   "unit": "t9",
+   "prompt": "A foreign man explaining a lost wallet to a Korean police officer at a small police station desk. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   }
  ],
  "audio": [
@@ -7449,6 +7569,721 @@
    "file": "audio/1418507ce80c3e.mp3",
    "text": "진단서 주세요",
    "where": "t8 шпаргалка"
+  },
+  {
+   "file": "audio/0268b71a3e4284.mp3",
+   "text": "도와주세요",
+   "where": "t9"
+  },
+  {
+   "file": "audio/00617bd998b432.mp3",
+   "text": "저기요, 도와주세요!",
+   "where": "t9"
+  },
+  {
+   "file": "audio/177503d607f4b5.mp3",
+   "text": "살려 주세요",
+   "where": "t9"
+  },
+  {
+   "file": "audio/1be977c016982b.mp3",
+   "text": "살려 주세요!",
+   "where": "t9"
+  },
+  {
+   "file": "audio/1b5fb00d36850a.mp3",
+   "text": "위험해요",
+   "where": "t9"
+  },
+  {
+   "file": "audio/1f792413efd5fd.mp3",
+   "text": "여기는 위험해요.",
+   "where": "t9"
+  },
+  {
+   "file": "audio/11ae8a1dad6983.mp3",
+   "text": "조심하세요",
+   "where": "t9"
+  },
+  {
+   "file": "audio/10a7eac9bf6264.mp3",
+   "text": "길이 미끄러워요. 조심하세요.",
+   "where": "t9"
+  },
+  {
+   "file": "audio/120fe75f61b435.mp3",
+   "text": "빨리",
+   "where": "t9"
+  },
+  {
+   "file": "audio/1ceae6268360ef.mp3",
+   "text": "빨리 와 주세요.",
+   "where": "t9"
+  },
+  {
+   "file": "audio/02238b7497674a.mp3",
+   "text": "큰일 났어요",
+   "where": "t9"
+  },
+  {
+   "file": "audio/00268e8f4c30f6.mp3",
+   "text": "큰일 났어요! 도와주세요.",
+   "where": "t9"
+  },
+  {
+   "file": "audio/1f456363bc06c7.mp3",
+   "text": "구급차",
+   "where": "t9"
+  },
+  {
+   "file": "audio/0f5d0429d4bc59.mp3",
+   "text": "구급차를 불러 주세요.",
+   "where": "t9"
+  },
+  {
+   "file": "audio/0cef341694fecf.mp3",
+   "text": "경찰",
+   "where": "t9"
+  },
+  {
+   "file": "audio/028264471789b4.mp3",
+   "text": "경찰을 불러 주세요.",
+   "where": "t9"
+  },
+  {
+   "file": "audio/18f76c9a9ef791.mp3",
+   "text": "일일구",
+   "where": "t9"
+  },
+  {
+   "file": "audio/14740d83163d78.mp3",
+   "text": "일일구에 전화해 주세요.",
+   "where": "t9"
+  },
+  {
+   "file": "audio/04e7ff5454d4c4.mp3",
+   "text": "일일이",
+   "where": "t9"
+  },
+  {
+   "file": "audio/007653286aaad5.mp3",
+   "text": "일일이에 신고했어요.",
+   "where": "t9"
+  },
+  {
+   "file": "audio/0156728dc35553.mp3",
+   "text": "응급실",
+   "where": "t9"
+  },
+  {
+   "file": "audio/1393350812184c.mp3",
+   "text": "응급실이 어디예요?",
+   "where": "t9"
+  },
+  {
+   "file": "audio/0b7b733e11943c.mp3",
+   "text": "신고",
+   "where": "t9"
+  },
+  {
+   "file": "audio/1edbf375444182.mp3",
+   "text": "경찰에 신고해 주세요.",
+   "where": "t9"
+  },
+  {
+   "file": "audio/0f704859b76277.mp3",
+   "text": "불러 주세요",
+   "where": "t9"
+  },
+  {
+   "file": "audio/175aa113da804c.mp3",
+   "text": "택시를 불러 주세요.",
+   "where": "t9"
+  },
+  {
+   "file": "audio/1494ea2cc184d7.mp3",
+   "text": "찾아 주세요",
+   "where": "t9"
+  },
+  {
+   "file": "audio/186e21a7a10c29.mp3",
+   "text": "제 가방을 찾아 주세요.",
+   "where": "t9"
+  },
+  {
+   "file": "audio/17bf484d6e4123.mp3",
+   "text": "와 주세요",
+   "where": "t9"
+  },
+  {
+   "file": "audio/1c11defb116eb2.mp3",
+   "text": "전화해 주세요",
+   "where": "t9"
+  },
+  {
+   "file": "audio/16c5250db48ee5.mp3",
+   "text": "이 번호로 전화해 주세요.",
+   "where": "t9"
+  },
+  {
+   "file": "audio/19fc6ae5e0b4cf.mp3",
+   "text": "알려 주세요",
+   "where": "t9"
+  },
+  {
+   "file": "audio/0286aac499f8b0.mp3",
+   "text": "주소를 알려 주세요.",
+   "where": "t9"
+  },
+  {
+   "file": "audio/1896cae58e4490.mp3",
+   "text": "사고",
+   "where": "t9"
+  },
+  {
+   "file": "audio/1131fc0bb66f66.mp3",
+   "text": "사고가 났어요.",
+   "where": "t9"
+  },
+  {
+   "file": "audio/1891efeab002e4.mp3",
+   "text": "교통사고",
+   "where": "t9"
+  },
+  {
+   "file": "audio/191b5c65ecde57.mp3",
+   "text": "교통사고가 났어요.",
+   "where": "t9"
+  },
+  {
+   "file": "audio/111f3bca8f6e3d.mp3",
+   "text": "불이 났어요",
+   "where": "t9"
+  },
+  {
+   "file": "audio/0393ec6797025c.mp3",
+   "text": "불이 났어요! 일일구에 전화해 주세요.",
+   "where": "t9"
+  },
+  {
+   "file": "audio/0b50298de8a008.mp3",
+   "text": "쓰러졌어요",
+   "where": "t9"
+  },
+  {
+   "file": "audio/072577ce5fd2c3.mp3",
+   "text": "사람이 쓰러졌어요.",
+   "where": "t9"
+  },
+  {
+   "file": "audio/068ac95a1ee5c1.mp3",
+   "text": "도둑",
+   "where": "t9"
+  },
+  {
+   "file": "audio/13ce0481685ee9.mp3",
+   "text": "도둑이야!",
+   "where": "t9"
+  },
+  {
+   "file": "audio/0c7352c96e15ce.mp3",
+   "text": "의식이 없어요",
+   "where": "t9"
+  },
+  {
+   "file": "audio/103a9ddfb05e91.mp3",
+   "text": "의식이 없어요. 빨리 와 주세요.",
+   "where": "t9"
+  },
+  {
+   "file": "audio/06f37e3308e3d7.mp3",
+   "text": "숨을 못 쉬어요",
+   "where": "t9"
+  },
+  {
+   "file": "audio/0427ee2a39b4dd.mp3",
+   "text": "숨을 못 쉬어요.",
+   "where": "t9"
+  },
+  {
+   "file": "audio/0ca93ada9a50c3.mp3",
+   "text": "피가 나요",
+   "where": "t9"
+  },
+  {
+   "file": "audio/1e564d2f064532.mp3",
+   "text": "머리에서 피가 나요.",
+   "where": "t9"
+  },
+  {
+   "file": "audio/00688cc513d1f2.mp3",
+   "text": "움직이지 마세요",
+   "where": "t9"
+  },
+  {
+   "file": "audio/1b3cfca355ca32.mp3",
+   "text": "움직이지 마세요. 구급차가 와요.",
+   "where": "t9"
+  },
+  {
+   "file": "audio/144ac60b6a8589.mp3",
+   "text": "괜찮으세요?",
+   "where": "t9"
+  },
+  {
+   "file": "audio/1d2600183cf608.mp3",
+   "text": "괜찮으세요? 다쳤어요?",
+   "where": "t9"
+  },
+  {
+   "file": "audio/1d0336ba4a6fe1.mp3",
+   "text": "잃어버렸어요",
+   "where": "t9"
+  },
+  {
+   "file": "audio/10cf2a4a890845.mp3",
+   "text": "지갑을 잃어버렸어요.",
+   "where": "t9"
+  },
+  {
+   "file": "audio/0e55846ff493b8.mp3",
+   "text": "지갑",
+   "where": "t9"
+  },
+  {
+   "file": "audio/1b4d50d7d424bb.mp3",
+   "text": "지갑이 없어요.",
+   "where": "t9"
+  },
+  {
+   "file": "audio/116ec5f2d4b6c9.mp3",
+   "text": "가방",
+   "where": "t9"
+  },
+  {
+   "file": "audio/1189fc73f67058.mp3",
+   "text": "가방을 찾아 주세요.",
+   "where": "t9"
+  },
+  {
+   "file": "audio/10bc240eda3e1b.mp3",
+   "text": "여권",
+   "where": "t9"
+  },
+  {
+   "file": "audio/0ed1ae6af9ffd8.mp3",
+   "text": "여권을 잃어버렸어요.",
+   "where": "t9"
+  },
+  {
+   "file": "audio/04a300df71fd1d.mp3",
+   "text": "열쇠",
+   "where": "t9"
+  },
+  {
+   "file": "audio/0ea9c2ac506a41.mp3",
+   "text": "열쇠가 없어요.",
+   "where": "t9"
+  },
+  {
+   "file": "audio/0e58e222782db8.mp3",
+   "text": "분실물",
+   "where": "t9"
+  },
+  {
+   "file": "audio/0c7c7272a9b8e7.mp3",
+   "text": "분실물 센터가 어디예요?",
+   "where": "t9"
+  },
+  {
+   "file": "audio/08c9794723116f.mp3",
+   "text": "경찰서",
+   "where": "t9"
+  },
+  {
+   "file": "audio/146079688e7056.mp3",
+   "text": "경찰서에 가요.",
+   "where": "t9"
+  },
+  {
+   "file": "audio/04bc9a17f10c68.mp3",
+   "text": "파출소",
+   "where": "t9"
+  },
+  {
+   "file": "audio/00c85502fc1886.mp3",
+   "text": "파출소가 어디에 있어요?",
+   "where": "t9"
+  },
+  {
+   "file": "audio/0a015a125c2060.mp3",
+   "text": "훔쳐 갔어요",
+   "where": "t9"
+  },
+  {
+   "file": "audio/165f31c36c372c.mp3",
+   "text": "가방을 훔쳐 갔어요.",
+   "where": "t9"
+  },
+  {
+   "file": "audio/181fc1650a906c.mp3",
+   "text": "대사관",
+   "where": "t9"
+  },
+  {
+   "file": "audio/0053ba37a92ef9.mp3",
+   "text": "러시아 대사관이 어디예요?",
+   "where": "t9"
+  },
+  {
+   "file": "audio/03b072fe3f9e03.mp3",
+   "text": "통역",
+   "where": "t9"
+  },
+  {
+   "file": "audio/0cd714fb47bb2f.mp3",
+   "text": "통역이 필요해요.",
+   "where": "t9"
+  },
+  {
+   "file": "audio/1ec3aff186173a.mp3",
+   "text": "비상구",
+   "where": "t9"
+  },
+  {
+   "file": "audio/17f1f4f87b1e68.mp3",
+   "text": "비상구는 저쪽이에요.",
+   "where": "t9"
+  },
+  {
+   "file": "audio/15e5bb7002a12d.mp3",
+   "text": "소화기",
+   "where": "t9"
+  },
+  {
+   "file": "audio/13701ea04e0605.mp3",
+   "text": "소화기가 어디에 있어요?",
+   "where": "t9"
+  },
+  {
+   "file": "audio/13699543000d0a.mp3",
+   "text": "대피",
+   "where": "t9"
+  },
+  {
+   "file": "audio/0c687b9a01bcbe.mp3",
+   "text": "대피하세요!",
+   "where": "t9"
+  },
+  {
+   "file": "audio/0a70d73a8cd8ef.mp3",
+   "text": "출입금지",
+   "where": "t9"
+  },
+  {
+   "file": "audio/123ce165280190.mp3",
+   "text": "여기는 출입금지예요.",
+   "where": "t9"
+  },
+  {
+   "file": "audio/17a43f4c2ddc6d.mp3",
+   "text": "위험",
+   "where": "t9"
+  },
+  {
+   "file": "audio/01be6b64fe7210.mp3",
+   "text": "위험! 들어가지 마세요.",
+   "where": "t9"
+  },
+  {
+   "file": "audio/12f02d22efa0cb.mp3",
+   "text": "여기에 써 주세요.",
+   "where": "t9"
+  },
+  {
+   "file": "audio/115aa5eaf71f66.mp3",
+   "text": "경찰에 전화해 주세요.",
+   "where": "t9"
+  },
+  {
+   "file": "audio/1f52aa3022e09d.mp3",
+   "text": "못 걸어요.",
+   "where": "t9"
+  },
+  {
+   "file": "audio/19698665e57cbb.mp3",
+   "text": "한국어를 잘 못해요.",
+   "where": "t9"
+  },
+  {
+   "file": "audio/0d6b548000862b.mp3",
+   "text": "지갑을 못 찾았어요.",
+   "where": "t9"
+  },
+  {
+   "file": "audio/1b76abb758301d.mp3",
+   "text": "여기는 홍대입구역 9번 출구 앞이에요.",
+   "where": "t9"
+  },
+  {
+   "file": "audio/1563fbba4e1112.mp3",
+   "text": "여기는 병원 근처예요.",
+   "where": "t9"
+  },
+  {
+   "file": "audio/0ea36f971059a3.mp3",
+   "text": "여기는 편의점 옆이에요.",
+   "where": "t9"
+  },
+  {
+   "file": "audio/115d199223faa8.mp3",
+   "text": "여기가 어디예요?",
+   "where": "t9"
+  },
+  {
+   "file": "audio/16328cc85b81f6.mp3",
+   "text": "119입니다. 무슨 일이세요?",
+   "where": "t9 t9d1"
+  },
+  {
+   "file": "audio/0deb8a1f6ea324.mp3",
+   "text": "도와주세요! 사람이 쓰러졌어요.",
+   "where": "t9 t9d1"
+  },
+  {
+   "file": "audio/1d329897518411.mp3",
+   "text": "거기가 어디예요?",
+   "where": "t9 t9d1"
+  },
+  {
+   "file": "audio/016cbd380c4e4b.mp3",
+   "text": "의식이 있어요?",
+   "where": "t9 t9d1"
+  },
+  {
+   "file": "audio/0d029859c4f20d.mp3",
+   "text": "아니요, 의식이 없어요.",
+   "where": "t9 t9d1"
+  },
+  {
+   "file": "audio/165cbd690f9f9d.mp3",
+   "text": "숨을 쉬어요?",
+   "where": "t9 t9d1"
+  },
+  {
+   "file": "audio/041ba101b37ea8.mp3",
+   "text": "네, 숨을 쉬어요.",
+   "where": "t9 t9d1"
+  },
+  {
+   "file": "audio/1260bd9cc3939a.mp3",
+   "text": "구급차가 지금 가요. 움직이지 마세요.",
+   "where": "t9 t9d1"
+  },
+  {
+   "file": "audio/0d1ccc0c894adc.mp3",
+   "text": "네, 알겠습니다. 빨리 와 주세요.",
+   "where": "t9 t9d1"
+  },
+  {
+   "file": "audio/009a3cddba0e42.mp3",
+   "text": "안녕하세요. 지갑을 잃어버렸어요.",
+   "where": "t9 t9d2"
+  },
+  {
+   "file": "audio/1af58719fe0804.mp3",
+   "text": "어디에서 잃어버렸어요?",
+   "where": "t9 t9d2"
+  },
+  {
+   "file": "audio/1d38f64fe1b2bb.mp3",
+   "text": "지하철에서 잃어버렸어요. 2호선이에요.",
+   "where": "t9 t9d2"
+  },
+  {
+   "file": "audio/0624b55a220ce5.mp3",
+   "text": "언제 잃어버렸어요?",
+   "where": "t9 t9d2"
+  },
+  {
+   "file": "audio/01784dc43f9df4.mp3",
+   "text": "오늘 잃어버렸어요.",
+   "where": "t9 t9d2"
+  },
+  {
+   "file": "audio/02c063313f501c.mp3",
+   "text": "지갑 안에 뭐가 있어요?",
+   "where": "t9 t9d2"
+  },
+  {
+   "file": "audio/142e14fa4b8e55.mp3",
+   "text": "카드하고 외국인등록증이 있어요.",
+   "where": "t9 t9d2"
+  },
+  {
+   "file": "audio/0eea3adb48b0c9.mp3",
+   "text": "여기에 이름하고 전화번호를 써 주세요.",
+   "where": "t9 t9d2"
+  },
+  {
+   "file": "audio/055584f7a71a24.mp3",
+   "text": "네. 찾아 주세요.",
+   "where": "t9 t9d2"
+  },
+  {
+   "file": "audio/1c27bdeb603489.mp3",
+   "text": "네, 전화해 드릴게요.",
+   "where": "t9 t9d2"
+  },
+  {
+   "file": "audio/089ae78bc9d867.mp3",
+   "text": "조심하세요!",
+   "where": "t9s2"
+  },
+  {
+   "file": "audio/1de52375f2ecd2.mp3",
+   "text": "빨리 오세요!",
+   "where": "t9s2"
+  },
+  {
+   "file": "audio/1e4d2f4fcc9573.mp3",
+   "text": "구급차를 불러 주세요",
+   "where": "t9s5"
+  },
+  {
+   "file": "audio/151e5e85bf0aea.mp3",
+   "text": "경찰을 불러 주세요",
+   "where": "t9s5"
+  },
+  {
+   "file": "audio/0b7856401b90aa.mp3",
+   "text": "도와주세요!",
+   "where": "t9s5"
+  },
+  {
+   "file": "audio/06c446c2e2208b.mp3",
+   "text": "불이 났어요!",
+   "where": "t9s6"
+  },
+  {
+   "file": "audio/049f3e20d825ab.mp3",
+   "text": "사람이 쓰러졌어요",
+   "where": "t9s6"
+  },
+  {
+   "file": "audio/1db0bf356efb6c.mp3",
+   "text": "피가 많이 나요.",
+   "where": "t9s7"
+  },
+  {
+   "file": "audio/1713cefddaa8cd.mp3",
+   "text": "여기는 강남역 2번 출구 앞이에요",
+   "where": "t9s8"
+  },
+  {
+   "file": "audio/18a8ce817b94c2.mp3",
+   "text": "여기는 편의점 앞이에요.",
+   "where": "t9s8"
+  },
+  {
+   "file": "audio/0b74ef87eb2899.mp3",
+   "text": "앞",
+   "where": "t9s8"
+  },
+  {
+   "file": "audio/0c889f3555f816.mp3",
+   "text": "여기는 시장 앞이에요.",
+   "where": "t9s8"
+  },
+  {
+   "file": "audio/0268be01070ccd.mp3",
+   "text": "홍대입구역 9번 출구 앞이에요.",
+   "where": "t9s9"
+  },
+  {
+   "file": "audio/1fa53848919879.mp3",
+   "text": "구급차가 지금 가요.",
+   "where": "t9s9"
+  },
+  {
+   "file": "audio/0a35aa487c452c.mp3",
+   "text": "빨리 와 주세요",
+   "where": "t9s9"
+  },
+  {
+   "file": "audio/1e3af180af4c06.mp3",
+   "text": "여권을 잃어버렸어요",
+   "where": "t9s11"
+  },
+  {
+   "file": "audio/0015887ed66221.mp3",
+   "text": "가방을 잃어버렸어요.",
+   "where": "t9s11"
+  },
+  {
+   "file": "audio/19b77d7520ab0a.mp3",
+   "text": "가방을 훔쳐 갔어요",
+   "where": "t9s12"
+  },
+  {
+   "file": "audio/137236c05ad75d.mp3",
+   "text": "못 가요",
+   "where": "t9s13"
+  },
+  {
+   "file": "audio/0a0724dee6ed48.mp3",
+   "text": "한국어를 잘 못해요",
+   "where": "t9s13"
+  },
+  {
+   "file": "audio/004c99efb96818.mp3",
+   "text": "못: не могу есть. 안: не ем, не хочу",
+   "where": "t9s13"
+  },
+  {
+   "file": "audio/1444fda635ad63.mp3",
+   "text": "허리를 다쳤어요. 못 걸어요.",
+   "where": "t9s13"
+  },
+  {
+   "file": "audio/12d4935f5fac55.mp3",
+   "text": "무슨 일이세요?",
+   "where": "t9s16"
+  },
+  {
+   "file": "audio/0ef5d5e4322189.mp3",
+   "text": "여기는 우체국 앞이에요.",
+   "where": "t9s16"
+  },
+  {
+   "file": "audio/1abd6e06527535.mp3",
+   "text": "의식이 없어요. 숨을 못 쉬어요.",
+   "where": "t9s16"
+  },
+  {
+   "file": "audio/1d27707619c5ad.mp3",
+   "text": "버스에서 잃어버렸어요.",
+   "where": "t9s16"
+  },
+  {
+   "file": "audio/11fa735db42615.mp3",
+   "text": "천천히 말해 주세요. 한국어를 잘 못해요.",
+   "where": "t9s16"
+  },
+  {
+   "file": "audio/0478ce302defda.mp3",
+   "text": "지갑을 잃어버렸어요",
+   "where": "t9 шпаргалка"
+  },
+  {
+   "file": "audio/016dc3ddd9442a.mp3",
+   "text": "통역이 필요해요",
+   "where": "t9 шпаргалка"
+  },
+  {
+   "file": "audio/0c912ba13709f7.mp3",
+   "text": "병원에 가 주세요",
+   "where": "t9 шпаргалка"
   }
  ]
 }
