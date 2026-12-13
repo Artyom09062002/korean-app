@@ -3,7 +3,7 @@ import { speak, speakAll, stopSpeaking } from '../audio';
 import { getDialogue, getGrammar, WORDS } from '../content';
 import { shuffle } from '../engine';
 import { sfx } from '../sfx';
-import type { Item } from '../types';
+import type { Grammar, Item } from '../types';
 import { sizeClass, SlowButton, SpeakButton } from '../ui/common';
 import { Icon } from '../ui/Icon';
 
@@ -118,12 +118,28 @@ export function WordView({ item, onDone, autoplay }: { item: Extract<Item, { k: 
   );
 }
 
+/** Прямой перевод конструкции: что она значит сама по себе, без примера */
+export function Means({ g }: { g: Grammar }) {
+  return (
+    <div className="means">
+      <div className="means-label">Прямой перевод</div>
+      {g.means.map(([ko, ru]) => (
+        <div className="mean" key={ko}>
+          <span className="ko">{ko}</span>
+          <span className="mean-ru">{ru}</span>
+        </div>
+      ))}
+    </div>
+  );
+}
+
 export function GrammarView({ item, onDone }: { item: Extract<Item, { k: 'grammar' }>; onDone: Done }) {
   const g = getGrammar(item.unit, item.id);
   if (!g) return <Frame label={item.label} foot={<Next onClick={() => onDone(true)} />}>{item.id}</Frame>;
   return (
     <Frame label={item.label} foot={<Next onClick={() => onDone(true)} label="Понятно, к упражнениям" />}>
       <h2 className="gram-title">{g.title}</h2>
+      <Means g={g} />
       <div className="pattern ko">{g.pattern}</div>
       <div className="explain">
         {g.explain.map((line) => (

@@ -89,6 +89,15 @@ for (const t of topics) {
   for (const g of t.grammar) {
     for (const k of ['id', 'title', 'pattern']) if (!isStr(g[k])) err(w, `грамматика без ${k}`);
     if (!Array.isArray(g.explain) || g.explain.length < 2) err(w, `грамматика ${g.id}: мало объяснений`);
+    if (!Array.isArray(g.means) || g.means.length < 1 || g.means.length > 4) err(w, `грамматика ${g.id}: нужен прямой перевод конструкции (means, от 1 до 4 пар)`);
+    else
+      for (const m of g.means) {
+        if (!Array.isArray(m) || m.length !== 2 || !isStr(m[0]) || !isStr(m[1])) err(w, `грамматика ${g.id}: пара перевода должна быть [корейская форма, по-русски]`);
+        else {
+          if (!/[가-힣ㄱ-ㅎ]/.test(m[0])) err(w, `грамматика ${g.id}: в переводе «${m[0]}» нет корейской формы`);
+          if (!/[а-яё]/i.test(m[1])) err(w, `грамматика ${g.id}: перевод «${m[1]}» должен быть по-русски`);
+        }
+      }
     if (!Array.isArray(g.examples) || g.examples.length < 2) err(w, `грамматика ${g.id}: мало примеров`);
     for (const e of g.examples || []) if (!HANGUL.test(e[0]) || !CYR.test(e[1] || '')) err(w, `грамматика ${g.id}: плохой пример ${JSON.stringify(e)}`);
   }

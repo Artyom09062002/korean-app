@@ -66,6 +66,20 @@ describe('справочник грамматики', () => {
     expect(ruleMatches(past, 'иммиграц')).toBe(false);
     expect(ruleMatches(past, '')).toBe(true);
   });
+
+  it('у каждого правила есть прямой русский перевод самой конструкции', () => {
+    for (const r of RULES.values()) {
+      expect(r.g.means.length, r.g.id).toBeGreaterThan(0);
+      for (const [ko, ru] of r.g.means) {
+        expect(ko, r.g.id).toMatch(/[가-힣ㄱ-ㅎ]/);
+        expect(ru, r.g.id).toMatch(/[а-яё]/i);
+      }
+    }
+    expect(RULES.get('t1g1')!.g.means[0][1]).toContain('являюсь');
+    expect(RULES.get('t1g3')!.g.means[0][1]).toContain('не являюсь');
+    expect(ruleMatches(RULES.get('t1g3')!, 'не являюсь')).toBe(true);
+    expect(ruleMatches(RULES.get('t4g1')!, 'хочу')).toBe(true);
+  });
 });
 
 describe('движок уроков', () => {

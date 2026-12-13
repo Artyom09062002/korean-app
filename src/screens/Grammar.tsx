@@ -4,6 +4,7 @@ import { GRAMMAR_FORMS, GRAMMAR_INTRO, GRAMMAR_SECTIONS, GRAMMAR_VERBS, ruleMatc
 import { useDone } from '../hooks';
 import type { GrammarRule } from '../types';
 import { SpeakButton, plural } from '../ui/common';
+import { Means } from './items';
 import { Icon } from '../ui/Icon';
 
 const TOTAL = GRAMMAR_SECTIONS.reduce((n, s) => n + s.rules.length, 0);
@@ -27,6 +28,7 @@ function RuleRow({ rule, open, passed, onToggle }: { rule: GrammarRule; open: bo
       </button>
       {open && (
         <div className="rule-body">
+          <Means g={g} />
           <div className="explain">
             {g.explain.map((line) => (
               <p key={line}>{line}</p>

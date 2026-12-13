@@ -153,6 +153,6 @@ export function sectionOfRule(id: string): GrammarSection | undefined {
 export function ruleMatches(r: GrammarRule, q: string): boolean {
   if (!q) return true;
   const g = r.g;
-  const hay = [g.title, g.pattern, ...g.explain, ...g.examples.flat(), ...(g.mistakes ?? [])].join(' ').toLowerCase();
+  const hay = [g.title, g.pattern, ...g.means.flat(), ...g.explain, ...g.examples.flat(), ...(g.mistakes ?? [])].join(' ').toLowerCase();
   return hay.includes(q.toLowerCase());
 }

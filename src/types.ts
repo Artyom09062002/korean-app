@@ -16,6 +16,8 @@ export type Grammar = {
   id: string;
   title: string;
   pattern: string;
+  /** прямой русский перевод самой конструкции: [корейская форма, по-русски] */
+  means: [string, string][];
   explain: string[];
   examples: [string, string][];
   mistakes?: string[];
