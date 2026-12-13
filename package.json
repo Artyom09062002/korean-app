@@ -1,7 +1,7 @@
 {
   "name": "korean-app",
   "private": true,
-  "version": "0.5.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "art": "node scripts/restore-images.mjs",

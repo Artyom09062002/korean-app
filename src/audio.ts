@@ -30,6 +30,17 @@ async function loadIndex(): Promise<Set<string>> {
   return fileIndex;
 }
 
+function clipPath(index: Set<string> | null, text: string, speaker?: Speaker) {
+  const hash = hashText(text);
+  if (!index?.has(hash)) return undefined;
+  const name = speaker && index.has(hash + '-' + speaker) ? hash + '-' + speaker : hash;
+  return `audio/${name}.mp3`;
+}
+
+export async function lineFile(text: string, speaker: Speaker) {
+  return clipPath(await loadIndex(),text,speaker);
+}
+
 function pickVoice(): SpeechSynthesisVoice | null {
   if (typeof speechSynthesis === 'undefined') return null;
   const voices = speechSynthesis.getVoices().filter((v) => v.lang.toLowerCase().startsWith('ko'));
@@ -73,9 +84,9 @@ function stopClip(): void {
   if (typeof speechSynthesis !== 'undefined') speechSynthesis.cancel();
 }
 
-function synth(text: string, rate: number, onEnd?: () => void): void {
-  if (typeof speechSynthesis === 'undefined') {
-    onEnd?.();
+function synth(text: string, rate: number, onEnd?: () => void, onError?: () => void): void {
+  if (typeof speechSynthesis === 'undefined' || typeof SpeechSynthesisUtterance === 'undefined') {
+    (onError ?? onEnd)?.();
     return;
   }
   const u = new SpeechSynthesisUtterance(text);
@@ -84,21 +95,27 @@ function synth(text: string, rate: number, onEnd?: () => void): void {
   if (voice) u.voice = voice;
   u.rate = SYNTH_RATE[String(rate)] ?? 0.9;
   currentUtterance = u;
-  u.onend = u.onerror = () => {
+  const finish = (done?: () => void) => {
     if (currentUtterance !== u) return;
     currentUtterance = null;
-    onEnd?.();
+    done?.();
   };
-  speechSynthesis.speak(u);
+  u.onend = () => finish(onEnd);
+  u.onerror = () => finish(onError ?? onEnd);
+  try {
+    speechSynthesis.speak(u);
+  } catch {
+    finish(onError ?? onEnd);
+  }
 }
 
 /** Произнести корейский текст. rate: 1, 0.75 или 0.5; по умолчанию скорость из настроек */
-export function speak(text: string, rate?: number, onEnd?: () => void, speaker?: Speaker): void {
+export function speak(text: string, rate?: number, onEnd?: () => void, speaker?: Speaker, onError?: () => void): void {
   finishScene?.();
-  playClip(text, rate, onEnd, speaker);
+  playClip(text, rate, onEnd, speaker, onError);
 }
 
-function playClip(text: string, rate?: number, onEnd?: () => void, speaker?: Speaker): void {
+function playClip(text: string, rate?: number, onEnd?: () => void, speaker?: Speaker, onError?: () => void): void {
   const clean = normalizeText(text);
   if (!clean) {
     onEnd?.();
@@ -106,10 +123,9 @@ function playClip(text: string, rate?: number, onEnd?: () => void, speaker?: Spe
   }
   const r = rate ?? userRate;
   stopClip();
-  const hash = hashText(clean);
-  if (fileIndex?.has(hash)) {
-    const name = speaker && fileIndex.has(hash + '-' + speaker) ? hash + '-' + speaker : hash;
-    const audio = new Audio(`audio/${name}.mp3`);
+  const path = clipPath(fileIndex,clean,speaker);
+  if (path) {
+    const audio = new Audio(path);
     audio.playbackRate = r;
     current = audio;
     audio.onended = () => {
@@ -122,21 +138,17 @@ function playClip(text: string, rate?: number, onEnd?: () => void, speaker?: Spe
       if (current !== audio) return;
       current = null;
       audio.onended = audio.onerror = null;
-      synth(clean, r, onEnd);
+      synth(clean, r, onEnd, onError);
     };
     audio.onerror = fallback;
     audio.play().catch(fallback);
     return;
   }
-  synth(clean, r, onEnd);
+  synth(clean, r, onEnd, onError);
 }
 
 /** Произнести реплики по очереди; возвращает функцию остановки */
-export function speakAll(
-  lines: (string | { ko: string; who: string })[],
-  onLine?: (i: number) => void,
-  onDone?: () => void
-): () => void {
+export function speakAll(lines: (string | { ko: string; who: string })[], onLine?: (i: number) => void, onDone?: () => void): () => void {
   stopSpeaking();
   let timer: number | undefined;
   const finish = () => {

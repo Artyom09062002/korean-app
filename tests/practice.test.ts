@@ -109,7 +109,7 @@ describe('корейская речь', () => {
     expect(diff('감사합니다', '감합니다')).toEqual([['사', '']]);
     expect(diff('고마워', '고마워요')).toEqual([['', '요']]);
   });
-  it.each(['mp4', 'webm', 'ogg'])('посылает только запись и язык, формат %s', async (ext) => {
+  it.each(['mp4', 'webm', 'ogg', 'wav'])('посылает только запись и язык, формат %s', async (ext) => {
     const fetch = vi.fn().mockResolvedValue(Response.json({ text: '  안녕하세요. ' }));
     vi.stubGlobal('fetch', fetch);
     await expect(transcribe(new Blob(['test'], { type: 'audio/' + ext }), fake, signal())).resolves.toBe('안녕하세요.');

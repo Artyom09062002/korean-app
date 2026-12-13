@@ -1,3 +1,5 @@
+import {hashText} from './src/hash.ts'
+import {picnicSet} from './src/picnic.ts'
 import { defineConfig } from 'vitest/config'
 import react from '@vitejs/plugin-react'
 import { VitePWA } from 'vite-plugin-pwa'
@@ -46,8 +48,8 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,webp,woff2,json}'],
-        // картинок и озвучки будут тысячи: в кэш они попадают по мере показа, а не при установке
-        globIgnores: ['img/*.webp', 'audio/*.mp3'],
+        // Рисунки всех сцен и пикника доступны сразу, слова и значки загружаются по мере показа.
+        globIgnores: [`img/!(scene-*|${picnicSet.map(hashText).join('|')}).webp`, 'audio/*.mp3'],
         runtimeCaching: [
           {
             urlPattern: ({ url, sameOrigin }) => sameOrigin && /\/audio\/[a-f0-9]{14}(-me|-partner)?\.mp3$/.test(url.pathname),

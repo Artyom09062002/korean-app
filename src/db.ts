@@ -44,8 +44,15 @@ export type Settings = {
   goal: number;
   /** короткие звуки игры: верно, ошибка, шаг пройден */
   sounds: boolean;
+  /** Показывать на экране очки, звёзды, серии и цели. */
+  scores: boolean;
+  /** Дать время на паузу между словами. */
+  longPause: boolean;
 };
-export const DEFAULT_SETTINGS: Settings = { rate: 1, autoplay: true, goal: 0, sounds: true };
+export const DEFAULT_SETTINGS: Settings = { rate: 1, autoplay: true, goal: 0, sounds: true, scores:false, longPause:false };
+export function withDefaults(stored?:Partial<Settings>){
+  return {...DEFAULT_SETTINGS,...stored,scores: stored?.scores ?? ((stored?.goal??0)>0)};
+}
 
 export async function kvGet<T>(k: string, fallback: T): Promise<T> {
   const row = await db.kv.get(k);
@@ -63,7 +70,7 @@ export const AI_KEY = 'private.openai';
 export const getSession = () => kvGet<Session | null>('session', null);
 export const saveSession = (s: Session) => kvSet('session', s);
 export const clearSession = () => kvDel('session');
-export const getSettings = async (): Promise<Settings> => ({ ...DEFAULT_SETTINGS, ...(await kvGet<Partial<Settings>>('settings', {})) });
+export const getSettings = async (): Promise<Settings> => withDefaults(await kvGet<Partial<Settings>>('settings', {}));
 
 // ---------- дни занятий и серия ----------
 

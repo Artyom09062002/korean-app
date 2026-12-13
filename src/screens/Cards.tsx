@@ -1,3 +1,4 @@
+import { PhraseShelf } from './Repeat';
 import { Pronounce } from './Practice';
 import { db } from '../db';
 import { useEffect, useMemo, useRef, useState } from 'react';
@@ -40,6 +41,7 @@ export function Cards({ go }: { go: Go }) {
         <h1 className="h1">Карточки</h1>
       </div>
 
+      <PhraseShelf go={go} />
       <div className="hero">
         <div className="meta">{due.length > 0 ? `Сегодня ждут повторения: ${wordsN(due.length)}` : 'На сегодня всё повторено'}</div>
         <div className="hero-note" style={{ fontSize: 14 }}>
@@ -130,7 +132,7 @@ export function Review({ onExit }: { onExit: () => void }) {
     (async () => {
       const award = await awardReviewDone((await dueCount()) === 0);
       if (!alive) return;
-      sfx(award.levelUp ? 'level' : 'win');
+      sfx(settings.scores && award.levelUp ? 'level' : 'win');
       setSummary(award);
     })();
     return () => {
@@ -170,13 +172,13 @@ export function Review({ onExit }: { onExit: () => void }) {
           <Icon name="check" size={46} stroke={2.5} />
         </div>
         <h1 className="h1" style={{ fontSize: 32 }}>{count > 0 ? 'Повторение закончено' : 'Повторять пока нечего'}</h1>
-        {count > 0 && <span className="xp-pill">+{pointsN(count + (summary?.gained ?? 0))}</span>}
+        {settings.scores && count > 0 && <span className="xp-pill">+{pointsN(count + (summary?.gained ?? 0))}</span>}
         <p style={{ fontSize: 16, lineHeight: 1.5, color: 'var(--ink-2)' }}>
           {count > 0
-            ? `Вы повторили ${wordsN(count)}. ${summary && summary.gained > 0 ? 'Очередь пуста: за это бонус. ' : ''}Каждое слово вернётся в тот день, когда начнёт забываться.`
+            ? `Вы повторили ${wordsN(count)}. ${settings.scores && summary && summary.gained > 0 ? 'Очередь пуста: за это бонус. ' : ''}Каждое слово вернётся в тот день, когда начнёт забываться.`
             : 'Новые карточки появляются после шагов со словами.'}
         </p>
-        {summary && <AwardSummary award={summary} />}
+        {settings.scores && summary && <AwardSummary award={summary} />}
         <button type="button" className="btn" onClick={onExit}>
           Готово
         </button>

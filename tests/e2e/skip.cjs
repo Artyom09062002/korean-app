@@ -16,7 +16,7 @@ const { chromium } = require('playwright');
   await page.waitForSelector('.sheet', { state: 'detached' });
   await page.waitForFunction(() => document.querySelector('.hero .line')?.textContent?.includes('Шаг 1 из 14'));
   console.log('После:', (await page.locator('h1').first().innerText()), '|', (await page.locator('.hero .meta').innerText()), '|', (await page.locator('.hero .line').innerText()));
-  console.log('Статистика:', (await page.locator('.stats').innerText()).replace(/\n+/g, ' '));
+  if (await page.locator('.stats').count()) errors.push('В спокойном режиме на главной есть счётчики');
   await page.screenshot({ path: (process.env.SHOTS || '/tmp/e2e/shots/') + 'skip-today.png' });
   // повторение: новая карточка
   await page.getByRole('button', { name: /Повторить/ }).click();

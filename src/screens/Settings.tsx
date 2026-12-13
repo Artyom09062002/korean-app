@@ -1,3 +1,4 @@
+import {forgetTemporaryKey} from '../key';
 import { OfflineAudio } from './OfflineAudio';
 import { useEffect, useRef, useState } from 'react';
 import { KeySettings } from './Practice';
@@ -101,6 +102,7 @@ export function SettingsScreen({ go, practiceUnit }: { go: Go; practiceUnit?: st
 
   const reset = async () => {
     await resetAll();
+    forgetTemporaryKey();
     await ensureGame();
     setConfirmReset(false);
     setMessage('Прогресс сброшен. Можно начать сначала.');
@@ -122,7 +124,13 @@ export function SettingsScreen({ go, practiceUnit }: { go: Go; practiceUnit?: st
       <KeySettings onChat={() => go({name:'practice', unitId:practiceUnit ?? TOPIC_UNITS[0].id})} />
 
       <div className="card">
-        <h2 className="h2">Игра</h2>
+        <h2 className="h2">В своём темпе</h2>
+        <div className="switch-row">
+          <span className="grow" style={{ fontSize: 15, fontWeight: 700 }}>Показывать очки, звёзды и серии</span>
+          <button type="button" className={'switch '+(settings.scores?'on':'')} role="switch" aria-checked={settings.scores} aria-label="Показывать очки, звёзды и серии" onClick={()=>update({scores:!settings.scores})}><i/></button>
+        </div>
+        {!settings.scores && <p className="sub">Прогресс сохраняется. Все награды можно посмотреть отдельно.</p>}
+        {settings.scores && <>
         <div className="sub">Цель на день в очках. Один шаг даёт 15–25 очков. Без цели приложение просто считает очки и ничего не требует.</div>
         <div className="seg four">
           {GOALS.map((g) => (
@@ -131,6 +139,12 @@ export function SettingsScreen({ go, practiceUnit }: { go: Go; practiceUnit?: st
             </button>
           ))}
         </div>
+        </>}
+        <div className="switch-row">
+          <span className="grow" style={{ fontSize: 15, fontWeight: 700 }}>Больше времени на ответ в диалоге с ИИ</span>
+          <button type="button" className={'switch '+(settings.longPause?'on':'')} role="switch" aria-checked={settings.longPause} aria-label="Больше времени на ответ" onClick={()=>update({longPause:!settings.longPause})}><i/></button>
+        </div>
+        <p className="sub">После последнего слова микрофон ждёт {settings.longPause?'2,5':'1,5'} секунды. Можно спокойно подобрать следующее слово.</p>
         <div className="switch-row">
           <span className="grow" style={{ fontSize: 15, fontWeight: 700 }}>Звуки ответов и побед</span>
           <button type="button" className={`switch ${settings.sounds ? 'on' : ''}`} role="switch" aria-checked={settings.sounds} aria-label="Звуки ответов и побед" onClick={() => update({ sounds: !settings.sounds })}>
@@ -217,7 +231,7 @@ export function SettingsScreen({ go, practiceUnit }: { go: Go; practiceUnit?: st
         <div className="kv"><span>Готовый контент</span><span>хангыль и темы 1–{TOPIC_UNITS.length}</span></div>
         <div className="kv"><span>Защита данных от очистки</span><span>{persisted === null ? 'неизвестно' : persisted ? 'включена' : 'не включена'}</span></div>
         <div className="kv"><span>Заметок об ошибках в уроках</span><span>{reports}</span></div>
-        <div className="kv"><span>Версия</span><span>0.5 · озвучка курса</span></div>
+        <div className="kv"><span>Версия</span><span>1.0 · Корейский для жизни</span></div>
       </div>
 
       <div className="card">

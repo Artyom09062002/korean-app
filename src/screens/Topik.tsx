@@ -8,9 +8,9 @@ export function Topik() {
   return (
     <div className="screen">
       <div className="col" style={{ gap: 4 }}>
-        <div className="eyebrow">Экзамен по корейскому</div>
+        <div className="eyebrow">Справка об экзамене</div>
         <h1 className="h1">TOPIK</h1>
-        <div className="sub">Тренажёр в формате экзамена появится на следующем этапе, когда будут готовы все темы первого района. Сейчас каждая тема уже готовит к нему: вывески, цены на слух, выбор ответа на реплику.</div>
+        <div className="sub">Здесь можно посмотреть формат бумажного экзамена и свой прогресс по грамматике. В уроках вы читаете вывески, слушаете цены и выбираете ответы на реплики.</div>
       </div>
       <div className="card">
         <h2 className="h2">TOPIK I: уровни 1 и 2</h2>

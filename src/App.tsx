@@ -1,3 +1,6 @@
+import { Picnic } from './screens/Picnic';
+import { Stories } from './screens/Stories';
+import { Rehearse } from './screens/Rehearse';
 import { useEffect, useState } from 'react';
 import { UNIT_BY_ID } from './content';
 import { Practice } from './screens/Practice';
@@ -11,15 +14,18 @@ import { Learn } from './screens/Learn';
 import { MapScreen } from './screens/MapScreen';
 import { Reference } from './screens/Reference';
 import { SettingsScreen } from './screens/Settings';
+import { Recall } from './screens/Repeat';
 import { Today } from './screens/Today';
 import { Topik } from './screens/Topik';
 import { setSfxEnabled } from './sfx';
 import { Icon } from './ui/Icon';
 
 export type Route =
-  | { name: 'today' | 'map' | 'cards' | 'phrases' | 'topik' | 'review' | 'awards' | 'games' }
+  | { name: 'today' | 'map' | 'cards' | 'phrases' | 'topik' | 'review' | 'awards' | 'games' | 'picnic' | 'recall' }
   | { name: 'settings'; practiceUnit?: string }
-  | { name: 'practice'; unitId: string }
+  | { name:'story'; scene:string }
+  | { name: 'rehearse'; id?:string }
+  | { name: 'practice'; unitId: string; sceneId?: string }
   | { name: 'learn'; stepId: string };
 
 export type Go = (route: Route) => void;
@@ -53,15 +59,19 @@ export function App() {
     return () => window.removeEventListener('hashchange', openSettings);
   }, []);
 
+  if (route.name === 'picnic') return <div className="app"><Picnic onExit={()=>go({name:'today'})}/></div>;
+  if (route.name === 'story') return <div className="app"><Stories go={go} scene={route.scene}/></div>;
+  if (route.name === 'rehearse') return <div className="app"><Rehearse go={go} id={route.id}/></div>;
+  if (route.name === 'recall') return <div className="app"><Recall go={go}/></div>;
   if (route.name === 'practice') {
     const unit = UNIT_BY_ID.get(route.unitId);
-    return <div className="app">{unit && <Practice unit={unit} go={go}/>}</div>;
+    return <div className="app">{unit && <Practice unit={unit} go={go} initialScene={route.sceneId}/>}</div>;
   }
 
   if (route.name === 'learn') {
     return (
       <div className="app">
-        <Learn key={route.stepId} onPractice={unitId => go({name:'practice',unitId})} stepId={route.stepId} onExit={() => go({ name: 'today' })} onNext={(stepId) => go({ name: 'learn', stepId })} />
+        <Learn key={route.stepId} onRehearse={id=>go({name:'rehearse',id})} onPractice={unitId => go({name:'practice',unitId})} stepId={route.stepId} onExit={() => go({ name: 'today' })} onNext={(stepId) => go({ name: 'learn', stepId })} />
       </div>
     );
   }
