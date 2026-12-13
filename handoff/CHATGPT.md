@@ -36,6 +36,8 @@ npm run assets     # пересобрать список картинок и о�
 npm run media      # перечислить готовые картинки и mp3, чтобы приложение их увидело
 ```
 
+Сквозные сценарии для Playwright (проход шагов в окне размером с iPhone) лежат в `tests/e2e/`, как их запускать, написано там же в `README.md`.
+
 Стек: React 19, Vite, TypeScript, vite-plugin-pwa, Dexie (IndexedDB), ts-fsrs, обычный CSS с переменными. Устройство папок описано в `README.md`.
 
 ## 4. Что уже сделано
