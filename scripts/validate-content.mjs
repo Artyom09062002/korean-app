@@ -1,0 +1,161 @@
+// Проверка контента: структура, ссылки, однозначность упражнений.
+// Запуск: node scripts/validate-content.mjs
+import { readFileSync, readdirSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = join(dirname(fileURLToPath(import.meta.url)), '..', 'content');
+const errors = [];
+const warnings = [];
+const err = (where, msg) => errors.push(`${where}: ${msg}`);
+const warn = (where, msg) => warnings.push(`${where}: ${msg}`);
+const HANGUL = /[가-힣ㄱ-ㆎ]/;
+const CYR = /[А-Яа-яЁё]/;
+const read = (p) => JSON.parse(readFileSync(p, 'utf8'));
+const isStr = (v) => typeof v === 'string' && v.trim().length > 0;
+
+const hangul = read(join(root, 'hangul.json'));
+const roadmap = read(join(root, 'roadmap.json'));
+const topicFiles = readdirSync(join(root, 'topics')).filter((f) => f.endsWith('.json')).sort();
+const topics = topicFiles.map((f) => ({ file: f, ...read(join(root, 'topics', f)) }));
+
+// ---------- хангыль ----------
+const known = new Set();
+const lessonIds = new Set();
+for (const l of hangul.lessons) {
+  const w = `hangul/${l.id}`;
+  if (lessonIds.has(l.id)) err(w, 'повтор id урока');
+  lessonIds.add(l.id);
+  if (!isStr(l.title)) err(w, 'нет title');
+  if (!Array.isArray(l.intro) || !l.intro.length) err(w, 'нет intro');
+  for (const x of l.letters) {
+    if (!HANGUL.test(x.ch) || !HANGUL.test(x.say)) err(w, `буква без хангыля: ${JSON.stringify(x)}`);
+    if (!isStr(x.hint) || !isStr(x.tip)) err(w, `у буквы ${x.ch} нет hint или tip`);
+  }
+  for (const s of l.syllables) if (!HANGUL.test(s[0]) || !isStr(s[1])) err(w, `плохой слог ${JSON.stringify(s)}`);
+  for (const x of l.words) {
+    if (!HANGUL.test(x.ko)) err(w, `слово без хангыля: ${x.ko}`);
+    if (!isStr(x.tr) || !CYR.test(x.tr)) err(w, `у слова ${x.ko} нет чтения кириллицей`);
+    if (!isStr(x.ru)) err(w, `у слова ${x.ko} нет перевода`);
+    if (x.card) known.add(x.ko);
+  }
+}
+
+// ---------- темы ----------
+const topicIds = new Set();
+const stepIds = new Set();
+let totalWords = 0;
+let totalSteps = 0;
+let totalExercises = 0;
+const EX_TYPES = new Set(['gap', 'choice', 'build', 'reply', 'sign', 'listen']);
+
+function checkOptions(where, a, x) {
+  if (!isStr(a)) return err(where, 'нет правильного ответа a');
+  if (!Array.isArray(x) || x.length < 1) return err(where, 'нет неверных вариантов x');
+  if (x.length > 3) err(where, 'больше трёх неверных вариантов');
+  const all = [a, ...x].map((s) => String(s).trim());
+  if (new Set(all).size !== all.length) err(where, `повторяющиеся варианты: ${all.join(' | ')}`);
+}
+
+for (const t of topics) {
+  const w = `topics/${t.file}`;
+  for (const k of ['id', 'title', 'short', 'sign', 'color', 'summary', 'grammarLine']) if (!isStr(t[k])) err(w, `нет поля ${k}`);
+  if (!/^#[0-9A-Fa-f]{6}$/.test(t.color || '')) err(w, 'color не в формате #RRGGBB');
+  if (topicIds.has(t.id)) err(w, `повтор id темы ${t.id}`);
+  topicIds.add(t.id);
+  const rm = roadmap.topics.find((r) => r.n === t.n);
+  if (!rm) err(w, `темы №${t.n} нет в roadmap.json`);
+  else if (rm.sign !== t.sign || rm.color !== t.color) err(w, 'sign или color не совпадают с roadmap.json');
+
+  const own = new Set();
+  for (const x of t.words) {
+    if (!HANGUL.test(x.ko || '')) err(w, `слово без хангыля: ${JSON.stringify(x)}`);
+    if (!isStr(x.ru) || !CYR.test(x.ru)) err(w, `у слова ${x.ko} нет русского перевода`);
+    if (own.has(x.ko)) err(w, `слово ${x.ko} описано дважды`);
+    own.add(x.ko);
+    if (x.ex) {
+      if (!Array.isArray(x.ex) || x.ex.length !== 2 || !HANGUL.test(x.ex[0]) || !isStr(x.ex[1])) err(w, `плохой пример у слова ${x.ko}`);
+    } else warn(w, `у слова ${x.ko} нет примера`);
+    if (!x.emoji) warn(w, `у слова ${x.ko} нет emoji-заглушки`);
+  }
+  totalWords += t.words.length;
+  for (const k of own) known.add(k);
+
+  const gram = new Map(t.grammar.map((g) => [g.id, g]));
+  for (const g of t.grammar) {
+    for (const k of ['id', 'title', 'pattern']) if (!isStr(g[k])) err(w, `грамматика без ${k}`);
+    if (!Array.isArray(g.explain) || g.explain.length < 2) err(w, `грамматика ${g.id}: мало объяснений`);
+    if (!Array.isArray(g.examples) || g.examples.length < 2) err(w, `грамматика ${g.id}: мало примеров`);
+    for (const e of g.examples || []) if (!HANGUL.test(e[0]) || !CYR.test(e[1] || '')) err(w, `грамматика ${g.id}: плохой пример ${JSON.stringify(e)}`);
+  }
+  const dial = new Map(t.dialogues.map((d) => [d.id, d]));
+  for (const d of t.dialogues) {
+    if (!isStr(d.title) || !isStr(d.place)) err(w, `диалог ${d.id}: нет title или place`);
+    if (!d.lines.some((l) => l.who === 'me')) err(w, `диалог ${d.id}: нет реплик героя`);
+    for (const l of d.lines) {
+      if (l.who !== 'me' && !d.cast[l.who]) err(w, `диалог ${d.id}: неизвестный участник ${l.who}`);
+      if (!HANGUL.test(l.ko) || !isStr(l.ru)) err(w, `диалог ${d.id}: плохая реплика ${JSON.stringify(l)}`);
+    }
+  }
+
+  const taught = new Set();
+  const usedGram = new Set();
+  const usedDial = new Set();
+  for (const s of t.steps) {
+    const sw = `${w} шаг ${s.id}`;
+    if (stepIds.has(s.id)) err(sw, 'повтор id шага');
+    stepIds.add(s.id);
+    totalSteps += 1;
+    if (!isStr(s.title)) err(sw, 'нет title');
+    if (!['scene', 'words', 'grammar', 'practice', 'final'].includes(s.kind)) err(sw, `неизвестный kind ${s.kind}`);
+    if (s.dialogue) { if (!dial.has(s.dialogue)) err(sw, `нет диалога ${s.dialogue}`); usedDial.add(s.dialogue); }
+    if (s.grammar) { if (!gram.has(s.grammar)) err(sw, `нет грамматики ${s.grammar}`); usedGram.add(s.grammar); }
+    if (s.kind === 'scene' && !s.dialogue) err(sw, 'сцена без диалога');
+    if (s.kind === 'grammar' && !s.grammar) err(sw, 'шаг грамматики без grammar');
+    if (s.kind === 'words' && !(s.words || []).length) err(sw, 'шаг слов без слов');
+    if ((s.words || []).length > 6) err(sw, 'больше шести новых слов в шаге');
+    for (const k of s.words || []) {
+      if (!own.has(k)) err(sw, `слово ${k} не описано в этой теме`);
+      if (taught.has(k)) err(sw, `слово ${k} вводится второй раз`);
+      taught.add(k);
+    }
+    if (!s.words && !s.exercises?.length && !s.dialogue) err(sw, 'пустой шаг');
+    for (const [i, e] of (s.exercises || []).entries()) {
+      const ew = `${sw} упр. ${i + 1} (${e.t})`;
+      totalExercises += 1;
+      if (!EX_TYPES.has(e.t)) { err(ew, 'неизвестный тип'); continue; }
+      if (e.t === 'build') {
+        if (!isStr(e.ru)) err(ew, 'нет перевода ru');
+        if (!Array.isArray(e.a) || e.a.length < 2) err(ew, 'ответ должен быть массивом из 2+ плиток');
+        const bad = (e.x || []).filter((k) => (e.a || []).includes(k));
+        if (bad.length) err(ew, `лишняя плитка совпадает с плиткой ответа: ${bad}`);
+        if ((e.a || []).length + (e.x || []).length > 8) err(ew, 'больше восьми плиток');
+        continue;
+      }
+      checkOptions(ew, e.a, e.x);
+      if (e.t === 'gap') {
+        if (!isStr(e.q) || !e.q.includes('___')) err(ew, 'в q нет пропуска ___');
+        if (!isStr(e.ru)) err(ew, 'нет перевода ru');
+      }
+      if (e.t === 'choice' && !isStr(e.q)) err(ew, 'нет вопроса q');
+      if (e.t === 'reply' && (!HANGUL.test(e.said || '') || !isStr(e.saidRu) || !isStr(e.who))) err(ew, 'нужны who, said и saidRu');
+      if (e.t === 'sign' && (!isStr(e.sign) || !isStr(e.q))) err(ew, 'нужны sign и q');
+      if (e.t === 'listen' && !HANGUL.test(e.ko || '')) err(ew, 'нужен корейский текст ko');
+    }
+  }
+  for (const k of own) if (!taught.has(k)) err(w, `слово ${k} не вводится ни в одном шаге`);
+  for (const k of gram.keys()) if (!usedGram.has(k)) err(w, `грамматика ${k} не используется в шагах`);
+  for (const k of dial.keys()) if (!usedDial.has(k)) err(w, `диалог ${k} не используется в шагах`);
+  if (t.steps.at(-1)?.kind !== 'final') err(w, 'последний шаг должен быть финалом');
+  for (const p of t.phrasebook || []) if (!HANGUL.test(p[0]) || !CYR.test(p[1] || '')) err(w, `плохая фраза в шпаргалке: ${JSON.stringify(p)}`);
+  if ((t.phrasebook || []).length < 8) err(w, 'в шпаргалке меньше восьми фраз');
+}
+
+if (roadmap.topics.length !== 42) err('roadmap.json', 'должно быть 42 темы');
+
+for (const m of warnings) console.log('предупреждение  ' + m);
+for (const m of errors) console.log('ОШИБКА  ' + m);
+console.log(`\nКонтент: ${hangul.lessons.length} уроков хангыля, ${topics.length} тем, ${totalSteps} шагов, ${totalExercises} авторских упражнений.`);
+console.log(`Слов в темах: ${totalWords}. Уникальных карточек вместе с хангылем: ${known.size}.`);
+if (errors.length) { console.log(`\nОшибок: ${errors.length}`); process.exit(1); }
+console.log('Проверка контента пройдена.');

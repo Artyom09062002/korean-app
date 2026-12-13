@@ -1,0 +1,4333 @@
+{
+ "note": "Имя файла = хеш корейского текста (scripts/hash.mjs). Готовые mp3 кладутся в public/audio, их хеши перечисляются в public/audio/index.json. Картинки кладутся в public/img.",
+ "style": "Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.",
+ "images": [
+  {
+   "file": "img/17ad77780b8f07.webp",
+   "size": "1024x1024",
+   "ko": "아이",
+   "ru": "ребёнок",
+   "unit": "h",
+   "prompt": "small child. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0b1d7b145526c6.webp",
+   "size": "1024x1024",
+   "ko": "오이",
+   "ru": "огурец",
+   "unit": "h",
+   "prompt": "cucumber. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0be83a555b8675.webp",
+   "size": "1024x1024",
+   "ko": "나무",
+   "ru": "дерево",
+   "unit": "h",
+   "prompt": "tree. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/15948c1ca0b0fb.webp",
+   "size": "1024x1024",
+   "ko": "고기",
+   "ru": "мясо",
+   "unit": "t4",
+   "prompt": "raw meat. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1cb2dc169e0798.webp",
+   "size": "1024x1024",
+   "ko": "가게",
+   "ru": "магазинчик, лавка",
+   "unit": "h",
+   "prompt": "small shop. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/11de22d7e0f0ff.webp",
+   "size": "1024x1024",
+   "ko": "머리",
+   "ru": "голова",
+   "unit": "h",
+   "prompt": "head. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0133ec9cf6881f.webp",
+   "size": "1024x1024",
+   "ko": "다리",
+   "ru": "нога; мост",
+   "unit": "h",
+   "prompt": "leg. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/13113c3e4ec244.webp",
+   "size": "1024x1024",
+   "ko": "나라",
+   "ru": "страна",
+   "unit": "h",
+   "prompt": "country on a map. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/060c35d75c0cb9.webp",
+   "size": "1024x1024",
+   "ko": "어머니",
+   "ru": "мама",
+   "unit": "h",
+   "prompt": "mother. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/175fa43b84fe1e.webp",
+   "size": "1024x1024",
+   "ko": "누구",
+   "ru": "кто",
+   "unit": "h",
+   "prompt": "question mark over a person. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0904ff14c6309a.webp",
+   "size": "1024x1024",
+   "ko": "어디",
+   "ru": "где",
+   "unit": "h",
+   "prompt": "map pin with question mark. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1d6cf6b05b9cdb.webp",
+   "size": "1024x1024",
+   "ko": "네",
+   "ru": "да",
+   "unit": "h",
+   "prompt": "nodding person. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/169e31e53fbfdf.webp",
+   "size": "1024x1024",
+   "ko": "버스",
+   "ru": "автобус",
+   "unit": "h",
+   "prompt": "city bus. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1192c521d47f3e.webp",
+   "size": "1024x1024",
+   "ko": "바지",
+   "ru": "брюки",
+   "unit": "h",
+   "prompt": "trousers. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/14adffc994d620.webp",
+   "size": "1024x1024",
+   "ko": "비누",
+   "ru": "мыло",
+   "unit": "h",
+   "prompt": "bar of soap. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/10b8154b2a001e.webp",
+   "size": "1024x1024",
+   "ko": "아버지",
+   "ru": "папа",
+   "unit": "h",
+   "prompt": "father. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1cd806c69c1fba.webp",
+   "size": "1024x1024",
+   "ko": "하나",
+   "ru": "один",
+   "unit": "h",
+   "prompt": "one finger raised. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1611c08950764a.webp",
+   "size": "1024x1024",
+   "ko": "지하",
+   "ru": "подземный этаж",
+   "unit": "h",
+   "prompt": "basement floor sign B1. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/00d63b28fca1a1.webp",
+   "size": "1024x1024",
+   "ko": "지도",
+   "ru": "карта (местности)",
+   "unit": "h",
+   "prompt": "folded city map. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1df8e820ae7092.webp",
+   "size": "1024x1024",
+   "ko": "주스",
+   "ru": "сок",
+   "unit": "t4",
+   "prompt": "glass of juice. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1b2c7bf3609692.webp",
+   "size": "1024x1024",
+   "ko": "모자",
+   "ru": "шапка, кепка",
+   "unit": "h",
+   "prompt": "cap. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/072b52fc034049.webp",
+   "size": "1024x1024",
+   "ko": "바다",
+   "ru": "море",
+   "unit": "h",
+   "prompt": "sea. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1c1bab868d400e.webp",
+   "size": "1024x1024",
+   "ko": "저",
+   "ru": "я (вежливо)",
+   "unit": "h",
+   "prompt": "person pointing at self. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/118500d95cc16a.webp",
+   "size": "1024x1024",
+   "ko": "이거",
+   "ru": "это (рядом со мной)",
+   "unit": "h",
+   "prompt": "hand pointing at a nearby object. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/05eaf1958971b3.webp",
+   "size": "1024x1024",
+   "ko": "커피",
+   "ru": "кофе",
+   "unit": "t4",
+   "prompt": "cup of coffee. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/066a759eec5f7b.webp",
+   "size": "1024x1024",
+   "ko": "카드",
+   "ru": "карта (банковская)",
+   "unit": "t2",
+   "prompt": "bank card. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1afd51e3a3baf9.webp",
+   "size": "1024x1024",
+   "ko": "차",
+   "ru": "чай; машина",
+   "unit": "t4",
+   "prompt": "cup of tea. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0a139f16d8d266.webp",
+   "size": "1024x1024",
+   "ko": "코",
+   "ru": "нос",
+   "unit": "h",
+   "prompt": "nose. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0c1d85abf609c8.webp",
+   "size": "1024x1024",
+   "ko": "토마토",
+   "ru": "помидор",
+   "unit": "h",
+   "prompt": "tomato. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/061db18e974af9.webp",
+   "size": "1024x1024",
+   "ko": "포도",
+   "ru": "виноград",
+   "unit": "h",
+   "prompt": "grapes. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/120d94ec19a7f8.webp",
+   "size": "1024x1024",
+   "ko": "피자",
+   "ru": "пицца",
+   "unit": "h",
+   "prompt": "pizza. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/083151f1be7416.webp",
+   "size": "1024x1024",
+   "ko": "치즈",
+   "ru": "сыр",
+   "unit": "h",
+   "prompt": "cheese. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1bec237d1e62b2.webp",
+   "size": "1024x1024",
+   "ko": "아파트",
+   "ru": "многоквартирный дом",
+   "unit": "h",
+   "prompt": "Korean apartment tower. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/18081295703b66.webp",
+   "size": "1024x1024",
+   "ko": "마트",
+   "ru": "супермаркет",
+   "unit": "t3",
+   "prompt": "supermarket. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/11df5e7f003557.webp",
+   "size": "1024x1024",
+   "ko": "티머니",
+   "ru": "транспортная карта T-money",
+   "unit": "h",
+   "prompt": "transit card tapped on a reader. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1ab71b4000539c.webp",
+   "size": "1024x1024",
+   "ko": "아빠",
+   "ru": "папа (ласково)",
+   "unit": "h",
+   "prompt": "dad with a child. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/09e462a4cf5c1f.webp",
+   "size": "1024x1024",
+   "ko": "또",
+   "ru": "ещё раз, снова",
+   "unit": "h",
+   "prompt": "repeat arrow. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1844533a8c3f25.webp",
+   "size": "1024x1024",
+   "ko": "토끼",
+   "ru": "кролик",
+   "unit": "h",
+   "prompt": "rabbit. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0397d67b87cb12.webp",
+   "size": "1024x1024",
+   "ko": "찌개",
+   "ru": "густой суп, рагу",
+   "unit": "h",
+   "prompt": "Korean stew in a stone pot. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/165828c0af74f0.webp",
+   "size": "1024x1024",
+   "ko": "쓰레기",
+   "ru": "мусор",
+   "unit": "h",
+   "prompt": "trash bag. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/036b987843f0f6.webp",
+   "size": "1024x1024",
+   "ko": "비싸다",
+   "ru": "дорогой",
+   "unit": "h",
+   "prompt": "high price tag. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/14be37ae1e9226.webp",
+   "size": "1024x1024",
+   "ko": "싸다",
+   "ru": "дешёвый",
+   "unit": "h",
+   "prompt": "low price tag. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1793971ad03763.webp",
+   "size": "1024x1024",
+   "ko": "우유",
+   "ru": "молоко",
+   "unit": "t3",
+   "prompt": "carton of milk. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/06b31f5c0eae37.webp",
+   "size": "1024x1024",
+   "ko": "여자",
+   "ru": "женщина",
+   "unit": "h",
+   "prompt": "woman. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1a620d1dac3c73.webp",
+   "size": "1024x1024",
+   "ko": "요리",
+   "ru": "готовка; блюдо",
+   "unit": "h",
+   "prompt": "cooking in a pan. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1cf22194da941b.webp",
+   "size": "1024x1024",
+   "ko": "메뉴",
+   "ru": "меню",
+   "unit": "t4",
+   "prompt": "restaurant menu. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0755060d0682fe.webp",
+   "size": "1024x1024",
+   "ko": "휴지",
+   "ru": "туалетная бумага, салфетки",
+   "unit": "t3",
+   "prompt": "roll of toilet paper. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1125fab6a74c58.webp",
+   "size": "1024x1024",
+   "ko": "여기",
+   "ru": "здесь",
+   "unit": "h",
+   "prompt": "map pin here. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0690db17e898fa.webp",
+   "size": "1024x1024",
+   "ko": "주세요",
+   "ru": "дайте, пожалуйста",
+   "unit": "h",
+   "prompt": "open hand asking for an item. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/08f344e90006e1.webp",
+   "size": "1024x1024",
+   "ko": "아니요",
+   "ru": "нет",
+   "unit": "h",
+   "prompt": "person shaking head. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0319e396e5a7f9.webp",
+   "size": "1024x1024",
+   "ko": "저기요",
+   "ru": "извините! (чтобы позвать)",
+   "unit": "t1",
+   "prompt": "person raising a hand to call staff. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1f5d77f4234949.webp",
+   "size": "1024x1024",
+   "ko": "무료",
+   "ru": "бесплатно",
+   "unit": "h",
+   "prompt": "free of charge sign. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/165d9ecfe45474.webp",
+   "size": "1024x1024",
+   "ko": "유료",
+   "ru": "платно",
+   "unit": "h",
+   "prompt": "paid service sign. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/10d9e12bf9cffd.webp",
+   "size": "1024x1024",
+   "ko": "시계",
+   "ru": "часы",
+   "unit": "h",
+   "prompt": "wall clock. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/01100ab25ea73c.webp",
+   "size": "1024x1024",
+   "ko": "사과",
+   "ru": "яблоко",
+   "unit": "t2",
+   "prompt": "red apple. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/02f87f83c4157a.webp",
+   "size": "1024x1024",
+   "ko": "과자",
+   "ru": "снеки, печенье",
+   "unit": "t3",
+   "prompt": "bag of snacks. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/054e158fc6bf7b.webp",
+   "size": "1024x1024",
+   "ko": "의사",
+   "ru": "врач",
+   "unit": "h",
+   "prompt": "doctor in a white coat. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1b41ffcd3fad00.webp",
+   "size": "1024x1024",
+   "ko": "의자",
+   "ru": "стул",
+   "unit": "h",
+   "prompt": "chair. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0b3e05a3fd69da.webp",
+   "size": "1024x1024",
+   "ko": "회사",
+   "ru": "компания, фирма",
+   "unit": "h",
+   "prompt": "office building. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1c6c83cf628b0b.webp",
+   "size": "1024x1024",
+   "ko": "뭐",
+   "ru": "что",
+   "unit": "h",
+   "prompt": "question mark over an object. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1bfd4f2ebdd553.webp",
+   "size": "1024x1024",
+   "ko": "왜",
+   "ru": "почему",
+   "unit": "h",
+   "prompt": "puzzled person. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/055c7c08f33a6a.webp",
+   "size": "1024x1024",
+   "ko": "위",
+   "ru": "верх, наверху",
+   "unit": "h",
+   "prompt": "arrow pointing up. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/12b2b7c2e58593.webp",
+   "size": "1024x1024",
+   "ko": "뒤",
+   "ru": "сзади",
+   "unit": "h",
+   "prompt": "arrow pointing behind. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/14789f7b652229.webp",
+   "size": "1024x1024",
+   "ko": "매워요",
+   "ru": "остро",
+   "unit": "t4",
+   "prompt": "red chili pepper with flames. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0949740a75e31c.webp",
+   "size": "1024x1024",
+   "ko": "더워요",
+   "ru": "жарко",
+   "unit": "h",
+   "prompt": "hot sun, person sweating. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/09c0cd62c466e8.webp",
+   "size": "1024x1024",
+   "ko": "추워요",
+   "ru": "холодно",
+   "unit": "h",
+   "prompt": "person shivering in snow. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0f818c21f1a691.webp",
+   "size": "1024x1024",
+   "ko": "물",
+   "ru": "вода",
+   "unit": "t2",
+   "prompt": "bottle of water. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1dd6448347986b.webp",
+   "size": "1024x1024",
+   "ko": "밥",
+   "ru": "рис; еда",
+   "unit": "t4",
+   "prompt": "bowl of steamed rice. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/07ac925a0bce76.webp",
+   "size": "1024x1024",
+   "ko": "집",
+   "ru": "дом",
+   "unit": "h",
+   "prompt": "house. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/023ec73d317e31.webp",
+   "size": "1024x1024",
+   "ko": "돈",
+   "ru": "деньги",
+   "unit": "t2",
+   "prompt": "Korean won banknotes. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/17ac94a6646887.webp",
+   "size": "1024x1024",
+   "ko": "약",
+   "ru": "лекарство",
+   "unit": "h",
+   "prompt": "pills. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/150e00ff8bc247.webp",
+   "size": "1024x1024",
+   "ko": "문",
+   "ru": "дверь",
+   "unit": "h",
+   "prompt": "door. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/01df72f32bbc69.webp",
+   "size": "1024x1024",
+   "ko": "김치",
+   "ru": "кимчи",
+   "unit": "h",
+   "prompt": "kimchi in a bowl. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/16c60577fa1d9d.webp",
+   "size": "1024x1024",
+   "ko": "한국",
+   "ru": "Корея",
+   "unit": "t1",
+   "prompt": "map of South Korea. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0a2adf7e52d343.webp",
+   "size": "1024x1024",
+   "ko": "사람",
+   "ru": "человек",
+   "unit": "t1",
+   "prompt": "person. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1adca4756398f4.webp",
+   "size": "1024x1024",
+   "ko": "이름",
+   "ru": "имя",
+   "unit": "t1",
+   "prompt": "name tag. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/01c632cb86a0c8.webp",
+   "size": "1024x1024",
+   "ko": "병원",
+   "ru": "больница, клиника",
+   "unit": "h",
+   "prompt": "hospital building with a cross. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0a4cdc57b9a658.webp",
+   "size": "1024x1024",
+   "ko": "약국",
+   "ru": "аптека",
+   "unit": "h",
+   "prompt": "Korean pharmacy storefront. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1a51a217ac480c.webp",
+   "size": "1024x1024",
+   "ko": "은행",
+   "ru": "банк",
+   "unit": "h",
+   "prompt": "bank building. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1978813d101707.webp",
+   "size": "1024x1024",
+   "ko": "식당",
+   "ru": "столовая, ресторан",
+   "unit": "t4",
+   "prompt": "small Korean restaurant. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/11762554f213e0.webp",
+   "size": "1024x1024",
+   "ko": "출구",
+   "ru": "выход",
+   "unit": "h",
+   "prompt": "exit sign. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1880eca5b534fc.webp",
+   "size": "1024x1024",
+   "ko": "입구",
+   "ru": "вход",
+   "unit": "h",
+   "prompt": "entrance sign. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/05ab677d18f926.webp",
+   "size": "1024x1024",
+   "ko": "화장실",
+   "ru": "туалет",
+   "unit": "t4",
+   "prompt": "restroom sign. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0e40f6f710ded1.webp",
+   "size": "1024x1024",
+   "ko": "지하철",
+   "ru": "метро",
+   "unit": "h",
+   "prompt": "subway train. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/066f52df6362a6.webp",
+   "size": "1024x1024",
+   "ko": "역",
+   "ru": "станция",
+   "unit": "h",
+   "prompt": "subway station entrance. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1612e795049e12.webp",
+   "size": "1024x1024",
+   "ko": "시장",
+   "ru": "рынок",
+   "unit": "h",
+   "prompt": "traditional Korean market. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1a20988e2c7cd0.webp",
+   "size": "1024x1024",
+   "ko": "한국어",
+   "ru": "корейский язык",
+   "unit": "t1",
+   "prompt": "Korean textbook. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1ae7995f342499.webp",
+   "size": "1024x1024",
+   "ko": "편의점",
+   "ru": "магазин у дома (круглосуточный)",
+   "unit": "t3",
+   "prompt": "Korean convenience store at night. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0c5b6499d3a7a0.webp",
+   "size": "1024x1024",
+   "ko": "맛있어요",
+   "ru": "вкусно",
+   "unit": "h",
+   "prompt": "person enjoying tasty food. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1b58a84a8aeb81.webp",
+   "size": "1024x1024",
+   "ko": "금연",
+   "ru": "курить запрещено",
+   "unit": "h",
+   "prompt": "no smoking sign. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/02e4c99e5e4a1d.webp",
+   "size": "1024x1024",
+   "ko": "감사합니다",
+   "ru": "спасибо",
+   "unit": "t1",
+   "prompt": "person bowing slightly in thanks. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/036fbd95749c74.webp",
+   "size": "1024x1024",
+   "ko": "죄송합니다",
+   "ru": "извините (я виноват)",
+   "unit": "t1",
+   "prompt": "person apologising with a bow. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0d0ba2016cd901.webp",
+   "size": "1024x1024",
+   "ko": "괜찮아요",
+   "ru": "ничего страшного; не нужно",
+   "unit": "h",
+   "prompt": "person waving hand politely: it's fine. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1f0d6d3732f12e.webp",
+   "size": "1024x1024",
+   "ko": "좋아요",
+   "ru": "хорошо, нравится",
+   "unit": "h",
+   "prompt": "thumbs up. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0da85c0d82623b.webp",
+   "size": "1024x1024",
+   "ko": "안녕하세요",
+   "ru": "здравствуйте",
+   "unit": "t1",
+   "prompt": "two people greeting each other. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/09757dc8a59919.webp",
+   "size": "1024x1024",
+   "ko": "있어요",
+   "ru": "есть, имеется",
+   "unit": "h",
+   "prompt": "item present on a shelf. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1a2bf090521e83.webp",
+   "size": "1024x1024",
+   "ko": "없어요",
+   "ru": "нет, отсутствует",
+   "unit": "h",
+   "prompt": "empty shelf. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/146f3b74b1c0f6.webp",
+   "size": "1024x1024",
+   "ko": "영업중",
+   "ru": "открыто (вывеска)",
+   "unit": "h",
+   "prompt": "open sign on a shop door. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1aae269f5466ad.webp",
+   "size": "1024x1024",
+   "ko": "주차",
+   "ru": "парковка",
+   "unit": "h",
+   "prompt": "parking sign. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0c6490d57c960f.webp",
+   "size": "1024x1024",
+   "ko": "러시아",
+   "ru": "Россия",
+   "unit": "t1",
+   "prompt": "map outline of Russia. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0a5c01b5c887cc.webp",
+   "size": "1024x1024",
+   "ko": "반갑습니다",
+   "ru": "приятно познакомиться",
+   "unit": "t1",
+   "prompt": "two people shaking hands. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/16abd0870b8859.webp",
+   "size": "1024x1024",
+   "ko": "외국인",
+   "ru": "иностранец",
+   "unit": "t1",
+   "prompt": "traveller with a backpack and a passport. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/004b7105158696.webp",
+   "size": "1024x1024",
+   "ko": "학생",
+   "ru": "студент, ученик",
+   "unit": "t1",
+   "prompt": "student with a backpack and books. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/034e13bb96a4b2.webp",
+   "size": "1024x1024",
+   "ko": "회사원",
+   "ru": "сотрудник компании",
+   "unit": "t1",
+   "prompt": "office worker with a laptop bag. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/045b8fb429bddf.webp",
+   "size": "1024x1024",
+   "ko": "친구",
+   "ru": "друг, подруга",
+   "unit": "t1",
+   "prompt": "two friends side by side. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1f6a0fd941f6e2.webp",
+   "size": "1024x1024",
+   "ko": "선생님",
+   "ru": "учитель; вежливое обращение",
+   "unit": "t1",
+   "prompt": "teacher at a whiteboard. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0f9e8f82c132bf.webp",
+   "size": "1024x1024",
+   "ko": "천천히",
+   "ru": "медленно",
+   "unit": "t1",
+   "prompt": "turtle walking slowly. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1339dfa5971cba.webp",
+   "size": "1024x1024",
+   "ko": "안녕히 가세요",
+   "ru": "до свидания (тому, кто уходит)",
+   "unit": "t1",
+   "prompt": "person waving goodbye to someone walking away. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0dcb1e2d8c6749.webp",
+   "size": "1024x1024",
+   "ko": "안녕히 계세요",
+   "ru": "до свидания (тому, кто остаётся)",
+   "unit": "t1",
+   "prompt": "person leaving a shop and waving to the clerk who stays. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/10884b4b9af456.webp",
+   "size": "1024x1024",
+   "ko": "천",
+   "ru": "тысяча (1 000)",
+   "unit": "t2",
+   "prompt": "a 1000 Korean won banknote. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0477b036d5aca1.webp",
+   "size": "1024x1024",
+   "ko": "만",
+   "ru": "десять тысяч (10 000)",
+   "unit": "t2",
+   "prompt": "a 10000 Korean won banknote. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/03df6345b0af55.webp",
+   "size": "1024x1024",
+   "ko": "원",
+   "ru": "вона",
+   "unit": "t2",
+   "prompt": "Korean won coins. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/068923ba5937c8.webp",
+   "size": "1024x1024",
+   "ko": "얼마",
+   "ru": "сколько (о цене)",
+   "unit": "t2",
+   "prompt": "price tag with a question mark. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/06c345d86c4647.webp",
+   "size": "1024x1024",
+   "ko": "개",
+   "ru": "штука (счётное слово для вещей)",
+   "unit": "t2",
+   "prompt": "three identical boxes in a row. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1dc8b2eee8d140.webp",
+   "size": "1024x1024",
+   "ko": "명",
+   "ru": "человек (счётное слово для людей)",
+   "unit": "t2",
+   "prompt": "three people standing in a row. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0103c7689529b6.webp",
+   "size": "1024x1024",
+   "ko": "병",
+   "ru": "бутылка (счётное слово)",
+   "unit": "t2",
+   "prompt": "a plastic water bottle. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1e2740642f1c2b.webp",
+   "size": "1024x1024",
+   "ko": "잔",
+   "ru": "чашка, стакан (счётное слово)",
+   "unit": "t2",
+   "prompt": "a coffee cup. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/09ebefe5fe4edd.webp",
+   "size": "1024x1024",
+   "ko": "현금",
+   "ru": "наличные",
+   "unit": "t2",
+   "prompt": "hand holding paper banknotes. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0c7226b3963b96.webp",
+   "size": "1024x1024",
+   "ko": "전화번호",
+   "ru": "номер телефона",
+   "unit": "t2",
+   "prompt": "smartphone showing a phone number. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0ca2dd707ca784.webp",
+   "size": "1024x1024",
+   "ko": "어서 오세요",
+   "ru": "добро пожаловать",
+   "unit": "t3",
+   "prompt": "convenience store clerk greeting a customer at the door. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1dd3a365a3361a.webp",
+   "size": "1024x1024",
+   "ko": "봉투",
+   "ru": "пакет",
+   "unit": "t3",
+   "prompt": "a shopping bag with groceries. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0ecf5815480620.webp",
+   "size": "1024x1024",
+   "ko": "영수증",
+   "ru": "чек",
+   "unit": "t3",
+   "prompt": "a paper receipt. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0f8456a46fd13e.webp",
+   "size": "1024x1024",
+   "ko": "계산",
+   "ru": "оплата, расчёт",
+   "unit": "t3",
+   "prompt": "cash register at a store counter. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/155972927f5614.webp",
+   "size": "1024x1024",
+   "ko": "빵",
+   "ru": "хлеб, булочка",
+   "unit": "t3",
+   "prompt": "a loaf of bread. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1c31fdc83b36ec.webp",
+   "size": "1024x1024",
+   "ko": "라면",
+   "ru": "рамён, лапша быстрого приготовления",
+   "unit": "t3",
+   "prompt": "a bowl of Korean instant ramyeon. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0ffc5a08057b8a.webp",
+   "size": "1024x1024",
+   "ko": "김밥",
+   "ru": "кимбап (рулет из риса)",
+   "unit": "t3",
+   "prompt": "sliced Korean gimbap roll. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1e99768e37c4a4.webp",
+   "size": "1024x1024",
+   "ko": "도시락",
+   "ru": "готовый обед в коробке",
+   "unit": "t3",
+   "prompt": "a Korean convenience store lunch box. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/117eea6703b1cc.webp",
+   "size": "1024x1024",
+   "ko": "음료수",
+   "ru": "напиток",
+   "unit": "t3",
+   "prompt": "bottles and cans of soft drinks in a fridge. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/044fbd6022a8a8.webp",
+   "size": "1024x1024",
+   "ko": "맥주",
+   "ru": "пиво",
+   "unit": "t3",
+   "prompt": "a can of beer. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/08f47974e5c61a.webp",
+   "size": "1024x1024",
+   "ko": "계란",
+   "ru": "яйца",
+   "unit": "t3",
+   "prompt": "a carton of eggs. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1956138417ba97.webp",
+   "size": "1024x1024",
+   "ko": "쓰레기봉투",
+   "ru": "мусорный пакет",
+   "unit": "t3",
+   "prompt": "a Korean standard garbage bag. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0e1c93d68d98e5.webp",
+   "size": "1024x1024",
+   "ko": "데워 드릴까요?",
+   "ru": "вам разогреть?",
+   "unit": "t3",
+   "prompt": "clerk putting a lunch box into a microwave. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1b1c8d5214fc54.webp",
+   "size": "1024x1024",
+   "ko": "젓가락",
+   "ru": "палочки для еды",
+   "unit": "t3",
+   "prompt": "a pair of chopsticks. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0c625f95f3d58d.webp",
+   "size": "1024x1024",
+   "ko": "할인",
+   "ru": "скидка",
+   "unit": "t3",
+   "prompt": "a red discount tag. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1607bcc984f33b.webp",
+   "size": "1024x1024",
+   "ko": "품절",
+   "ru": "нет в наличии, распродано",
+   "unit": "t3",
+   "prompt": "an empty store shelf with a sold out sign. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/16179ab500a8e0.webp",
+   "size": "1024x1024",
+   "ko": "카페",
+   "ru": "кафе, кофейня",
+   "unit": "t4",
+   "prompt": "a cozy Korean coffee shop interior. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/176da0fe11cd9a.webp",
+   "size": "1024x1024",
+   "ko": "아메리카노",
+   "ru": "американо",
+   "unit": "t4",
+   "prompt": "a tall iced americano in a plastic cup. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0642e31716cee2.webp",
+   "size": "1024x1024",
+   "ko": "라떼",
+   "ru": "латте",
+   "unit": "t4",
+   "prompt": "a latte with milk foam art. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/02302da536b9aa.webp",
+   "size": "1024x1024",
+   "ko": "주문",
+   "ru": "заказ",
+   "unit": "t4",
+   "prompt": "customer ordering at a cafe counter. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/118c78292d9839.webp",
+   "size": "1024x1024",
+   "ko": "포장",
+   "ru": "с собой, навынос",
+   "unit": "t4",
+   "prompt": "takeaway coffee cups in a paper carrier. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0ae31662d9a13d.webp",
+   "size": "1024x1024",
+   "ko": "진동벨",
+   "ru": "пейджер-звонок для заказа",
+   "unit": "t4",
+   "prompt": "a round cafe pager buzzer on a table. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/118d9bb14c4bf4.webp",
+   "size": "1024x1024",
+   "ko": "자리",
+   "ru": "место, столик",
+   "unit": "t4",
+   "prompt": "an empty restaurant table for two. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/030a18991f4fa2.webp",
+   "size": "1024x1024",
+   "ko": "반찬",
+   "ru": "закуски к рису",
+   "unit": "t4",
+   "prompt": "small Korean side dishes in little bowls. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/12bc77b67cbf7e.webp",
+   "size": "1024x1024",
+   "ko": "비빔밥",
+   "ru": "пибимпап (рис с овощами)",
+   "unit": "t4",
+   "prompt": "a bowl of bibimbap. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/09447e611c8461.webp",
+   "size": "1024x1024",
+   "ko": "김치찌개",
+   "ru": "кимчхи-ччигэ (острый суп с кимчи)",
+   "unit": "t4",
+   "prompt": "a bubbling pot of kimchi stew. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0d49be701a7f56.webp",
+   "size": "1024x1024",
+   "ko": "불고기",
+   "ru": "пулькоги (маринованная говядина)",
+   "unit": "t4",
+   "prompt": "a plate of bulgogi. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/067fe751e93b48.webp",
+   "size": "1024x1024",
+   "ko": "삼겹살",
+   "ru": "самгёпсаль (свиная грудинка на гриле)",
+   "unit": "t4",
+   "prompt": "pork belly slices on a Korean table grill. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1b0d7c4f923c9a.webp",
+   "size": "1024x1024",
+   "ko": "계산할게요",
+   "ru": "счёт, пожалуйста; я заплачу",
+   "unit": "t4",
+   "prompt": "customer paying at a restaurant counter near the exit. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  }
+ ],
+ "scenes": [
+  {
+   "file": "img/scene-t1d1.webp",
+   "size": "1536x1024",
+   "dialogue": "t1d1",
+   "title": "В лифте с соседом",
+   "unit": "t1",
+   "prompt": "Friendly Korean neighbour in his 30s greeting a foreign man in an apartment elevator. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/scene-t1d2.webp",
+   "size": "1536x1024",
+   "dialogue": "t1d2",
+   "title": "Говорите помедленнее",
+   "unit": "t1",
+   "prompt": "Elderly Korean woman chatting warmly with a foreign man near an apartment entrance. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/scene-t2d1.webp",
+   "size": "1536x1024",
+   "dialogue": "t2d1",
+   "title": "Яблоки на рынке",
+   "unit": "t2",
+   "prompt": "Cheerful middle-aged Korean woman selling apples at a traditional market stall to a foreign customer. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/scene-t2d2.webp",
+   "size": "1536x1024",
+   "dialogue": "t2d2",
+   "title": "Сколько вас человек?",
+   "unit": "t2",
+   "prompt": "Restaurant host with a tablet greeting two guests at the entrance of a busy Korean restaurant. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/scene-t3d1.webp",
+   "size": "1536x1024",
+   "dialogue": "t3d1",
+   "title": "На кассе",
+   "unit": "t3",
+   "prompt": "Young Korean convenience store cashier scanning items for a foreign customer at the counter. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/scene-t3d2.webp",
+   "size": "1536x1024",
+   "dialogue": "t3d2",
+   "title": "Где салфетки и «разогреть?»",
+   "unit": "t3",
+   "prompt": "Convenience store clerk pointing toward a shelf while a customer holds a lunch box. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/scene-t4d1.webp",
+   "size": "1536x1024",
+   "dialogue": "t4d1",
+   "title": "Кофе с собой",
+   "unit": "t4",
+   "prompt": "Barista in an apron taking an order from a foreign customer at a modern Korean cafe counter. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/scene-t4d2.webp",
+   "size": "1536x1024",
+   "dialogue": "t4d2",
+   "title": "Обед на двоих",
+   "unit": "t4",
+   "prompt": "Friendly restaurant server in an apron bringing side dishes to two guests at a Korean restaurant table. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  }
+ ],
+ "audio": [
+  {
+   "file": "audio/1854e22abf1ac5.mp3",
+   "text": "아",
+   "where": "хангыль h1a"
+  },
+  {
+   "file": "audio/0f58aca5ab0835.mp3",
+   "text": "어",
+   "where": "хангыль h1a"
+  },
+  {
+   "file": "audio/103807a7517f07.mp3",
+   "text": "오",
+   "where": "хангыль h1a"
+  },
+  {
+   "file": "audio/019eaeb2fb1b2b.mp3",
+   "text": "우",
+   "where": "хангыль h1a"
+  },
+  {
+   "file": "audio/13d856313da25a.mp3",
+   "text": "으",
+   "where": "хангыль h1b"
+  },
+  {
+   "file": "audio/1b4b43883f5eb1.mp3",
+   "text": "이",
+   "where": "хангыль h1b"
+  },
+  {
+   "file": "audio/135c5d94c5ec28.mp3",
+   "text": "애",
+   "where": "хангыль h1b"
+  },
+  {
+   "file": "audio/10deca041d752c.mp3",
+   "text": "에",
+   "where": "хангыль h1b"
+  },
+  {
+   "file": "audio/17ad77780b8f07.mp3",
+   "text": "아이",
+   "where": "хангыль h1b"
+  },
+  {
+   "file": "audio/0b1d7b145526c6.mp3",
+   "text": "오이",
+   "where": "хангыль h1b"
+  },
+  {
+   "file": "audio/16bd4fb32e7fe9.mp3",
+   "text": "가",
+   "where": "хангыль h2a"
+  },
+  {
+   "file": "audio/1f5fa7bc28dc5d.mp3",
+   "text": "나",
+   "where": "хангыль h2a"
+  },
+  {
+   "file": "audio/0c2787a2010177.mp3",
+   "text": "다",
+   "where": "хангыль h2a"
+  },
+  {
+   "file": "audio/1ab67851c396bd.mp3",
+   "text": "라",
+   "where": "хангыль h2a"
+  },
+  {
+   "file": "audio/18895ecdd69ed7.mp3",
+   "text": "마",
+   "where": "хангыль h2a"
+  },
+  {
+   "file": "audio/10392942a0068c.mp3",
+   "text": "너",
+   "where": "хангыль h2a"
+  },
+  {
+   "file": "audio/14d99ef7ca13a2.mp3",
+   "text": "도",
+   "where": "хангыль h2a"
+  },
+  {
+   "file": "audio/191f4d4f7ac962.mp3",
+   "text": "루",
+   "where": "хангыль h2a"
+  },
+  {
+   "file": "audio/1c4837f09146b3.mp3",
+   "text": "미",
+   "where": "хангыль h2a"
+  },
+  {
+   "file": "audio/05467784882b82.mp3",
+   "text": "그",
+   "where": "хангыль h2a"
+  },
+  {
+   "file": "audio/14bc8c4084dd22.mp3",
+   "text": "내",
+   "where": "хангыль h2a"
+  },
+  {
+   "file": "audio/0658c07cf2b527.mp3",
+   "text": "데",
+   "where": "хангыль h2a"
+  },
+  {
+   "file": "audio/0be83a555b8675.mp3",
+   "text": "나무",
+   "where": "хангыль h2a"
+  },
+  {
+   "file": "audio/15948c1ca0b0fb.mp3",
+   "text": "고기",
+   "where": "хангыль h2a"
+  },
+  {
+   "file": "audio/1cb2dc169e0798.mp3",
+   "text": "가게",
+   "where": "хангыль h2a"
+  },
+  {
+   "file": "audio/11de22d7e0f0ff.mp3",
+   "text": "머리",
+   "where": "хангыль h2a"
+  },
+  {
+   "file": "audio/0133ec9cf6881f.mp3",
+   "text": "다리",
+   "where": "хангыль h2a"
+  },
+  {
+   "file": "audio/13113c3e4ec244.mp3",
+   "text": "나라",
+   "where": "хангыль h2a"
+  },
+  {
+   "file": "audio/060c35d75c0cb9.mp3",
+   "text": "어머니",
+   "where": "хангыль h2a"
+  },
+  {
+   "file": "audio/175fa43b84fe1e.mp3",
+   "text": "누구",
+   "where": "хангыль h2a"
+  },
+  {
+   "file": "audio/0904ff14c6309a.mp3",
+   "text": "어디",
+   "where": "хангыль h2a"
+  },
+  {
+   "file": "audio/1d6cf6b05b9cdb.mp3",
+   "text": "네",
+   "where": "хангыль h2a"
+  },
+  {
+   "file": "audio/069e1be2304e0f.mp3",
+   "text": "바",
+   "where": "хангыль h2b"
+  },
+  {
+   "file": "audio/0e40d9501deb7a.mp3",
+   "text": "사",
+   "where": "хангыль h2b"
+  },
+  {
+   "file": "audio/161535692493a8.mp3",
+   "text": "자",
+   "where": "хангыль h2b"
+  },
+  {
+   "file": "audio/0f3d28f9f9d999.mp3",
+   "text": "하",
+   "where": "хангыль h2b"
+  },
+  {
+   "file": "audio/05f4c5a4b14f7b.mp3",
+   "text": "서",
+   "where": "хангыль h2b"
+  },
+  {
+   "file": "audio/1d032c82046536.mp3",
+   "text": "지",
+   "where": "хангыль h2b"
+  },
+  {
+   "file": "audio/09ab3aeef5e35a.mp3",
+   "text": "호",
+   "where": "хангыль h2b"
+  },
+  {
+   "file": "audio/0617fe6afe4a87.mp3",
+   "text": "시",
+   "where": "хангыль h2b"
+  },
+  {
+   "file": "audio/0f7e9600117459.mp3",
+   "text": "주",
+   "where": "хангыль h2b"
+  },
+  {
+   "file": "audio/02b78a3accfd55.mp3",
+   "text": "배",
+   "where": "хангыль h2b"
+  },
+  {
+   "file": "audio/05c5a5dffd67f5.mp3",
+   "text": "해",
+   "where": "хангыль h2b"
+  },
+  {
+   "file": "audio/169e31e53fbfdf.mp3",
+   "text": "버스",
+   "where": "хангыль h2b"
+  },
+  {
+   "file": "audio/1192c521d47f3e.mp3",
+   "text": "바지",
+   "where": "хангыль h2b"
+  },
+  {
+   "file": "audio/14adffc994d620.mp3",
+   "text": "비누",
+   "where": "хангыль h2b"
+  },
+  {
+   "file": "audio/10b8154b2a001e.mp3",
+   "text": "아버지",
+   "where": "хангыль h2b"
+  },
+  {
+   "file": "audio/1cd806c69c1fba.mp3",
+   "text": "하나",
+   "where": "хангыль h2b"
+  },
+  {
+   "file": "audio/1611c08950764a.mp3",
+   "text": "지하",
+   "where": "хангыль h2b"
+  },
+  {
+   "file": "audio/00d63b28fca1a1.mp3",
+   "text": "지도",
+   "where": "хангыль h2b"
+  },
+  {
+   "file": "audio/1df8e820ae7092.mp3",
+   "text": "주스",
+   "where": "хангыль h2b"
+  },
+  {
+   "file": "audio/1b2c7bf3609692.mp3",
+   "text": "모자",
+   "where": "хангыль h2b"
+  },
+  {
+   "file": "audio/072b52fc034049.mp3",
+   "text": "바다",
+   "where": "хангыль h2b"
+  },
+  {
+   "file": "audio/1c1bab868d400e.mp3",
+   "text": "저",
+   "where": "хангыль h2b"
+  },
+  {
+   "file": "audio/118500d95cc16a.mp3",
+   "text": "이거",
+   "where": "хангыль h2b"
+  },
+  {
+   "file": "audio/148eef49816343.mp3",
+   "text": "카",
+   "where": "хангыль h3a"
+  },
+  {
+   "file": "audio/1ff4914c8aac92.mp3",
+   "text": "타",
+   "where": "хангыль h3a"
+  },
+  {
+   "file": "audio/16c4fcdcd8f5ed.mp3",
+   "text": "파",
+   "where": "хангыль h3a"
+  },
+  {
+   "file": "audio/1afd51e3a3baf9.mp3",
+   "text": "차",
+   "where": "хангыль h3a"
+  },
+  {
+   "file": "audio/0a139f16d8d266.mp3",
+   "text": "코",
+   "where": "хангыль h3a"
+  },
+  {
+   "file": "audio/14243559c15aef.mp3",
+   "text": "터",
+   "where": "хангыль h3a"
+  },
+  {
+   "file": "audio/063dac1216f595.mp3",
+   "text": "투",
+   "where": "хангыль h3a"
+  },
+  {
+   "file": "audio/013791b5626475.mp3",
+   "text": "피",
+   "where": "хангыль h3a"
+  },
+  {
+   "file": "audio/1589121400e671.mp3",
+   "text": "포",
+   "where": "хангыль h3a"
+  },
+  {
+   "file": "audio/0d91caa0f045ab.mp3",
+   "text": "치",
+   "where": "хангыль h3a"
+  },
+  {
+   "file": "audio/05eaf1958971b3.mp3",
+   "text": "커피",
+   "where": "хангыль h3a"
+  },
+  {
+   "file": "audio/066a759eec5f7b.mp3",
+   "text": "카드",
+   "where": "хангыль h3a"
+  },
+  {
+   "file": "audio/0c1d85abf609c8.mp3",
+   "text": "토마토",
+   "where": "хангыль h3a"
+  },
+  {
+   "file": "audio/061db18e974af9.mp3",
+   "text": "포도",
+   "where": "хангыль h3a"
+  },
+  {
+   "file": "audio/120d94ec19a7f8.mp3",
+   "text": "피자",
+   "where": "хангыль h3a"
+  },
+  {
+   "file": "audio/083151f1be7416.mp3",
+   "text": "치즈",
+   "where": "хангыль h3a"
+  },
+  {
+   "file": "audio/1bec237d1e62b2.mp3",
+   "text": "아파트",
+   "where": "хангыль h3a"
+  },
+  {
+   "file": "audio/18081295703b66.mp3",
+   "text": "마트",
+   "where": "хангыль h3a"
+  },
+  {
+   "file": "audio/11df5e7f003557.mp3",
+   "text": "티머니",
+   "where": "хангыль h3a"
+  },
+  {
+   "file": "audio/1c43ae091f28af.mp3",
+   "text": "까",
+   "where": "хангыль h3b"
+  },
+  {
+   "file": "audio/125e140940d500.mp3",
+   "text": "따",
+   "where": "хангыль h3b"
+  },
+  {
+   "file": "audio/044ad454c57563.mp3",
+   "text": "빠",
+   "where": "хангыль h3b"
+  },
+  {
+   "file": "audio/0b446c143b8999.mp3",
+   "text": "싸",
+   "where": "хангыль h3b"
+  },
+  {
+   "file": "audio/032613d9382e2a.mp3",
+   "text": "짜",
+   "where": "хангыль h3b"
+  },
+  {
+   "file": "audio/09e462a4cf5c1f.mp3",
+   "text": "또",
+   "where": "хангыль h3b"
+  },
+  {
+   "file": "audio/188f20f2264ec2.mp3",
+   "text": "끼",
+   "where": "хангыль h3b"
+  },
+  {
+   "file": "audio/1016484ec63ce4.mp3",
+   "text": "쓰",
+   "where": "хангыль h3b"
+  },
+  {
+   "file": "audio/1ab71b4000539c.mp3",
+   "text": "아빠",
+   "where": "хангыль h3b"
+  },
+  {
+   "file": "audio/1ef80e092e24c5.mp3",
+   "text": "오빠",
+   "where": "хангыль h3b"
+  },
+  {
+   "file": "audio/1844533a8c3f25.mp3",
+   "text": "토끼",
+   "where": "хангыль h3b"
+  },
+  {
+   "file": "audio/0397d67b87cb12.mp3",
+   "text": "찌개",
+   "where": "хангыль h3b"
+  },
+  {
+   "file": "audio/165828c0af74f0.mp3",
+   "text": "쓰레기",
+   "where": "хангыль h3b"
+  },
+  {
+   "file": "audio/036b987843f0f6.mp3",
+   "text": "비싸다",
+   "where": "хангыль h3b"
+  },
+  {
+   "file": "audio/14be37ae1e9226.mp3",
+   "text": "싸다",
+   "where": "хангыль h3b"
+  },
+  {
+   "file": "audio/1ba65fff9ff38d.mp3",
+   "text": "야",
+   "where": "хангыль h4a"
+  },
+  {
+   "file": "audio/18843a2bfcdffd.mp3",
+   "text": "여",
+   "where": "хангыль h4a"
+  },
+  {
+   "file": "audio/1b1eb2cbeb1ddd.mp3",
+   "text": "요",
+   "where": "хангыль h4a"
+  },
+  {
+   "file": "audio/11e344e1036922.mp3",
+   "text": "유",
+   "where": "хангыль h4a"
+  },
+  {
+   "file": "audio/02420b73217645.mp3",
+   "text": "얘",
+   "where": "хангыль h4a"
+  },
+  {
+   "file": "audio/0fc22fb5556ae7.mp3",
+   "text": "예",
+   "where": "хангыль h4a"
+  },
+  {
+   "file": "audio/16a0679dc698ac.mp3",
+   "text": "뉴",
+   "where": "хангыль h4a"
+  },
+  {
+   "file": "audio/1518dbc7885e8a.mp3",
+   "text": "료",
+   "where": "хангыль h4a"
+  },
+  {
+   "file": "audio/1727c15962d307.mp3",
+   "text": "벼",
+   "where": "хангыль h4a"
+  },
+  {
+   "file": "audio/1793971ad03763.mp3",
+   "text": "우유",
+   "where": "хангыль h4a"
+  },
+  {
+   "file": "audio/06b31f5c0eae37.mp3",
+   "text": "여자",
+   "where": "хангыль h4a"
+  },
+  {
+   "file": "audio/1a620d1dac3c73.mp3",
+   "text": "요리",
+   "where": "хангыль h4a"
+  },
+  {
+   "file": "audio/1cf22194da941b.mp3",
+   "text": "메뉴",
+   "where": "хангыль h4a"
+  },
+  {
+   "file": "audio/0755060d0682fe.mp3",
+   "text": "휴지",
+   "where": "хангыль h4a"
+  },
+  {
+   "file": "audio/1125fab6a74c58.mp3",
+   "text": "여기",
+   "where": "хангыль h4a"
+  },
+  {
+   "file": "audio/0690db17e898fa.mp3",
+   "text": "주세요",
+   "where": "хангыль h4a"
+  },
+  {
+   "file": "audio/08f344e90006e1.mp3",
+   "text": "아니요",
+   "where": "хангыль h4a"
+  },
+  {
+   "file": "audio/0319e396e5a7f9.mp3",
+   "text": "저기요",
+   "where": "хангыль h4a"
+  },
+  {
+   "file": "audio/1f5d77f4234949.mp3",
+   "text": "무료",
+   "where": "хангыль h4a"
+  },
+  {
+   "file": "audio/165d9ecfe45474.mp3",
+   "text": "유료",
+   "where": "хангыль h4a"
+  },
+  {
+   "file": "audio/10d9e12bf9cffd.mp3",
+   "text": "시계",
+   "where": "хангыль h4a"
+  },
+  {
+   "file": "audio/1ab316c5285637.mp3",
+   "text": "와",
+   "where": "хангыль h4b"
+  },
+  {
+   "file": "audio/1d4efbba62bfc5.mp3",
+   "text": "워",
+   "where": "хангыль h4b"
+  },
+  {
+   "file": "audio/1ed5bb15d00eba.mp3",
+   "text": "외",
+   "where": "хангыль h4b"
+  },
+  {
+   "file": "audio/055c7c08f33a6a.mp3",
+   "text": "위",
+   "where": "хангыль h4b"
+  },
+  {
+   "file": "audio/0208e6f9f06758.mp3",
+   "text": "의",
+   "where": "хангыль h4b"
+  },
+  {
+   "file": "audio/02fece4dd18fe8.mp3",
+   "text": "과",
+   "where": "хангыль h4b"
+  },
+  {
+   "file": "audio/1c6c83cf628b0b.mp3",
+   "text": "뭐",
+   "where": "хангыль h4b"
+  },
+  {
+   "file": "audio/1771f8aefc011a.mp3",
+   "text": "회",
+   "where": "хангыль h4b"
+  },
+  {
+   "file": "audio/01100ab25ea73c.mp3",
+   "text": "사과",
+   "where": "хангыль h4b"
+  },
+  {
+   "file": "audio/02f87f83c4157a.mp3",
+   "text": "과자",
+   "where": "хангыль h4b"
+  },
+  {
+   "file": "audio/054e158fc6bf7b.mp3",
+   "text": "의사",
+   "where": "хангыль h4b"
+  },
+  {
+   "file": "audio/1b41ffcd3fad00.mp3",
+   "text": "의자",
+   "where": "хангыль h4b"
+  },
+  {
+   "file": "audio/0b3e05a3fd69da.mp3",
+   "text": "회사",
+   "where": "хангыль h4b"
+  },
+  {
+   "file": "audio/1bfd4f2ebdd553.mp3",
+   "text": "왜",
+   "where": "хангыль h4b"
+  },
+  {
+   "file": "audio/12b2b7c2e58593.mp3",
+   "text": "뒤",
+   "where": "хангыль h4b"
+  },
+  {
+   "file": "audio/14789f7b652229.mp3",
+   "text": "매워요",
+   "where": "хангыль h4b"
+  },
+  {
+   "file": "audio/0949740a75e31c.mp3",
+   "text": "더워요",
+   "where": "хангыль h4b"
+  },
+  {
+   "file": "audio/09c0cd62c466e8.mp3",
+   "text": "추워요",
+   "where": "хангыль h4b"
+  },
+  {
+   "file": "audio/1aad7c5a569e36.mp3",
+   "text": "한",
+   "where": "хангыль h5a"
+  },
+  {
+   "file": "audio/1dd6448347986b.mp3",
+   "text": "밥",
+   "where": "хангыль h5a"
+  },
+  {
+   "file": "audio/0f818c21f1a691.mp3",
+   "text": "물",
+   "where": "хангыль h5a"
+  },
+  {
+   "file": "audio/17bb86a6306b42.mp3",
+   "text": "방",
+   "where": "хангыль h5a"
+  },
+  {
+   "file": "audio/0023030ecfe5b0.mp3",
+   "text": "옷",
+   "where": "хангыль h5a"
+  },
+  {
+   "file": "audio/17ac94a6646887.mp3",
+   "text": "약",
+   "where": "хангыль h5a"
+  },
+  {
+   "file": "audio/07ac925a0bce76.mp3",
+   "text": "집",
+   "where": "хангыль h5a"
+  },
+  {
+   "file": "audio/05c985c58241d5.mp3",
+   "text": "김",
+   "where": "хангыль h5a"
+  },
+  {
+   "file": "audio/023ec73d317e31.mp3",
+   "text": "돈",
+   "where": "хангыль h5a"
+  },
+  {
+   "file": "audio/150e00ff8bc247.mp3",
+   "text": "문",
+   "where": "хангыль h5a"
+  },
+  {
+   "file": "audio/01df72f32bbc69.mp3",
+   "text": "김치",
+   "where": "хангыль h5a"
+  },
+  {
+   "file": "audio/16c60577fa1d9d.mp3",
+   "text": "한국",
+   "where": "хангыль h5a"
+  },
+  {
+   "file": "audio/0a2adf7e52d343.mp3",
+   "text": "사람",
+   "where": "хангыль h5a"
+  },
+  {
+   "file": "audio/1adca4756398f4.mp3",
+   "text": "이름",
+   "where": "хангыль h5a"
+  },
+  {
+   "file": "audio/01c632cb86a0c8.mp3",
+   "text": "병원",
+   "where": "хангыль h5a"
+  },
+  {
+   "file": "audio/0a4cdc57b9a658.mp3",
+   "text": "약국",
+   "where": "хангыль h5a"
+  },
+  {
+   "file": "audio/1a51a217ac480c.mp3",
+   "text": "은행",
+   "where": "хангыль h5a"
+  },
+  {
+   "file": "audio/1978813d101707.mp3",
+   "text": "식당",
+   "where": "хангыль h5a"
+  },
+  {
+   "file": "audio/11762554f213e0.mp3",
+   "text": "출구",
+   "where": "хангыль h5a"
+  },
+  {
+   "file": "audio/1880eca5b534fc.mp3",
+   "text": "입구",
+   "where": "хангыль h5a"
+  },
+  {
+   "file": "audio/05ab677d18f926.mp3",
+   "text": "화장실",
+   "where": "хангыль h5a"
+  },
+  {
+   "file": "audio/0e40f6f710ded1.mp3",
+   "text": "지하철",
+   "where": "хангыль h5a"
+  },
+  {
+   "file": "audio/066f52df6362a6.mp3",
+   "text": "역",
+   "where": "хангыль h5a"
+  },
+  {
+   "file": "audio/1612e795049e12.mp3",
+   "text": "시장",
+   "where": "хангыль h5a"
+  },
+  {
+   "file": "audio/1a20988e2c7cd0.mp3",
+   "text": "한국어",
+   "where": "хангыль h5b"
+  },
+  {
+   "file": "audio/1ae7995f342499.mp3",
+   "text": "편의점",
+   "where": "хангыль h5b"
+  },
+  {
+   "file": "audio/0c5b6499d3a7a0.mp3",
+   "text": "맛있어요",
+   "where": "хангыль h5b"
+  },
+  {
+   "file": "audio/1b58a84a8aeb81.mp3",
+   "text": "금연",
+   "where": "хангыль h5b"
+  },
+  {
+   "file": "audio/02e4c99e5e4a1d.mp3",
+   "text": "감사합니다",
+   "where": "хангыль h5b"
+  },
+  {
+   "file": "audio/036fbd95749c74.mp3",
+   "text": "죄송합니다",
+   "where": "хангыль h5b"
+  },
+  {
+   "file": "audio/0d0ba2016cd901.mp3",
+   "text": "괜찮아요",
+   "where": "хангыль h5b"
+  },
+  {
+   "file": "audio/1f0d6d3732f12e.mp3",
+   "text": "좋아요",
+   "where": "хангыль h5b"
+  },
+  {
+   "file": "audio/0da85c0d82623b.mp3",
+   "text": "안녕하세요",
+   "where": "хангыль h5b"
+  },
+  {
+   "file": "audio/09757dc8a59919.mp3",
+   "text": "있어요",
+   "where": "хангыль h5b"
+  },
+  {
+   "file": "audio/1a2bf090521e83.mp3",
+   "text": "없어요",
+   "where": "хангыль h5b"
+  },
+  {
+   "file": "audio/146f3b74b1c0f6.mp3",
+   "text": "영업중",
+   "where": "хангыль h5b"
+  },
+  {
+   "file": "audio/1aae269f5466ad.mp3",
+   "text": "주차",
+   "where": "хангыль h5b"
+  },
+  {
+   "file": "audio/1897d2f4082f23.mp3",
+   "text": "안녕하세요? 저는 사샤예요.",
+   "where": "t1"
+  },
+  {
+   "file": "audio/0c4149110cf80a.mp3",
+   "text": "네, 학생이에요.",
+   "where": "t1"
+  },
+  {
+   "file": "audio/1725103e39ddf8.mp3",
+   "text": "아니요, 괜찮아요.",
+   "where": "t1"
+  },
+  {
+   "file": "audio/034e1b1cd11b16.mp3",
+   "text": "네, 감사합니다.",
+   "where": "t1"
+  },
+  {
+   "file": "audio/036048bf2aaab6.mp3",
+   "text": "늦어서 죄송합니다.",
+   "where": "t1"
+  },
+  {
+   "file": "audio/11480b9b0dce7c.mp3",
+   "text": "네, 괜찮아요.",
+   "where": "t1"
+  },
+  {
+   "file": "audio/101e041b5e6609.mp3",
+   "text": "저는 사샤예요.",
+   "where": "t1"
+  },
+  {
+   "file": "audio/0ea1df99fa813d.mp3",
+   "text": "이름이 뭐예요?",
+   "where": "t1"
+  },
+  {
+   "file": "audio/0a623e41f14edb.mp3",
+   "text": "러시아 사람이에요.",
+   "where": "t1"
+  },
+  {
+   "file": "audio/0c6490d57c960f.mp3",
+   "text": "러시아",
+   "where": "t1"
+  },
+  {
+   "file": "audio/1a16afdafe8b64.mp3",
+   "text": "러시아에서 왔어요.",
+   "where": "t1"
+  },
+  {
+   "file": "audio/1efb4747b7f8e9.mp3",
+   "text": "한국 사람이에요?",
+   "where": "t1"
+  },
+  {
+   "file": "audio/0a5c01b5c887cc.mp3",
+   "text": "반갑습니다",
+   "where": "t1"
+  },
+  {
+   "file": "audio/0d35b66c6435d5.mp3",
+   "text": "만나서 반갑습니다.",
+   "where": "t1"
+  },
+  {
+   "file": "audio/16abd0870b8859.mp3",
+   "text": "외국인",
+   "where": "t1"
+  },
+  {
+   "file": "audio/076688f17d792d.mp3",
+   "text": "저는 외국인이에요.",
+   "where": "t1"
+  },
+  {
+   "file": "audio/004b7105158696.mp3",
+   "text": "학생",
+   "where": "t1"
+  },
+  {
+   "file": "audio/1dd9d6382226a4.mp3",
+   "text": "학생이에요?",
+   "where": "t1"
+  },
+  {
+   "file": "audio/034e13bb96a4b2.mp3",
+   "text": "회사원",
+   "where": "t1"
+  },
+  {
+   "file": "audio/06268790f7725d.mp3",
+   "text": "저는 회사원이에요.",
+   "where": "t1"
+  },
+  {
+   "file": "audio/045b8fb429bddf.mp3",
+   "text": "친구",
+   "where": "t1"
+  },
+  {
+   "file": "audio/06efdf35cf8920.mp3",
+   "text": "제 친구예요.",
+   "where": "t1"
+  },
+  {
+   "file": "audio/1f6a0fd941f6e2.mp3",
+   "text": "선생님",
+   "where": "t1"
+  },
+  {
+   "file": "audio/0ceb6d3c3ed223.mp3",
+   "text": "선생님, 안녕하세요?",
+   "where": "t1"
+  },
+  {
+   "file": "audio/15d27d636afa94.mp3",
+   "text": "씨",
+   "where": "t1"
+  },
+  {
+   "file": "audio/160c09e930a5f9.mp3",
+   "text": "민수 씨, 안녕하세요?",
+   "where": "t1"
+  },
+  {
+   "file": "audio/0c020ebb14ee60.mp3",
+   "text": "한국어 조금 해요.",
+   "where": "t1"
+  },
+  {
+   "file": "audio/092246c46d09fc.mp3",
+   "text": "러시아어",
+   "where": "t1"
+  },
+  {
+   "file": "audio/117f94b9deb3fe.mp3",
+   "text": "러시아어 해요?",
+   "where": "t1"
+  },
+  {
+   "file": "audio/1723647a72129b.mp3",
+   "text": "영어",
+   "where": "t1"
+  },
+  {
+   "file": "audio/0ceb6c05c7daac.mp3",
+   "text": "영어 돼요?",
+   "where": "t1"
+  },
+  {
+   "file": "audio/19b634bd7f04b5.mp3",
+   "text": "조금",
+   "where": "t1"
+  },
+  {
+   "file": "audio/1e4c8cf793410f.mp3",
+   "text": "조금 알아요.",
+   "where": "t1"
+  },
+  {
+   "file": "audio/061a181f5ef437.mp3",
+   "text": "잘",
+   "where": "t1"
+  },
+  {
+   "file": "audio/1999dab76326b5.mp3",
+   "text": "한국어 잘 못해요.",
+   "where": "t1"
+  },
+  {
+   "file": "audio/0f9e8f82c132bf.mp3",
+   "text": "천천히",
+   "where": "t1"
+  },
+  {
+   "file": "audio/0abe145c85d130.mp3",
+   "text": "천천히 말해 주세요.",
+   "where": "t1"
+  },
+  {
+   "file": "audio/0861818cb48855.mp3",
+   "text": "다시",
+   "where": "t1"
+  },
+  {
+   "file": "audio/1f9a2e8b1f4b7c.mp3",
+   "text": "다시 말해 주세요.",
+   "where": "t1"
+  },
+  {
+   "file": "audio/094bcee5b9224f.mp3",
+   "text": "말해 주세요",
+   "where": "t1"
+  },
+  {
+   "file": "audio/03136d20d03f75.mp3",
+   "text": "몰라요",
+   "where": "t1"
+  },
+  {
+   "file": "audio/0330bb0fce05f6.mp3",
+   "text": "잘 몰라요.",
+   "where": "t1"
+  },
+  {
+   "file": "audio/06bd6fbbbb0709.mp3",
+   "text": "알아요",
+   "where": "t1"
+  },
+  {
+   "file": "audio/1bd60f0268c8a9.mp3",
+   "text": "네, 알아요.",
+   "where": "t1"
+  },
+  {
+   "file": "audio/13e7013e2c5c92.mp3",
+   "text": "모르겠어요",
+   "where": "t1"
+  },
+  {
+   "file": "audio/041fe46ad9c4a2.mp3",
+   "text": "잘 모르겠어요.",
+   "where": "t1"
+  },
+  {
+   "file": "audio/0ee243cdd343a9.mp3",
+   "text": "저기요, 이거 뭐예요?",
+   "where": "t1"
+  },
+  {
+   "file": "audio/141f4637cfb422.mp3",
+   "text": "잠시만요",
+   "where": "t1"
+  },
+  {
+   "file": "audio/0d350965846141.mp3",
+   "text": "잠시만요, 내릴게요.",
+   "where": "t1"
+  },
+  {
+   "file": "audio/1339dfa5971cba.mp3",
+   "text": "안녕히 가세요",
+   "where": "t1"
+  },
+  {
+   "file": "audio/18058501bff347.mp3",
+   "text": "네, 안녕히 가세요.",
+   "where": "t1"
+  },
+  {
+   "file": "audio/0dcb1e2d8c6749.mp3",
+   "text": "안녕히 계세요",
+   "where": "t1"
+  },
+  {
+   "file": "audio/08619462efa287.mp3",
+   "text": "감사합니다. 안녕히 계세요.",
+   "where": "t1"
+  },
+  {
+   "file": "audio/108cd4561a1f56.mp3",
+   "text": "고맙습니다",
+   "where": "t1"
+  },
+  {
+   "file": "audio/050a8dddbb534f.mp3",
+   "text": "정말 고맙습니다.",
+   "where": "t1"
+  },
+  {
+   "file": "audio/17421f5037f363.mp3",
+   "text": "이거 뭐예요?",
+   "where": "t1"
+  },
+  {
+   "file": "audio/02b46af4324e73.mp3",
+   "text": "이거 주세요.",
+   "where": "t1"
+  },
+  {
+   "file": "audio/15b00e46187d81.mp3",
+   "text": "누구예요?",
+   "where": "t1"
+  },
+  {
+   "file": "audio/0f2ece54f57755.mp3",
+   "text": "화장실이 어디예요?",
+   "where": "t1"
+  },
+  {
+   "file": "audio/0c54ff7b80767c.mp3",
+   "text": "학생이에요.",
+   "where": "t1"
+  },
+  {
+   "file": "audio/129d6f4add7104.mp3",
+   "text": "사샤예요.",
+   "where": "t1"
+  },
+  {
+   "file": "audio/1c2143193de522.mp3",
+   "text": "이름은 사샤예요.",
+   "where": "t1"
+  },
+  {
+   "file": "audio/0e32e8b5aeba1e.mp3",
+   "text": "이거는 뭐예요?",
+   "where": "t1"
+  },
+  {
+   "file": "audio/1bfa71f0008246.mp3",
+   "text": "민수 씨는 학생이에요?",
+   "where": "t1"
+  },
+  {
+   "file": "audio/1a959d52c29e32.mp3",
+   "text": "학생이 아니에요.",
+   "where": "t1"
+  },
+  {
+   "file": "audio/07dcee2c34d176.mp3",
+   "text": "저는 한국 사람이 아니에요.",
+   "where": "t1"
+  },
+  {
+   "file": "audio/1dfeb73a81b0ec.mp3",
+   "text": "제 친구가 아니에요.",
+   "where": "t1"
+  },
+  {
+   "file": "audio/11171b650e8b4d.mp3",
+   "text": "아니에요.",
+   "where": "t1"
+  },
+  {
+   "file": "audio/13f41f95d10a69.mp3",
+   "text": "안녕하세요?",
+   "where": "t1 t1d1"
+  },
+  {
+   "file": "audio/0e4b7009ec3698.mp3",
+   "text": "네, 안녕하세요.",
+   "where": "t1 t1d1"
+  },
+  {
+   "file": "audio/0621a7dda2e66d.mp3",
+   "text": "어느 나라 사람이에요?",
+   "where": "t1 t1d1"
+  },
+  {
+   "file": "audio/1fd2c011ecfc3b.mp3",
+   "text": "저는 러시아 사람이에요.",
+   "where": "t1 t1d1"
+  },
+  {
+   "file": "audio/01299fef9c0138.mp3",
+   "text": "아, 그래요? 저는 김민수예요.",
+   "where": "t1 t1d1"
+  },
+  {
+   "file": "audio/01d52e0773adbc.mp3",
+   "text": "저는 사샤예요. 반갑습니다.",
+   "where": "t1 t1d1"
+  },
+  {
+   "file": "audio/111784a20569a1.mp3",
+   "text": "반갑습니다. 학생이에요?",
+   "where": "t1 t1d1"
+  },
+  {
+   "file": "audio/0fbffd958e4121.mp3",
+   "text": "아니요, 학생이 아니에요. 회사원이에요.",
+   "where": "t1 t1d1"
+  },
+  {
+   "file": "audio/1181b04dfac377.mp3",
+   "text": "한국어 잘하시네요!",
+   "where": "t1 t1d2"
+  },
+  {
+   "file": "audio/0833d616d5dba7.mp3",
+   "text": "아니에요. 조금 해요.",
+   "where": "t1 t1d2"
+  },
+  {
+   "file": "audio/1e6fe04b0676f0.mp3",
+   "text": "한국에서 무슨 일 하세요?",
+   "where": "t1 t1d2"
+  },
+  {
+   "file": "audio/064ffa80bd245e.mp3",
+   "text": "죄송합니다. 잘 모르겠어요. 천천히 말해 주세요.",
+   "where": "t1 t1d2"
+  },
+  {
+   "file": "audio/126d103a1ea4cc.mp3",
+   "text": "아, 네. 학생이에요? 회사원이에요?",
+   "where": "t1 t1d2"
+  },
+  {
+   "file": "audio/0b90924258db61.mp3",
+   "text": "아, 저는 회사원이에요.",
+   "where": "t1 t1d2"
+  },
+  {
+   "file": "audio/1d1919cb694a50.mp3",
+   "text": "아, 그래요? 안녕히 가세요.",
+   "where": "t1 t1d2"
+  },
+  {
+   "file": "audio/095584739ff73a.mp3",
+   "text": "네, 안녕히 계세요.",
+   "where": "t1 t1d2"
+  },
+  {
+   "file": "audio/198e952fac8b76.mp3",
+   "text": "죄송합니다!",
+   "where": "t1s2"
+  },
+  {
+   "file": "audio/0e8ac37563e5f3.mp3",
+   "text": "괜찮아요.",
+   "where": "t1s2"
+  },
+  {
+   "file": "audio/0794c2e8a76d4a.mp3",
+   "text": "이에요",
+   "where": "t1s4"
+  },
+  {
+   "file": "audio/1d886a85159bef.mp3",
+   "text": "예요",
+   "where": "t1s4"
+  },
+  {
+   "file": "audio/064e40cf5eab84.mp3",
+   "text": "러시아 사람이에요",
+   "where": "t1s4"
+  },
+  {
+   "file": "audio/19a39bda3b26f4.mp3",
+   "text": "는",
+   "where": "t1s6"
+  },
+  {
+   "file": "audio/09ce5ff0c311ab.mp3",
+   "text": "은",
+   "where": "t1s6"
+  },
+  {
+   "file": "audio/06ffba0bca12ab.mp3",
+   "text": "저는 외국인이에요",
+   "where": "t1s6"
+  },
+  {
+   "file": "audio/0eb8be1412b685.mp3",
+   "text": "이름은 사샤예요",
+   "where": "t1s6"
+  },
+  {
+   "file": "audio/07abca9c9a06c0.mp3",
+   "text": "저는 김민수예요.",
+   "where": "t1s7"
+  },
+  {
+   "file": "audio/0f4ec64e6c8fb5.mp3",
+   "text": "아니요, 회사원이에요.",
+   "where": "t1s7"
+  },
+  {
+   "file": "audio/17fe74e14f3a79.mp3",
+   "text": "천천히 말해 주세요",
+   "where": "t1s10"
+  },
+  {
+   "file": "audio/12f41e99868c43.mp3",
+   "text": "다시 말해 주세요",
+   "where": "t1s10"
+  },
+  {
+   "file": "audio/16b149356d11aa.mp3",
+   "text": "외국인등록증 있으세요?",
+   "where": "t1s10"
+  },
+  {
+   "file": "audio/1ebc572462c94c.mp3",
+   "text": "죄송합니다. 잘 모르겠어요.",
+   "where": "t1s10"
+  },
+  {
+   "file": "audio/07bc765ef736b4.mp3",
+   "text": "친구가 아니에요.",
+   "where": "t1s11"
+  },
+  {
+   "file": "audio/13ec9de1b08e2b.mp3",
+   "text": "아니에요",
+   "where": "t1s11"
+  },
+  {
+   "file": "audio/144714967bb520.mp3",
+   "text": "아니요, 러시아 사람이에요.",
+   "where": "t1s11"
+  },
+  {
+   "file": "audio/15dac28dd8b700.mp3",
+   "text": "저는 학생이 아니에요",
+   "where": "t1s11"
+  },
+  {
+   "file": "audio/0ff2d18b1db4ce.mp3",
+   "text": "안녕하세요? 저는 박지훈이에요.",
+   "where": "t1s14"
+  },
+  {
+   "file": "audio/0430759b797bdf.mp3",
+   "text": "안녕하세요? 저는 사샤예요. 반갑습니다.",
+   "where": "t1s14"
+  },
+  {
+   "file": "audio/07e3d48a231cac.mp3",
+   "text": "죄송합니다. 천천히 말해 주세요",
+   "where": "t1s14"
+  },
+  {
+   "file": "audio/0507987b1e685c.mp3",
+   "text": "저는 학생이 아니에요. 회사원이에요.",
+   "where": "t1s14"
+  },
+  {
+   "file": "audio/03c3912dbe770f.mp3",
+   "text": "저는 러시아 사람이에요",
+   "where": "t1 шпаргалка"
+  },
+  {
+   "file": "audio/0c99f39c875761.mp3",
+   "text": "한국어 잘 못해요",
+   "where": "t1 шпаргалка"
+  },
+  {
+   "file": "audio/1059ad11b2feae.mp3",
+   "text": "잘 모르겠어요",
+   "where": "t1 шпаргалка"
+  },
+  {
+   "file": "audio/0eed6e87e1af23.mp3",
+   "text": "일",
+   "where": "t2"
+  },
+  {
+   "file": "audio/0cb7af917798b6.mp3",
+   "text": "일 번 출구예요.",
+   "where": "t2"
+  },
+  {
+   "file": "audio/1d7804cb1d5353.mp3",
+   "text": "이천 원이에요.",
+   "where": "t2"
+  },
+  {
+   "file": "audio/1aa3fe5085e623.mp3",
+   "text": "삼",
+   "where": "t2"
+  },
+  {
+   "file": "audio/149c4f22811bf9.mp3",
+   "text": "삼 번 출구예요.",
+   "where": "t2"
+  },
+  {
+   "file": "audio/0b1709555740d2.mp3",
+   "text": "사천 원이에요.",
+   "where": "t2"
+  },
+  {
+   "file": "audio/081d7171c0f7a2.mp3",
+   "text": "오 번 출구예요.",
+   "where": "t2"
+  },
+  {
+   "file": "audio/17e3b1ba98ada3.mp3",
+   "text": "육",
+   "where": "t2"
+  },
+  {
+   "file": "audio/1ffd91f960aed9.mp3",
+   "text": "육천 원이에요.",
+   "where": "t2"
+  },
+  {
+   "file": "audio/096c326d6b42bb.mp3",
+   "text": "칠",
+   "where": "t2"
+  },
+  {
+   "file": "audio/065c17f41f8835.mp3",
+   "text": "칠 번 출구예요.",
+   "where": "t2"
+  },
+  {
+   "file": "audio/0be7a77e58c0a8.mp3",
+   "text": "팔",
+   "where": "t2"
+  },
+  {
+   "file": "audio/1e6484de1b5d57.mp3",
+   "text": "팔천 원이에요.",
+   "where": "t2"
+  },
+  {
+   "file": "audio/14638440d54324.mp3",
+   "text": "구",
+   "where": "t2"
+  },
+  {
+   "file": "audio/0fdc23be9de468.mp3",
+   "text": "구 번 출구예요.",
+   "where": "t2"
+  },
+  {
+   "file": "audio/056917865049df.mp3",
+   "text": "십",
+   "where": "t2"
+  },
+  {
+   "file": "audio/0e84e7ebf11bb3.mp3",
+   "text": "십 분 기다려 주세요.",
+   "where": "t2"
+  },
+  {
+   "file": "audio/1d5d612f1f6d56.mp3",
+   "text": "백",
+   "where": "t2"
+  },
+  {
+   "file": "audio/0e843f1f7b064d.mp3",
+   "text": "오백 원이에요.",
+   "where": "t2"
+  },
+  {
+   "file": "audio/10884b4b9af456.mp3",
+   "text": "천",
+   "where": "t2"
+  },
+  {
+   "file": "audio/0e28f79a4210b1.mp3",
+   "text": "천 원이에요.",
+   "where": "t2"
+  },
+  {
+   "file": "audio/0477b036d5aca1.mp3",
+   "text": "만",
+   "where": "t2"
+  },
+  {
+   "file": "audio/0e6357717b372d.mp3",
+   "text": "만 원이에요.",
+   "where": "t2"
+  },
+  {
+   "file": "audio/0970cf10ae68e6.mp3",
+   "text": "공",
+   "where": "t2"
+  },
+  {
+   "file": "audio/13e5942b7b1489.mp3",
+   "text": "공일공",
+   "where": "t2"
+  },
+  {
+   "file": "audio/03df6345b0af55.mp3",
+   "text": "원",
+   "where": "t2"
+  },
+  {
+   "file": "audio/068923ba5937c8.mp3",
+   "text": "얼마",
+   "where": "t2"
+  },
+  {
+   "file": "audio/05e5592e3f601f.mp3",
+   "text": "이거 얼마예요?",
+   "where": "t2"
+  },
+  {
+   "file": "audio/0631a4908c58cd.mp3",
+   "text": "하나 주세요.",
+   "where": "t2"
+  },
+  {
+   "file": "audio/1566b334e9f5b2.mp3",
+   "text": "둘",
+   "where": "t2"
+  },
+  {
+   "file": "audio/1f3780d8098c31.mp3",
+   "text": "하나, 둘, 셋!",
+   "where": "t2"
+  },
+  {
+   "file": "audio/111e746f0b39be.mp3",
+   "text": "셋",
+   "where": "t2"
+  },
+  {
+   "file": "audio/07fd26961cf2d6.mp3",
+   "text": "넷",
+   "where": "t2"
+  },
+  {
+   "file": "audio/086e5284bf7f5f.mp3",
+   "text": "모두 넷이에요.",
+   "where": "t2"
+  },
+  {
+   "file": "audio/126a9106ce62ee.mp3",
+   "text": "다섯",
+   "where": "t2"
+  },
+  {
+   "file": "audio/04e3a046558eb9.mp3",
+   "text": "사과 다섯 개 주세요.",
+   "where": "t2"
+  },
+  {
+   "file": "audio/16ea4a21e9e01b.mp3",
+   "text": "여섯",
+   "where": "t2"
+  },
+  {
+   "file": "audio/18337df7121774.mp3",
+   "text": "여섯 개 있어요.",
+   "where": "t2"
+  },
+  {
+   "file": "audio/028c4b48934b0b.mp3",
+   "text": "일곱",
+   "where": "t2"
+  },
+  {
+   "file": "audio/10fb1805a5c1d0.mp3",
+   "text": "일곱 명이에요.",
+   "where": "t2"
+  },
+  {
+   "file": "audio/19b394b29819c8.mp3",
+   "text": "여덟",
+   "where": "t2"
+  },
+  {
+   "file": "audio/0abbccd6160fc4.mp3",
+   "text": "여덟 개 주세요.",
+   "where": "t2"
+  },
+  {
+   "file": "audio/147b7c832c4a20.mp3",
+   "text": "아홉",
+   "where": "t2"
+  },
+  {
+   "file": "audio/10576436f494fe.mp3",
+   "text": "아홉 명이에요.",
+   "where": "t2"
+  },
+  {
+   "file": "audio/1c423feafa0b23.mp3",
+   "text": "열",
+   "where": "t2"
+  },
+  {
+   "file": "audio/1085c2c75623ad.mp3",
+   "text": "열 개 주세요.",
+   "where": "t2"
+  },
+  {
+   "file": "audio/06c345d86c4647.mp3",
+   "text": "개",
+   "where": "t2"
+  },
+  {
+   "file": "audio/0cab1ca2a4baba.mp3",
+   "text": "사과 두 개 주세요.",
+   "where": "t2"
+  },
+  {
+   "file": "audio/1dc8b2eee8d140.mp3",
+   "text": "명",
+   "where": "t2"
+  },
+  {
+   "file": "audio/16b03076ffc275.mp3",
+   "text": "두 명이에요.",
+   "where": "t2"
+  },
+  {
+   "file": "audio/0103c7689529b6.mp3",
+   "text": "병",
+   "where": "t2"
+  },
+  {
+   "file": "audio/1aabf8738fb65e.mp3",
+   "text": "물 한 병 주세요.",
+   "where": "t2"
+  },
+  {
+   "file": "audio/1e2740642f1c2b.mp3",
+   "text": "잔",
+   "where": "t2"
+  },
+  {
+   "file": "audio/1dc69b4221f625.mp3",
+   "text": "커피 두 잔 주세요.",
+   "where": "t2"
+  },
+  {
+   "file": "audio/17308e8cd72bea.mp3",
+   "text": "몇",
+   "where": "t2"
+  },
+  {
+   "file": "audio/0b413b4b73c5b6.mp3",
+   "text": "몇 명이에요?",
+   "where": "t2"
+  },
+  {
+   "file": "audio/03b38c2dfc3cc7.mp3",
+   "text": "현금 있어요?",
+   "where": "t2"
+  },
+  {
+   "file": "audio/1a67f158577b0a.mp3",
+   "text": "돈이 없어요.",
+   "where": "t2"
+  },
+  {
+   "file": "audio/09ebefe5fe4edd.mp3",
+   "text": "현금",
+   "where": "t2"
+  },
+  {
+   "file": "audio/19a13cecae7fa1.mp3",
+   "text": "카드 돼요?",
+   "where": "t2"
+  },
+  {
+   "file": "audio/0c7226b3963b96.mp3",
+   "text": "전화번호",
+   "where": "t2"
+  },
+  {
+   "file": "audio/1268bfc0c75682.mp3",
+   "text": "전화번호가 뭐예요?",
+   "where": "t2"
+  },
+  {
+   "file": "audio/1da607fb723c09.mp3",
+   "text": "비싸요",
+   "where": "t2"
+  },
+  {
+   "file": "audio/0fb0d05fdc4073.mp3",
+   "text": "너무 비싸요.",
+   "where": "t2"
+  },
+  {
+   "file": "audio/174648fa84b6cb.mp3",
+   "text": "싸요",
+   "where": "t2"
+  },
+  {
+   "file": "audio/1054d9727c5d99.mp3",
+   "text": "이거 싸요.",
+   "where": "t2"
+  },
+  {
+   "file": "audio/124be8662d7ee4.mp3",
+   "text": "모두",
+   "where": "t2"
+  },
+  {
+   "file": "audio/11c1ccd03d149a.mp3",
+   "text": "모두 얼마예요?",
+   "where": "t2"
+  },
+  {
+   "file": "audio/174f86585e58bf.mp3",
+   "text": "여기요",
+   "where": "t2"
+  },
+  {
+   "file": "audio/03e71135b06f5c.mp3",
+   "text": "네, 여기요.",
+   "where": "t2"
+  },
+  {
+   "file": "audio/039a4eabf77c12.mp3",
+   "text": "사과 얼마예요?",
+   "where": "t2"
+  },
+  {
+   "file": "audio/1ab667dddbf8f5.mp3",
+   "text": "삼천오백 원이에요.",
+   "where": "t2"
+  },
+  {
+   "file": "audio/0a956ad106fd6a.mp3",
+   "text": "만 오천 원이에요.",
+   "where": "t2"
+  },
+  {
+   "file": "audio/084a430874fb56.mp3",
+   "text": "오만 원이에요.",
+   "where": "t2"
+  },
+  {
+   "file": "audio/1093509a2e5eaa.mp3",
+   "text": "커피 세 잔 주세요.",
+   "where": "t2"
+  },
+  {
+   "file": "audio/1ba23a043b6b29.mp3",
+   "text": "네 명이에요.",
+   "where": "t2"
+  },
+  {
+   "file": "audio/13903ad7c525ba.mp3",
+   "text": "네, 있어요.",
+   "where": "t2"
+  },
+  {
+   "file": "audio/1341ab96d6a1ba.mp3",
+   "text": "아니요, 없어요.",
+   "where": "t2"
+  },
+  {
+   "file": "audio/1d8918a6a4a758.mp3",
+   "text": "지금 자리가 없어요.",
+   "where": "t2"
+  },
+  {
+   "file": "audio/00c4310b8a0a86.mp3",
+   "text": "저기요, 사과 얼마예요?",
+   "where": "t2 t2d1"
+  },
+  {
+   "file": "audio/056797907dac3e.mp3",
+   "text": "한 개에 천 원이에요.",
+   "where": "t2 t2d1"
+  },
+  {
+   "file": "audio/120b40ba4fcee3.mp3",
+   "text": "다섯 개 주세요.",
+   "where": "t2 t2d1"
+  },
+  {
+   "file": "audio/1fad31751bccfd.mp3",
+   "text": "네, 모두 오천 원이에요.",
+   "where": "t2 t2d1"
+  },
+  {
+   "file": "audio/0f2f3fd1fff48c.mp3",
+   "text": "죄송해요, 카드는 안 돼요. 현금 있어요?",
+   "where": "t2 t2d1"
+  },
+  {
+   "file": "audio/088d7fa3f3bfc4.mp3",
+   "text": "네, 있어요. 여기요.",
+   "where": "t2 t2d1"
+  },
+  {
+   "file": "audio/068d3a74233265.mp3",
+   "text": "감사합니다. 맛있게 드세요!",
+   "where": "t2 t2d1"
+  },
+  {
+   "file": "audio/00afec4c692a9d.mp3",
+   "text": "어서 오세요. 몇 명이에요?",
+   "where": "t2 t2d2"
+  },
+  {
+   "file": "audio/082ad5cdbae7d9.mp3",
+   "text": "지금 자리가 없어요. 전화번호가 뭐예요?",
+   "where": "t2 t2d2"
+  },
+  {
+   "file": "audio/15480a2eb12b0c.mp3",
+   "text": "공일공, 일이삼사, 오육칠팔이에요.",
+   "where": "t2 t2d2"
+  },
+  {
+   "file": "audio/0c4e854a578bd1.mp3",
+   "text": "네, 십 분 기다려 주세요.",
+   "where": "t2 t2d2"
+  },
+  {
+   "file": "audio/1b65f34834b737.mp3",
+   "text": "팔 번 출구",
+   "where": "t2s3"
+  },
+  {
+   "file": "audio/192cf99c7d46eb.mp3",
+   "text": "이천오백 원",
+   "where": "t2s5"
+  },
+  {
+   "file": "audio/1d1bc8e19aa38b.mp3",
+   "text": "오만 원",
+   "where": "t2s5"
+  },
+  {
+   "file": "audio/0f2b8e985afbfe.mp3",
+   "text": "천오백 원이에요.",
+   "where": "t2s6"
+  },
+  {
+   "file": "audio/0ea59aabfca96f.mp3",
+   "text": "이만 원이에요.",
+   "where": "t2s6"
+  },
+  {
+   "file": "audio/10f2a2199feeef.mp3",
+   "text": "사천구백 원이에요.",
+   "where": "t2s6"
+  },
+  {
+   "file": "audio/0d96050acb2aff.mp3",
+   "text": "만 삼천 원",
+   "where": "t2s6"
+  },
+  {
+   "file": "audio/1ee14f1d13b0bb.mp3",
+   "text": "사천 원",
+   "where": "t2s6"
+  },
+  {
+   "file": "audio/1dfecea6424313.mp3",
+   "text": "두",
+   "where": "t2s10"
+  },
+  {
+   "file": "audio/125a98eb8e817f.mp3",
+   "text": "세 명이에요.",
+   "where": "t2s10"
+  },
+  {
+   "file": "audio/1b6946f6a1087c.mp3",
+   "text": "사과 다섯 개 주세요",
+   "where": "t2s10"
+  },
+  {
+   "file": "audio/1260c391ea271f.mp3",
+   "text": "지금 돈이 없어요.",
+   "where": "t2s12"
+  },
+  {
+   "file": "audio/1b004b185a8154.mp3",
+   "text": "카드 있어요?",
+   "where": "t2s12"
+  },
+  {
+   "file": "audio/15e9c9047d12c0.mp3",
+   "text": "현금이 없어요",
+   "where": "t2s12"
+  },
+  {
+   "file": "audio/1a6d2be01d7bca.mp3",
+   "text": "Китайскими: 일, 이, 삼…",
+   "where": "t2s13"
+  },
+  {
+   "file": "audio/08ad2f6581ddb5.mp3",
+   "text": "공일공, 삼사오육, 칠팔구공",
+   "where": "t2s15"
+  },
+  {
+   "file": "audio/01cba49cb22d9a.mp3",
+   "text": "공일공, 구팔칠육, 일이일이",
+   "where": "t2s15"
+  },
+  {
+   "file": "audio/0de36c9ba3af6a.mp3",
+   "text": "한 개에 만 원이에요.",
+   "where": "t2s15"
+  },
+  {
+   "file": "audio/05cfa3036fc515.mp3",
+   "text": "모두 칠천 원이에요.",
+   "where": "t2s15"
+  },
+  {
+   "file": "audio/076c958446133d.mp3",
+   "text": "한 개에 이천 원이에요.",
+   "where": "t2s16"
+  },
+  {
+   "file": "audio/03135038ddcd59.mp3",
+   "text": "세 개 주세요",
+   "where": "t2s16"
+  },
+  {
+   "file": "audio/1ee506cf2d67cd.mp3",
+   "text": "모두 육천 원이에요.",
+   "where": "t2s16"
+  },
+  {
+   "file": "audio/1a91e94f3d10b3.mp3",
+   "text": "카드는 안 돼요. 현금 있어요?",
+   "where": "t2s16"
+  },
+  {
+   "file": "audio/08321a90b4a6f6.mp3",
+   "text": "칠천오백 원",
+   "where": "t2s16"
+  },
+  {
+   "file": "audio/16bcd895254d13.mp3",
+   "text": "너무 비싸요",
+   "where": "t2 шпаргалка"
+  },
+  {
+   "file": "audio/0a5b6ad37ec1ed.mp3",
+   "text": "현금 없어요",
+   "where": "t2 шпаргалка"
+  },
+  {
+   "file": "audio/164f0f6d2f4492.mp3",
+   "text": "하나 주세요",
+   "where": "t2 шпаргалка"
+  },
+  {
+   "file": "audio/083fc4dd38f9ff.mp3",
+   "text": "두 개 주세요",
+   "where": "t2 шпаргалка"
+  },
+  {
+   "file": "audio/196cdb2cff54f5.mp3",
+   "text": "두 명이에요",
+   "where": "t2 шпаргалка"
+  },
+  {
+   "file": "audio/0977c56d2a7438.mp3",
+   "text": "물 한 병 주세요",
+   "where": "t2 шпаргалка"
+  },
+  {
+   "file": "audio/0ca2dd707ca784.mp3",
+   "text": "어서 오세요",
+   "where": "t3"
+  },
+  {
+   "file": "audio/1dd3a365a3361a.mp3",
+   "text": "봉투",
+   "where": "t3"
+  },
+  {
+   "file": "audio/142b0bbfdf10c8.mp3",
+   "text": "봉투 필요하세요?",
+   "where": "t3"
+  },
+  {
+   "file": "audio/0ecf5815480620.mp3",
+   "text": "영수증",
+   "where": "t3"
+  },
+  {
+   "file": "audio/1a16f3137772e1.mp3",
+   "text": "영수증 드릴까요?",
+   "where": "t3"
+  },
+  {
+   "file": "audio/0f8456a46fd13e.mp3",
+   "text": "계산",
+   "where": "t3"
+  },
+  {
+   "file": "audio/0e7f698a306c2d.mp3",
+   "text": "계산해 주세요.",
+   "where": "t3"
+  },
+  {
+   "file": "audio/1d69afb6b4b390.mp3",
+   "text": "필요하세요?",
+   "where": "t3"
+  },
+  {
+   "file": "audio/0822a529f5bcc2.mp3",
+   "text": "젓가락 필요하세요?",
+   "where": "t3"
+  },
+  {
+   "file": "audio/0d01c78d60dc2b.mp3",
+   "text": "드릴까요?",
+   "where": "t3"
+  },
+  {
+   "file": "audio/11a2f02864a767.mp3",
+   "text": "돼요",
+   "where": "t3"
+  },
+  {
+   "file": "audio/0551c5994f123d.mp3",
+   "text": "안 돼요",
+   "where": "t3"
+  },
+  {
+   "file": "audio/099d056bf42700.mp3",
+   "text": "카드는 안 돼요.",
+   "where": "t3"
+  },
+  {
+   "file": "audio/0da8729b1c9317.mp3",
+   "text": "필요 없어요",
+   "where": "t3"
+  },
+  {
+   "file": "audio/046fef008401c6.mp3",
+   "text": "봉투 필요 없어요.",
+   "where": "t3"
+  },
+  {
+   "file": "audio/04bdeff6902b5a.mp3",
+   "text": "그거",
+   "where": "t3"
+  },
+  {
+   "file": "audio/0592fe754e31f1.mp3",
+   "text": "그거 주세요.",
+   "where": "t3"
+  },
+  {
+   "file": "audio/088bfe1066722d.mp3",
+   "text": "저거",
+   "where": "t3"
+  },
+  {
+   "file": "audio/1704381edf4775.mp3",
+   "text": "저거 얼마예요?",
+   "where": "t3"
+  },
+  {
+   "file": "audio/155972927f5614.mp3",
+   "text": "빵",
+   "where": "t3"
+  },
+  {
+   "file": "audio/013298291ede3d.mp3",
+   "text": "빵 있어요?",
+   "where": "t3"
+  },
+  {
+   "file": "audio/1c31fdc83b36ec.mp3",
+   "text": "라면",
+   "where": "t3"
+  },
+  {
+   "file": "audio/091bbe6b64f26a.mp3",
+   "text": "라면 두 개 주세요.",
+   "where": "t3"
+  },
+  {
+   "file": "audio/0ffc5a08057b8a.mp3",
+   "text": "김밥",
+   "where": "t3"
+  },
+  {
+   "file": "audio/0816b8d093b3fa.mp3",
+   "text": "김밥 하나 주세요.",
+   "where": "t3"
+  },
+  {
+   "file": "audio/1e99768e37c4a4.mp3",
+   "text": "도시락",
+   "where": "t3"
+  },
+  {
+   "file": "audio/0d504cd7200ee0.mp3",
+   "text": "이 도시락 데워 주세요.",
+   "where": "t3"
+  },
+  {
+   "file": "audio/14589773588d6b.mp3",
+   "text": "우유 어디에 있어요?",
+   "where": "t3"
+  },
+  {
+   "file": "audio/08e835d037b01e.mp3",
+   "text": "과자를 사요.",
+   "where": "t3"
+  },
+  {
+   "file": "audio/117eea6703b1cc.mp3",
+   "text": "음료수",
+   "where": "t3"
+  },
+  {
+   "file": "audio/161e511bb04c74.mp3",
+   "text": "음료수는 저쪽에 있어요.",
+   "where": "t3"
+  },
+  {
+   "file": "audio/044fbd6022a8a8.mp3",
+   "text": "맥주",
+   "where": "t3"
+  },
+  {
+   "file": "audio/16179c15d6a30b.mp3",
+   "text": "맥주 한 병 주세요.",
+   "where": "t3"
+  },
+  {
+   "file": "audio/08f47974e5c61a.mp3",
+   "text": "계란",
+   "where": "t3"
+  },
+  {
+   "file": "audio/00e1f97fe095a6.mp3",
+   "text": "계란 있어요?",
+   "where": "t3"
+  },
+  {
+   "file": "audio/1946ecf7658d75.mp3",
+   "text": "휴지 어디에 있어요?",
+   "where": "t3"
+  },
+  {
+   "file": "audio/1956138417ba97.mp3",
+   "text": "쓰레기봉투",
+   "where": "t3"
+  },
+  {
+   "file": "audio/01e7d222f406a3.mp3",
+   "text": "쓰레기봉투 주세요.",
+   "where": "t3"
+  },
+  {
+   "file": "audio/0e1c93d68d98e5.mp3",
+   "text": "데워 드릴까요?",
+   "where": "t3"
+  },
+  {
+   "file": "audio/0d283b0a6b1520.mp3",
+   "text": "도시락 데워 드릴까요?",
+   "where": "t3"
+  },
+  {
+   "file": "audio/1b1c8d5214fc54.mp3",
+   "text": "젓가락",
+   "where": "t3"
+  },
+  {
+   "file": "audio/1515a5026790f4.mp3",
+   "text": "젓가락 주세요.",
+   "where": "t3"
+  },
+  {
+   "file": "audio/12deabe058df56.mp3",
+   "text": "포인트",
+   "where": "t3"
+  },
+  {
+   "file": "audio/07339cd6320705.mp3",
+   "text": "포인트 카드 있으세요?",
+   "where": "t3"
+  },
+  {
+   "file": "audio/1b07b6cf4104fd.mp3",
+   "text": "적립",
+   "where": "t3"
+  },
+  {
+   "file": "audio/13530c464ccf4c.mp3",
+   "text": "포인트 적립하세요?",
+   "where": "t3"
+  },
+  {
+   "file": "audio/11795c9d365bac.mp3",
+   "text": "편의점이 어디에 있어요?",
+   "where": "t3"
+  },
+  {
+   "file": "audio/1e119dcbba2276.mp3",
+   "text": "마트에 가요.",
+   "where": "t3"
+  },
+  {
+   "file": "audio/19bbad68623f3f.mp3",
+   "text": "사요",
+   "where": "t3"
+  },
+  {
+   "file": "audio/01288acd54a9cc.mp3",
+   "text": "빵을 사요.",
+   "where": "t3"
+  },
+  {
+   "file": "audio/0b174ec3fe6434.mp3",
+   "text": "먹어요",
+   "where": "t3"
+  },
+  {
+   "file": "audio/092dcd5702dffa.mp3",
+   "text": "김밥을 먹어요.",
+   "where": "t3"
+  },
+  {
+   "file": "audio/11275915bf47bd.mp3",
+   "text": "마셔요",
+   "where": "t3"
+  },
+  {
+   "file": "audio/1eb94196ef05b5.mp3",
+   "text": "물을 마셔요.",
+   "where": "t3"
+  },
+  {
+   "file": "audio/1d9a30a8542e06.mp3",
+   "text": "찾아요",
+   "where": "t3"
+  },
+  {
+   "file": "audio/04d6eaf0c3b935.mp3",
+   "text": "휴지를 찾아요.",
+   "where": "t3"
+  },
+  {
+   "file": "audio/0c625f95f3d58d.mp3",
+   "text": "할인",
+   "where": "t3"
+  },
+  {
+   "file": "audio/0cc7986b1f71c1.mp3",
+   "text": "할인 돼요?",
+   "where": "t3"
+  },
+  {
+   "file": "audio/0f652d54c7369e.mp3",
+   "text": "행사",
+   "where": "t3"
+  },
+  {
+   "file": "audio/1a439189c5768a.mp3",
+   "text": "이거 행사 상품이에요?",
+   "where": "t3"
+  },
+  {
+   "file": "audio/1607bcc984f33b.mp3",
+   "text": "품절",
+   "where": "t3"
+  },
+  {
+   "file": "audio/15dc4a432bcb01.mp3",
+   "text": "죄송합니다, 품절이에요.",
+   "where": "t3"
+  },
+  {
+   "file": "audio/1a54e8f991face.mp3",
+   "text": "유통기한",
+   "where": "t3"
+  },
+  {
+   "file": "audio/003aa3c14d0bc7.mp3",
+   "text": "유통기한이 지났어요.",
+   "where": "t3"
+  },
+  {
+   "file": "audio/0ceedf888804a6.mp3",
+   "text": "원 플러스 원",
+   "where": "t3"
+  },
+  {
+   "file": "audio/067296ba0d6f12.mp3",
+   "text": "이거 원 플러스 원이에요.",
+   "where": "t3"
+  },
+  {
+   "file": "audio/1a5fcca30be93c.mp3",
+   "text": "봉투 주세요.",
+   "where": "t3"
+  },
+  {
+   "file": "audio/149adddddae818.mp3",
+   "text": "김밥 두 개 주세요.",
+   "where": "t3"
+  },
+  {
+   "file": "audio/0ef295df3c98b3.mp3",
+   "text": "영수증 주세요.",
+   "where": "t3"
+  },
+  {
+   "file": "audio/13b5cbc24b2a91.mp3",
+   "text": "우유를 마셔요.",
+   "where": "t3"
+  },
+  {
+   "file": "audio/00a2a388d128e7.mp3",
+   "text": "라면을 먹어요.",
+   "where": "t3"
+  },
+  {
+   "file": "audio/0e576c7683725a.mp3",
+   "text": "뭐 찾아요?",
+   "where": "t3"
+  },
+  {
+   "file": "audio/11599f4534a5dd.mp3",
+   "text": "편의점에서 라면을 사요.",
+   "where": "t3"
+  },
+  {
+   "file": "audio/0404903e2866e1.mp3",
+   "text": "어서 오세요.",
+   "where": "t3 t3d1"
+  },
+  {
+   "file": "audio/1216c736ddc697.mp3",
+   "text": "안녕하세요. 이거 계산해 주세요.",
+   "where": "t3 t3d1"
+  },
+  {
+   "file": "audio/13a2e7e63b4a88.mp3",
+   "text": "네. 봉투 필요하세요?",
+   "where": "t3 t3d1"
+  },
+  {
+   "file": "audio/11e3275eb33cba.mp3",
+   "text": "모두 사천오백 원입니다.",
+   "where": "t3 t3d1"
+  },
+  {
+   "file": "audio/00a9e36b68a787.mp3",
+   "text": "네, 여기에 꽂아 주세요.",
+   "where": "t3 t3d1"
+  },
+  {
+   "file": "audio/1c42fa60e6ea63.mp3",
+   "text": "아니요, 필요 없어요. 감사합니다.",
+   "where": "t3 t3d1"
+  },
+  {
+   "file": "audio/1e116b3c52cebf.mp3",
+   "text": "감사합니다. 안녕히 가세요.",
+   "where": "t3 t3d1"
+  },
+  {
+   "file": "audio/05ef0a25116d5c.mp3",
+   "text": "저기요, 휴지 어디에 있어요?",
+   "where": "t3 t3d2"
+  },
+  {
+   "file": "audio/0f2443be861308.mp3",
+   "text": "저쪽에 있어요.",
+   "where": "t3 t3d2"
+  },
+  {
+   "file": "audio/1ff8168ae12d70.mp3",
+   "text": "감사합니다. 그리고 이 도시락 주세요.",
+   "where": "t3 t3d2"
+  },
+  {
+   "file": "audio/04c0cbd052db3f.mp3",
+   "text": "네, 데워 주세요.",
+   "where": "t3 t3d2"
+  },
+  {
+   "file": "audio/011cd59695e97e.mp3",
+   "text": "네, 주세요.",
+   "where": "t3 t3d2"
+  },
+  {
+   "file": "audio/0a80f77224410c.mp3",
+   "text": "이거 주세요",
+   "where": "t3s4"
+  },
+  {
+   "file": "audio/0ab3703a70203b.mp3",
+   "text": "봉투 주세요",
+   "where": "t3s4"
+  },
+  {
+   "file": "audio/097094beebbcc5.mp3",
+   "text": "물 두 병 주세요",
+   "where": "t3s4"
+  },
+  {
+   "file": "audio/01c4e21597c5f1.mp3",
+   "text": "저거 주세요",
+   "where": "t3s4"
+  },
+  {
+   "file": "audio/03763ab5f66e23.mp3",
+   "text": "아니요, 필요 없어요.",
+   "where": "t3s5"
+  },
+  {
+   "file": "audio/104a184d162a53.mp3",
+   "text": "모두 삼천팔백 원입니다.",
+   "where": "t3s5"
+  },
+  {
+   "file": "audio/1b89414d397e2b.mp3",
+   "text": "쓰레기봉투 주세요",
+   "where": "t3s7"
+  },
+  {
+   "file": "audio/0655469686d796.mp3",
+   "text": "을",
+   "where": "t3s8"
+  },
+  {
+   "file": "audio/0624131d572e2e.mp3",
+   "text": "를",
+   "where": "t3s8"
+  },
+  {
+   "file": "audio/17b6fda80332df.mp3",
+   "text": "저는 휴지를 찾아요.",
+   "where": "t3s8"
+  },
+  {
+   "file": "audio/0ef5497a72e958.mp3",
+   "text": "우유를 사요",
+   "where": "t3s8"
+  },
+  {
+   "file": "audio/09408a5810d578.mp3",
+   "text": "계산해요",
+   "where": "t3s12"
+  },
+  {
+   "file": "audio/0cd211bf28e1a8.mp3",
+   "text": "저는 라면을 사요",
+   "where": "t3s12"
+  },
+  {
+   "file": "audio/0b1d4e8ec652ae.mp3",
+   "text": "저기요, 우유 어디에 있어요?",
+   "where": "t3s15"
+  },
+  {
+   "file": "audio/00b020b9f896f0.mp3",
+   "text": "모두 구천이백 원입니다.",
+   "where": "t3s15"
+  },
+  {
+   "file": "audio/1ddaf824c723bd.mp3",
+   "text": "편의점에서 김밥을 사요.",
+   "where": "t3s15"
+  },
+  {
+   "file": "audio/103fdac16246f6.mp3",
+   "text": "계산해 주세요",
+   "where": "t3 шпаргалка"
+  },
+  {
+   "file": "audio/0d9cde98726d41.mp3",
+   "text": "봉투 필요 없어요",
+   "where": "t3 шпаргалка"
+  },
+  {
+   "file": "audio/1f2362c11d665e.mp3",
+   "text": "영수증 주세요",
+   "where": "t3 шпаргалка"
+  },
+  {
+   "file": "audio/1bfadcd60ab8e7.mp3",
+   "text": "데워 주세요",
+   "where": "t3 шпаргалка"
+  },
+  {
+   "file": "audio/0563b13405141c.mp3",
+   "text": "젓가락 주세요",
+   "where": "t3 шпаргалка"
+  },
+  {
+   "file": "audio/04a595fbbd6799.mp3",
+   "text": "이거 원 플러스 원이에요?",
+   "where": "t3 шпаргалка"
+  },
+  {
+   "file": "audio/16179ab500a8e0.mp3",
+   "text": "카페",
+   "where": "t4"
+  },
+  {
+   "file": "audio/0bf1b609674f2d.mp3",
+   "text": "카페에 가요.",
+   "where": "t4"
+  },
+  {
+   "file": "audio/0a440ca0b3dd4e.mp3",
+   "text": "커피 한 잔 주세요.",
+   "where": "t4"
+  },
+  {
+   "file": "audio/176da0fe11cd9a.mp3",
+   "text": "아메리카노",
+   "where": "t4"
+  },
+  {
+   "file": "audio/15ecdca2f11284.mp3",
+   "text": "아이스 아메리카노 주세요.",
+   "where": "t4"
+  },
+  {
+   "file": "audio/0642e31716cee2.mp3",
+   "text": "라떼",
+   "where": "t4"
+  },
+  {
+   "file": "audio/1be43d49fe8780.mp3",
+   "text": "따뜻한 라떼 한 잔 주세요.",
+   "where": "t4"
+  },
+  {
+   "file": "audio/1ac72c73435654.mp3",
+   "text": "따뜻한 차 주세요.",
+   "where": "t4"
+  },
+  {
+   "file": "audio/0c7f9efd8632eb.mp3",
+   "text": "오렌지 주스 있어요?",
+   "where": "t4"
+  },
+  {
+   "file": "audio/02302da536b9aa.mp3",
+   "text": "주문",
+   "where": "t4"
+  },
+  {
+   "file": "audio/1eb7ccdf37fcee.mp3",
+   "text": "주문할게요.",
+   "where": "t4"
+  },
+  {
+   "file": "audio/08adb054924c70.mp3",
+   "text": "아이스",
+   "where": "t4"
+  },
+  {
+   "file": "audio/0bd5b7944ab0f7.mp3",
+   "text": "아이스로 주세요.",
+   "where": "t4"
+  },
+  {
+   "file": "audio/04c1ec2c5a3d3e.mp3",
+   "text": "따뜻한",
+   "where": "t4"
+  },
+  {
+   "file": "audio/043ae0164d236f.mp3",
+   "text": "따뜻한 걸로 주세요.",
+   "where": "t4"
+  },
+  {
+   "file": "audio/118c78292d9839.mp3",
+   "text": "포장",
+   "where": "t4"
+  },
+  {
+   "file": "audio/0959ea3c22e85d.mp3",
+   "text": "포장해 주세요.",
+   "where": "t4"
+  },
+  {
+   "file": "audio/0cef90f2a4a562.mp3",
+   "text": "드시고 가세요?",
+   "where": "t4"
+  },
+  {
+   "file": "audio/1b85b81ba1e6c5.mp3",
+   "text": "드시고 가세요? 포장이세요?",
+   "where": "t4"
+  },
+  {
+   "file": "audio/0ae31662d9a13d.mp3",
+   "text": "진동벨",
+   "where": "t4"
+  },
+  {
+   "file": "audio/02beef3285f9c7.mp3",
+   "text": "진동벨로 알려 드릴게요.",
+   "where": "t4"
+  },
+  {
+   "file": "audio/1f047e7ea123a0.mp3",
+   "text": "이 식당 맛있어요.",
+   "where": "t4"
+  },
+  {
+   "file": "audio/182e1f7526e64d.mp3",
+   "text": "메뉴 좀 주세요.",
+   "where": "t4"
+  },
+  {
+   "file": "audio/118d9bb14c4bf4.mp3",
+   "text": "자리",
+   "where": "t4"
+  },
+  {
+   "file": "audio/0656abf868bb33.mp3",
+   "text": "자리 있어요?",
+   "where": "t4"
+  },
+  {
+   "file": "audio/12d15db5e9915d.mp3",
+   "text": "몇 분이세요?",
+   "where": "t4"
+  },
+  {
+   "file": "audio/00febabb445391.mp3",
+   "text": "어서 오세요. 몇 분이세요?",
+   "where": "t4"
+  },
+  {
+   "file": "audio/05f673e21c0dc3.mp3",
+   "text": "인분",
+   "where": "t4"
+  },
+  {
+   "file": "audio/083ddf5be8838d.mp3",
+   "text": "삼겹살 이 인분 주세요.",
+   "where": "t4"
+  },
+  {
+   "file": "audio/030a18991f4fa2.mp3",
+   "text": "반찬",
+   "where": "t4"
+  },
+  {
+   "file": "audio/0aa012f85f1287.mp3",
+   "text": "반찬 좀 더 주세요.",
+   "where": "t4"
+  },
+  {
+   "file": "audio/12bc77b67cbf7e.mp3",
+   "text": "비빔밥",
+   "where": "t4"
+  },
+  {
+   "file": "audio/151777e73423f2.mp3",
+   "text": "비빔밥 하나 주세요.",
+   "where": "t4"
+  },
+  {
+   "file": "audio/09447e611c8461.mp3",
+   "text": "김치찌개",
+   "where": "t4"
+  },
+  {
+   "file": "audio/029a8d7cadd37b.mp3",
+   "text": "김치찌개는 조금 매워요.",
+   "where": "t4"
+  },
+  {
+   "file": "audio/0d49be701a7f56.mp3",
+   "text": "불고기",
+   "where": "t4"
+  },
+  {
+   "file": "audio/13df237e31025b.mp3",
+   "text": "불고기 이 인분 주세요.",
+   "where": "t4"
+  },
+  {
+   "file": "audio/067fe751e93b48.mp3",
+   "text": "삼겹살",
+   "where": "t4"
+  },
+  {
+   "file": "audio/1efc9f565fe77d.mp3",
+   "text": "삼겹살 먹고 싶어요.",
+   "where": "t4"
+  },
+  {
+   "file": "audio/099103df287063.mp3",
+   "text": "밥 먹었어요?",
+   "where": "t4"
+  },
+  {
+   "file": "audio/0b56a264d614b7.mp3",
+   "text": "고기를 안 먹어요.",
+   "where": "t4"
+  },
+  {
+   "file": "audio/1d4b741cbe8080.mp3",
+   "text": "이거 매워요?",
+   "where": "t4"
+  },
+  {
+   "file": "audio/1f74e932bfa02a.mp3",
+   "text": "정말 맛있어요.",
+   "where": "t4"
+  },
+  {
+   "file": "audio/18b6a9eb223dca.mp3",
+   "text": "덜 맵게",
+   "where": "t4"
+  },
+  {
+   "file": "audio/1b2bc44cdea8be.mp3",
+   "text": "덜 맵게 해 주세요.",
+   "where": "t4"
+  },
+  {
+   "file": "audio/03d6176d8024c1.mp3",
+   "text": "더",
+   "where": "t4"
+  },
+  {
+   "file": "audio/0d715454761f5c.mp3",
+   "text": "물 좀 더 주세요.",
+   "where": "t4"
+  },
+  {
+   "file": "audio/078e8fad936ae3.mp3",
+   "text": "빼 주세요",
+   "where": "t4"
+  },
+  {
+   "file": "audio/07b4c2518c3d07.mp3",
+   "text": "얼음 빼 주세요.",
+   "where": "t4"
+  },
+  {
+   "file": "audio/0f0789343439a7.mp3",
+   "text": "배고파요",
+   "where": "t4"
+  },
+  {
+   "file": "audio/16654b45e85116.mp3",
+   "text": "너무 배고파요.",
+   "where": "t4"
+  },
+  {
+   "file": "audio/1b0d7c4f923c9a.mp3",
+   "text": "계산할게요",
+   "where": "t4"
+  },
+  {
+   "file": "audio/0d0774d87e04f3.mp3",
+   "text": "여기요, 계산할게요.",
+   "where": "t4"
+  },
+  {
+   "file": "audio/11e6ade7b175bd.mp3",
+   "text": "따로",
+   "where": "t4"
+  },
+  {
+   "file": "audio/0f4dcffb70115d.mp3",
+   "text": "따로 계산해 주세요.",
+   "where": "t4"
+  },
+  {
+   "file": "audio/0748065369f09b.mp3",
+   "text": "같이",
+   "where": "t4"
+  },
+  {
+   "file": "audio/0e4a1177721dde.mp3",
+   "text": "같이 계산해 주세요.",
+   "where": "t4"
+  },
+  {
+   "file": "audio/10869c833d6857.mp3",
+   "text": "추천",
+   "where": "t4"
+  },
+  {
+   "file": "audio/0a895f84a02044.mp3",
+   "text": "추천해 주세요.",
+   "where": "t4"
+  },
+  {
+   "file": "audio/10e366eb4206c7.mp3",
+   "text": "하고",
+   "where": "t4"
+  },
+  {
+   "file": "audio/0ae1a7ebee5597.mp3",
+   "text": "커피하고 주스 주세요.",
+   "where": "t4"
+  },
+  {
+   "file": "audio/11d665840fa231.mp3",
+   "text": "그리고",
+   "where": "t4"
+  },
+  {
+   "file": "audio/1d1e71a1babb84.mp3",
+   "text": "그리고 물도 주세요.",
+   "where": "t4"
+  },
+  {
+   "file": "audio/07dcce888cf185.mp3",
+   "text": "안",
+   "where": "t4"
+  },
+  {
+   "file": "audio/1d0747406a793b.mp3",
+   "text": "비빔밥을 먹고 싶어요.",
+   "where": "t4"
+  },
+  {
+   "file": "audio/1957e84e23f70f.mp3",
+   "text": "커피를 마시고 싶어요.",
+   "where": "t4"
+  },
+  {
+   "file": "audio/05953e4e6767e5.mp3",
+   "text": "뭐 먹고 싶어요?",
+   "where": "t4"
+  },
+  {
+   "file": "audio/1b9756eb35f1bd.mp3",
+   "text": "집에 가고 싶어요.",
+   "where": "t4"
+  },
+  {
+   "file": "audio/1d913ccdda2c5b.mp3",
+   "text": "이거 안 매워요?",
+   "where": "t4"
+  },
+  {
+   "file": "audio/0ab33d0276364d.mp3",
+   "text": "커피를 안 마셔요.",
+   "where": "t4"
+  },
+  {
+   "file": "audio/056fa5a9b4ba45.mp3",
+   "text": "안 맵게 해 주세요.",
+   "where": "t4"
+  },
+  {
+   "file": "audio/1ca1f1293da08c.mp3",
+   "text": "아메리카노 한 잔하고 라떼 한 잔 주세요.",
+   "where": "t4"
+  },
+  {
+   "file": "audio/1603121c1f46bf.mp3",
+   "text": "친구하고 카페에 가요.",
+   "where": "t4"
+  },
+  {
+   "file": "audio/1b83239c9edff7.mp3",
+   "text": "어서 오세요. 주문하시겠어요?",
+   "where": "t4 t4d1"
+  },
+  {
+   "file": "audio/0379e600641e31.mp3",
+   "text": "아이스 아메리카노 한 잔하고 따뜻한 라떼 한 잔 주세요.",
+   "where": "t4 t4d1"
+  },
+  {
+   "file": "audio/1c78a58b61cdaf.mp3",
+   "text": "아니요, 포장이요.",
+   "where": "t4 t4d1"
+  },
+  {
+   "file": "audio/16ff417fffd8a8.mp3",
+   "text": "네, 모두 구천 원입니다.",
+   "where": "t4 t4d1"
+  },
+  {
+   "file": "audio/091fe4d59286fa.mp3",
+   "text": "여기요.",
+   "where": "t4 t4d1"
+  },
+  {
+   "file": "audio/065ead8ba6a86b.mp3",
+   "text": "이쪽으로 앉으세요.",
+   "where": "t4 t4d2"
+  },
+  {
+   "file": "audio/136e8c5be07860.mp3",
+   "text": "저기요, 주문할게요. 김치찌개 하나하고 비빔밥 하나 주세요.",
+   "where": "t4 t4d2"
+  },
+  {
+   "file": "audio/1fbcb204e4dc53.mp3",
+   "text": "김치찌개는 조금 매워요. 괜찮으세요?",
+   "where": "t4 t4d2"
+  },
+  {
+   "file": "audio/096d54079344b3.mp3",
+   "text": "네, 알겠습니다.",
+   "where": "t4 t4d2"
+  },
+  {
+   "file": "audio/14aae5ecc54cd6.mp3",
+   "text": "여기요, 물 좀 더 주세요.",
+   "where": "t4 t4d2"
+  },
+  {
+   "file": "audio/0b82af0e793938.mp3",
+   "text": "계산할게요. 카드 돼요?",
+   "where": "t4 t4d2"
+  },
+  {
+   "file": "audio/13f0427a04b25e.mp3",
+   "text": "네, 만 팔천 원입니다.",
+   "where": "t4 t4d2"
+  },
+  {
+   "file": "audio/1005b9e602329e.mp3",
+   "text": "따뜻한 거요? 아이스요?",
+   "where": "t4s3"
+  },
+  {
+   "file": "audio/0c02a93438ff38.mp3",
+   "text": "커피하고 주스 주세요",
+   "where": "t4s4"
+  },
+  {
+   "file": "audio/1512795f3aa79b.mp3",
+   "text": "아메리카노 한 잔하고 라떼 한 잔 주세요",
+   "where": "t4s4"
+  },
+  {
+   "file": "audio/01eb99f9ad369f.mp3",
+   "text": "라떼 주세요. 그리고 물도 주세요.",
+   "where": "t4s4"
+  },
+  {
+   "file": "audio/0570af359c327e.mp3",
+   "text": "주문하시겠어요?",
+   "where": "t4s5"
+  },
+  {
+   "file": "audio/05c975c6b5ce53.mp3",
+   "text": "따뜻한 아메리카노 한 잔 주세요.",
+   "where": "t4s5"
+  },
+  {
+   "file": "audio/1ff87d55d2a5a2.mp3",
+   "text": "아이스 라떼 두 잔 주세요.",
+   "where": "t4s5"
+  },
+  {
+   "file": "audio/0f0491f72f5321.mp3",
+   "text": "모두 만 이천 원입니다.",
+   "where": "t4s5"
+  },
+  {
+   "file": "audio/077fd36b39cc1d.mp3",
+   "text": "포장해 주세요",
+   "where": "t4s5"
+  },
+  {
+   "file": "audio/00c61565ecf785.mp3",
+   "text": "먹고 싶어요",
+   "where": "t4s9"
+  },
+  {
+   "file": "audio/10f2ae99576032.mp3",
+   "text": "마시고 싶어요",
+   "where": "t4s9"
+  },
+  {
+   "file": "audio/1d269aa9ea20f9.mp3",
+   "text": "비빔밥을 먹고 싶어요",
+   "where": "t4s9"
+  },
+  {
+   "file": "audio/1a37ef98d65518.mp3",
+   "text": "덜 맵게 해 주세요",
+   "where": "t4s10"
+  },
+  {
+   "file": "audio/03a727df25a2e5.mp3",
+   "text": "물 좀 더 주세요",
+   "where": "t4s10"
+  },
+  {
+   "file": "audio/01de242c9132ab.mp3",
+   "text": "얼음 빼 주세요",
+   "where": "t4s10"
+  },
+  {
+   "file": "audio/10f88dd628587c.mp3",
+   "text": "고기를 안 먹어요",
+   "where": "t4s11"
+  },
+  {
+   "file": "audio/1951d9650c5d79.mp3",
+   "text": "커피를 안 마셔요",
+   "where": "t4s11"
+  },
+  {
+   "file": "audio/1293681864c67b.mp3",
+   "text": "따로 계산해 주세요",
+   "where": "t4s12"
+  },
+  {
+   "file": "audio/1949de2cbcc60a.mp3",
+   "text": "한 명이에요.",
+   "where": "t4s14"
+  },
+  {
+   "file": "audio/13f0ea77bfd4e7.mp3",
+   "text": "저기요, 메뉴 좀 주세요",
+   "where": "t4s14"
+  },
+  {
+   "file": "audio/1b6594b5c5fd33.mp3",
+   "text": "저는 고기를 안 먹어요",
+   "where": "t4s14"
+  },
+  {
+   "file": "audio/17ab966e891510.mp3",
+   "text": "맛있게 드셨어요?",
+   "where": "t4s14"
+  },
+  {
+   "file": "audio/17411995f6859d.mp3",
+   "text": "네, 맛있어요. 계산할게요.",
+   "where": "t4s14"
+  },
+  {
+   "file": "audio/1f557b8825f4db.mp3",
+   "text": "모두 이만 사천 원입니다.",
+   "where": "t4s14"
+  },
+  {
+   "file": "audio/092556c33f9cf7.mp3",
+   "text": "아이스 아메리카노 한 잔 주세요",
+   "where": "t4 шпаргалка"
+  },
+  {
+   "file": "audio/07faf50d3ac148.mp3",
+   "text": "포장이요",
+   "where": "t4 шпаргалка"
+  },
+  {
+   "file": "audio/1378a57097f961.mp3",
+   "text": "먹고 갈게요",
+   "where": "t4 шпаргалка"
+  },
+  {
+   "file": "audio/0aa29664f012cc.mp3",
+   "text": "메뉴 좀 주세요",
+   "where": "t4 шпаргалка"
+  }
+ ]
+}

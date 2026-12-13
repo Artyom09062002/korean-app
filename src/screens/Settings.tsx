@@ -1,0 +1,195 @@
+import { useEffect, useRef, useState } from 'react';
+import type { Go } from '../App';
+import { speak, voiceInfo } from '../audio';
+import { UNITS } from '../content';
+import { dayKey, db, exportBackup, importBackup, isBackup, kvSet, resetAll, type Backup } from '../db';
+import { useCards, useDone, useSettings } from '../hooks';
+import { Icon } from '../ui/Icon';
+
+const RATES: { v: number; label: string }[] = [
+  { v: 1, label: 'Обычная' },
+  { v: 0.75, label: 'Медленнее' },
+  { v: 0.5, label: 'Медленно' },
+];
+
+export function SettingsScreen({ go }: { go: Go }) {
+  const settings = useSettings();
+  const done = useDone();
+  const cards = useCards();
+  const fileRef = useRef<HTMLInputElement>(null);
+  const [voice, setVoice] = useState(voiceInfo());
+  const [pending, setPending] = useState<Backup | null>(null);
+  const [message, setMessage] = useState('');
+  const [confirmReset, setConfirmReset] = useState(false);
+  const [persisted, setPersisted] = useState<boolean | null>(null);
+  const [reports, setReports] = useState(0);
+
+  useEffect(() => {
+    const id = window.setTimeout(() => setVoice(voiceInfo()), 600);
+    void navigator.storage?.persisted?.().then(setPersisted);
+    void db.reports.count().then(setReports);
+    return () => window.clearTimeout(id);
+  }, []);
+
+  const update = (patch: Partial<typeof settings>) => kvSet('settings', { ...settings, ...patch });
+
+  const save = async () => {
+    const data = await exportBackup();
+    const name = `korean-backup-${dayKey(Date.now())}.json`;
+    const file = new File([JSON.stringify(data)], name, { type: 'application/json' });
+    try {
+      if (navigator.canShare?.({ files: [file] })) {
+        await navigator.share({ files: [file], title: 'Резервная копия: корейский' });
+        setMessage('Копия передана. Сохраните её в «Файлы» или отправьте себе.');
+        return;
+      }
+    } catch {
+      // человек закрыл окно «Поделиться»: предложим обычное скачивание
+    }
+    const url = URL.createObjectURL(file);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = name;
+    a.click();
+    window.setTimeout(() => URL.revokeObjectURL(url), 5000);
+    setMessage(`Файл ${name} сохранён в загрузки.`);
+  };
+
+  const pick = async (file: File | undefined) => {
+    if (!file) return;
+    try {
+      const data: unknown = JSON.parse(await file.text());
+      if (!isBackup(data)) throw new Error('format');
+      setPending(data);
+      setMessage('');
+    } catch {
+      setPending(null);
+      setMessage('Это не похоже на резервную копию приложения. Выберите файл korean-backup-….json.');
+    }
+    if (fileRef.current) fileRef.current.value = '';
+  };
+
+  const restore = async () => {
+    if (!pending) return;
+    await importBackup(pending);
+    setPending(null);
+    setMessage('Прогресс восстановлен из копии.');
+  };
+
+  const reset = async () => {
+    await resetAll();
+    setConfirmReset(false);
+    setMessage('Прогресс сброшен. Можно начать сначала.');
+  };
+
+  const totalSteps = UNITS.reduce((n, u) => n + u.steps.length, 0);
+
+  return (
+    <div className="screen">
+      <div className="row">
+        <button type="button" className="icon-btn" aria-label="Назад" onClick={() => go({ name: 'today' })}>
+          <Icon name="back" size={22} stroke={2.5} />
+        </button>
+        <h1 className="h1">Настройки</h1>
+      </div>
+
+      <div className="card">
+        <h2 className="h2">Звук</h2>
+        <div className="sub">Скорость озвучки по умолчанию. Кнопка «медленно» рядом с каждым словом работает всегда.</div>
+        <div className="seg">
+          {RATES.map((r) => (
+            <button type="button" key={r.v} className={settings.rate === r.v ? 'on' : ''} aria-pressed={settings.rate === r.v} onClick={() => update({ rate: r.v })}>
+              {r.label}
+            </button>
+          ))}
+        </div>
+        <div className="switch-row">
+          <span className="grow" style={{ fontSize: 15, fontWeight: 700 }}>Произносить новое слово сразу</span>
+          <button type="button" className={`switch ${settings.autoplay ? 'on' : ''}`} role="switch" aria-checked={settings.autoplay} aria-label="Произносить новое слово сразу" onClick={() => update({ autoplay: !settings.autoplay })}>
+            <i />
+          </button>
+        </div>
+        <button type="button" className="btn ghost small" onClick={() => speak('안녕하세요. 만나서 반갑습니다.', settings.rate)}>
+          <Icon name="speaker" size={20} />
+          Проверить звук
+        </button>
+        <div className="sub">
+          {!voice.supported
+            ? 'Этот браузер не умеет озвучивать текст. Откройте приложение в Safari.'
+            : voice.name
+              ? `Сейчас говорит встроенный голос телефона: ${voice.name}. Живые записи от OpenAI появятся на следующем этапе.`
+              : 'Корейский голос не найден. На iPhone: Настройки → Универсальный доступ → Устный контент → Голоса → Корейский. Если звука нет, проверьте беззвучный режим.'}
+        </div>
+      </div>
+
+      <div className="card">
+        <h2 className="h2">Резервная копия</h2>
+        <div className="sub">Прогресс хранится только на этом телефоне. Раз в пару недель сохраняйте копию: она пригодится при смене телефона или переустановке.</div>
+        <button type="button" className="btn small" onClick={save}>
+          Сохранить копию
+        </button>
+        <button type="button" className="btn ghost small" onClick={() => fileRef.current?.click()}>
+          Восстановить из файла
+        </button>
+        <input ref={fileRef} type="file" accept="application/json,.json" hidden onChange={(e) => pick(e.target.files?.[0])} />
+        {pending && (
+          <div className="banner" style={{ flexDirection: 'column' }}>
+            <span>
+              В копии от {new Date(pending.exportedAt).toLocaleDateString('ru-RU')}: шагов {pending.steps.length}, карточек {pending.cards.length}. Текущий прогресс на телефоне будет заменён.
+            </span>
+            <div className="row" style={{ alignSelf: 'stretch' }}>
+              <button type="button" className="btn small" style={{ flex: 1 }} onClick={restore}>
+                Заменить
+              </button>
+              <button type="button" className="btn ghost small" style={{ flex: 1 }} onClick={() => setPending(null)}>
+                Отмена
+              </button>
+            </div>
+          </div>
+        )}
+        {message && <div className="note" role="status">{message}</div>}
+      </div>
+
+      <div className="card">
+        <h2 className="h2">Как поставить на iPhone</h2>
+        <ol className="steps-ol">
+          <li>Откройте адрес приложения в Safari.</li>
+          <li>Нажмите «Поделиться» (квадрат со стрелкой).</li>
+          <li>Выберите «На экран Домой» и подтвердите.</li>
+          <li>Запускайте с иконки: уроки, карточки и шпаргалка работают без интернета.</li>
+        </ol>
+      </div>
+
+      <div className="card">
+        <h2 className="h2">О приложении</h2>
+        <div className="kv"><span>Пройдено шагов</span><span>{done?.size ?? 0} из {totalSteps}</span></div>
+        <div className="kv"><span>Слов в карточках</span><span>{cards?.length ?? 0}</span></div>
+        <div className="kv"><span>Готовый контент</span><span>хангыль и темы 1–4</span></div>
+        <div className="kv"><span>Защита данных от очистки</span><span>{persisted === null ? 'неизвестно' : persisted ? 'включена' : 'появится после установки на экран «Домой»'}</span></div>
+        <div className="kv"><span>Заметок об ошибках в уроках</span><span>{reports}</span></div>
+        <div className="kv"><span>Версия</span><span>0.1 · этап 2</span></div>
+      </div>
+
+      <div className="card">
+        <h2 className="h2">Начать заново</h2>
+        {confirmReset ? (
+          <>
+            <div className="sub">Будут удалены пройденные шаги, карточки и история повторений. Отменить это нельзя, только восстановить из копии.</div>
+            <div className="row">
+              <button type="button" className="btn danger" style={{ flex: 1 }} onClick={reset}>
+                Удалить прогресс
+              </button>
+              <button type="button" className="btn ghost small" style={{ flex: 1 }} onClick={() => setConfirmReset(false)}>
+                Отмена
+              </button>
+            </div>
+          </>
+        ) : (
+          <button type="button" className="btn danger" onClick={() => setConfirmReset(true)}>
+            Сбросить прогресс
+          </button>
+        )}
+      </div>
+    </div>
+  );
+}
