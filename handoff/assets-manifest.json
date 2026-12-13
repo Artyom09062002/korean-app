@@ -2017,6 +2017,206 @@
    "ru": "университет",
    "unit": "t16",
    "prompt": "A university campus main gate with students walking. Accent color #B3261E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/080eabc6efa9ce.webp",
+   "size": "1024x1024",
+   "ko": "출입국",
+   "ru": "иммиграционная служба; въезд и выезд",
+   "unit": "t17",
+   "prompt": "A government immigration office building with a queue of foreigners at the entrance. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/18cd75e1dbbd4b.webp",
+   "size": "1024x1024",
+   "ko": "비자",
+   "ru": "виза",
+   "unit": "t17",
+   "prompt": "A visa sticker inside an open passport. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/038cb96f9ad657.webp",
+   "size": "1024x1024",
+   "ko": "기간",
+   "ru": "срок, период",
+   "unit": "t17",
+   "prompt": "A calendar with a range of dates highlighted. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1aec6fdcc4ef0e.webp",
+   "size": "1024x1024",
+   "ko": "만료",
+   "ru": "истечение срока",
+   "unit": "t17",
+   "prompt": "An hourglass with the sand almost run out next to a document. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0448d22c646e7d.webp",
+   "size": "1024x1024",
+   "ko": "민원",
+   "ru": "обращение в госучреждение",
+   "unit": "t17",
+   "prompt": "A public service hall with numbered counters and waiting seats. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/00fb786f2a7783.webp",
+   "size": "1024x1024",
+   "ko": "담당자",
+   "ru": "ответственный сотрудник",
+   "unit": "t17",
+   "prompt": "An office clerk with a name badge sitting behind a counter. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/12fec04ba6d358.webp",
+   "size": "1024x1024",
+   "ko": "대기",
+   "ru": "ожидание",
+   "unit": "t17",
+   "prompt": "People sitting on chairs in a waiting area looking at a number display. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1ad2a03f5e2456.webp",
+   "size": "1024x1024",
+   "ko": "안내",
+   "ru": "справка, информация",
+   "unit": "t17",
+   "prompt": "An information desk with a sign and a helpful staff member. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0cd4ed84602e70.webp",
+   "size": "1024x1024",
+   "ko": "제출",
+   "ru": "подача, сдача (документов)",
+   "unit": "t17",
+   "prompt": "A hand passing a stack of documents across a counter. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0103b5536a332e.webp",
+   "size": "1024x1024",
+   "ko": "사본",
+   "ru": "копия",
+   "unit": "t17",
+   "prompt": "A photocopy of a passport page lying next to the passport. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/18eb405de3e56f.webp",
+   "size": "1024x1024",
+   "ko": "기다려요",
+   "ru": "жду",
+   "unit": "t17",
+   "prompt": "A person sitting and waiting patiently, holding a numbered ticket. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/094323cae4e483.webp",
+   "size": "1024x1024",
+   "ko": "가져와요",
+   "ru": "приношу с собой",
+   "unit": "t17",
+   "prompt": "A person arriving with a folder of documents under the arm. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/11f359b09e0a24.webp",
+   "size": "1024x1024",
+   "ko": "뽑아요",
+   "ru": "вытягиваю, беру (талон)",
+   "unit": "t17",
+   "prompt": "A hand pulling a numbered ticket out of a queue ticket machine. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/084088cc5b031d.webp",
+   "size": "1024x1024",
+   "ko": "찍어요",
+   "ru": "снимаю (фото); ставлю (отпечаток, печать)",
+   "unit": "t17",
+   "prompt": "A person being photographed against a white background for an ID photo. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/07ae0179675bb9.webp",
+   "size": "1024x1024",
+   "ko": "지문",
+   "ru": "отпечатки пальцев",
+   "unit": "t17",
+   "prompt": "A finger pressed on a fingerprint scanner at a counter. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/08910e6054428b.webp",
+   "size": "1024x1024",
+   "ko": "물어봐요",
+   "ru": "спрашиваю",
+   "unit": "t17",
+   "prompt": "A person asking a question to a clerk at an information desk. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0b7318cd62548d.webp",
+   "size": "1024x1024",
+   "ko": "일주일",
+   "ru": "неделя (семь дней)",
+   "unit": "t17",
+   "prompt": "A weekly calendar page with seven days marked. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1e58e5416dd852.webp",
+   "size": "1024x1024",
+   "ko": "취업",
+   "ru": "трудоустройство, работа по найму",
+   "unit": "t17",
+   "prompt": "A person in a suit shaking hands with an employer after getting a job. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/00c1403874fa12.webp",
+   "size": "1024x1024",
+   "ko": "유학",
+   "ru": "учёба за границей",
+   "unit": "t17",
+   "prompt": "A foreign student with a backpack in front of a Korean university gate. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/13f0c5e5a494bf.webp",
+   "size": "1024x1024",
+   "ko": "결혼",
+   "ru": "брак, свадьба",
+   "unit": "t17",
+   "prompt": "A bride and groom at a wedding ceremony. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1537b69c4e0dad.webp",
+   "size": "1024x1024",
+   "ko": "관광",
+   "ru": "туризм",
+   "unit": "t17",
+   "prompt": "Tourists with a camera and a map in front of a Korean palace. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/019128414b2754.webp",
+   "size": "1024x1024",
+   "ko": "국적",
+   "ru": "гражданство",
+   "unit": "t17",
+   "prompt": "Several passports of different countries laid out on a table. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0214e64c7a1ffc.webp",
+   "size": "1024x1024",
+   "ko": "심사",
+   "ru": "рассмотрение, проверка",
+   "unit": "t17",
+   "prompt": "An official carefully examining documents with a magnifying glass. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/17e22ddf24dbea.webp",
+   "size": "1024x1024",
+   "ko": "벌금",
+   "ru": "штраф",
+   "unit": "t17",
+   "prompt": "A fine notice with an amount of money on a desk. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0ac2450f265ad8.webp",
+   "size": "1024x1024",
+   "ko": "입국",
+   "ru": "въезд в страну",
+   "unit": "t17",
+   "prompt": "A traveller with a suitcase walking through airport arrivals. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   }
  ],
  "scenes": [
@@ -2275,6 +2475,22 @@
    "title": "Заболел: звоним руководителю",
    "unit": "t16",
    "prompt": "A sick person in bed with a thermometer calling their manager on the phone in the morning. Accent color #B3261E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/scene-t17d1.webp",
+   "size": "1536x1024",
+   "dialogue": "t17d1",
+   "title": "Продление визы",
+   "unit": "t17",
+   "prompt": "A foreigner handing a passport and documents to a female officer at an immigration office counter with a number display above. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/scene-t17d2.webp",
+   "size": "1536x1024",
+   "dialogue": "t17d2",
+   "title": "Не хватает документа",
+   "unit": "t17",
+   "prompt": "An immigration officer pointing at a checklist of documents while a worried foreigner looks through a folder. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   }
  ],
  "audio": [
@@ -14392,6 +14608,826 @@
    "file": "audio/175a174e0abf02.mp3",
    "text": "수고하셨습니다",
    "where": "t16 шпаргалка"
+  },
+  {
+   "file": "audio/080eabc6efa9ce.mp3",
+   "text": "출입국",
+   "where": "t17"
+  },
+  {
+   "file": "audio/03c65eb209dcb1.mp3",
+   "text": "내일 출입국에 가야 돼요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/18cd75e1dbbd4b.mp3",
+   "text": "비자",
+   "where": "t17"
+  },
+  {
+   "file": "audio/157266a5123aeb.mp3",
+   "text": "비자가 있어요?",
+   "where": "t17"
+  },
+  {
+   "file": "audio/1f31e76481ebcb.mp3",
+   "text": "체류",
+   "where": "t17"
+  },
+  {
+   "file": "audio/14b6bb2bfb604a.mp3",
+   "text": "체류 기간은 일 년이에요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/038cb96f9ad657.mp3",
+   "text": "기간",
+   "where": "t17"
+  },
+  {
+   "file": "audio/0e4c1bbc09f3c9.mp3",
+   "text": "기간이 얼마나 돼요?",
+   "where": "t17"
+  },
+  {
+   "file": "audio/1fd674d71650d1.mp3",
+   "text": "연장",
+   "where": "t17"
+  },
+  {
+   "file": "audio/0e89df80e403d9.mp3",
+   "text": "비자를 연장하고 싶어요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/1aec6fdcc4ef0e.mp3",
+   "text": "만료",
+   "where": "t17"
+  },
+  {
+   "file": "audio/1d87ed9149eb4f.mp3",
+   "text": "다음 달에 비자가 만료돼요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/021b9da4f14c55.mp3",
+   "text": "방문",
+   "where": "t17"
+  },
+  {
+   "file": "audio/08b62a8803af40.mp3",
+   "text": "방문 예약을 했어요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/0448d22c646e7d.mp3",
+   "text": "민원",
+   "where": "t17"
+  },
+  {
+   "file": "audio/01ec16acd5fe17.mp3",
+   "text": "민원실은 이 층에 있어요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/00fb786f2a7783.mp3",
+   "text": "담당자",
+   "where": "t17"
+  },
+  {
+   "file": "audio/1b72207b9e4e4b.mp3",
+   "text": "담당자가 지금 없어요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/12fec04ba6d358.mp3",
+   "text": "대기",
+   "where": "t17"
+  },
+  {
+   "file": "audio/017f3ef1b78c8e.mp3",
+   "text": "대기 시간이 길어요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/1e6647c727e3fa.mp3",
+   "text": "순서",
+   "where": "t17"
+  },
+  {
+   "file": "audio/027473798c48a2.mp3",
+   "text": "순서를 기다리세요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/1ad2a03f5e2456.mp3",
+   "text": "안내",
+   "where": "t17"
+  },
+  {
+   "file": "audio/0b3b5a02de81dd.mp3",
+   "text": "안내는 일 층에 있어요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/1bd77daf5ff0c3.mp3",
+   "text": "신청",
+   "where": "t17"
+  },
+  {
+   "file": "audio/15d69e89c2e0a4.mp3",
+   "text": "비자 연장을 신청하고 싶어요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/0cd4ed84602e70.mp3",
+   "text": "제출",
+   "where": "t17"
+  },
+  {
+   "file": "audio/1666f2268ebd5d.mp3",
+   "text": "서류를 제출했어요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/0fd71886e17015.mp3",
+   "text": "발급",
+   "where": "t17"
+  },
+  {
+   "file": "audio/1e4f457f2e656a.mp3",
+   "text": "외국인등록증 발급을 신청했어요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/0c05ebb3ab9557.mp3",
+   "text": "등록",
+   "where": "t17"
+  },
+  {
+   "file": "audio/09675b39bd9f17.mp3",
+   "text": "외국인 등록을 해야 돼요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/1074c48b0a92bc.mp3",
+   "text": "원본",
+   "where": "t17"
+  },
+  {
+   "file": "audio/0fab63d9f4f22b.mp3",
+   "text": "원본이 필요해요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/0103b5536a332e.mp3",
+   "text": "사본",
+   "where": "t17"
+  },
+  {
+   "file": "audio/0779f635e26c27.mp3",
+   "text": "여권 사본도 내야 돼요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/18eb405de3e56f.mp3",
+   "text": "기다려요",
+   "where": "t17"
+  },
+  {
+   "file": "audio/0dcc8b3f120cda.mp3",
+   "text": "삼십 분 기다렸어요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/094323cae4e483.mp3",
+   "text": "가져와요",
+   "where": "t17"
+  },
+  {
+   "file": "audio/04d112f2528d1d.mp3",
+   "text": "여권을 가져왔어요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/11f359b09e0a24.mp3",
+   "text": "뽑아요",
+   "where": "t17"
+  },
+  {
+   "file": "audio/084088cc5b031d.mp3",
+   "text": "찍어요",
+   "where": "t17"
+  },
+  {
+   "file": "audio/16ca19dedc9365.mp3",
+   "text": "사진을 찍어요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/07ae0179675bb9.mp3",
+   "text": "지문",
+   "where": "t17"
+  },
+  {
+   "file": "audio/08ea21009e9c69.mp3",
+   "text": "여기에 지문을 찍으세요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/08910e6054428b.mp3",
+   "text": "물어봐요",
+   "where": "t17"
+  },
+  {
+   "file": "audio/1c408f8142f19a.mp3",
+   "text": "담당자한테 물어보세요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/0c4f329e9e4a1e.mp3",
+   "text": "먼저",
+   "where": "t17"
+  },
+  {
+   "file": "audio/1b7f3a9ca4699b.mp3",
+   "text": "먼저 예약을 해야 돼요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/15932e2873059b.mp3",
+   "text": "미리",
+   "where": "t17"
+  },
+  {
+   "file": "audio/0385326f6b2cc4.mp3",
+   "text": "서류를 미리 준비하세요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/13ef7591b1f4aa.mp3",
+   "text": "이내",
+   "where": "t17"
+  },
+  {
+   "file": "audio/106e09409d0d86.mp3",
+   "text": "십사 일 이내에 신고해야 돼요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/0b98f34e043fff.mp3",
+   "text": "정도",
+   "where": "t17"
+  },
+  {
+   "file": "audio/1e3f8d7779ccfd.mp3",
+   "text": "삼십 분 정도 걸려요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/0b7318cd62548d.mp3",
+   "text": "일주일",
+   "where": "t17"
+  },
+  {
+   "file": "audio/1c038f39c9d40f.mp3",
+   "text": "일주일 걸려요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/086918074f6452.mp3",
+   "text": "개월",
+   "where": "t17"
+  },
+  {
+   "file": "audio/017efcedf7bedd.mp3",
+   "text": "육 개월 연장했어요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/001b7d38f94e4d.mp3",
+   "text": "목적",
+   "where": "t17"
+  },
+  {
+   "file": "audio/11686a47fb50d7.mp3",
+   "text": "방문 목적이 뭐예요?",
+   "where": "t17"
+  },
+  {
+   "file": "audio/1e58e5416dd852.mp3",
+   "text": "취업",
+   "where": "t17"
+  },
+  {
+   "file": "audio/1f93d1da293451.mp3",
+   "text": "취업 비자가 있어요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/00c1403874fa12.mp3",
+   "text": "유학",
+   "where": "t17"
+  },
+  {
+   "file": "audio/1feb985bef09b4.mp3",
+   "text": "한국에 유학 왔어요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/13f0c5e5a494bf.mp3",
+   "text": "결혼",
+   "where": "t17"
+  },
+  {
+   "file": "audio/04d30172d8a19c.mp3",
+   "text": "한국 사람하고 결혼했어요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/1537b69c4e0dad.mp3",
+   "text": "관광",
+   "where": "t17"
+  },
+  {
+   "file": "audio/0594cbec4d9a2f.mp3",
+   "text": "관광 비자로 왔어요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/019128414b2754.mp3",
+   "text": "국적",
+   "where": "t17"
+  },
+  {
+   "file": "audio/01a66305f120dc.mp3",
+   "text": "국적이 어디예요?",
+   "where": "t17"
+  },
+  {
+   "file": "audio/0214e64c7a1ffc.mp3",
+   "text": "심사",
+   "where": "t17"
+  },
+  {
+   "file": "audio/110541361643d5.mp3",
+   "text": "지금 심사 중이에요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/15cba71ad224f6.mp3",
+   "text": "결과",
+   "where": "t17"
+  },
+  {
+   "file": "audio/1931f5be1a75d2.mp3",
+   "text": "결과는 문자로 알려 드릴게요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/06303c70fd9195.mp3",
+   "text": "허가",
+   "where": "t17"
+  },
+  {
+   "file": "audio/1033013061988a.mp3",
+   "text": "연장 허가를 받았어요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/19fe58113edd05.mp3",
+   "text": "부족해요",
+   "where": "t17"
+  },
+  {
+   "file": "audio/057fd030a3f349.mp3",
+   "text": "서류가 부족해요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/17e22ddf24dbea.mp3",
+   "text": "벌금",
+   "where": "t17"
+  },
+  {
+   "file": "audio/1527e5c4f89fb2.mp3",
+   "text": "늦으면 벌금을 내야 돼요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/0ac2450f265ad8.mp3",
+   "text": "입국",
+   "where": "t17"
+  },
+  {
+   "file": "audio/03e726aa398452.mp3",
+   "text": "작년에 입국했어요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/0ef8f05891b028.mp3",
+   "text": "출입국에 가기 전에 예약해야 돼요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/0dc88ce384f9cc.mp3",
+   "text": "비자가 만료되기 전에 연장하세요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/19c2d3f0bbbdab.mp3",
+   "text": "신청하기 전에 서류를 확인했어요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/04e94b7f1b7683.mp3",
+   "text": "한 달 전에 신청했어요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/08ec3df95a3677.mp3",
+   "text": "수수료를 낸 후에 번호표를 뽑으세요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/0b7473692d97ab.mp3",
+   "text": "서류를 받은 후에 다시 오세요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/0d50a1669b7a2c.mp3",
+   "text": "신청한 후에 이 주 정도 기다려야 돼요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/0073a1289e27ed.mp3",
+   "text": "일주일 후에 다시 올게요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/075d465df56b58.mp3",
+   "text": "비자를 연장하려면 예약해야 돼요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/15e708b50055e6.mp3",
+   "text": "외국인등록증을 받으려면 사진이 필요해요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/0c684ad9ae61dc.mp3",
+   "text": "주소를 바꾸려면 어떻게 해야 돼요?",
+   "where": "t17"
+  },
+  {
+   "file": "audio/10fbacaff7aff9.mp3",
+   "text": "한국에서 일하려면 취업 비자가 있어야 돼요.",
+   "where": "t17"
+  },
+  {
+   "file": "audio/08fb8ce0ef215c.mp3",
+   "text": "비자를 연장하려고 왔어요.",
+   "where": "t17 t17d1"
+  },
+  {
+   "file": "audio/1dd86305ccf0a3.mp3",
+   "text": "방문 예약을 했어요?",
+   "where": "t17 t17d1"
+  },
+  {
+   "file": "audio/10497890596210.mp3",
+   "text": "네, 오늘 두 시로 예약했어요.",
+   "where": "t17 t17d1"
+  },
+  {
+   "file": "audio/10d52a9fbf455e.mp3",
+   "text": "여권하고 외국인등록증을 보여 주세요.",
+   "where": "t17 t17d1"
+  },
+  {
+   "file": "audio/02eaa3fee92e34.mp3",
+   "text": "여기 있어요. 신청서도 미리 썼어요.",
+   "where": "t17 t17d1"
+  },
+  {
+   "file": "audio/02c2b6e25846d8.mp3",
+   "text": "체류 기간이 다음 달에 만료돼요. 만료되기 전에 잘 오셨어요.",
+   "where": "t17 t17d1"
+  },
+  {
+   "file": "audio/1881f9b08241db.mp3",
+   "text": "이 주 정도 걸려요. 수수료를 낸 후에 번호표를 뽑고 기다리세요.",
+   "where": "t17 t17d1"
+  },
+  {
+   "file": "audio/0037d65f1ca4e6.mp3",
+   "text": "서류를 확인할게요. 재직증명서가 없어요.",
+   "where": "t17 t17d2"
+  },
+  {
+   "file": "audio/1daa5e8636019c.mp3",
+   "text": "아, 그래요? 그 서류도 필요해요?",
+   "where": "t17 t17d2"
+  },
+  {
+   "file": "audio/13e4011c413dfa.mp3",
+   "text": "네, 취업 비자를 연장하려면 그 서류를 제출해야 돼요.",
+   "where": "t17 t17d2"
+  },
+  {
+   "file": "audio/1af8066ab68864.mp3",
+   "text": "그럼 오늘은 신청할 수 없어요?",
+   "where": "t17 t17d2"
+  },
+  {
+   "file": "audio/1116ea9b920081.mp3",
+   "text": "네. 회사에서 서류를 받은 후에 다시 오세요.",
+   "where": "t17 t17d2"
+  },
+  {
+   "file": "audio/06726d861236b3.mp3",
+   "text": "다음 주에 와도 돼요? 비자가 이십 일 후에 만료돼요.",
+   "where": "t17 t17d2"
+  },
+  {
+   "file": "audio/0e94af275cbf22.mp3",
+   "text": "괜찮아요. 만료되기 전에 신청하면 문제가 없어요. 오기 전에 다시 예약하세요.",
+   "where": "t17 t17d2"
+  },
+  {
+   "file": "audio/152dbc4818a7bc.mp3",
+   "text": "늦으면 어떻게 돼요?",
+   "where": "t17 t17d2"
+  },
+  {
+   "file": "audio/022a8d11ce6142.mp3",
+   "text": "늦으면 벌금을 내야 돼요. 미리 준비하세요.",
+   "where": "t17 t17d2"
+  },
+  {
+   "file": "audio/1578bd1532b403.mp3",
+   "text": "알겠습니다. 감사합니다.",
+   "where": "t17 t17d2"
+  },
+  {
+   "file": "audio/08a3cae38989ca.mp3",
+   "text": "체류 기간은 일 년이에요",
+   "where": "t17s2"
+  },
+  {
+   "file": "audio/11b1e5f1180fdf.mp3",
+   "text": "담당자가 지금 없어요. 조금 기다리세요.",
+   "where": "t17s3"
+  },
+  {
+   "file": "audio/0a4fe73262d497.mp3",
+   "text": "비자 연장을 신청하고 싶어요",
+   "where": "t17s4"
+  },
+  {
+   "file": "audio/1816df0156a097.mp3",
+   "text": "가기 전에",
+   "where": "t17s5"
+  },
+  {
+   "file": "audio/068e8a922da881.mp3",
+   "text": "기",
+   "where": "t17s5"
+  },
+  {
+   "file": "audio/00b64c6e758e6e.mp3",
+   "text": "신청하기 전에 서류를 확인했어요",
+   "where": "t17s5"
+  },
+  {
+   "file": "audio/044ac118d2eafc.mp3",
+   "text": "내일 출입국에 가요.",
+   "where": "t17s5"
+  },
+  {
+   "file": "audio/04e55d2578971f.mp3",
+   "text": "가기 전에 서류를 준비하세요.",
+   "where": "t17s5"
+  },
+  {
+   "file": "audio/1b009799414c62.mp3",
+   "text": "여권하고 외국인등록증을 보여 주세요",
+   "where": "t17s6"
+  },
+  {
+   "file": "audio/08b300fb4de983.mp3",
+   "text": "체류 기간이 다음 달에 만료돼요.",
+   "where": "t17s6"
+  },
+  {
+   "file": "audio/1ca63568bd61ed.mp3",
+   "text": "여권 사본도 제출해야 돼요.",
+   "where": "t17s6"
+  },
+  {
+   "file": "audio/154e5be48c9c37.mp3",
+   "text": "번호표를 뽑고 기다리세요.",
+   "where": "t17s7"
+  },
+  {
+   "file": "audio/1a91a39a2a59d9.mp3",
+   "text": "여권하고 사진을 가져왔어요",
+   "where": "t17s7"
+  },
+  {
+   "file": "audio/01b11fd445ecf8.mp3",
+   "text": "여기에서 사진을 찍어요.",
+   "where": "t17s7"
+  },
+  {
+   "file": "audio/1a47475aefd260.mp3",
+   "text": "일주일 정도 걸려요.",
+   "where": "t17s8"
+  },
+  {
+   "file": "audio/09422ba94ea821.mp3",
+   "text": "육 개월",
+   "where": "t17s8"
+  },
+  {
+   "file": "audio/189c9613812d92.mp3",
+   "text": "먼저 예약을 해야 돼요",
+   "where": "t17s8"
+  },
+  {
+   "file": "audio/076ad13630c2c0.mp3",
+   "text": "받은 후에",
+   "where": "t17s9"
+  },
+  {
+   "file": "audio/0774327f3344cc.mp3",
+   "text": "신청한 후에",
+   "where": "t17s9"
+  },
+  {
+   "file": "audio/0d1bae1bdb244a.mp3",
+   "text": "낸",
+   "where": "t17s9"
+  },
+  {
+   "file": "audio/075aac53cfb131.mp3",
+   "text": "서류를 받은 후에 다시 오세요",
+   "where": "t17s9"
+  },
+  {
+   "file": "audio/12eafd186fa319.mp3",
+   "text": "삼 개월 후에 비자가 만료돼요.",
+   "where": "t17s9"
+  },
+  {
+   "file": "audio/12ee7e67647ac9.mp3",
+   "text": "유학 비자",
+   "where": "t17s11"
+  },
+  {
+   "file": "audio/1924a77ea35cca.mp3",
+   "text": "취업 비자로 왔어요",
+   "where": "t17s11"
+  },
+  {
+   "file": "audio/1b4f4ca17a1a00.mp3",
+   "text": "비자를 연장하려면",
+   "where": "t17s12"
+  },
+  {
+   "file": "audio/1007029240776b.mp3",
+   "text": "으려면",
+   "where": "t17s12"
+  },
+  {
+   "file": "audio/028fa7be1dfeeb.mp3",
+   "text": "한국에서 일하려면 취업 비자가 있어야 돼요",
+   "where": "t17s12"
+  },
+  {
+   "file": "audio/14ef77c2657f98.mp3",
+   "text": "비자를 연장하고 싶어요. 어떻게 해야 돼요?",
+   "where": "t17s12"
+  },
+  {
+   "file": "audio/1a69ef43dd6f16.mp3",
+   "text": "연장하려면 먼저 예약해야 돼요.",
+   "where": "t17s12"
+  },
+  {
+   "file": "audio/1691d28a2304f8.mp3",
+   "text": "입국일",
+   "where": "t17s13"
+  },
+  {
+   "file": "audio/0911b5b9f730ff.mp3",
+   "text": "늦으면 벌금을 내야 돼요",
+   "where": "t17s13"
+  },
+  {
+   "file": "audio/12c49fc0dbc2d0.mp3",
+   "text": "재직증명서가 없어요.",
+   "where": "t17s15"
+  },
+  {
+   "file": "audio/08b07cb4cea674.mp3",
+   "text": "그 서류도 필요해요?",
+   "where": "t17s15"
+  },
+  {
+   "file": "audio/1c0b97113b1e55.mp3",
+   "text": "회사에서 서류를 받은 후에 다시 오세요.",
+   "where": "t17s15"
+  },
+  {
+   "file": "audio/126be092d68d77.mp3",
+   "text": "다음 주에 와도 돼요?",
+   "where": "t17s15"
+  },
+  {
+   "file": "audio/0396294051f42a.mp3",
+   "text": "만료되기 전에 신청하면 문제가 없어요.",
+   "where": "t17s15"
+  },
+  {
+   "file": "audio/054acbb8ba394b.mp3",
+   "text": "외국인 등록을 하려고 왔어요.",
+   "where": "t17s16"
+  },
+  {
+   "file": "audio/0996caa818d554.mp3",
+   "text": "비자가 만료되기 전에 연장하세요",
+   "where": "t17s16"
+  },
+  {
+   "file": "audio/01438353b0207e.mp3",
+   "text": "지문을 찍은 후에 사진을 찍어요.",
+   "where": "t17s16"
+  },
+  {
+   "file": "audio/05c770ea010ef7.mp3",
+   "text": "비자를 연장하려면 재직증명서를 제출해야 돼요.",
+   "where": "t17s16"
+  },
+  {
+   "file": "audio/005031588af66e.mp3",
+   "text": "내일 가져올게요.",
+   "where": "t17s16"
+  },
+  {
+   "file": "audio/166ec05c553bcb.mp3",
+   "text": "비자를 연장하려고 왔어요",
+   "where": "t17 шпаргалка"
+  },
+  {
+   "file": "audio/06b6d732f7f2b5.mp3",
+   "text": "방문 예약을 했어요",
+   "where": "t17 шпаргалка"
+  },
+  {
+   "file": "audio/164ef89a26ba66.mp3",
+   "text": "외국인 등록을 하려고 왔어요",
+   "where": "t17 шпаргалка"
+  },
+  {
+   "file": "audio/183f5f1465cd4a.mp3",
+   "text": "주소를 바꿨어요. 신고하려고 왔어요",
+   "where": "t17 шпаргалка"
+  },
+  {
+   "file": "audio/1fc10c7f991333.mp3",
+   "text": "이 서류도 제출해야 돼요?",
+   "where": "t17 шпаргалка"
+  },
+  {
+   "file": "audio/13d6e24b90ed4b.mp3",
+   "text": "신청서를 어떻게 써요?",
+   "where": "t17 шпаргалка"
+  },
+  {
+   "file": "audio/18dff1c45b9db8.mp3",
+   "text": "수수료는 어디에서 내요?",
+   "where": "t17 шпаргалка"
+  },
+  {
+   "file": "audio/0bc4e434fc3e69.mp3",
+   "text": "결과는 언제 알 수 있어요?",
+   "where": "t17 шпаргалка"
+  },
+  {
+   "file": "audio/013832a395f80e.mp3",
+   "text": "다시 예약해야 돼요?",
+   "where": "t17 шпаргалка"
+  },
+  {
+   "file": "audio/10b091edb53124.mp3",
+   "text": "러시아어 통역이 있어요?",
+   "where": "t17 шпаргалка"
+  },
+  {
+   "file": "audio/01c932df59ee9f.mp3",
+   "text": "서류가 부족하면 다시 올게요",
+   "where": "t17 шпаргалка"
   }
  ]
 }

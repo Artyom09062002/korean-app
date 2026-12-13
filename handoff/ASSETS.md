@@ -1,6 +1,6 @@
 # Ассеты для генерации
 
-Картинок к словам: 252. Иллюстраций к диалогам: 32. Фраз для озвучки: 2423.
+Картинок к словам: 277. Иллюстраций к диалогам: 34. Фраз для озвучки: 2587.
 
 Полный список с готовыми промптами лежит в `handoff/assets-manifest.json`.
 
@@ -48,3 +48,5 @@ Flat vector illustration, soft rounded shapes, calm limited palette, light backg
 - `img/scene-t15d2.webp` · Обмен и возврат: A customer at a shoe store counter holding a shoebox and a receipt, talking to the cashier. Accent color #0E6E8C. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
 - `img/scene-t16d1.webp` · Первый день на работе: A new foreign employee being greeted by a friendly Korean coworker at a desk in an office. Accent color #B3261E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
 - `img/scene-t16d2.webp` · Заболел: звоним руководителю: A sick person in bed with a thermometer calling their manager on the phone in the morning. Accent color #B3261E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
+- `img/scene-t17d1.webp` · Продление визы: A foreigner handing a passport and documents to a female officer at an immigration office counter with a number display above. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
+- `img/scene-t17d2.webp` · Не хватает документа: An immigration officer pointing at a checklist of documents while a worried foreigner looks through a folder. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
