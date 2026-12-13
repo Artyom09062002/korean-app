@@ -1,6 +1,6 @@
 # Ассеты для генерации
 
-Картинок к словам: 200. Иллюстраций к диалогам: 18. Фраз для озвучки: 1307.
+Картинок к словам: 207. Иллюстраций к диалогам: 20. Фраз для озвучки: 1468.
 
 Полный список с готовыми промптами лежит в `handoff/assets-manifest.json`.
 
@@ -34,3 +34,5 @@ Flat vector illustration, soft rounded shapes, calm limited palette, light backg
 - `img/scene-t8d2.webp` · У врача: A Korean doctor examining a foreign patient's throat with a small light in a consultation room. Accent color #B3261E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
 - `img/scene-t9d1.webp` · Звонок в 119: A worried foreign man on the phone kneeling next to a person lying on the pavement near a subway exit. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
 - `img/scene-t9d2.webp` · Потерял кошелёк: A foreign man explaining a lost wallet to a Korean police officer at a small police station desk. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
+- `img/scene-t10d1.webp` · Договариваемся о встрече: Two coworkers chatting by an office window, one checking a calendar on his phone. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
+- `img/scene-t10d2.webp` · До скольки вы работаете?: A foreign customer asking a clerk at a service counter, a wall clock and an opening hours sign behind. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.

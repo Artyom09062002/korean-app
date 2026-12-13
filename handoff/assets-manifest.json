@@ -1601,6 +1601,62 @@
    "ru": "огнетушитель",
    "unit": "t9",
    "prompt": "a red fire extinguisher mounted on a wall. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0d3a7bcccd3169.webp",
+   "size": "1024x1024",
+   "ko": "아침",
+   "ru": "утро; завтрак",
+   "unit": "t10",
+   "prompt": "a sunny breakfast table by a window. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/00c6bdde174a27.webp",
+   "size": "1024x1024",
+   "ko": "점심",
+   "ru": "обед; полдень",
+   "unit": "t10",
+   "prompt": "office workers having lunch at a Korean restaurant. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1093742cec4f87.webp",
+   "size": "1024x1024",
+   "ko": "저녁",
+   "ru": "вечер; ужин",
+   "unit": "t10",
+   "prompt": "a city street at dusk with lit shop signs. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1a3a4b2633f375.webp",
+   "size": "1024x1024",
+   "ko": "밤",
+   "ru": "ночь",
+   "unit": "t10",
+   "prompt": "a quiet night street with a full moon. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1c6c502f2de05d.webp",
+   "size": "1024x1024",
+   "ko": "만나요",
+   "ru": "встречаюсь; давайте встретимся",
+   "unit": "t10",
+   "prompt": "two friends waving to each other near a subway exit. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1ca81ae122aabc.webp",
+   "size": "1024x1024",
+   "ko": "생일",
+   "ru": "день рождения",
+   "unit": "t10",
+   "prompt": "a birthday cake with candles. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/17d32d6b4952fa.webp",
+   "size": "1024x1024",
+   "ko": "영업시간",
+   "ru": "часы работы",
+   "unit": "t10",
+   "prompt": "a shop door with an opening hours sign. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   }
  ],
  "scenes": [
@@ -1747,6 +1803,22 @@
    "title": "Потерял кошелёк",
    "unit": "t9",
    "prompt": "A foreign man explaining a lost wallet to a Korean police officer at a small police station desk. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/scene-t10d1.webp",
+   "size": "1536x1024",
+   "dialogue": "t10d1",
+   "title": "Договариваемся о встрече",
+   "unit": "t10",
+   "prompt": "Two coworkers chatting by an office window, one checking a calendar on his phone. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/scene-t10d2.webp",
+   "size": "1536x1024",
+   "dialogue": "t10d2",
+   "title": "До скольки вы работаете?",
+   "unit": "t10",
+   "prompt": "A foreign customer asking a clerk at a service counter, a wall clock and an opening hours sign behind. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   }
  ],
  "audio": [
@@ -8284,6 +8356,811 @@
    "file": "audio/0c912ba13709f7.mp3",
    "text": "병원에 가 주세요",
    "where": "t9 шпаргалка"
+  },
+  {
+   "file": "audio/0e8c44dbe4de7c.mp3",
+   "text": "세 시예요.",
+   "where": "t10"
+  },
+  {
+   "file": "audio/081d47ed8aec53.mp3",
+   "text": "반",
+   "where": "t10"
+  },
+  {
+   "file": "audio/1620d5d0841ac9.mp3",
+   "text": "두 시 반이에요.",
+   "where": "t10"
+  },
+  {
+   "file": "audio/06428677c01fc2.mp3",
+   "text": "지금",
+   "where": "t10"
+  },
+  {
+   "file": "audio/0dc5d06ea3748f.mp3",
+   "text": "지금 몇 시예요?",
+   "where": "t10"
+  },
+  {
+   "file": "audio/08aa6c691ec4e4.mp3",
+   "text": "몇 시",
+   "where": "t10"
+  },
+  {
+   "file": "audio/02df334af8ce7b.mp3",
+   "text": "몇 시에 만나요?",
+   "where": "t10"
+  },
+  {
+   "file": "audio/09b95894f8bcf6.mp3",
+   "text": "오전",
+   "where": "t10"
+  },
+  {
+   "file": "audio/18549d15ac631d.mp3",
+   "text": "오전 열 시에 가요.",
+   "where": "t10"
+  },
+  {
+   "file": "audio/18d7858403b0a2.mp3",
+   "text": "오후",
+   "where": "t10"
+  },
+  {
+   "file": "audio/0968d985c7c3b0.mp3",
+   "text": "오후 세 시예요.",
+   "where": "t10"
+  },
+  {
+   "file": "audio/0d3a7bcccd3169.mp3",
+   "text": "아침",
+   "where": "t10"
+  },
+  {
+   "file": "audio/140a88e829b5bf.mp3",
+   "text": "아침에 커피를 마셔요.",
+   "where": "t10"
+  },
+  {
+   "file": "audio/00c6bdde174a27.mp3",
+   "text": "점심",
+   "where": "t10"
+  },
+  {
+   "file": "audio/13150af19be340.mp3",
+   "text": "점심 먹었어요?",
+   "where": "t10"
+  },
+  {
+   "file": "audio/1093742cec4f87.mp3",
+   "text": "저녁",
+   "where": "t10"
+  },
+  {
+   "file": "audio/07ab739352484a.mp3",
+   "text": "저녁에 만나요.",
+   "where": "t10"
+  },
+  {
+   "file": "audio/1a3a4b2633f375.mp3",
+   "text": "밤",
+   "where": "t10"
+  },
+  {
+   "file": "audio/1bb630a36db8c7.mp3",
+   "text": "밤에 약을 먹어요.",
+   "where": "t10"
+  },
+  {
+   "file": "audio/0e8f02cc77eee4.mp3",
+   "text": "시간",
+   "where": "t10"
+  },
+  {
+   "file": "audio/1c5e64410b9249.mp3",
+   "text": "두 시간 걸려요.",
+   "where": "t10"
+  },
+  {
+   "file": "audio/1eaf7e5f8f7d20.mp3",
+   "text": "월요일",
+   "where": "t10"
+  },
+  {
+   "file": "audio/1c4eb0ed900367.mp3",
+   "text": "월요일에 만나요.",
+   "where": "t10"
+  },
+  {
+   "file": "audio/092b51bf5927ad.mp3",
+   "text": "화요일",
+   "where": "t10"
+  },
+  {
+   "file": "audio/0390b141df92cb.mp3",
+   "text": "화요일은 바빠요.",
+   "where": "t10"
+  },
+  {
+   "file": "audio/082ec925dd20e9.mp3",
+   "text": "수요일",
+   "where": "t10"
+  },
+  {
+   "file": "audio/1702a4d76d5b0b.mp3",
+   "text": "수요일에 병원에 가요.",
+   "where": "t10"
+  },
+  {
+   "file": "audio/18b0fc582b76b4.mp3",
+   "text": "목요일",
+   "where": "t10"
+  },
+  {
+   "file": "audio/0498fa644c283d.mp3",
+   "text": "목요일에 시간 있어요?",
+   "where": "t10"
+  },
+  {
+   "file": "audio/11892845989c8b.mp3",
+   "text": "금요일",
+   "where": "t10"
+  },
+  {
+   "file": "audio/022beeed5c82c1.mp3",
+   "text": "금요일 저녁에 만나요.",
+   "where": "t10"
+  },
+  {
+   "file": "audio/00599a667dc706.mp3",
+   "text": "토요일",
+   "where": "t10"
+  },
+  {
+   "file": "audio/1107b3c5fba743.mp3",
+   "text": "토요일에 뭐 해요?",
+   "where": "t10"
+  },
+  {
+   "file": "audio/1af0168ed1796a.mp3",
+   "text": "일요일",
+   "where": "t10"
+  },
+  {
+   "file": "audio/035cbc95413e88.mp3",
+   "text": "일요일은 쉬는 날이에요.",
+   "where": "t10"
+  },
+  {
+   "file": "audio/1502eb801d68ae.mp3",
+   "text": "요일",
+   "where": "t10"
+  },
+  {
+   "file": "audio/10d849ce926f56.mp3",
+   "text": "오늘 무슨 요일이에요?",
+   "where": "t10"
+  },
+  {
+   "file": "audio/0cfe93103fb3b1.mp3",
+   "text": "평일",
+   "where": "t10"
+  },
+  {
+   "file": "audio/0a7a74d4cf21f0.mp3",
+   "text": "평일에는 일해요.",
+   "where": "t10"
+  },
+  {
+   "file": "audio/09e613d52df114.mp3",
+   "text": "이번 주",
+   "where": "t10"
+  },
+  {
+   "file": "audio/02ce1ae7134a2c.mp3",
+   "text": "이번 주에 바빠요.",
+   "where": "t10"
+  },
+  {
+   "file": "audio/051992b2cc64c7.mp3",
+   "text": "다음 주",
+   "where": "t10"
+  },
+  {
+   "file": "audio/13efc525260af9.mp3",
+   "text": "다음 주에 만나요.",
+   "where": "t10"
+  },
+  {
+   "file": "audio/0150d347cece7d.mp3",
+   "text": "약속",
+   "where": "t10"
+  },
+  {
+   "file": "audio/11f901a63c9461.mp3",
+   "text": "오늘 약속이 있어요.",
+   "where": "t10"
+  },
+  {
+   "file": "audio/1c6c502f2de05d.mp3",
+   "text": "만나요",
+   "where": "t10"
+  },
+  {
+   "file": "audio/0f4846406ff7f1.mp3",
+   "text": "친구를 만나요.",
+   "where": "t10"
+  },
+  {
+   "file": "audio/0527ba7d79811c.mp3",
+   "text": "어때요?",
+   "where": "t10"
+  },
+  {
+   "file": "audio/17232a7039e26c.mp3",
+   "text": "토요일 어때요?",
+   "where": "t10"
+  },
+  {
+   "file": "audio/0ba54029710d50.mp3",
+   "text": "시간 있어요?",
+   "where": "t10"
+  },
+  {
+   "file": "audio/074dae2ea757a2.mp3",
+   "text": "내일 시간 있어요?",
+   "where": "t10"
+  },
+  {
+   "file": "audio/0b4bf9ff8b4fbd.mp3",
+   "text": "바빠요",
+   "where": "t10"
+  },
+  {
+   "file": "audio/1a295301d7cafe.mp3",
+   "text": "오늘은 바빠요.",
+   "where": "t10"
+  },
+  {
+   "file": "audio/064b82b3d2a408.mp3",
+   "text": "그럼",
+   "where": "t10"
+  },
+  {
+   "file": "audio/1bf39ae0edf231.mp3",
+   "text": "그럼 내일 만나요.",
+   "where": "t10"
+  },
+  {
+   "file": "audio/03d277c99bec67.mp3",
+   "text": "내일",
+   "where": "t10"
+  },
+  {
+   "file": "audio/169b4c9af4e10f.mp3",
+   "text": "내일 만나요.",
+   "where": "t10"
+  },
+  {
+   "file": "audio/1b2b77347b5242.mp3",
+   "text": "매일",
+   "where": "t10"
+  },
+  {
+   "file": "audio/0a600aba3ba78c.mp3",
+   "text": "매일 한국어를 공부해요.",
+   "where": "t10"
+  },
+  {
+   "file": "audio/1112b2e77fa16d.mp3",
+   "text": "전",
+   "where": "t10"
+  },
+  {
+   "file": "audio/0bd9a9fe6f8aea.mp3",
+   "text": "한 시간 전에 먹었어요.",
+   "where": "t10"
+  },
+  {
+   "file": "audio/1b2a241ff39505.mp3",
+   "text": "후",
+   "where": "t10"
+  },
+  {
+   "file": "audio/1e7deaa303fde6.mp3",
+   "text": "삼십 분 후에 만나요.",
+   "where": "t10"
+  },
+  {
+   "file": "audio/094a63b525aec1.mp3",
+   "text": "저도 가요.",
+   "where": "t10"
+  },
+  {
+   "file": "audio/1adbf3dce738b0.mp3",
+   "text": "월",
+   "where": "t10"
+  },
+  {
+   "file": "audio/0c25a7dee02fbe.mp3",
+   "text": "오늘은 십이월 십삼일이에요.",
+   "where": "t10"
+  },
+  {
+   "file": "audio/0d5714d5ead7b1.mp3",
+   "text": "년",
+   "where": "t10"
+  },
+  {
+   "file": "audio/1bc3dbaef52f34.mp3",
+   "text": "이천이십육 년",
+   "where": "t10"
+  },
+  {
+   "file": "audio/1676c8996b5e3b.mp3",
+   "text": "몇 월 며칠",
+   "where": "t10"
+  },
+  {
+   "file": "audio/098b79b1503c4f.mp3",
+   "text": "오늘이 몇 월 며칠이에요?",
+   "where": "t10"
+  },
+  {
+   "file": "audio/1ca81ae122aabc.mp3",
+   "text": "생일",
+   "where": "t10"
+  },
+  {
+   "file": "audio/07483a3e052179.mp3",
+   "text": "생일이 언제예요?",
+   "where": "t10"
+  },
+  {
+   "file": "audio/1350f19da66402.mp3",
+   "text": "날짜",
+   "where": "t10"
+  },
+  {
+   "file": "audio/118cc66cb29d49.mp3",
+   "text": "날짜를 알려 주세요.",
+   "where": "t10"
+  },
+  {
+   "file": "audio/17d32d6b4952fa.mp3",
+   "text": "영업시간",
+   "where": "t10"
+  },
+  {
+   "file": "audio/17ec8afdebd4a2.mp3",
+   "text": "영업시간이 어떻게 돼요?",
+   "where": "t10"
+  },
+  {
+   "file": "audio/0e545e82de39cd.mp3",
+   "text": "휴무",
+   "where": "t10"
+  },
+  {
+   "file": "audio/0b7446a897ae00.mp3",
+   "text": "일요일은 휴무예요.",
+   "where": "t10"
+  },
+  {
+   "file": "audio/173011c6668f63.mp3",
+   "text": "쉬는 날",
+   "where": "t10"
+  },
+  {
+   "file": "audio/0703f07dccbc4b.mp3",
+   "text": "내일은 쉬는 날이에요.",
+   "where": "t10"
+  },
+  {
+   "file": "audio/1e0a87bde66dd3.mp3",
+   "text": "열어요",
+   "where": "t10"
+  },
+  {
+   "file": "audio/10d4f8c79ee7fe.mp3",
+   "text": "아홉 시에 열어요.",
+   "where": "t10"
+  },
+  {
+   "file": "audio/1ea2a2d0f783e5.mp3",
+   "text": "닫아요",
+   "where": "t10"
+  },
+  {
+   "file": "audio/133ae416360005.mp3",
+   "text": "몇 시에 닫아요?",
+   "where": "t10"
+  },
+  {
+   "file": "audio/1f134c89921e4a.mp3",
+   "text": "일해요",
+   "where": "t10"
+  },
+  {
+   "file": "audio/0730d02f80b0de.mp3",
+   "text": "평일에 일해요.",
+   "where": "t10"
+  },
+  {
+   "file": "audio/04d06be3c497ac.mp3",
+   "text": "공부해요",
+   "where": "t10"
+  },
+  {
+   "file": "audio/012363bcc1ab64.mp3",
+   "text": "한국어를 공부해요.",
+   "where": "t10"
+  },
+  {
+   "file": "audio/17c51a18ddef3f.mp3",
+   "text": "쉬어요",
+   "where": "t10"
+  },
+  {
+   "file": "audio/0d6e3ab3b28eb0.mp3",
+   "text": "집에서 쉬어요.",
+   "where": "t10"
+  },
+  {
+   "file": "audio/0f09f6e6766ec3.mp3",
+   "text": "자요",
+   "where": "t10"
+  },
+  {
+   "file": "audio/09aec099ae06a5.mp3",
+   "text": "열한 시에 자요.",
+   "where": "t10"
+  },
+  {
+   "file": "audio/1d9ec33a3ce7a6.mp3",
+   "text": "일어나요",
+   "where": "t10"
+  },
+  {
+   "file": "audio/0cce4b60b76af6.mp3",
+   "text": "일곱 시에 일어나요.",
+   "where": "t10"
+  },
+  {
+   "file": "audio/0aa8a50af414a6.mp3",
+   "text": "늦어요",
+   "where": "t10"
+  },
+  {
+   "file": "audio/05733ed8281196.mp3",
+   "text": "죄송해요, 조금 늦어요.",
+   "where": "t10"
+  },
+  {
+   "file": "audio/0c50c3332bd4be.mp3",
+   "text": "지금 세 시예요.",
+   "where": "t10"
+  },
+  {
+   "file": "audio/1e7d5fd3c21634.mp3",
+   "text": "일곱 시 십오 분이에요.",
+   "where": "t10"
+  },
+  {
+   "file": "audio/1510c9666e1267.mp3",
+   "text": "오후 네 시에 만나요.",
+   "where": "t10"
+  },
+  {
+   "file": "audio/0f31cf81907db4.mp3",
+   "text": "토요일에 시간 있어요?",
+   "where": "t10"
+  },
+  {
+   "file": "audio/0ff9a890fa32a2.mp3",
+   "text": "아침 아홉 시에 열어요.",
+   "where": "t10"
+  },
+  {
+   "file": "audio/0e7741ff00bd9f.mp3",
+   "text": "월요일부터 금요일까지 일해요.",
+   "where": "t10"
+  },
+  {
+   "file": "audio/13a606bed482f5.mp3",
+   "text": "내일 병원에 갈 거예요.",
+   "where": "t10"
+  },
+  {
+   "file": "audio/1d93006959d80a.mp3",
+   "text": "저녁에 뭐 먹을 거예요?",
+   "where": "t10"
+  },
+  {
+   "file": "audio/1d1672d2d7afa0.mp3",
+   "text": "내일은 집에서 쉴 거예요.",
+   "where": "t10"
+  },
+  {
+   "file": "audio/1930fab3f17f96.mp3",
+   "text": "조금 늦을 거예요.",
+   "where": "t10"
+  },
+  {
+   "file": "audio/0656c480917f46.mp3",
+   "text": "이번 주 토요일에 시간 있어요?",
+   "where": "t10 t10d1"
+  },
+  {
+   "file": "audio/14a768b68b3c8c.mp3",
+   "text": "토요일이요? 네, 있어요. 왜요?",
+   "where": "t10 t10d1"
+  },
+  {
+   "file": "audio/0b55d17ce731a7.mp3",
+   "text": "같이 저녁 먹어요.",
+   "where": "t10 t10d1"
+  },
+  {
+   "file": "audio/12e9219be22373.mp3",
+   "text": "좋아요! 몇 시에 만나요?",
+   "where": "t10 t10d1"
+  },
+  {
+   "file": "audio/0e35856eda6185.mp3",
+   "text": "여섯 시 반 어때요?",
+   "where": "t10 t10d1"
+  },
+  {
+   "file": "audio/1a82fd984fa371.mp3",
+   "text": "여섯 시 반, 좋아요. 어디에서 만나요?",
+   "where": "t10 t10d1"
+  },
+  {
+   "file": "audio/1ad536c73e9187.mp3",
+   "text": "강남역 10번 출구 앞에서 만나요.",
+   "where": "t10 t10d1"
+  },
+  {
+   "file": "audio/124d1d55492615.mp3",
+   "text": "네, 토요일에 만나요!",
+   "where": "t10 t10d1"
+  },
+  {
+   "file": "audio/0aea0e1e1e0843.mp3",
+   "text": "저기요, 오늘 몇 시까지 해요?",
+   "where": "t10 t10d2"
+  },
+  {
+   "file": "audio/0557abb8fd00be.mp3",
+   "text": "오늘은 오후 여섯 시까지 해요.",
+   "where": "t10 t10d2"
+  },
+  {
+   "file": "audio/14b3d02cee82a9.mp3",
+   "text": "내일도 해요?",
+   "where": "t10 t10d2"
+  },
+  {
+   "file": "audio/186adc9205a79f.mp3",
+   "text": "아니요, 내일은 일요일이에요. 쉬는 날이에요.",
+   "where": "t10 t10d2"
+  },
+  {
+   "file": "audio/17c05cfe9ae4c5.mp3",
+   "text": "그럼 월요일에는 몇 시에 열어요?",
+   "where": "t10 t10d2"
+  },
+  {
+   "file": "audio/0f39fff2f10afa.mp3",
+   "text": "네, 월요일에 올 거예요. 감사합니다.",
+   "where": "t10 t10d2"
+  },
+  {
+   "file": "audio/1ff4fdcec3b56f.mp3",
+   "text": "오후 세 시",
+   "where": "t10s2"
+  },
+  {
+   "file": "audio/154398531c5958.mp3",
+   "text": "세 시",
+   "where": "t10s3"
+  },
+  {
+   "file": "audio/1fd01e3963e9d3.mp3",
+   "text": "두 시 삼십 분",
+   "where": "t10s3"
+  },
+  {
+   "file": "audio/10113157764b97.mp3",
+   "text": "일곱 시 반이에요.",
+   "where": "t10s3"
+  },
+  {
+   "file": "audio/0382633dc69221.mp3",
+   "text": "지금 열 시 십 분이에요.",
+   "where": "t10s3"
+  },
+  {
+   "file": "audio/0ba0c2fdf97898.mp3",
+   "text": "지금 네 시예요",
+   "where": "t10s3"
+  },
+  {
+   "file": "audio/1183d2220d2b32.mp3",
+   "text": "열두 시",
+   "where": "t10s3"
+  },
+  {
+   "file": "audio/17ef25ae6d8775.mp3",
+   "text": "두 시: два часа на часах. 두 시간: два часа подряд",
+   "where": "t10s4"
+  },
+  {
+   "file": "audio/03d830c0298e84.mp3",
+   "text": "오늘은 금요일이에요.",
+   "where": "t10s5"
+  },
+  {
+   "file": "audio/00440d3c5a73ae.mp3",
+   "text": "오늘 저녁에 시간 있어요?",
+   "where": "t10s7"
+  },
+  {
+   "file": "audio/176d3f5272e1f8.mp3",
+   "text": "죄송해요, 오늘은 바빠요.",
+   "where": "t10s7"
+  },
+  {
+   "file": "audio/04eb0bfd010748.mp3",
+   "text": "세 시에 만나요.",
+   "where": "t10s8"
+  },
+  {
+   "file": "audio/0975f597ca0466.mp3",
+   "text": "월요일에 병원에 가요",
+   "where": "t10s8"
+  },
+  {
+   "file": "audio/1fccf00a80e7e5.mp3",
+   "text": "저녁 일곱 시에 만나요.",
+   "where": "t10s8"
+  },
+  {
+   "file": "audio/1dfb2e215861c1.mp3",
+   "text": "저도",
+   "where": "t10s9"
+  },
+  {
+   "file": "audio/168f8c01fa9c8f.mp3",
+   "text": "좋아요. 어디에서 만나요?",
+   "where": "t10s10"
+  },
+  {
+   "file": "audio/1f98df9503a4f9.mp3",
+   "text": "일요일에도 시간 있어요?",
+   "where": "t10s10"
+  },
+  {
+   "file": "audio/1ef0f10e29be78.mp3",
+   "text": "죄송해요, 일요일에는 바빠요.",
+   "where": "t10s10"
+  },
+  {
+   "file": "audio/0b4f8cfc5a9aab.mp3",
+   "text": "유월",
+   "where": "t10s11"
+  },
+  {
+   "file": "audio/01f44c931acbc0.mp3",
+   "text": "오늘 몇 월 며칠이에요?",
+   "where": "t10s11"
+  },
+  {
+   "file": "audio/10212e5b04a268.mp3",
+   "text": "몇 시까지 해요?",
+   "where": "t10s13"
+  },
+  {
+   "file": "audio/181e7cf5c12b47.mp3",
+   "text": "갈 거예요",
+   "where": "t10s15"
+  },
+  {
+   "file": "audio/0ec05df5c64447.mp3",
+   "text": "먹을 거예요",
+   "where": "t10s15"
+  },
+  {
+   "file": "audio/08de08a45f9bfb.mp3",
+   "text": "내일 친구를 만날 거예요.",
+   "where": "t10s15"
+  },
+  {
+   "file": "audio/053b690ce8be07.mp3",
+   "text": "만날",
+   "where": "t10s15"
+  },
+  {
+   "file": "audio/04e41d2da2c082.mp3",
+   "text": "내일 뭐 할 거예요?",
+   "where": "t10s15"
+  },
+  {
+   "file": "audio/039cee909a6597.mp3",
+   "text": "일요일에 뭐 할 거예요?",
+   "where": "t10s15"
+  },
+  {
+   "file": "audio/1d887c9f5007b7.mp3",
+   "text": "집에서 쉴 거예요.",
+   "where": "t10s15"
+  },
+  {
+   "file": "audio/01d82cc1fb722b.mp3",
+   "text": "월요일에 올 거예요.",
+   "where": "t10s15"
+  },
+  {
+   "file": "audio/02f63191f99315.mp3",
+   "text": "오늘은 오후 다섯 시에 닫아요.",
+   "where": "t10s16"
+  },
+  {
+   "file": "audio/161881841021ea.mp3",
+   "text": "내일 저녁에 시간 있어요?",
+   "where": "t10s17"
+  },
+  {
+   "file": "audio/14ac2c9c780389.mp3",
+   "text": "내일은 바빠요. 토요일 어때요?",
+   "where": "t10s17"
+  },
+  {
+   "file": "audio/0a12062ea47f2a.mp3",
+   "text": "오후 두 시 반에 만나요.",
+   "where": "t10s17"
+  },
+  {
+   "file": "audio/042506dc3340b2.mp3",
+   "text": "금요일에 약속이 있어요.",
+   "where": "t10s17"
+  },
+  {
+   "file": "audio/1adf6cbb494eca.mp3",
+   "text": "갈",
+   "where": "t10s17"
+  },
+  {
+   "file": "audio/1269592b304558.mp3",
+   "text": "아홉 시 십오 분",
+   "where": "t10s17"
+  },
+  {
+   "file": "audio/1415ad5f09fa0f.mp3",
+   "text": "어디에서 만나요?",
+   "where": "t10 шпаргалка"
+  },
+  {
+   "file": "audio/0b3d7c11e07dfc.mp3",
+   "text": "내일은 바빠요",
+   "where": "t10 шпаргалка"
+  },
+  {
+   "file": "audio/00fbfa96095319.mp3",
+   "text": "몇 시에 열어요?",
+   "where": "t10 шпаргалка"
+  },
+  {
+   "file": "audio/0e8ad5bec41212.mp3",
+   "text": "조금 늦을 거예요",
+   "where": "t10 шпаргалка"
+  },
+  {
+   "file": "audio/04ac9acd254290.mp3",
+   "text": "다음 주에 만나요",
+   "where": "t10 шпаргалка"
   }
  ]
 }
