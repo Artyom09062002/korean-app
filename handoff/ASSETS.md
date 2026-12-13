@@ -1,6 +1,6 @@
 # Ассеты для генерации
 
-Картинок к словам: 277. Иллюстраций к диалогам: 34. Фраз для озвучки: 2587.
+Картинок к словам: 310. Иллюстраций к диалогам: 36. Фраз для озвучки: 2754.
 
 Полный список с готовыми промптами лежит в `handoff/assets-manifest.json`.
 
@@ -50,3 +50,5 @@ Flat vector illustration, soft rounded shapes, calm limited palette, light backg
 - `img/scene-t16d2.webp` · Заболел: звоним руководителю: A sick person in bed with a thermometer calling their manager on the phone in the morning. Accent color #B3261E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
 - `img/scene-t17d1.webp` · Продление визы: A foreigner handing a passport and documents to a female officer at an immigration office counter with a number display above. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
 - `img/scene-t17d2.webp` · Не хватает документа: An immigration officer pointing at a checklist of documents while a worried foreigner looks through a folder. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
+- `img/scene-t18d1.webp` · Утро у лифта: Two neighbours in winter coats chatting by an apartment elevator on a cold morning, one pointing at the window. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
+- `img/scene-t18d2.webp` · Ливень за окном: Two coworkers looking out of an office window at heavy summer rain, one with wet hair and clothes. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.

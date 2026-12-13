@@ -519,7 +519,7 @@
    "size": "1024x1024",
    "ko": "더워요",
    "ru": "жарко",
-   "unit": "h",
+   "unit": "t18",
    "prompt": "hot sun, person sweating. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   },
   {
@@ -527,7 +527,7 @@
    "size": "1024x1024",
    "ko": "추워요",
    "ru": "холодно",
-   "unit": "h",
+   "unit": "t18",
    "prompt": "person shivering in snow. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   },
   {
@@ -2217,6 +2217,270 @@
    "ru": "въезд в страну",
    "unit": "t17",
    "prompt": "A traveller with a suitcase walking through airport arrivals. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/15231465e0cfa8.webp",
+   "size": "1024x1024",
+   "ko": "날씨",
+   "ru": "погода",
+   "unit": "t18",
+   "prompt": "A sky that is half sunny and half cloudy over a city. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/031348ba5bb887.webp",
+   "size": "1024x1024",
+   "ko": "맑아요",
+   "ru": "ясно, солнечно",
+   "unit": "t18",
+   "prompt": "A bright clear blue sky with the sun shining over rooftops. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/09907f65e1e5c5.webp",
+   "size": "1024x1024",
+   "ko": "흐려요",
+   "ru": "пасмурно",
+   "unit": "t18",
+   "prompt": "A grey overcast sky over a city street. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1951fa5951dfba.webp",
+   "size": "1024x1024",
+   "ko": "비",
+   "ru": "дождь",
+   "unit": "t18",
+   "prompt": "Rain falling on a street with puddles. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/01be78ef75899c.webp",
+   "size": "1024x1024",
+   "ko": "눈이 와요",
+   "ru": "идёт снег",
+   "unit": "t18",
+   "prompt": "Snow falling quietly on a street with parked cars. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/107f3703b6612d.webp",
+   "size": "1024x1024",
+   "ko": "바람",
+   "ru": "ветер",
+   "unit": "t18",
+   "prompt": "Trees bending in a strong wind and leaves flying. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/13f587d257bd96.webp",
+   "size": "1024x1024",
+   "ko": "따뜻해요",
+   "ru": "тепло",
+   "unit": "t18",
+   "prompt": "A person enjoying warm sunshine on a bench. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0d684870e683ca.webp",
+   "size": "1024x1024",
+   "ko": "시원해요",
+   "ru": "прохладно, свежо",
+   "unit": "t18",
+   "prompt": "A person enjoying a cool breeze by an open window. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1a4fb99ff83d2f.webp",
+   "size": "1024x1024",
+   "ko": "습해요",
+   "ru": "влажно, душно",
+   "unit": "t18",
+   "prompt": "A humid summer street with haze and people wiping sweat. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/128743c9d22a73.webp",
+   "size": "1024x1024",
+   "ko": "계절",
+   "ru": "время года, сезон",
+   "unit": "t18",
+   "prompt": "Four small pictures of the same tree in spring, summer, autumn and winter. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0372e7ca3ad088.webp",
+   "size": "1024x1024",
+   "ko": "봄",
+   "ru": "весна",
+   "unit": "t18",
+   "prompt": "Cherry blossoms in bloom along a street. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/02ca96dd0d4e4f.webp",
+   "size": "1024x1024",
+   "ko": "여름",
+   "ru": "лето",
+   "unit": "t18",
+   "prompt": "A hot summer beach with parasols. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/00b0348fdffc5c.webp",
+   "size": "1024x1024",
+   "ko": "가을",
+   "ru": "осень",
+   "unit": "t18",
+   "prompt": "Red and yellow maple leaves in an autumn park. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0a9352c40cb674.webp",
+   "size": "1024x1024",
+   "ko": "겨울",
+   "ru": "зима",
+   "unit": "t18",
+   "prompt": "A snowy winter street with a snowman. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/13d5fa325b3f95.webp",
+   "size": "1024x1024",
+   "ko": "장마",
+   "ru": "сезон дождей",
+   "unit": "t18",
+   "prompt": "Heavy rain over a city with people under umbrellas for days. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/01ff0ecb736b92.webp",
+   "size": "1024x1024",
+   "ko": "우산",
+   "ru": "зонт",
+   "unit": "t18",
+   "prompt": "An open umbrella in the rain. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/178996e9d316e1.webp",
+   "size": "1024x1024",
+   "ko": "소나기",
+   "ru": "ливень (короткий)",
+   "unit": "t18",
+   "prompt": "A sudden heavy shower with people running for shelter. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1305a4f8444411.webp",
+   "size": "1024x1024",
+   "ko": "불어요",
+   "ru": "дует",
+   "unit": "t18",
+   "prompt": "Wind blowing a scarf and hair of a person walking. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0ecf8aa0e530e5.webp",
+   "size": "1024x1024",
+   "ko": "그쳤어요",
+   "ru": "перестал, кончился (о дожде и снеге)",
+   "unit": "t18",
+   "prompt": "The sun coming out after rain, with wet streets and a rainbow. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1f3edb6ab3bd6b.webp",
+   "size": "1024x1024",
+   "ko": "젖었어요",
+   "ru": "промок",
+   "unit": "t18",
+   "prompt": "A person in soaked clothes dripping water. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/00d66aa09fe814.webp",
+   "size": "1024x1024",
+   "ko": "일기예보",
+   "ru": "прогноз погоды",
+   "unit": "t18",
+   "prompt": "A weather forecast screen on a phone with icons for several days. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/10581905f9a363.webp",
+   "size": "1024x1024",
+   "ko": "기온",
+   "ru": "температура воздуха",
+   "unit": "t18",
+   "prompt": "An outdoor thermometer on a wall. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/167ec7d0a59e6f.webp",
+   "size": "1024x1024",
+   "ko": "영하",
+   "ru": "ниже нуля, минус",
+   "unit": "t18",
+   "prompt": "A thermometer showing a temperature below zero with frost. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0ba19b4fe339d9.webp",
+   "size": "1024x1024",
+   "ko": "미세먼지",
+   "ru": "мелкая пыль, смог",
+   "unit": "t18",
+   "prompt": "A hazy city skyline covered with fine dust smog. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/112892c76b0659.webp",
+   "size": "1024x1024",
+   "ko": "하늘",
+   "ru": "небо",
+   "unit": "t18",
+   "prompt": "A wide blue sky with a few white clouds. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/09668580210ff2.webp",
+   "size": "1024x1024",
+   "ko": "구름",
+   "ru": "облако, туча",
+   "unit": "t18",
+   "prompt": "Big fluffy clouds in the sky. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0de25c0b192e9b.webp",
+   "size": "1024x1024",
+   "ko": "마스크",
+   "ru": "маска",
+   "unit": "t18",
+   "prompt": "A white face mask. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1f22a91437849b.webp",
+   "size": "1024x1024",
+   "ko": "선풍기",
+   "ru": "вентилятор",
+   "unit": "t18",
+   "prompt": "A standing electric fan in a room. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/06bf6ae7d26063.webp",
+   "size": "1024x1024",
+   "ko": "난방",
+   "ru": "отопление",
+   "unit": "t18",
+   "prompt": "A warm room with a floor heating control panel on the wall. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1e26d47c9ecb5d.webp",
+   "size": "1024x1024",
+   "ko": "장갑",
+   "ru": "перчатки",
+   "unit": "t18",
+   "prompt": "A pair of warm winter gloves. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0fb21c97338d66.webp",
+   "size": "1024x1024",
+   "ko": "목도리",
+   "ru": "шарф",
+   "unit": "t18",
+   "prompt": "A knitted winter scarf. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0908f1ea418985.webp",
+   "size": "1024x1024",
+   "ko": "선크림",
+   "ru": "солнцезащитный крем",
+   "unit": "t18",
+   "prompt": "A tube of sunscreen next to sunglasses. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/08f79a29cfc988.webp",
+   "size": "1024x1024",
+   "ko": "좋아해요",
+   "ru": "люблю, нравится",
+   "unit": "t18",
+   "prompt": "A happy person with a heart above their head looking at autumn leaves. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   }
  ],
  "scenes": [
@@ -2491,6 +2755,22 @@
    "title": "Не хватает документа",
    "unit": "t17",
    "prompt": "An immigration officer pointing at a checklist of documents while a worried foreigner looks through a folder. Accent color #6D3FC4. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/scene-t18d1.webp",
+   "size": "1536x1024",
+   "dialogue": "t18d1",
+   "title": "Утро у лифта",
+   "unit": "t18",
+   "prompt": "Two neighbours in winter coats chatting by an apartment elevator on a cold morning, one pointing at the window. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/scene-t18d2.webp",
+   "size": "1536x1024",
+   "dialogue": "t18d2",
+   "title": "Ливень за окном",
+   "unit": "t18",
+   "prompt": "Two coworkers looking out of an office window at heavy summer rain, one with wet hair and clothes. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   }
  ],
  "audio": [
@@ -15428,6 +15708,841 @@
    "file": "audio/01c932df59ee9f.mp3",
    "text": "서류가 부족하면 다시 올게요",
    "where": "t17 шпаргалка"
+  },
+  {
+   "file": "audio/15231465e0cfa8.mp3",
+   "text": "날씨",
+   "where": "t18"
+  },
+  {
+   "file": "audio/0da3baa1158626.mp3",
+   "text": "오늘 날씨가 어때요?",
+   "where": "t18"
+  },
+  {
+   "file": "audio/031348ba5bb887.mp3",
+   "text": "맑아요",
+   "where": "t18"
+  },
+  {
+   "file": "audio/0d21f5d9dedb02.mp3",
+   "text": "오늘은 날씨가 맑아요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/09907f65e1e5c5.mp3",
+   "text": "흐려요",
+   "where": "t18"
+  },
+  {
+   "file": "audio/16392c4c803db4.mp3",
+   "text": "아침부터 흐려요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/1951fa5951dfba.mp3",
+   "text": "비",
+   "where": "t18"
+  },
+  {
+   "file": "audio/17fe02d46ac87c.mp3",
+   "text": "비가 와요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/01be78ef75899c.mp3",
+   "text": "눈이 와요",
+   "where": "t18"
+  },
+  {
+   "file": "audio/0c545b88b96af9.mp3",
+   "text": "지금 눈이 와요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/107f3703b6612d.mp3",
+   "text": "바람",
+   "where": "t18"
+  },
+  {
+   "file": "audio/0a9e48bfc9f948.mp3",
+   "text": "오늘은 바람이 없어요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/148f712b7d9261.mp3",
+   "text": "오늘 너무 더워요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/0067f9b4a21b7f.mp3",
+   "text": "방이 추워요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/13f587d257bd96.mp3",
+   "text": "따뜻해요",
+   "where": "t18"
+  },
+  {
+   "file": "audio/1328c6f7bcad32.mp3",
+   "text": "오늘은 따뜻해요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/0d684870e683ca.mp3",
+   "text": "시원해요",
+   "where": "t18"
+  },
+  {
+   "file": "audio/152c8673249e4c.mp3",
+   "text": "바람이 시원해요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/136d20c77757a7.mp3",
+   "text": "쌀쌀해요",
+   "where": "t18"
+  },
+  {
+   "file": "audio/0359df0121e679.mp3",
+   "text": "아침에는 쌀쌀해요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/1a4fb99ff83d2f.mp3",
+   "text": "습해요",
+   "where": "t18"
+  },
+  {
+   "file": "audio/025a65415a3582.mp3",
+   "text": "비가 오면 습해요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/128743c9d22a73.mp3",
+   "text": "계절",
+   "where": "t18"
+  },
+  {
+   "file": "audio/02b38b23a991b0.mp3",
+   "text": "지금은 무슨 계절이에요?",
+   "where": "t18"
+  },
+  {
+   "file": "audio/0372e7ca3ad088.mp3",
+   "text": "봄",
+   "where": "t18"
+  },
+  {
+   "file": "audio/145b02a2ce0ab8.mp3",
+   "text": "봄에는 따뜻해요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/02ca96dd0d4e4f.mp3",
+   "text": "여름",
+   "where": "t18"
+  },
+  {
+   "file": "audio/01f8b5dac1cb98.mp3",
+   "text": "한국 여름은 더워요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/00b0348fdffc5c.mp3",
+   "text": "가을",
+   "where": "t18"
+  },
+  {
+   "file": "audio/17c29a17bfb1ae.mp3",
+   "text": "가을에는 시원해요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/0a9352c40cb674.mp3",
+   "text": "겨울",
+   "where": "t18"
+  },
+  {
+   "file": "audio/04b920a4e9dbec.mp3",
+   "text": "겨울에는 눈이 와요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/13d5fa325b3f95.mp3",
+   "text": "장마",
+   "where": "t18"
+  },
+  {
+   "file": "audio/0464a6f55a3d5b.mp3",
+   "text": "장마에는 비가 매일 와요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/01ff0ecb736b92.mp3",
+   "text": "우산",
+   "where": "t18"
+  },
+  {
+   "file": "audio/1df0f2f9d95dd6.mp3",
+   "text": "우산을 가져왔어요?",
+   "where": "t18"
+  },
+  {
+   "file": "audio/178996e9d316e1.mp3",
+   "text": "소나기",
+   "where": "t18"
+  },
+  {
+   "file": "audio/0527223179d6b2.mp3",
+   "text": "오후에 소나기가 왔어요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/0220137ab8f0cf.mp3",
+   "text": "갑자기",
+   "where": "t18"
+  },
+  {
+   "file": "audio/0acf2b6403bff6.mp3",
+   "text": "갑자기 비가 와요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/1305a4f8444411.mp3",
+   "text": "불어요",
+   "where": "t18"
+  },
+  {
+   "file": "audio/094c4906a56a87.mp3",
+   "text": "바람이 많이 불어요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/0ecf8aa0e530e5.mp3",
+   "text": "그쳤어요",
+   "where": "t18"
+  },
+  {
+   "file": "audio/1d3d95defc74f0.mp3",
+   "text": "비가 그쳤어요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/1f3edb6ab3bd6b.mp3",
+   "text": "젖었어요",
+   "where": "t18"
+  },
+  {
+   "file": "audio/1227c9946586ed.mp3",
+   "text": "옷이 젖었어요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/00d66aa09fe814.mp3",
+   "text": "일기예보",
+   "where": "t18"
+  },
+  {
+   "file": "audio/079d590a9b05e6.mp3",
+   "text": "일기예보를 확인했어요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/10581905f9a363.mp3",
+   "text": "기온",
+   "where": "t18"
+  },
+  {
+   "file": "audio/06cebae3dc634c.mp3",
+   "text": "오늘 기온이 몇 도예요?",
+   "where": "t18"
+  },
+  {
+   "file": "audio/167ec7d0a59e6f.mp3",
+   "text": "영하",
+   "where": "t18"
+  },
+  {
+   "file": "audio/1e388ebd331164.mp3",
+   "text": "오늘은 영하 오 도예요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/0ba19b4fe339d9.mp3",
+   "text": "미세먼지",
+   "where": "t18"
+  },
+  {
+   "file": "audio/02aba587975fdf.mp3",
+   "text": "오늘은 미세먼지가 많아요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/112892c76b0659.mp3",
+   "text": "하늘",
+   "where": "t18"
+  },
+  {
+   "file": "audio/0dea87d8da1ecf.mp3",
+   "text": "하늘이 맑아요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/09668580210ff2.mp3",
+   "text": "구름",
+   "where": "t18"
+  },
+  {
+   "file": "audio/017204666282d0.mp3",
+   "text": "구름이 많아요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/0de25c0b192e9b.mp3",
+   "text": "마스크",
+   "where": "t18"
+  },
+  {
+   "file": "audio/144828d3ca9297.mp3",
+   "text": "미세먼지가 많으면 마스크를 써요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/1f22a91437849b.mp3",
+   "text": "선풍기",
+   "where": "t18"
+  },
+  {
+   "file": "audio/085202168d3fdb.mp3",
+   "text": "선풍기를 켜 주세요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/06bf6ae7d26063.mp3",
+   "text": "난방",
+   "where": "t18"
+  },
+  {
+   "file": "audio/19ad7de222b1df.mp3",
+   "text": "난방이 안 돼요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/1e26d47c9ecb5d.mp3",
+   "text": "장갑",
+   "where": "t18"
+  },
+  {
+   "file": "audio/049a997dad479e.mp3",
+   "text": "장갑을 잊어버렸어요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/0fb21c97338d66.mp3",
+   "text": "목도리",
+   "where": "t18"
+  },
+  {
+   "file": "audio/0ec20ab0e44317.mp3",
+   "text": "추우면 목도리를 하세요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/0908f1ea418985.mp3",
+   "text": "선크림",
+   "where": "t18"
+  },
+  {
+   "file": "audio/0c95595cf656da.mp3",
+   "text": "여름에는 선크림이 필요해요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/08f79a29cfc988.mp3",
+   "text": "좋아해요",
+   "where": "t18"
+  },
+  {
+   "file": "audio/085bb757f6e59d.mp3",
+   "text": "저는 가을을 좋아해요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/114e48a12286e4.mp3",
+   "text": "싫어해요",
+   "where": "t18"
+  },
+  {
+   "file": "audio/054e53d24b9235.mp3",
+   "text": "저는 겨울을 싫어해요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/09c3741b3d85f4.mp3",
+   "text": "제일",
+   "where": "t18"
+  },
+  {
+   "file": "audio/18a50ebd0f5516.mp3",
+   "text": "여름을 제일 좋아해요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/14fd10702146b8.mp3",
+   "text": "정말",
+   "where": "t18"
+  },
+  {
+   "file": "audio/0d4d513970a529.mp3",
+   "text": "정말 추워요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/0924d05082c9b0.mp3",
+   "text": "그래서",
+   "where": "t18"
+  },
+  {
+   "file": "audio/181f385b2381d0.mp3",
+   "text": "비가 와요. 그래서 우산을 가져왔어요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/0627b604df792c.mp3",
+   "text": "하루 종일",
+   "where": "t18"
+  },
+  {
+   "file": "audio/04fc8e4812256c.mp3",
+   "text": "하루 종일 비가 왔어요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/136cff0e1b5f90.mp3",
+   "text": "오늘 날씨가 춥네요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/10f5bd29cea696.mp3",
+   "text": "비가 많이 오네요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/178470bb46e59f.mp3",
+   "text": "한국어를 잘하시네요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/1661be27b3aa4d.mp3",
+   "text": "비가 그쳤네요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/09101cf3f6729c.mp3",
+   "text": "오후에 비가 오겠어요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/06e224ba6b925d.mp3",
+   "text": "내일은 춥겠어요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/014a00dcd7e346.mp3",
+   "text": "와, 맛있겠어요!",
+   "where": "t18"
+  },
+  {
+   "file": "audio/0b3cf7e60575e7.mp3",
+   "text": "어제도 야근했어요? 힘들겠어요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/100fee089906bd.mp3",
+   "text": "날씨가 추워졌어요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/052ee14fa24d31.mp3",
+   "text": "비가 그친 후에 시원해졌어요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/11d62a21d1e05c.mp3",
+   "text": "봄에는 날씨가 따뜻해져요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/05ab016052192b.mp3",
+   "text": "감기가 많이 좋아졌어요.",
+   "where": "t18"
+  },
+  {
+   "file": "audio/0f011e480748a8.mp3",
+   "text": "안녕하세요. 오늘 날씨가 정말 춥네요.",
+   "where": "t18 t18d1"
+  },
+  {
+   "file": "audio/10a4f5eefc7028.mp3",
+   "text": "네, 바람도 많이 불어요.",
+   "where": "t18 t18d1"
+  },
+  {
+   "file": "audio/11f2efd99234e6.mp3",
+   "text": "일기예보 봤어요? 오후에 눈이 오겠어요.",
+   "where": "t18 t18d1"
+  },
+  {
+   "file": "audio/120f4cad580b61.mp3",
+   "text": "정말요? 우산을 안 가져왔어요.",
+   "where": "t18 t18d1"
+  },
+  {
+   "file": "audio/0b83b411f03e34.mp3",
+   "text": "기온도 영하 오 도예요. 따뜻하게 입으세요.",
+   "where": "t18 t18d1"
+  },
+  {
+   "file": "audio/1da47f796041ad.mp3",
+   "text": "네, 장갑하고 목도리도 있어요.",
+   "where": "t18 t18d1"
+  },
+  {
+   "file": "audio/1133fc90326d4f.mp3",
+   "text": "감기 조심하세요.",
+   "where": "t18 t18d1"
+  },
+  {
+   "file": "audio/00da9edb71a58a.mp3",
+   "text": "감사합니다. 좋은 하루 되세요.",
+   "where": "t18 t18d1"
+  },
+  {
+   "file": "audio/1c2616ca566b6b.mp3",
+   "text": "와, 비가 많이 오네요.",
+   "where": "t18 t18d2"
+  },
+  {
+   "file": "audio/044b34de62ed35.mp3",
+   "text": "네, 갑자기 소나기가 왔어요. 옷이 젖었어요.",
+   "where": "t18 t18d2"
+  },
+  {
+   "file": "audio/02a42d5476acda.mp3",
+   "text": "요즘 장마예요. 하루 종일 습해요.",
+   "where": "t18 t18d2"
+  },
+  {
+   "file": "audio/11430120411bcc.mp3",
+   "text": "한국 여름은 정말 덥네요. 러시아는 여름에도 시원해요.",
+   "where": "t18 t18d2"
+  },
+  {
+   "file": "audio/1ea8c0976b25c8.mp3",
+   "text": "그래요? 러시아 겨울은 많이 춥겠어요.",
+   "where": "t18 t18d2"
+  },
+  {
+   "file": "audio/119a5ba70aa026.mp3",
+   "text": "네, 영하 이십 도예요. 그래서 저는 겨울을 싫어해요.",
+   "where": "t18 t18d2"
+  },
+  {
+   "file": "audio/041cf8286390c6.mp3",
+   "text": "저는 가을을 제일 좋아해요. 하늘이 맑고 시원해요.",
+   "where": "t18 t18d2"
+  },
+  {
+   "file": "audio/0dedce14a16d1d.mp3",
+   "text": "어, 비가 그쳤네요. 날씨가 시원해졌어요.",
+   "where": "t18 t18d2"
+  },
+  {
+   "file": "audio/0e757a0b7279b7.mp3",
+   "text": "잘됐네요. 집에 갈 수 있겠어요.",
+   "where": "t18 t18d2"
+  },
+  {
+   "file": "audio/1807067a99b9c4.mp3",
+   "text": "지금 비가 와요",
+   "where": "t18s2"
+  },
+  {
+   "file": "audio/09456a872e5824.mp3",
+   "text": "바람이 시원해요",
+   "where": "t18s3"
+  },
+  {
+   "file": "audio/1b9bcac2cd0e01.mp3",
+   "text": "날씨가 춥네요.",
+   "where": "t18s4"
+  },
+  {
+   "file": "audio/18e72f5b52a010.mp3",
+   "text": "네요",
+   "where": "t18s4"
+  },
+  {
+   "file": "audio/09a2523fc286a8.mp3",
+   "text": "오늘 날씨가 따뜻하네요",
+   "where": "t18s4"
+  },
+  {
+   "file": "audio/15e3b60a136c30.mp3",
+   "text": "오늘 날씨가 좋네요.",
+   "where": "t18s4"
+  },
+  {
+   "file": "audio/0a54824c12c1be.mp3",
+   "text": "네, 따뜻하네요.",
+   "where": "t18s4"
+  },
+  {
+   "file": "audio/035978132dd159.mp3",
+   "text": "추워요 сообщает факт, 춥네요 показывает, что вы это только что заметили",
+   "where": "t18s4"
+  },
+  {
+   "file": "audio/1f907c6a663778.mp3",
+   "text": "한국 여름은 더워요",
+   "where": "t18s5"
+  },
+  {
+   "file": "audio/1b9636cb8261b8.mp3",
+   "text": "갑자기 소나기가 왔어요",
+   "where": "t18s6"
+  },
+  {
+   "file": "audio/0352835d0dce6f.mp3",
+   "text": "우산이 없어요. 옷이 젖었어요.",
+   "where": "t18s6"
+  },
+  {
+   "file": "audio/1ea74a0a9eb579.mp3",
+   "text": "흐리고 바람이 불어요.",
+   "where": "t18s7"
+  },
+  {
+   "file": "audio/1de662f7800389.mp3",
+   "text": "비가 오면 시원해요",
+   "where": "t18s7"
+  },
+  {
+   "file": "audio/097af08eb210c4.mp3",
+   "text": "어제는 비가 왔지만 오늘은 맑아요.",
+   "where": "t18s7"
+  },
+  {
+   "file": "audio/1b55d33f1c38f1.mp3",
+   "text": "여름에는 덥고 습해요.",
+   "where": "t18s7"
+  },
+  {
+   "file": "audio/1921ed30766a1d.mp3",
+   "text": "비가 오네요. 우산 있어요?",
+   "where": "t18s7"
+  },
+  {
+   "file": "audio/1947e46b5caad1.mp3",
+   "text": "아니요, 안 가져왔어요.",
+   "where": "t18s7"
+  },
+  {
+   "file": "audio/0ad584120b8d4d.mp3",
+   "text": "비가 오겠어요.",
+   "where": "t18s9"
+  },
+  {
+   "file": "audio/06c89760c085ad.mp3",
+   "text": "겠어요",
+   "where": "t18s9"
+  },
+  {
+   "file": "audio/0a61e61ec688e5.mp3",
+   "text": "많이 힘들겠어요",
+   "where": "t18s9"
+  },
+  {
+   "file": "audio/149ffc24835406.mp3",
+   "text": "오후에 눈이 오겠어요.",
+   "where": "t18s9"
+  },
+  {
+   "file": "audio/1a22f7997dacfd.mp3",
+   "text": "어제도 야근했어요.",
+   "where": "t18s9"
+  },
+  {
+   "file": "audio/002a79373d9e1f.mp3",
+   "text": "힘들겠어요.",
+   "where": "t18s9"
+  },
+  {
+   "file": "audio/1b9efc78626ed1.mp3",
+   "text": "추우면 목도리를 하세요",
+   "where": "t18s11"
+  },
+  {
+   "file": "audio/12ea7f29459ccc.mp3",
+   "text": "그래요? 우산을 안 가져왔어요.",
+   "where": "t18s12"
+  },
+  {
+   "file": "audio/19e182af575a2b.mp3",
+   "text": "기온이 영하 오 도예요.",
+   "where": "t18s12"
+  },
+  {
+   "file": "audio/0a58d9f6c70420.mp3",
+   "text": "장갑하고 목도리가 있어요",
+   "where": "t18s12"
+  },
+  {
+   "file": "audio/066d4d495a90f2.mp3",
+   "text": "따뜻하게 입으세요.",
+   "where": "t18s12"
+  },
+  {
+   "file": "audio/0ee781cb40cbf3.mp3",
+   "text": "어느 계절을 제일 좋아해요?",
+   "where": "t18s13"
+  },
+  {
+   "file": "audio/1bbc879a5cb2f4.mp3",
+   "text": "겨울을 싫어해요.",
+   "where": "t18s13"
+  },
+  {
+   "file": "audio/018cf30c8d118b.mp3",
+   "text": "하루 종일 비가 왔어요",
+   "where": "t18s13"
+  },
+  {
+   "file": "audio/00ef7481a76082.mp3",
+   "text": "져요",
+   "where": "t18s14"
+  },
+  {
+   "file": "audio/071c3a3ca100bb.mp3",
+   "text": "비가 그친 후에 시원해졌어요",
+   "where": "t18s14"
+  },
+  {
+   "file": "audio/03df13b0320b4b.mp3",
+   "text": "하늘이 맑아졌어요.",
+   "where": "t18s14"
+  },
+  {
+   "file": "audio/007a8554dfa6cc.mp3",
+   "text": "감기는 어때요?",
+   "where": "t18s14"
+  },
+  {
+   "file": "audio/18ef3875436761.mp3",
+   "text": "많이 좋아졌어요.",
+   "where": "t18s14"
+  },
+  {
+   "file": "audio/1fbed054b00c5a.mp3",
+   "text": "한국 여름은 정말 덥네요",
+   "where": "t18s15"
+  },
+  {
+   "file": "audio/12e113718285ed.mp3",
+   "text": "영하 이십 도예요. 그래서 저는 겨울을 싫어해요.",
+   "where": "t18s15"
+  },
+  {
+   "file": "audio/0e3b0cd2d8367f.mp3",
+   "text": "저는 가을을 제일 좋아해요.",
+   "where": "t18s15"
+  },
+  {
+   "file": "audio/18507c4a6dd483.mp3",
+   "text": "러시아 겨울은 많이 춥겠어요.",
+   "where": "t18s15"
+  },
+  {
+   "file": "audio/08b8ce6e22d8b5.mp3",
+   "text": "네, 영하 이십 도예요.",
+   "where": "t18s15"
+  },
+  {
+   "file": "audio/05f53608a60b40.mp3",
+   "text": "맑지만 추워요.",
+   "where": "t18s16"
+  },
+  {
+   "file": "audio/11b9ebdf469fce.mp3",
+   "text": "오늘 바람이 많이 부네요",
+   "where": "t18s16"
+  },
+  {
+   "file": "audio/1966b32f70ceb2.mp3",
+   "text": "하늘이 흐려요. 비가 오겠어요.",
+   "where": "t18s16"
+  },
+  {
+   "file": "audio/079166b182ab5b.mp3",
+   "text": "날씨가 추워졌어요. 감기 조심하세요.",
+   "where": "t18s16"
+  },
+  {
+   "file": "audio/0db4fc9f91f292.mp3",
+   "text": "봄을 제일 좋아해요.",
+   "where": "t18s16"
+  },
+  {
+   "file": "audio/0d954aa0ac90fb.mp3",
+   "text": "오늘 날씨가 좋네요",
+   "where": "t18 шпаргалка"
+  },
+  {
+   "file": "audio/1d63d9f6b49252.mp3",
+   "text": "비가 오네요",
+   "where": "t18 шпаргалка"
+  },
+  {
+   "file": "audio/1b57e878b32ed5.mp3",
+   "text": "비가 오겠어요",
+   "where": "t18 шпаргалка"
+  },
+  {
+   "file": "audio/10f622e1f88be3.mp3",
+   "text": "우산 있어요?",
+   "where": "t18 шпаргалка"
+  },
+  {
+   "file": "audio/0b4a6256b80870.mp3",
+   "text": "너무 더워요. 에어컨을 켜 주세요",
+   "where": "t18 шпаргалка"
+  },
+  {
+   "file": "audio/11bd3efd3e9886.mp3",
+   "text": "날씨가 추워졌어요",
+   "where": "t18 шпаргалка"
+  },
+  {
+   "file": "audio/06e07e885e8d3c.mp3",
+   "text": "따뜻하게 입으세요",
+   "where": "t18 шпаргалка"
+  },
+  {
+   "file": "audio/04b1fd210f0654.mp3",
+   "text": "감기 조심하세요",
+   "where": "t18 шпаргалка"
+  },
+  {
+   "file": "audio/19a4854325831c.mp3",
+   "text": "오늘 미세먼지가 많아요",
+   "where": "t18 шпаргалка"
+  },
+  {
+   "file": "audio/0d1ff03c5a26b2.mp3",
+   "text": "좋은 하루 되세요",
+   "where": "t18 шпаргалка"
   }
  ]
 }
