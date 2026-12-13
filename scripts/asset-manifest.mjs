@@ -15,11 +15,19 @@ const STYLE =
 
 const images = new Map();
 const audio = new Map();
-const say = (text, where) => {
+const say = (text, where, speaker) => {
   const clean = normalizeText(text);
-  if (!clean) return;
+  if (!clean || /[а-яё]/i.test(clean)) return;
   const hash = hashText(clean);
   if (!audio.has(hash)) audio.set(hash, { file: `audio/${hash}.mp3`, text: clean, where });
+  const item = audio.get(hash);
+  if (item.text !== clean) throw new Error(`Коллизия хеша ${hash}`);
+  if (speaker && !item.speaker) item.speaker = speaker;
+  // Чтение чисел и сокращений. Ключ и путь продолжают зависеть от исходной строки.
+  const spoken = clean.replace(/119입니다/g, '일일구입니다').replace(/101동/g,'백일 동').replace(/201호/g,'이백일 호')
+    .replace(/10번/g,'십 번').replace(/([1-9])(?=호선|층|번|주|정|회|일)/g, d => '영일이삼사오육칠팔구'[Number(d)])
+    .replace(/L 사이즈/g, '엘 사이즈');
+  if (spoken !== clean) item.readAs = spoken;
 };
 const picture = (ko, ru, en, unit, color) => {
   if (!en) return;
@@ -47,7 +55,7 @@ for (const t of topics) {
   }
   for (const g of t.grammar) for (const e of g.examples) say(e[0], t.id);
   for (const d of t.dialogues) {
-    for (const line of d.lines) say(line.ko, `${t.id} ${d.id}`);
+    for (const line of d.lines) say(line.ko, `${t.id} ${d.id}`, line.who === 'me' ? 'me' : 'partner');
     if (d.en) scenes.push({ file: `img/scene-${d.id}.webp`, size: '1536x1024', dialogue: d.id, title: d.title, unit: t.id, prompt: `${d.en}. Accent color ${t.color}. ${STYLE}` });
   }
   for (const s of t.steps) {

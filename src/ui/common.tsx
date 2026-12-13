@@ -51,7 +51,7 @@ export function sizeClass(ko: string): string {
 /** Готовая картинка img/<name>.webp, если она есть, иначе запасной рисунок (эмодзи) */
 export function Art({ name, alt = '', children }: { name: string; alt?: string; children?: ReactNode }) {
   const src = useImage(name);
-  const [broken, setBroken] = useState(false);
-  if (src && !broken) return <img className="art" src={src} alt={alt} loading="lazy" decoding="async" onError={() => setBroken(true)} />;
+  const [broken, setBroken] = useState<string | null>(null);
+  if (src && broken !== src) return <img className="art" src={src} alt={alt} loading="lazy" decoding="async" onError={() => setBroken(src)} />;
   return <>{children}</>;
 }

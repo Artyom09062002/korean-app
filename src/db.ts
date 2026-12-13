@@ -58,6 +58,8 @@ export async function kvDel(k: string): Promise<void> {
   await db.kv.delete(k);
 }
 
+// Секрет хранится отдельно от настроек, которые участвуют в экспорте.
+export const AI_KEY = 'private.openai';
 export const getSession = () => kvGet<Session | null>('session', null);
 export const saveSession = (s: Session) => kvSet('session', s);
 export const clearSession = () => kvDel('session');
@@ -123,29 +125,39 @@ export type Backup = {
 };
 
 export async function exportBackup(): Promise<Backup> {
-  const [steps, cards, log, kv, reports] = await Promise.all([
-    db.steps.toArray(),
-    db.cards.toArray(),
-    db.log.toArray(),
-    db.kv.toArray(),
-    db.reports.toArray(),
-  ]);
-  return { app: 'korean-app', version: 1, exportedAt: new Date().toISOString(), steps, cards, log, kv, reports };
+  return db.transaction('r', [db.steps, db.cards, db.log, db.kv, db.reports], async (): Promise<Backup> => {
+    const [steps, cards, log, kv, reports] = await Promise.all([
+      db.steps.toArray(),
+      db.cards.toArray(),
+      db.log.toArray(),
+      db.kv.where('k').notEqual(AI_KEY).toArray(),
+      db.reports.toArray(),
+    ]);
+    return { app: 'korean-app', version: 1, exportedAt: new Date().toISOString(), steps, cards, log, kv, reports };
+  });
 }
 
 export function isBackup(data: unknown): data is Backup {
   if (!data || typeof data !== 'object') return false;
   const b = data as Record<string, unknown>;
-  return b.app === 'korean-app' && b.version === 1 && Array.isArray(b.steps) && Array.isArray(b.cards) && Array.isArray(b.kv);
+  if (b.app !== 'korean-app' || b.version !== 1 || !Array.isArray(b.steps) || !Array.isArray(b.cards) || !Array.isArray(b.kv)) return false;
+  if (b.log !== undefined && !Array.isArray(b.log) || b.reports !== undefined && !Array.isArray(b.reports)) return false;
+  if (!b.steps.every(s => typeof s?.id === 'string' && typeof s?.unit === 'string' && Number.isFinite(s.doneAt))) return false;
+  if (!b.kv.every(r => typeof r?.k === 'string' && (r.k !== 'session' || r.v === null ||
+    (Array.isArray(r.v?.items) && typeof r.v.stepId === 'string' && Number.isInteger(r.v.idx) && r.v.idx >= 0 && r.v.idx < r.v.items.length)))) return false;
+  try {
+    return b.cards.every(c => typeof c?.ko === 'string' && Number.isFinite(c.due) && Number.isFinite(Date.parse(JSON.parse(c.fsrs).due)));
+  } catch { return false; }
 }
 
 export async function importBackup(data: Backup): Promise<void> {
+  if (!isBackup(data)) throw new Error('Повреждённая копия');
   await db.transaction('rw', [db.steps, db.cards, db.log, db.kv, db.reports], async () => {
-    await Promise.all([db.steps.clear(), db.cards.clear(), db.log.clear(), db.kv.clear(), db.reports.clear()]);
+    await Promise.all([db.steps.clear(), db.cards.clear(), db.log.clear(), db.kv.where('k').notEqual(AI_KEY).delete(), db.reports.clear()]);
     await db.steps.bulkPut(data.steps);
     await db.cards.bulkPut(data.cards);
     await db.log.bulkPut(data.log ?? []);
-    await db.kv.bulkPut(data.kv);
+    await db.kv.bulkPut(data.kv.filter(row => row.k !== AI_KEY));
     await db.reports.bulkPut(data.reports ?? []);
   });
 }

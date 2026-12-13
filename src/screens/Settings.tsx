@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { KeySettings } from './Practice';
 import type { Go } from '../App';
 import { speak, voiceInfo } from '../audio';
 import { HANGUL_UNIT, TOPIC_UNITS, UNITS } from '../content';
@@ -46,7 +47,11 @@ export function SettingsScreen({ go }: { go: Go }) {
   const update = (patch: Partial<typeof settings>) => kvSet('settings', { ...settings, ...patch });
 
   const save = async () => {
-    const data = await exportBackup();
+    const data = await exportBackup().catch(() => null);
+    if (!data) {
+      setMessage('Не удалось прочитать данные на устройстве. Повторите попытку.');
+      return;
+    }
     const name = `korean-backup-${dayKey(Date.now())}.json`;
     const file = new File([JSON.stringify(data)], name, { type: 'application/json' });
     try {
@@ -55,8 +60,8 @@ export function SettingsScreen({ go }: { go: Go }) {
         setMessage('Копия передана. Сохраните её в «Файлы» или отправьте себе.');
         return;
       }
-    } catch {
-      // человек закрыл окно «Поделиться»: предложим обычное скачивание
+    } catch (e) {
+      if (e instanceof DOMException && e.name === 'AbortError') return;
     }
     const url = URL.createObjectURL(file);
     const a = document.createElement('a');
@@ -83,10 +88,14 @@ export function SettingsScreen({ go }: { go: Go }) {
 
   const restore = async () => {
     if (!pending) return;
-    await importBackup(pending);
-    await ensureGame();
+    try {
+      await importBackup(pending);
+      await ensureGame();
+      setMessage('Прогресс восстановлен из копии. Ключ устройства не менялся.');
+    } catch {
+      setMessage('Не удалось восстановить данные. Проверьте файл и свободное место.');
+    }
     setPending(null);
-    setMessage('Прогресс восстановлен из копии.');
   };
 
   const reset = async () => {
@@ -132,7 +141,7 @@ export function SettingsScreen({ go }: { go: Go }) {
 
       <div className="card">
         <h2 className="h2">Звук</h2>
-        <div className="sub">Скорость озвучки по умолчанию. Кнопка «медленно» рядом с каждым словом работает всегда.</div>
+        <div className="sub">Если для фразы есть запись, созданная ИИ, вы услышите её. Остальные фразы читает встроенный голос устройства.</div>
         <div className="seg">
           {RATES.map((r) => (
             <button type="button" key={r.v} className={settings.rate === r.v ? 'on' : ''} aria-pressed={settings.rate === r.v} onClick={() => update({ rate: r.v })}>
@@ -154,11 +163,12 @@ export function SettingsScreen({ go }: { go: Go }) {
           {!voice.supported
             ? 'Этот браузер не умеет озвучивать текст. Откройте приложение в Safari.'
             : voice.name
-              ? `Сейчас говорит встроенный голос телефона: ${voice.name}. Живые записи от OpenAI появятся на следующем этапе.`
+              ? `Для фраз без записи используется голос устройства ${voice.name}.`
               : 'Корейский голос не найден. На iPhone: Настройки → Универсальный доступ → Устный контент → Голоса → Корейский. Если звука нет, проверьте беззвучный режим.'}
         </div>
       </div>
 
+      <KeySettings />
       <div className="card">
         <h2 className="h2">Резервная копия</h2>
         <div className="sub">Прогресс хранится только на этом телефоне. Раз в пару недель сохраняйте копию: она пригодится при смене телефона или переустановке.</div>
@@ -202,9 +212,9 @@ export function SettingsScreen({ go }: { go: Go }) {
         <div className="kv"><span>Пройдено шагов</span><span>{done?.size ?? 0} из {totalSteps}</span></div>
         <div className="kv"><span>Слов в карточках</span><span>{cards?.length ?? 0}</span></div>
         <div className="kv"><span>Готовый контент</span><span>хангыль и темы 1–{TOPIC_UNITS.length}</span></div>
-        <div className="kv"><span>Защита данных от очистки</span><span>{persisted === null ? 'неизвестно' : persisted ? 'включена' : 'появится после установки на экран «Домой»'}</span></div>
+        <div className="kv"><span>Защита данных от очистки</span><span>{persisted === null ? 'неизвестно' : persisted ? 'включена' : 'не включена'}</span></div>
         <div className="kv"><span>Заметок об ошибках в уроках</span><span>{reports}</span></div>
-        <div className="kv"><span>Версия</span><span>0.3 · этап 3</span></div>
+        <div className="kv"><span>Версия</span><span>0.4 · разговорная практика</span></div>
       </div>
 
       <div className="card">
@@ -232,7 +242,7 @@ export function SettingsScreen({ go }: { go: Go }) {
         <h2 className="h2">Начать заново</h2>
         {confirmReset ? (
           <>
-            <div className="sub">Будут удалены пройденные шаги, карточки и история повторений. Отменить это нельзя, только восстановить из копии.</div>
+            <div className="sub">Будут удалены шаги, карточки, история повторений и ключ OpenAI. Прогресс можно вернуть из копии. Ключ придётся ввести заново.</div>
             <div className="row">
               <button type="button" className="btn danger" style={{ flex: 1 }} onClick={reset}>
                 Удалить прогресс

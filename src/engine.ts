@@ -39,7 +39,7 @@ function fromExercise(e: Exercise, rnd: Rnd): Item {
     return { k: 'build', label: 'Порядок слов', ru: e.ru, tiles: shuffle([...e.a, ...(e.x ?? [])], rnd), answer: e.a, why: e.why };
   }
   const options = shuffle([e.a, ...e.x], rnd);
-  const base = { k: 'choice' as const, options, answer: options.indexOf(e.a), why: e.why, koOptions: hasHangul(e.a) };
+  const base = { k: 'choice' as const, options, answer: options.indexOf(e.a), why: e.why, koOptions: hasHangul(e.a) && !/[а-яё]/i.test(e.a) };
   switch (e.t) {
     case 'gap':
       return { ...base, label: 'Грамматика', prompt: 'Что пропущено?', stem: { s: 'gap', q: e.q, ru: e.ru } };
@@ -56,27 +56,50 @@ function fromExercise(e: Exercise, rnd: Rnd): Item {
 
 // ---------- вопросы по словам ----------
 
-function ruPool(unit: Unit, kos: string[]): { near: string[]; far: string[] } {
-  const near = kos.map((k) => WORDS.get(k)?.ru ?? '').filter(Boolean);
-  const far = unit.words.map((w) => w.ru);
-  return { near, far: far.length >= 6 ? far : [...far, ...[...WORDS.values()].map((w) => w.ru)] };
+// Совпадающие значения и одинаково звучащие буквы не должны конкурировать.
+const soundGroups = ['ㅐㅔ', 'ㅒㅖ', 'ㅚㅙㅞ'];
+const synonymPairs = [
+  ['주차장', '주차'], ['어머니', '엄마'], ['아버지', '아빠'], ['다시', '또'], ['몰라요', '모르겠어요'],
+  ['저', '나'], ['네', '응'], ['아니요', '아니'], ['죄송합니다', '미안해요'], ['안녕하세요', '안녕'],
+  ['있어요', '계세요'], ['제', '내'], ['한글', '한국어'], ['저희', '우리'],
+  ['오빠', '형'], ['언니', '누나'], ['나이', '연세'], ['생일', '생신'], ['집', '댁'],
+  ['좋아요', '좋아해요'], ['아래', '밑'], ['결혼', '결혼식'], ['이름', '성함'], ['약국', '약국이요'],
+  ...'일이삼사오육칠팔구십'.split('').map((ko, i) => [ko, '하나 둘 셋 넷 다섯 여섯 일곱 여덟 아홉 열'.split(' ')[i]]),
+];
+const ambiguous = new Map<string, Set<string>>();
+for (const [a, b] of synonymPairs) {
+  for (const [x, y] of [[a,b], [b,a]]) {
+    if (!ambiguous.has(x)) ambiguous.set(x, new Set());
+    ambiguous.get(x)!.add(y);
+  }
+}
+export function distinctMeaning(a: string, b: string): boolean {
+  return a !== b && !ambiguous.get(a)?.has(b) && (!WORDS.has(a) || !WORDS.has(b) || WORDS.get(a)?.ru !== WORDS.get(b)?.ru);
+}
+
+function ruPool(unit: Unit, kos: string[], target: string): { near: string[]; far: string[] } {
+  const near = kos.filter(k => distinctMeaning(target, k)).map((k) => WORDS.get(k)?.ru ?? '').filter(Boolean);
+  // Если в наборе осталось только одно слово, берём вариант из начала темы.
+  const far = near.length ? [] : unit.words.filter(w => distinctMeaning(target, w.ko)).slice(0, 3).map(w => w.ru);
+  return { near, far };
 }
 
 function meaningQuiz(ko: string, unit: Unit, stepWords: string[], rnd: Rnd, label = 'Проверка'): ChoiceItem {
   const w = WORDS.get(ko)!;
-  const { near, far } = ruPool(unit, stepWords);
+  const { near, far } = ruPool(unit, stepWords, ko);
   return { k: 'choice', label, prompt: 'Что значит это слово?', stem: { s: 'ko', ko }, word: ko, ...withOptions(w.ru, near, far, rnd) };
 }
 
 function listenQuiz(ko: string, unit: Unit, stepWords: string[], rnd: Rnd, label = 'На слух'): ChoiceItem {
   const w = WORDS.get(ko)!;
-  const { near, far } = ruPool(unit, stepWords);
+  const { near, far } = ruPool(unit, stepWords, ko);
   return { k: 'choice', label, prompt: 'Что значит слово, которое вы слышите?', stem: { s: 'listen', ko }, word: ko, ...withOptions(w.ru, near, far, rnd) };
 }
 
 function reverseQuiz(ko: string, unit: Unit, stepWords: string[], rnd: Rnd, label = 'Проверка'): ChoiceItem {
   const w = WORDS.get(ko)!;
-  const far = unit.words.map((x) => x.ko);
+  const near = stepWords.filter(k => distinctMeaning(ko, k));
+  const far = near.length ? [] : unit.words.map(w => w.ko).filter(k => distinctMeaning(ko, k)).slice(0, 3);
   return {
     k: 'choice',
     label,
@@ -84,7 +107,7 @@ function reverseQuiz(ko: string, unit: Unit, stepWords: string[], rnd: Rnd, labe
     stem: { s: 'text' },
     word: ko,
     koOptions: true,
-    ...withOptions(ko, stepWords, far.length >= 6 ? far : [...far, ...WORDS.keys()], rnd),
+    ...withOptions(ko, near, far, rnd),
   };
 }
 
@@ -93,7 +116,7 @@ function pairsOf(kos: string[], rnd: Rnd, label = 'Найдите пары'): It
   const pairs: [string, string][] = [];
   for (const ko of shuffle(kos, rnd)) {
     const ru = WORDS.get(ko)?.ru;
-    if (!ru || seen.has(ru)) continue;
+    if (!ru || seen.has(ru) || pairs.some(([k]) => !distinctMeaning(k, ko))) continue;
     seen.add(ru);
     pairs.push([ko, ru]);
     if (pairs.length >= 5) break;
@@ -121,26 +144,30 @@ function topicItems(unit: Unit, step: Step, rnd: Rnd): Item[] {
   if (step.dialogue && step.kind === 'scene') items.push({ k: 'dialogue', label: 'Сцена', unit: unit.id, id: step.dialogue });
   if (step.dialogue && step.kind === 'practice') items.push({ k: 'dialogue', label: 'Вспомним сцену', unit: unit.id, id: step.dialogue });
 
+  const before = taughtBefore(unit, step);
+  const familiar = [...before, ...words];
   words.forEach((ko, i) => {
     items.push({ k: 'word', label: 'Новое слово', ko });
     if (i > 0) {
       const target = words[i - 1];
-      items.push(i % 2 === 1 ? meaningQuiz(target, unit, words, rnd) : listenQuiz(target, unit, words, rnd));
+      const seen = [...before, ...words.slice(0, i + 1)];
+      if (seen.some(k => distinctMeaning(k, target))) {
+        items.push(i % 2 === 1 ? meaningQuiz(target, unit, seen, rnd) : listenQuiz(target, unit, seen, rnd));
+      }
     }
   });
-  if (words.length > 0) items.push(meaningQuiz(words[words.length - 1], unit, words, rnd));
+  if (words.length > 0) items.push(meaningQuiz(words[words.length - 1], unit, familiar, rnd));
 
   if (step.grammar) items.push({ k: 'grammar', label: 'Грамматика', unit: unit.id, id: step.grammar });
 
   if (words.length >= 3) {
     const pairs = pairsOf(words, rnd);
     if (pairs) items.push(pairs);
-    for (const ko of shuffle(words, rnd).slice(0, 2)) items.push(reverseQuiz(ko, unit, words, rnd));
+    for (const ko of shuffle(words, rnd).slice(0, 2)) items.push(reverseQuiz(ko, unit, familiar, rnd));
   }
 
   items.push(...authored);
 
-  const before = taughtBefore(unit, step);
   if (step.kind === 'practice' && before.length >= 4) {
     const sample = shuffle(before, rnd);
     items.push(listenQuiz(sample[0], unit, before, rnd));
@@ -174,14 +201,16 @@ function topicItems(unit: Unit, step: Step, rnd: Rnd): Item[] {
 
 function hintOptions(correct: string, lesson: HangulLesson, rnd: Rnd) {
   const near = [...lesson.letters.map((l) => l.hint), ...lesson.syllables.map((s) => s[1])];
-  const far = HANGUL_LESSONS.flatMap((l) => [...l.letters.map((x) => x.hint), ...l.syllables.map((s) => s[1])]);
+  const far = HANGUL_LESSONS.slice(0, HANGUL_LESSONS.indexOf(lesson)).flatMap((l) => [...l.letters.map((x) => x.hint), ...l.syllables.map((s) => s[1])]);
   return withOptions(correct, near, far, rnd);
 }
 
 function readingQuiz(ko: string, lesson: HangulLesson | undefined, rnd: Rnd, label = 'Чтение'): ChoiceItem {
   const w = HANGUL_READING.get(ko)!;
   const near = (lesson?.words ?? []).map((x) => x.tr);
-  const far = [...HANGUL_READING.values()].map((x) => x.tr);
+  const far = lesson
+    ? ['а', 'у', ...HANGUL_LESSONS.slice(0, HANGUL_LESSONS.indexOf(lesson) + 1).flatMap(l => l.words.map(x => x.tr))]
+    : [...HANGUL_READING.values()].map(x => x.tr);
   return {
     k: 'choice',
     label,
@@ -199,7 +228,7 @@ function hearWordQuiz(ko: string, pool: string[], rnd: Rnd): ChoiceItem {
     prompt: 'Какое слово вы слышите?',
     stem: { s: 'listen', ko },
     koOptions: true,
-    ...withOptions(ko, pool, [...HANGUL_READING.keys()], rnd),
+    ...withOptions(ko, pool, [], rnd),
   };
 }
 
@@ -208,7 +237,7 @@ function lettersItems(step: Step, lesson: HangulLesson, rnd: Rnd): Item[] {
   const letters = lesson.letters;
   letters.forEach((letter, i) => {
     items.push({ k: 'letter', label: 'Новая буква', letter });
-    if (i % 2 === 1) {
+    if (i % 2 === 1 && letters.length < 6) {
       const target = letters[i - (rnd() < 0.5 ? 1 : 0)];
       items.push({ k: 'choice', label: 'Проверка', prompt: 'Как читается эта буква?', stem: { s: 'ko', ko: target.ch, mute: true }, ...hintOptions(target.hint, lesson, rnd) });
     }
@@ -220,13 +249,16 @@ function lettersItems(step: Step, lesson: HangulLesson, rnd: Rnd): Item[] {
     items.push({
       k: 'choice',
       label: 'На слух',
-      prompt: 'Какую букву вы слышите?',
+      prompt: /[ㄱ-ㅎ]/.test(letter.ch)
+        ? 'С какой буквы пишется этот слог?' : 'Какую гласную вы слышите?',
       stem: { s: 'listen', ko: letter.say },
       koOptions: true,
-      ...withOptions(letter.ch, letters.map((l) => l.ch), HANGUL_LESSONS.flatMap((l) => l.letters.map((x) => x.ch)), rnd),
+      ...withOptions(letter.ch, letters.filter((other) =>
+        other.say !== letter.say && !soundGroups.some(group => group.includes(letter.ch) && group.includes(other.ch))
+      ).map((l) => l.ch), [], rnd),
     });
   }
-  for (const [ko, hint] of shuffle(lesson.syllables, rnd).slice(0, 6)) {
+  for (const [ko, hint] of shuffle(lesson.syllables, rnd).slice(0, Math.min(6, 18 - letters.length * 2))) {
     items.push({ k: 'choice', label: 'Слоги', prompt: 'Как читается этот слог?', stem: { s: 'ko', ko, mute: true }, ...hintOptions(hint, lesson, rnd) });
   }
   for (const ko of step.words ?? []) {
@@ -281,7 +313,7 @@ function recallItems(recall: string[], step: Step, rnd: Rnd): Item[] {
     if (!w || own.has(ko)) continue;
     const unit = UNIT_BY_ID.get(w.unit) ?? UNITS[0];
     const label = `Вспоминаем: ${unit.short}`;
-    const pool = unit.words.map((x) => x.ko);
+    const pool = recall.filter(k => WORDS.has(k));
     out.push(out.length % 2 === 0 ? meaningQuiz(ko, unit, pool, rnd, label) : reverseQuiz(ko, unit, pool, rnd, label));
     if (out.length >= 2) break;
   }
@@ -301,7 +333,7 @@ export function buildItems(step: Step, recall: string[] = [], rnd: Rnd = Math.ra
   } else {
     items = topicItems(unit, step, rnd);
   }
-  return [...items, ...recallItems(recall, step, rnd)];
+  return [...items, ...recallItems(recall, step, rnd).slice(0, Math.max(0, 22 - items.length))];
 }
 
 export function newSession(step: Step, recall: string[] = [], now = Date.now(), rnd: Rnd = Math.random): Session {

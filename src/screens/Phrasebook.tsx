@@ -1,4 +1,5 @@
 import { useState, type ReactNode } from 'react';
+import { Pronounce } from './Practice';
 import { speak } from '../audio';
 import { TOPIC_UNITS } from '../content';
 import { SlowButton, SpeakButton } from '../ui/common';
@@ -31,6 +32,8 @@ export function Phrasebook({ top }: { top?: ReactNode }) {
             </button>
           ))}
         </div>
+        {!units.some(u=>u.phrasebook.some(([ko,ru])=>!q || ko.includes(q) || ru.toLowerCase().includes(q))) &&
+          <p className="note" role="status">Фраз не найдено. Попробуйте другое слово или выберите «Все темы».</p>}
         {units.map((u) => {
           const rows = u.phrasebook.filter(([ko, ru]) => !q || ko.includes(q) || ru.toLowerCase().includes(q));
           if (!rows.length) return null;
@@ -73,7 +76,7 @@ export function Phrasebook({ top }: { top?: ReactNode }) {
           <div className="sub" style={{ textAlign: 'center', fontSize: 16 }}>{big[1]}</div>
           <div className="row" style={{ justifyContent: 'center', gap: 8 }}>
             <SpeakButton text={big[0]} variant="big" />
-            <SlowButton text={big[0]} />
+            <SlowButton text={big[0]} /><Pronounce text={big[0]}/>
           </div>
         </div>
       )}

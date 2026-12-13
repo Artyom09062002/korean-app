@@ -1,16 +1,21 @@
 {
   "name": "korean-app",
   "private": true,
-  "version": "0.3.0",
+  "version": "0.4.0",
   "type": "module",
   "scripts": {
+    "art": "node scripts/restore-images.mjs",
+    "predev": "node scripts/restore-images.mjs",
     "dev": "vite",
+    "prebuild": "node scripts/restore-images.mjs",
     "build": "node scripts/validate-content.mjs && tsc --noEmit && vite build",
     "preview": "vite preview",
     "validate": "node scripts/validate-content.mjs",
     "assets": "node scripts/asset-manifest.mjs",
+    "pretest": "node scripts/restore-images.mjs",
     "test": "vitest run",
-    "media": "node scripts/index-media.mjs"
+    "media": "node scripts/index-media.mjs",
+    "audio": "node scripts/generate-audio.mjs"
   },
   "dependencies": {
     "@fontsource-variable/manrope": "^5.3.2",
@@ -25,10 +30,12 @@
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",
     "fake-indexeddb": "^6.2.9",
+    "fflate": "^0.8.4",
     "sharp": "^0.35.6",
     "typescript": "^7.0.2",
     "vite": "^8.4.2",
     "vite-plugin-pwa": "^2.0.0",
-    "vitest": "^5.1.2"
+    "vitest": "^5.1.2",
+    "ws": "^8.18.3"
   }
 }

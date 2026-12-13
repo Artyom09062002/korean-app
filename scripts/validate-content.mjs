@@ -22,6 +22,7 @@ const topics = topicFiles.map((f) => ({ file: f, ...read(join(root, 'topics', f)
 // ---------- хангыль ----------
 const known = new Set();
 const lessonIds = new Set();
+const alphabet = new Set();
 for (const l of hangul.lessons) {
   const w = `hangul/${l.id}`;
   if (lessonIds.has(l.id)) err(w, 'повтор id урока');
@@ -29,6 +30,8 @@ for (const l of hangul.lessons) {
   if (!isStr(l.title)) err(w, 'нет title');
   if (!Array.isArray(l.intro) || !l.intro.length) err(w, 'нет intro');
   for (const x of l.letters) {
+    if (alphabet.has(x.ch)) err(w, `повтор буквы ${x.ch}`);
+    alphabet.add(x.ch);
     if (!HANGUL.test(x.ch) || !HANGUL.test(x.say)) err(w, `буква без хангыля: ${JSON.stringify(x)}`);
     if (!isStr(x.hint) || !isStr(x.tip)) err(w, `у буквы ${x.ch} нет hint или tip`);
   }
@@ -41,6 +44,11 @@ for (const l of hangul.lessons) {
   }
 }
 
+for (const ch of 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ') {
+  if (!alphabet.has(ch)) err('hangul', `пропущена буква ${ch}`);
+}
+const ruleIds = new Set();
+const dialogueIds = new Set();
 // ---------- темы ----------
 const topicIds = new Set();
 const stepIds = new Set();
@@ -55,7 +63,7 @@ function checkOptions(where, a, x) {
   if (!isStr(a)) return err(where, 'нет правильного ответа a');
   if (!Array.isArray(x) || x.length < 1) return err(where, 'нет неверных вариантов x');
   if (x.length > 3) err(where, 'больше трёх неверных вариантов');
-  const all = [a, ...x].map((s) => String(s).trim());
+  const all = [a, ...x].map((s) => String(s).normalize('NFC').replace(/\s+/g, ' ').trim().replace(/[.!?…]+$/, '').toLowerCase());
   if (new Set(all).size !== all.length) err(where, `повторяющиеся варианты: ${all.join(' | ')}`);
 }
 
@@ -87,6 +95,8 @@ for (const t of topics) {
 
   const gram = new Map(t.grammar.map((g) => [g.id, g]));
   for (const g of t.grammar) {
+    if (ruleIds.has(g.id)) err(w, `повтор id правила ${g.id}`);
+    ruleIds.add(g.id);
     for (const k of ['id', 'title', 'pattern']) if (!isStr(g[k])) err(w, `грамматика без ${k}`);
     if (!Array.isArray(g.explain) || g.explain.length < 2) err(w, `грамматика ${g.id}: мало объяснений`);
     if (!Array.isArray(g.means) || g.means.length < 1 || g.means.length > 4) err(w, `грамматика ${g.id}: нужен прямой перевод конструкции (means, от 1 до 4 пар)`);
@@ -103,6 +113,8 @@ for (const t of topics) {
   }
   const dial = new Map(t.dialogues.map((d) => [d.id, d]));
   for (const d of t.dialogues) {
+    if (dialogueIds.has(d.id)) err(w, `повтор id диалога ${d.id}`);
+    dialogueIds.add(d.id);
     if (!isStr(d.title) || !isStr(d.place)) err(w, `диалог ${d.id}: нет title или place`);
     if (!d.lines.some((l) => l.who === 'me')) err(w, `диалог ${d.id}: нет реплик героя`);
     for (const l of d.lines) {
@@ -147,11 +159,11 @@ for (const t of topics) {
       }
       checkOptions(ew, e.a, e.x);
       if (e.t === 'gap') {
-        if (!isStr(e.q) || !e.q.includes('___')) err(ew, 'в q нет пропуска ___');
+        if (!isStr(e.q) || e.q.match(/_+/g)?.length !== 1 || !e.q.includes('___')) err(ew, 'в q должен быть один пропуск ___');
         if (!isStr(e.ru)) err(ew, 'нет перевода ru');
       }
       if (e.t === 'choice' && !isStr(e.q)) err(ew, 'нет вопроса q');
-      if (e.t === 'reply' && (!HANGUL.test(e.said || '') || !isStr(e.saidRu) || !isStr(e.who))) err(ew, 'нужны who, said и saidRu');
+      if (e.t === 'reply' && (!HANGUL.test(e.said || '') || !isStr(e.saidRu) || !isStr(e.who) || !isStr(e.task))) err(ew, 'нужны who, said, saidRu и конкретная задача task');
       if (e.t === 'sign' && (!isStr(e.sign) || !isStr(e.q))) err(ew, 'нужны sign и q');
       if (e.t === 'listen' && !HANGUL.test(e.ko || '')) err(ew, 'нужен корейский текст ko');
     }
@@ -162,6 +174,29 @@ for (const t of topics) {
   if (t.steps.at(-1)?.kind !== 'final') err(w, 'последний шаг должен быть финалом');
   for (const p of t.phrasebook || []) if (!HANGUL.test(p[0]) || !CYR.test(p[1] || '')) err(w, `плохая фраза в шпаргалке: ${JSON.stringify(p)}`);
   if ((t.phrasebook || []).length < 8) err(w, 'в шпаргалке меньше восьми фраз');
+}
+
+// Ищем точные совпадения с ещё не показанными словами. Частицы, словоформы
+// и омонимы всё равно требуют проверки редактором.
+const visible = new Set(hangul.lessons.flatMap(l => l.words.map(w => w.ko)));
+const tokens = value => JSON.stringify(value ?? '').match(/[가-힣]{2,}/gu) ?? [];
+for (const t of topics) {
+  for (const step of t.steps) {
+    for (const word of step.words ?? []) visible.add(word);
+    if (step.grammar) {
+      const g = t.grammar.find(g => g.id === step.grammar);
+      for (const token of tokens(g)) visible.add(token);
+    }
+    if (step.dialogue && ['scene','practice'].includes(step.kind)) {
+      const dialogue = t.dialogues.find(d => d.id === step.dialogue);
+      for (const token of tokens(dialogue?.lines.map(line => line.ko))) visible.add(token);
+    }
+    for (const [i, exercise] of (step.exercises || []).entries()) {
+      if (isStr(exercise.why)) continue;
+      const ahead = [...new Set(tokens(exercise).filter(token => ownedBy.has(token) && !visible.has(token)))];
+      if (ahead.length) err(step.id + ' упр. ' + (i+1), 'объясните в why слова из следующих шагов: ' + ahead.join(', '));
+    }
+  }
 }
 
 // ---------- справочник грамматики ----------

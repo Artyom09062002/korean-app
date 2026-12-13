@@ -6,6 +6,22 @@ import { VitePWA } from 'vite-plugin-pwa'
 // and in a subfolder (GitHub Pages).
 export default defineConfig({
   base: './',
+  // Все материалы входят в офлайн-кэш. Изменение темы обновляет только её группу.
+  build: {
+    rolldownOptions: {
+      output: {
+        codeSplitting: {
+          groups: [
+            { name: 'dependencies', test: /node_modules/ },
+            { name: 'topics-01-06', test: /topics[/\\]0[1-6]-/ },
+            { name: 'topics-07-12', test: /topics[/\\](0[7-9]|1[0-2])-/ },
+            { name: 'topics-13-18', test: /topics[/\\]1[3-8]-/ },
+            { name: 'topics-19-22', test: /topics[/\\](19|2[0-2])-/ }
+          ]
+        }
+      }
+    }
+  },
   plugins: [
     react(),
     VitePWA({
@@ -34,9 +50,9 @@ export default defineConfig({
         globIgnores: ['img/*.webp', 'audio/*.mp3'],
         runtimeCaching: [
           {
-            urlPattern: ({ url }) => url.pathname.includes('/audio/') || url.pathname.includes('/img/'),
+            urlPattern: ({ url, sameOrigin }) => sameOrigin && /\/(audio\/[^/]+\.mp3|img\/[^/]+\.webp)$/.test(url.pathname),
             handler: 'CacheFirst',
-            options: { cacheName: 'media', expiration: { maxEntries: 6000 } }
+            options: { cacheName: 'korean-media-v1', rangeRequests: true, cacheableResponse: { statuses: [200] }, expiration: { maxEntries: 6000 } }
           }
         ]
       }

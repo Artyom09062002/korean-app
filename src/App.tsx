@@ -1,5 +1,7 @@
 import { useEffect, useState } from 'react';
-import { setUserRate } from './audio';
+import { UNIT_BY_ID } from './content';
+import { Practice } from './screens/Practice';
+import { setUserRate, stopSpeaking } from './audio';
 import { ensureGame } from './game';
 import { useSettings } from './hooks';
 import { Awards } from './screens/Awards';
@@ -16,6 +18,7 @@ import { Icon } from './ui/Icon';
 
 export type Route =
   | { name: 'today' | 'map' | 'cards' | 'phrases' | 'topik' | 'settings' | 'review' | 'awards' | 'games' }
+  | { name: 'practice'; unitId: string }
   | { name: 'learn'; stepId: string };
 
 export type Go = (route: Route) => void;
@@ -36,12 +39,17 @@ export function App() {
   useEffect(() => {
     void ensureGame();
   }, []);
-  const go: Go = (r) => setRoute(r);
+  const go: Go = (r) => { stopSpeaking(); setRoute(r); };
+
+  if (route.name === 'practice') {
+    const unit = UNIT_BY_ID.get(route.unitId);
+    return <div className="app">{unit && <Practice unit={unit} go={go}/>}</div>;
+  }
 
   if (route.name === 'learn') {
     return (
       <div className="app">
-        <Learn stepId={route.stepId} onExit={() => go({ name: 'today' })} onNext={(stepId) => go({ name: 'learn', stepId })} />
+        <Learn key={route.stepId} onPractice={unitId => go({name:'practice',unitId})} stepId={route.stepId} onExit={() => go({ name: 'today' })} onNext={(stepId) => go({ name: 'learn', stepId })} />
       </div>
     );
   }

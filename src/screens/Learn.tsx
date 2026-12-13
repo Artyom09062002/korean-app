@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { stopSpeaking } from '../audio';
 import { STEP_BY_ID, UNIT_BY_ID, unitLabel } from '../content';
 import { clearSession, db, getSession, kvDel, kvGet, markActive, saveSession } from '../db';
@@ -20,12 +20,12 @@ async function pickRecall(step: Step): Promise<string[]> {
   if (step.kind === 'letters' || step.kind === 'hfinal') return [];
   const own = new Set(step.words ?? []);
   const due = (await dueCards()).filter((r) => !own.has(r.ko)).map((r) => r.ko);
-  if (due.length >= 2) return shuffle(due.slice(0, 8)).slice(0, 2);
+  if (due.length >= 8) return shuffle(due.slice(0, 8));
   const rest = (await db.cards.orderBy('due').limit(30).toArray()).filter((r) => !own.has(r.ko) && !due.includes(r.ko));
-  return [...due, ...shuffle(rest).slice(0, 2 - due.length).map((r) => r.ko)];
+  return [...due, ...shuffle(rest).map((r) => r.ko)].slice(0, 8);
 }
 
-export function Learn({ stepId, onExit, onNext }: { stepId: string; onExit: () => void; onNext: (stepId: string) => void }) {
+export function Learn({ stepId, onExit, onNext, onPractice }: { onPractice:(unitId:string)=>void; stepId: string; onExit: () => void; onNext: (stepId: string) => void }) {
   const step = STEP_BY_ID.get(stepId);
   const unit = step && UNIT_BY_ID.get(step.unit);
   const settings = useSettings();
@@ -35,6 +35,8 @@ export function Learn({ stepId, onExit, onNext }: { stepId: string; onExit: () =
   const [reporting, setReporting] = useState(false);
   const [note, setNote] = useState('');
   const [reported, setReported] = useState(false);
+  const submitting = useRef(false);
+  const [failure,setFailure] = useState(false);
 
   useEffect(() => {
     let alive = true;
@@ -48,9 +50,10 @@ export function Learn({ stepId, onExit, onNext }: { stepId: string; onExit: () =
         return;
       }
       const fresh = newSession(step, await pickRecall(step));
+      if (!alive) return;
       await saveSession(fresh);
       if (alive) setSession(fresh);
-    })();
+    })().catch(() => { if (alive) setFailure(true); });
     return () => {
       alive = false;
       stopSpeaking();
@@ -68,6 +71,12 @@ export function Learn({ stepId, onExit, onNext }: { stepId: string; onExit: () =
       </div>
     );
   }
+
+  if (failure) return <div className="done">
+    <h1 className="h1">Не удалось сохранить шаг</h1>
+    <p className="sub">Проверьте свободное место на устройстве. Заново откройте шаг с главной страницы.</p>
+    <button className="btn" type="button" onClick={onExit}>На главную</button>
+  </div>;
 
   const finish = async (final: Session) => {
     const now = Date.now();
@@ -89,30 +98,39 @@ export function Learn({ stepId, onExit, onNext }: { stepId: string; onExit: () =
     const award = await awardStep({ firstTry, exercises, replay, topicBonus: unitComplete && !wasComplete }, now);
     await markActive(now);
     await clearSession();
-    void navigator.storage?.persist?.();
+
     const focus = await kvGet<string | null>('focus', null);
     if (unitComplete && focus === unit.id) await kvDel('focus');
     const next = nextStepFor(doneIds, unitComplete ? null : unit.id);
-    sfx(award.levelUp ? 'level' : 'win');
-    setDone({ added, firstTry, exercises, next, unitComplete, stars: starsOf(firstTry, exercises), replay, award });
+
+    return { added, firstTry, exercises, next, unitComplete, stars: starsOf(firstTry, exercises), replay, award };
   };
 
   const answer = async (ok: boolean) => {
-    if (!session) return;
+    if (!session || submitting.current) return;
+    submitting.current = true;
     stopSpeaking();
     const item = session.items[session.idx];
-    if (item.k === 'choice' && item.word && !item.retry) void touch(item.word, ok);
-    if (isExercise(item)) {
-      const res = await awardAnswer(ok);
-      if (res.gained > 0) sfx('combo');
-    }
     const next = applyAnswer(session, ok);
-    if (isFinished(next)) {
-      await finish(next);
-      return;
-    }
-    await saveSession(next);
-    setSession(next);
+    try {
+      let combo = false;
+      // Оценка, очки, карточки и позиция шага фиксируются вместе.
+      const result = await db.transaction('rw', [db.kv, db.steps, db.cards, db.log], async () => {
+        if (item.k === 'choice' && item.word && !item.retry) await touch(item.word, ok);
+        if (isExercise(item)) combo = (await awardAnswer(ok)).gained > 0;
+        if (isFinished(next)) return finish(next);
+        await saveSession(next);
+      });
+      if (result) {
+        void navigator.storage?.persist?.().catch(() => {});
+        sfx(result.award.levelUp ? 'level' : 'win');
+        setDone(result);
+      } else {
+        if (combo) sfx('combo');
+        setSession(next);
+      }
+    } catch { setFailure(true); }
+    finally { submitting.current = false; }
   };
 
   if (done) {
@@ -133,7 +151,7 @@ export function Learn({ stepId, onExit, onNext }: { stepId: string; onExit: () =
         <p style={{ fontSize: 16, lineHeight: 1.5, color: 'var(--ink-2)' }}>
           {done.stars === 3 ? 'Без единой ошибки. ' : done.stars === 2 ? 'Почти без ошибок. ' : ''}
           {done.added > 0
-            ? `В карточки ${done.added === 1 ? 'ушло' : 'ушли'} ${wordsN(done.added)}, первое повторение завтра.`
+            ? `В карточках теперь ещё ${wordsN(done.added)}. Первое повторение завтра.`
             : done.replay
               ? 'Шаг пройден повторно, в карточках всё на месте.'
               : 'Новых слов в этом шаге не было.'}
@@ -153,6 +171,8 @@ export function Learn({ stepId, onExit, onNext }: { stepId: string; onExit: () =
           </div>
         </div>
         <AwardSummary award={done.award} />
+        {done.unitComplete && unit.dialogues.length > 0 &&
+          <button type="button" className="btn ghost" onClick={()=>onPractice(unit.id)}><Icon name="mic"/>Диалог с ИИ</button>}
         {done.next && (
           <button type="button" className="btn" onClick={() => onNext(done.next!.id)}>
             Ещё один шаг
@@ -166,7 +186,7 @@ export function Learn({ stepId, onExit, onNext }: { stepId: string; onExit: () =
     );
   }
 
-  if (!session) return <div className="learn" />;
+  if (!session) return <div className="screen" role="status">Открываем шаг…</div>;
 
   const item = session.items[session.idx];
   const progress = Math.round((session.idx / session.items.length) * 100);
