@@ -19,7 +19,7 @@ import { Icon } from './ui/Icon';
 export type Route =
   | { name: 'today' | 'map' | 'cards' | 'phrases' | 'topik' | 'review' | 'awards' | 'games' }
   | { name: 'settings'; practiceUnit?: string }
-  | { name: 'practice'; unitId: string }
+  | { name: 'practice'; unitId: string; sceneId?: string }
   | { name: 'learn'; stepId: string };
 
 export type Go = (route: Route) => void;
@@ -55,7 +55,7 @@ export function App() {
 
   if (route.name === 'practice') {
     const unit = UNIT_BY_ID.get(route.unitId);
-    return <div className="app">{unit && <Practice unit={unit} go={go}/>}</div>;
+    return <div className="app">{unit && <Practice unit={unit} go={go} initialScene={route.sceneId}/>}</div>;
   }
 
   if (route.name === 'learn') {

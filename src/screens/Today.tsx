@@ -2,7 +2,8 @@ import { useEffect, useState } from 'react';
 import type { Go } from '../App';
 import { speak } from '../audio';
 import { STEP_BY_ID, TOPIC_UNITS, UNIT_BY_ID, unitLabel, UNITS } from '../content';
-import { kvSet, streakOf } from '../db';
+import { useLiveQuery } from 'dexie-react-hooks';
+import { AI_KEY, kvGet, kvSet, streakOf } from '../db';
 import { estimateMinutes, nextStepFor, unitProgress } from '../engine';
 import { useCards, useDone, useDueCards, useGame, useKv, useNow, useSettings } from '../hooks';
 import type { Session } from '../types';
@@ -27,6 +28,8 @@ export function Today({ go }: { go: Go }) {
   const session = useKv<Session | null>('session', null);
   const days = useKv<Record<string, number>>('days', {});
   const hintOff = useKv<boolean>('installHintOff', false);
+  const connected = useLiveQuery(async () => !!(await kvGet(AI_KEY, '')), []);
+  const lastScene = useKv<string | null>('lastScene', null);
   const game = useGame();
   const settings = useSettings();
   const [standalone, setStandalone] = useState(true);
@@ -43,6 +46,12 @@ export function Today({ go }: { go: Go }) {
   const dueCount = due.length;
   const reviewFirst = dueCount > 50;
   const fresh = done.size === 0 && !resume;
+  const practice = connected && (
+    TOPIC_UNITS.find((t) => t.dialogues.some((d) => d.id === lastScene)) ??
+    [...TOPIC_UNITS].reverse().find((t) => unitProgress(t, done).complete && t.dialogues.length) ??
+    TOPIC_UNITS[0]
+  );
+  const scene = practice && (practice.dialogues.find((d) => d.id === lastScene) ?? practice.dialogues[0]);
   const date = DATE_FMT.format(now);
   const headline = !step ? 'Все шаги пройдены' : fresh ? 'Начнём с алфавита' : reviewFirst ? 'Сначала повторим старое' : `Продолжим: ${unit!.short.toLowerCase()}`;
   const allSteps = UNITS.reduce((n, u) => n + u.steps.length, 0);
@@ -88,6 +97,17 @@ export function Today({ go }: { go: Go }) {
           <h2 className="h2">Готово: {allSteps} шагов из {allSteps}</h2>
           <p className="sub">Хангыль и темы 1–{TOPIC_UNITS.length} пройдены. Новые темы появятся со следующим обновлением, а пока держите слова в памяти через карточки.</p>
         </div>
+      )}
+
+      {practice && scene && (
+        <button type="button" className="link-card quick-talk" onClick={() => go({ name: 'practice', unitId: practice.id, sceneId: scene.id })}>
+          <span className="quick-mic"><Icon name="mic" /></span>
+          <span className="grow">
+            <b>Поговорить с ИИ</b>
+            <span>{scene.title}</span>
+          </span>
+          <Icon name="chevron" />
+        </button>
       )}
 
       {unit?.id === 'h' && (

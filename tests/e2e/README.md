@@ -8,6 +8,7 @@ npx vite preview --port 4173 --host 127.0.0.1 &
 npm install --no-save playwright && npx playwright install chromium
 mkdir -p /tmp/e2e/shots
 node tests/e2e/course.cjs     # хангыль и все темы, позиции в базе, ширина экрана
+node tests/e2e/conversation.cjs  # две реплики через Web Audio, остановка и сбои без платных запросов
 node tests/e2e/practice.cjs   # имитация микрофона и API, проверка офлайн-запуска
 node tests/e2e/audio.cjs      # реальная загрузка MP3, пауза и воспроизведение без сети
 node tests/e2e/tutor.cjs      # разбор ошибки, разделение ключей по профилям и удаление
@@ -23,3 +24,5 @@ node tests/e2e/skip.cjs       # пропуск хангыля
 Запускайте сценарии на локальной production-сборке. Для course.cjs и practice.cjs успех означает код завершения 0. Сценарии practice.cjs, tutor.cjs и upgrade.cjs подменяют ответы API в чистых профилях и не требуют ключа.
 
 Для проверки переноса с прежней версии задайте OLD_URL с локальным адресом старой сборки. Без него обе сессии используют текущую версию приложения.
+
+Для conversation.cjs нужен localhost или HTTPS с AudioWorklet. Роль микрофона выполняет поток из записей курса. Внешние запросы OpenAI и системная речь подменяются. Сценарий проверяет наличие фразы в WAV, порядок ответов, остановку и освобождение микрофона, включая ожидание разрешения.

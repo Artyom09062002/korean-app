@@ -173,7 +173,7 @@ function replyText(data: { output?: { type: string; content?: { type: string; te
 export async function transcribe(blob: Blob, key: string, signal: AbortSignal): Promise<string> {
   if (!blob.size || blob.size > 20_000_000) throw new Message('Запишите одну короткую фразу, до 20 секунд.');
   const form = new FormData();
-  const ext = /mp4|m4a/.test(blob.type) ? 'mp4' : /ogg/.test(blob.type) ? 'ogg' : 'webm';
+  const ext = /wav/.test(blob.type) ? 'wav' : /mp4|m4a/.test(blob.type) ? 'mp4' : /ogg/.test(blob.type) ? 'ogg' : 'webm';
   form.append('file', blob, 'voice.' + ext);
   form.append('model', speechModel);
   form.append('languages[]', 'ko');

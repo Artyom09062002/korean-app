@@ -217,7 +217,7 @@ export function SettingsScreen({ go, practiceUnit }: { go: Go; practiceUnit?: st
         <div className="kv"><span>Готовый контент</span><span>хангыль и темы 1–{TOPIC_UNITS.length}</span></div>
         <div className="kv"><span>Защита данных от очистки</span><span>{persisted === null ? 'неизвестно' : persisted ? 'включена' : 'не включена'}</span></div>
         <div className="kv"><span>Заметок об ошибках в уроках</span><span>{reports}</span></div>
-        <div className="kv"><span>Версия</span><span>0.5 · озвучка курса</span></div>
+        <div className="kv"><span>Версия</span><span>0.6 · голосовые диалоги</span></div>
       </div>
 
       <div className="card">
