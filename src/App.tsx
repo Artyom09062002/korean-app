@@ -4,7 +4,7 @@ import { useSettings } from './hooks';
 import { Cards, Review } from './screens/Cards';
 import { Learn } from './screens/Learn';
 import { MapScreen } from './screens/MapScreen';
-import { Phrasebook } from './screens/Phrasebook';
+import { Reference } from './screens/Reference';
 import { SettingsScreen } from './screens/Settings';
 import { Today } from './screens/Today';
 import { Topik } from './screens/Topik';
@@ -20,7 +20,7 @@ const TABS: { name: 'today' | 'map' | 'cards' | 'phrases' | 'topik'; label: stri
   { name: 'today', label: 'Сегодня' },
   { name: 'map', label: 'Темы' },
   { name: 'cards', label: 'Карточки' },
-  { name: 'phrases', label: 'Шпаргалка' },
+  { name: 'phrases', label: 'Справочник' },
   { name: 'topik', label: 'TOPIK' },
 ];
 
@@ -50,7 +50,7 @@ export function App() {
       {route.name === 'today' && <Today go={go} />}
       {route.name === 'map' && <MapScreen go={go} />}
       {route.name === 'cards' && <Cards go={go} />}
-      {route.name === 'phrases' && <Phrasebook />}
+      {route.name === 'phrases' && <Reference />}
       {route.name === 'topik' && <Topik />}
       {route.name === 'settings' && <SettingsScreen go={go} />}
       <nav className="tabs" aria-label="Разделы">

@@ -155,6 +155,43 @@ for (const t of topics) {
   if ((t.phrasebook || []).length < 8) err(w, 'в шпаргалке меньше восьми фраз');
 }
 
+// ---------- справочник грамматики ----------
+// Каждое правило из тем стоит ровно в одном разделе справочника,
+// а таблицы форм ссылаются только на существующие правила.
+{
+  const gmap = read(join(root, 'grammar-map.json'));
+  const w = 'grammar-map.json';
+  const allRules = new Set(topics.flatMap((t) => (t.grammar || []).map((g) => g.id)));
+  const placed = new Map();
+  const secIds = new Set();
+  if (!isStr(gmap.intro?.title) || !Array.isArray(gmap.intro?.lines) || !gmap.intro.lines.length) err(w, 'нет intro');
+  for (const s of gmap.sections || []) {
+    if (secIds.has(s.id)) err(w, `повтор id раздела ${s.id}`);
+    secIds.add(s.id);
+    if (!isStr(s.short) || !isStr(s.title) || !isStr(s.about)) err(w, `у раздела ${s.id} нет short, title или about`);
+    if (!Array.isArray(s.items) || !s.items.length) err(w, `раздел ${s.id} пуст`);
+    for (const id of s.items || []) {
+      if (!allRules.has(id)) err(w, `раздел ${s.id}: нет правила ${id}`);
+      if (placed.has(id)) err(w, `правило ${id} стоит в двух разделах: ${placed.get(id)} и ${s.id}`);
+      placed.set(id, s.id);
+    }
+  }
+  for (const id of allRules) if (!placed.has(id)) err(w, `правило ${id} не попало ни в один раздел справочника`);
+  for (const g of gmap.forms?.groups || []) {
+    for (const r of g.rows || []) {
+      if (!isStr(r.ru) || !HANGUL.test(r.a || '') || !HANGUL.test(r.b || '')) err(w, `таблица форм: плохая строка ${JSON.stringify(r)}`);
+      if (!allRules.has(r.g)) err(w, `таблица форм: нет правила ${r.g}`);
+    }
+  }
+  if ((gmap.forms?.head || []).length !== 3) err(w, 'в таблице форм должно быть три колонки');
+  for (const g of gmap.verbs?.groups || []) {
+    for (const r of g.rows || []) {
+      if (!isStr(r.ru) || !Array.isArray(r.f) || r.f.length !== 4 || r.f.some((x) => !HANGUL.test(x || ''))) err(w, `таблица глаголов: плохая строка ${JSON.stringify(r)}`);
+    }
+  }
+  if ((gmap.verbs?.head || []).length !== 4) err(w, 'в таблице глаголов должно быть четыре колонки');
+}
+
 if (roadmap.topics.length !== 42) err('roadmap.json', 'должно быть 42 темы');
 
 for (const m of warnings) console.log('предупреждение  ' + m);

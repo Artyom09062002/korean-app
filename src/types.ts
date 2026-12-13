@@ -21,6 +21,11 @@ export type Grammar = {
   mistakes?: string[];
 };
 
+/** Правило в справочнике: само правило, его тема и шаг, где оно вводится */
+export type GrammarRule = { g: Grammar; unit: Unit; stepId: string };
+
+export type GrammarSection = { id: string; short: string; title: string; about: string; rules: GrammarRule[] };
+
 export type Line = { who: string; ko: string; ru: string };
 
 export type Dialogue = {

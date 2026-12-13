@@ -1,6 +1,6 @@
 import { beforeEach, describe, expect, it } from 'vitest';
 import { hashText as hashNode } from '../scripts/hash.mjs';
-import { HANGUL_UNIT, STEP_BY_ID, TOPIC_UNITS, UNITS, WORDS } from '../src/content';
+import { GRAMMAR_FORMS, GRAMMAR_SECTIONS, HANGUL_UNIT, RULES, ruleMatches, sectionOfRule, STEP_BY_ID, TOPIC_UNITS, UNITS, WORDS } from '../src/content';
 import { db, dayKey, exportBackup, importBackup, isBackup, resetAll, startOfDay, streakOf } from '../src/db';
 import { applyAnswer, buildItems, introducedWords, isExercise, isFinished, newSession, nextStepFor } from '../src/engine';
 import { hashText } from '../src/hash';
@@ -36,6 +36,31 @@ describe('контент', () => {
     expect(w.unit).toBe('t1');
     expect(w.ex).toBeTruthy();
     expect(w.tr).toBeTruthy();
+  });
+});
+
+describe('справочник грамматики', () => {
+  it('каждое правило из тем стоит ровно в одном разделе', () => {
+    const all = TOPIC_UNITS.flatMap((u) => u.grammar.map((g) => g.id));
+    const placed = GRAMMAR_SECTIONS.flatMap((s) => s.rules.map((r) => r.g.id));
+    expect(placed.length).toBe(all.length);
+    expect(new Set(placed).size).toBe(placed.length);
+    expect([...placed].sort()).toEqual([...all].sort());
+    expect(RULES.size).toBe(all.length);
+  });
+
+  it('у правила есть шаг в теме, а строки таблицы форм ведут к правилам', () => {
+    for (const r of RULES.values()) expect(STEP_BY_ID.get(r.stepId)?.grammar).toBe(r.g.id);
+    for (const g of GRAMMAR_FORMS.groups) for (const row of g.rows) expect(sectionOfRule(row.g)).toBeTruthy();
+    expect(sectionOfRule('t8g1')?.id).toBe('tense');
+  });
+
+  it('поиск находит правило по русскому слову и по корейскому окончанию', () => {
+    const past = RULES.get('t8g1')!;
+    expect(ruleMatches(past, 'прошедш')).toBe(true);
+    expect(ruleMatches(past, '았어요')).toBe(true);
+    expect(ruleMatches(past, 'иммиграц')).toBe(false);
+    expect(ruleMatches(past, '')).toBe(true);
   });
 });
 

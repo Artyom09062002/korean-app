@@ -1,10 +1,10 @@
-import { useState } from 'react';
+import { useState, type ReactNode } from 'react';
 import { speak } from '../audio';
 import { TOPIC_UNITS } from '../content';
 import { SlowButton, SpeakButton } from '../ui/common';
 import { Icon } from '../ui/Icon';
 
-export function Phrasebook() {
+export function Phrasebook({ top }: { top?: ReactNode }) {
   const [filter, setFilter] = useState<string>('all');
   const [query, setQuery] = useState('');
   const [big, setBig] = useState<[string, string] | null>(null);
@@ -14,6 +14,7 @@ export function Phrasebook() {
   return (
     <>
       <div className="screen">
+        {top}
         <div className="col" style={{ gap: 4 }}>
           <div className="eyebrow">Работает без интернета</div>
           <h1 className="h1">Шпаргалка</h1>

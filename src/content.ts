@@ -1,6 +1,7 @@
+import grammarMapRaw from '../content/grammar-map.json';
 import hangulRaw from '../content/hangul.json';
 import roadmapRaw from '../content/roadmap.json';
-import type { Dialogue, Grammar, HangulLesson, RoadmapTopic, Step, Unit, Word } from './types';
+import type { Dialogue, Grammar, GrammarRule, GrammarSection, HangulLesson, RoadmapTopic, Step, Unit, Word } from './types';
 
 type RawTopic = Omit<Unit, 'words' | 'steps'> & {
   words: Omit<Word, 'unit'>[];
@@ -118,4 +119,40 @@ export function unitLabel(u: Unit): string {
 
 export function hasContent(n: number): Unit | undefined {
   return TOPIC_UNITS.find((u) => u.n === n);
+}
+
+// ---------- справочник грамматики ----------
+
+/** Все правила готовых тем с темой и шагом, где они вводятся */
+export const RULES = new Map<string, GrammarRule>();
+for (const u of TOPIC_UNITS) {
+  for (const g of u.grammar) {
+    const step = u.steps.find((s) => s.grammar === g.id);
+    if (step) RULES.set(g.id, { g, unit: u, stepId: step.id });
+  }
+}
+
+/** Разделы справочника: правила собраны по смыслу, а не по порядку тем */
+export const GRAMMAR_SECTIONS: GrammarSection[] = grammarMapRaw.sections.map((s) => ({
+  id: s.id,
+  short: s.short,
+  title: s.title,
+  about: s.about,
+  rules: s.items.map((id) => RULES.get(id)).filter((r): r is GrammarRule => Boolean(r)),
+}));
+
+export const GRAMMAR_INTRO = grammarMapRaw.intro;
+export const GRAMMAR_FORMS = grammarMapRaw.forms;
+export const GRAMMAR_VERBS = grammarMapRaw.verbs;
+
+export function sectionOfRule(id: string): GrammarSection | undefined {
+  return GRAMMAR_SECTIONS.find((s) => s.rules.some((r) => r.g.id === id));
+}
+
+/** Поиск по правилу: название, формула, объяснения, примеры */
+export function ruleMatches(r: GrammarRule, q: string): boolean {
+  if (!q) return true;
+  const g = r.g;
+  const hay = [g.title, g.pattern, ...g.explain, ...g.examples.flat(), ...(g.mistakes ?? [])].join(' ').toLowerCase();
+  return hay.includes(q.toLowerCase());
 }
