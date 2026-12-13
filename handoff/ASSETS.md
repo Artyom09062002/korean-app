@@ -1,6 +1,6 @@
 # Ассеты для генерации
 
-Картинок к словам: 224. Иллюстраций к диалогам: 24. Фраз для озвучки: 1790.
+Картинок к словам: 229. Иллюстраций к диалогам: 26. Фраз для озвучки: 1947.
 
 Полный список с готовыми промптами лежит в `handoff/assets-manifest.json`.
 
@@ -40,3 +40,5 @@ Flat vector illustration, soft rounded shapes, calm limited palette, light backg
 - `img/scene-t11d2.webp` · Нет горячей воды: A tenant on the phone standing next to a wall-mounted boiler panel in a small apartment, looking worried. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
 - `img/scene-t12d1.webp` · Покупаем SIM-карту: A foreign customer at the counter of a Korean mobile carrier shop handing an ID card to a clerk. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
 - `img/scene-t12d2.webp` · Wi-Fi в кафе: A customer in a cafe showing a phone to the barista while holding a receipt with the Wi-Fi password. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
+- `img/scene-t13d1.webp` · Открываем счёт: A foreign customer sitting at a Korean bank counter filling in a form while the teller points at where to sign. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
+- `img/scene-t13d2.webp` · Перевод за границу: A bank clerk explaining an overseas remittance form to a foreign customer at a counter with a currency board behind. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.

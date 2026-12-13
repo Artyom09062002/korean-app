@@ -631,7 +631,7 @@
    "size": "1024x1024",
    "ko": "은행",
    "ru": "банк",
-   "unit": "h",
+   "unit": "t13",
    "prompt": "bank building. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   },
   {
@@ -1793,6 +1793,46 @@
    "ru": "сервисный центр",
    "unit": "t12",
    "prompt": "A phone repair service center counter with a technician examining a smartphone. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/15a5050c4018a3.webp",
+   "size": "1024x1024",
+   "ko": "창구",
+   "ru": "окно обслуживания, стойка",
+   "unit": "t13",
+   "prompt": "A bank teller counter with numbered windows and a queue number display. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/074045e5bc1bcf.webp",
+   "size": "1024x1024",
+   "ko": "통장",
+   "ru": "банковский счёт, сберкнижка",
+   "unit": "t13",
+   "prompt": "A Korean bankbook lying open on a counter. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/12ebadb25beba6.webp",
+   "size": "1024x1024",
+   "ko": "체크카드",
+   "ru": "дебетовая карта",
+   "unit": "t13",
+   "prompt": "A debit card lying on top of a Korean bankbook. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0d542888e6b52c.webp",
+   "size": "1024x1024",
+   "ko": "사진",
+   "ru": "фотография",
+   "unit": "t13",
+   "prompt": "Two small ID photos on a desk next to a passport. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/17f5ad268ab646.webp",
+   "size": "1024x1024",
+   "ko": "환전",
+   "ru": "обмен валюты",
+   "unit": "t13",
+   "prompt": "A currency exchange counter with a board of exchange rates. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   }
  ],
  "scenes": [
@@ -1987,6 +2027,22 @@
    "title": "Wi-Fi в кафе",
    "unit": "t12",
    "prompt": "A customer in a cafe showing a phone to the barista while holding a receipt with the Wi-Fi password. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/scene-t13d1.webp",
+   "size": "1536x1024",
+   "dialogue": "t13d1",
+   "title": "Открываем счёт",
+   "unit": "t13",
+   "prompt": "A foreign customer sitting at a Korean bank counter filling in a form while the teller points at where to sign. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/scene-t13d2.webp",
+   "size": "1536x1024",
+   "dialogue": "t13d2",
+   "title": "Перевод за границу",
+   "unit": "t13",
+   "prompt": "A bank clerk explaining an overseas remittance form to a foreign customer at a counter with a currency board behind. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   }
  ],
  "audio": [
@@ -10939,6 +10995,791 @@
    "file": "audio/139e44ab58a46d.mp3",
    "text": "인증번호가 안 와요",
    "where": "t12 шпаргалка"
+  },
+  {
+   "file": "audio/00e25a6a8eaec7.mp3",
+   "text": "은행에 가야 돼요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/15a5050c4018a3.mp3",
+   "text": "창구",
+   "where": "t13"
+  },
+  {
+   "file": "audio/19e1f990a7d1ee.mp3",
+   "text": "삼 번 창구로 오세요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/0f7ea0310c9125.mp3",
+   "text": "직원",
+   "where": "t13"
+  },
+  {
+   "file": "audio/1f2410c906c126.mp3",
+   "text": "직원이 도와줘요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/0a84668f9d8e22.mp3",
+   "text": "고객",
+   "where": "t13"
+  },
+  {
+   "file": "audio/09e85afdbacccf.mp3",
+   "text": "고객님, 이쪽으로 오세요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/074045e5bc1bcf.mp3",
+   "text": "통장",
+   "where": "t13"
+  },
+  {
+   "file": "audio/0bc0e6342d66a9.mp3",
+   "text": "통장을 만들고 싶어요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/1bc2533100bfeb.mp3",
+   "text": "계좌",
+   "where": "t13"
+  },
+  {
+   "file": "audio/1aa7e6a3c3c66e.mp3",
+   "text": "한국 계좌가 있어요?",
+   "where": "t13"
+  },
+  {
+   "file": "audio/0b601a329b10fb.mp3",
+   "text": "만들어요",
+   "where": "t13"
+  },
+  {
+   "file": "audio/13f7cba71548f0.mp3",
+   "text": "카드를 만들어요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/0215e2b8dd0a31.mp3",
+   "text": "계좌번호",
+   "where": "t13"
+  },
+  {
+   "file": "audio/138c894e42b524.mp3",
+   "text": "계좌번호를 알려 주세요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/12ebadb25beba6.mp3",
+   "text": "체크카드",
+   "where": "t13"
+  },
+  {
+   "file": "audio/1fb0d68c63e337.mp3",
+   "text": "체크카드를 만들려고 해요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/10b4fe0fd70c99.mp3",
+   "text": "신청서",
+   "where": "t13"
+  },
+  {
+   "file": "audio/0ec6973b4cca6e.mp3",
+   "text": "신청서를 써 주세요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/15a37ae336248e.mp3",
+   "text": "서명",
+   "where": "t13"
+  },
+  {
+   "file": "audio/1ab7ae44417ee7.mp3",
+   "text": "여기에 서명해 주세요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/1bba1cf5eb61ef.mp3",
+   "text": "월급",
+   "where": "t13"
+  },
+  {
+   "file": "audio/163496c6dcf87f.mp3",
+   "text": "월급 통장을 만들려고 해요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/1517e34123151f.mp3",
+   "text": "입금",
+   "where": "t13"
+  },
+  {
+   "file": "audio/18ef4398d3ea50.mp3",
+   "text": "현금을 입금해요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/15020d4688ecc5.mp3",
+   "text": "출금",
+   "where": "t13"
+  },
+  {
+   "file": "audio/114a01532c68b1.mp3",
+   "text": "십만 원을 출금해요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/04e0fae8a16762.mp3",
+   "text": "이체",
+   "where": "t13"
+  },
+  {
+   "file": "audio/106d9e5fbe2041.mp3",
+   "text": "월세를 이체했어요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/09fa1dc8c82002.mp3",
+   "text": "송금",
+   "where": "t13"
+  },
+  {
+   "file": "audio/1bc4d10b74ae26.mp3",
+   "text": "해외 송금을 하려고 해요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/0ea403319e1a7d.mp3",
+   "text": "수수료",
+   "where": "t13"
+  },
+  {
+   "file": "audio/02c06b2a84b0ad.mp3",
+   "text": "수수료가 얼마예요?",
+   "where": "t13"
+  },
+  {
+   "file": "audio/185e1bd12a1a45.mp3",
+   "text": "넣어요",
+   "where": "t13"
+  },
+  {
+   "file": "audio/034032dc26f6a1.mp3",
+   "text": "카드를 넣으세요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/1652e68b058aed.mp3",
+   "text": "확인",
+   "where": "t13"
+  },
+  {
+   "file": "audio/080e5f55b08c9a.mp3",
+   "text": "금액을 확인하세요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/1b95d1c3c915cc.mp3",
+   "text": "취소",
+   "where": "t13"
+  },
+  {
+   "file": "audio/12054718e76d2b.mp3",
+   "text": "예약을 취소하고 싶어요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/17a61048d6be1f.mp3",
+   "text": "정정",
+   "where": "t13"
+  },
+  {
+   "file": "audio/03c9df47de6813.mp3",
+   "text": "틀렸어요? 정정을 누르세요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/16b41d6164dad4.mp3",
+   "text": "금액",
+   "where": "t13"
+  },
+  {
+   "file": "audio/1d9d7d624de356.mp3",
+   "text": "금액을 입력하세요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/1b1766f157602e.mp3",
+   "text": "조회",
+   "where": "t13"
+  },
+  {
+   "file": "audio/07c306c44b1cec.mp3",
+   "text": "잔액 조회를 눌러요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/031a64c490a6cb.mp3",
+   "text": "거래",
+   "where": "t13"
+  },
+  {
+   "file": "audio/07a9b1d1bfaf10.mp3",
+   "text": "거래가 끝났어요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/1ed5804aaba051.mp3",
+   "text": "서류",
+   "where": "t13"
+  },
+  {
+   "file": "audio/1fa1bb0cc7f2aa.mp3",
+   "text": "어떤 서류가 필요해요?",
+   "where": "t13"
+  },
+  {
+   "file": "audio/0de0b44c51a6d2.mp3",
+   "text": "필요해요",
+   "where": "t13"
+  },
+  {
+   "file": "audio/1500db3694176a.mp3",
+   "text": "여권이 필요해요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/165c00d7da15d4.mp3",
+   "text": "복사",
+   "where": "t13"
+  },
+  {
+   "file": "audio/1b5bc910ebb5a0.mp3",
+   "text": "여권을 복사해 주세요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/0d542888e6b52c.mp3",
+   "text": "사진",
+   "where": "t13"
+  },
+  {
+   "file": "audio/0bbc3c0e7afbdf.mp3",
+   "text": "사진이 두 장 필요해요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/1ceb50ad247d99.mp3",
+   "text": "증명서",
+   "where": "t13"
+  },
+  {
+   "file": "audio/120678f7f8f0b7.mp3",
+   "text": "재직증명서가 필요해요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/15849963990f80.mp3",
+   "text": "작성",
+   "where": "t13"
+  },
+  {
+   "file": "audio/0a1bccb038dba0.mp3",
+   "text": "이 서류를 작성해 주세요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/17f5ad268ab646.mp3",
+   "text": "환전",
+   "where": "t13"
+  },
+  {
+   "file": "audio/0bc98d5dbc8b03.mp3",
+   "text": "달러로 환전하고 싶어요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/1bfd8728fa87ae.mp3",
+   "text": "환율",
+   "where": "t13"
+  },
+  {
+   "file": "audio/1fe3369f478a97.mp3",
+   "text": "오늘 환율이 어때요?",
+   "where": "t13"
+  },
+  {
+   "file": "audio/0056f45c157433.mp3",
+   "text": "달러",
+   "where": "t13"
+  },
+  {
+   "file": "audio/0aef29bccea7a0.mp3",
+   "text": "백 달러를 바꾸려고 해요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/0b4ade96d8baab.mp3",
+   "text": "본인",
+   "where": "t13"
+  },
+  {
+   "file": "audio/0d4e155dda0a91.mp3",
+   "text": "본인이 와야 돼요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/0bb56ed6dda17e.mp3",
+   "text": "한도",
+   "where": "t13"
+  },
+  {
+   "file": "audio/0a570ceca856cd.mp3",
+   "text": "하루 한도가 백만 원이에요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/108f71772b3225.mp3",
+   "text": "인터넷 뱅킹",
+   "where": "t13"
+  },
+  {
+   "file": "audio/051dd9b7f54e59.mp3",
+   "text": "인터넷 뱅킹도 신청할게요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/10fceeabdcc372.mp3",
+   "text": "잊어버렸어요",
+   "where": "t13"
+  },
+  {
+   "file": "audio/0026fbad888729.mp3",
+   "text": "비밀번호를 잊어버렸어요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/0a998be4cc5f32.mp3",
+   "text": "틀렸어요",
+   "where": "t13"
+  },
+  {
+   "file": "audio/0fba6d703d49f6.mp3",
+   "text": "비밀번호가 틀렸어요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/0f0e6db6360d24.mp3",
+   "text": "정지",
+   "where": "t13"
+  },
+  {
+   "file": "audio/18df6596aa631e.mp3",
+   "text": "카드가 정지됐어요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/0aec02a9b45c98.mp3",
+   "text": "분실",
+   "where": "t13"
+  },
+  {
+   "file": "audio/1a80ce047987ca.mp3",
+   "text": "카드 분실 신고를 하려고 해요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/163eb9fa5e2682.mp3",
+   "text": "재발급",
+   "where": "t13"
+  },
+  {
+   "file": "audio/166640f2fd49b8.mp3",
+   "text": "카드를 재발급해 주세요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/0ae6050a9011d7.mp3",
+   "text": "고객센터",
+   "where": "t13"
+  },
+  {
+   "file": "audio/186144c3ace970.mp3",
+   "text": "고객센터에 전화해야 돼요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/108fcbba82a271.mp3",
+   "text": "통장을 만들려고 해요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/16a09f180d524c.mp3",
+   "text": "돈을 보내려고 해요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/1f5acd77f69a1d.mp3",
+   "text": "환전하려고 왔어요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/11332a58fd6ff5.mp3",
+   "text": "현금을 찾으려고 해요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/12f05440790c13.mp3",
+   "text": "친구한테 돈을 보냈어요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/169cff87d94ec6.mp3",
+   "text": "집주인한테 월세를 이체해요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/1d99837a5c666e.mp3",
+   "text": "누구한테 보내요?",
+   "where": "t13"
+  },
+  {
+   "file": "audio/0e18161f4bdea9.mp3",
+   "text": "직원한테 여권을 보여 주세요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/0d1c4bf98faa67.mp3",
+   "text": "무엇을 도와드릴까요?",
+   "where": "t13"
+  },
+  {
+   "file": "audio/129e328171d982.mp3",
+   "text": "카드를 만들어 드릴게요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/12511e909902d6.mp3",
+   "text": "제가 도와드릴게요.",
+   "where": "t13"
+  },
+  {
+   "file": "audio/0e09732e519ff2.mp3",
+   "text": "어서 오세요. 무엇을 도와드릴까요?",
+   "where": "t13 t13d1"
+  },
+  {
+   "file": "audio/10f0197f863cae.mp3",
+   "text": "네, 신분증 주세요.",
+   "where": "t13 t13d1"
+  },
+  {
+   "file": "audio/0806dffabbd2f6.mp3",
+   "text": "외국인등록증 여기 있어요.",
+   "where": "t13 t13d1"
+  },
+  {
+   "file": "audio/0506d9489d4e5e.mp3",
+   "text": "감사합니다. 이 신청서를 작성해 주세요.",
+   "where": "t13 t13d1"
+  },
+  {
+   "file": "audio/197ecfdf3d1ded.mp3",
+   "text": "여기에 서명해야 돼요?",
+   "where": "t13 t13d1"
+  },
+  {
+   "file": "audio/0793660d670f5c.mp3",
+   "text": "네, 여기에 서명해 주세요. 체크카드도 만들어 드릴까요?",
+   "where": "t13 t13d1"
+  },
+  {
+   "file": "audio/09f90f5c7925ed.mp3",
+   "text": "네, 만들어 주세요.",
+   "where": "t13 t13d1"
+  },
+  {
+   "file": "audio/004a824115c596.mp3",
+   "text": "비밀번호 네 자리를 눌러 주세요.",
+   "where": "t13 t13d1"
+  },
+  {
+   "file": "audio/00a9b89feee76b.mp3",
+   "text": "네, 눌렀어요.",
+   "where": "t13 t13d1"
+  },
+  {
+   "file": "audio/108827ffaf72d2.mp3",
+   "text": "다 됐습니다. 통장하고 카드 여기 있습니다.",
+   "where": "t13 t13d1"
+  },
+  {
+   "file": "audio/0765aa0d7cdec7.mp3",
+   "text": "가족한테 돈을 보내려고 해요.",
+   "where": "t13 t13d2"
+  },
+  {
+   "file": "audio/02cf066ba1894d.mp3",
+   "text": "해외 송금이에요? 얼마를 보내실 거예요?",
+   "where": "t13 t13d2"
+  },
+  {
+   "file": "audio/1e7ce87b4045eb.mp3",
+   "text": "오십만 원을 보내려고 해요. 수수료가 얼마예요?",
+   "where": "t13 t13d2"
+  },
+  {
+   "file": "audio/127746879ac644.mp3",
+   "text": "수수료는 만 원이에요.",
+   "where": "t13 t13d2"
+  },
+  {
+   "file": "audio/0de7590c4102db.mp3",
+   "text": "이삼 일쯤 걸려요. 여기에 계좌번호를 써 주세요.",
+   "where": "t13 t13d2"
+  },
+  {
+   "file": "audio/07eb425fa3499d.mp3",
+   "text": "네. 통장에서 보낼 수 있어요?",
+   "where": "t13 t13d2"
+  },
+  {
+   "file": "audio/055fb9fe6301ab.mp3",
+   "text": "네, 보내 드릴게요. 잠시만 기다리세요.",
+   "where": "t13 t13d2"
+  },
+  {
+   "file": "audio/09e7a42e8d7750.mp3",
+   "text": "카드를 만들고 싶어요",
+   "where": "t13s3"
+  },
+  {
+   "file": "audio/034f51cbce6e2b.mp3",
+   "text": "보내려고 해요",
+   "where": "t13s4"
+  },
+  {
+   "file": "audio/130a629da23932.mp3",
+   "text": "만들려고 해요",
+   "where": "t13s4"
+  },
+  {
+   "file": "audio/1ffe04519b081c.mp3",
+   "text": "통장을 만들려고 해요",
+   "where": "t13s4"
+  },
+  {
+   "file": "audio/14ca36de57aa81.mp3",
+   "text": "으려고",
+   "where": "t13s4"
+  },
+  {
+   "file": "audio/07b4447e6cdb11.mp3",
+   "text": "카드를 만들려고 왔어요.",
+   "where": "t13s4"
+  },
+  {
+   "file": "audio/1e9ad8f36cb151.mp3",
+   "text": "십만 원을 찾으려고 해요",
+   "where": "t13s7"
+  },
+  {
+   "file": "audio/1cc81156196a11.mp3",
+   "text": "한테",
+   "where": "t13s8"
+  },
+  {
+   "file": "audio/0131cee8a6caa9.mp3",
+   "text": "집주인한테 전화해요.",
+   "where": "t13s8"
+  },
+  {
+   "file": "audio/12553b49ce3012.mp3",
+   "text": "은행에 전화해요.",
+   "where": "t13s8"
+  },
+  {
+   "file": "audio/11b732a36319fd.mp3",
+   "text": "집주인한테 월세를 이체해요",
+   "where": "t13s8"
+  },
+  {
+   "file": "audio/03c041e012dbec.mp3",
+   "text": "재직증명서",
+   "where": "t13s10"
+  },
+  {
+   "file": "audio/0d23e88a0a3553.mp3",
+   "text": "카드를 만들어 주세요.",
+   "where": "t13s11"
+  },
+  {
+   "file": "audio/030820effc7f8a.mp3",
+   "text": "체크카드도 만들어 드릴까요?",
+   "where": "t13s11"
+  },
+  {
+   "file": "audio/158f6a9ad0a22f.mp3",
+   "text": "제가 도와드릴게요",
+   "where": "t13s11"
+  },
+  {
+   "file": "audio/09522a39b11f8b.mp3",
+   "text": "지금 보내 드릴게요. 잠시만 기다리세요.",
+   "where": "t13s11"
+  },
+  {
+   "file": "audio/1428f3f82aecd4.mp3",
+   "text": "잊어버렸어요: забыл. 잃어버렸어요: потерял",
+   "where": "t13s13"
+  },
+  {
+   "file": "audio/07a40ef7134fe6.mp3",
+   "text": "카드를 재발급해 주세요",
+   "where": "t13s13"
+  },
+  {
+   "file": "audio/192d32953c706e.mp3",
+   "text": "신분증 주세요.",
+   "where": "t13s14"
+  },
+  {
+   "file": "audio/1636ef2b80cb78.mp3",
+   "text": "이 신청서를 작성해 주세요.",
+   "where": "t13s14"
+  },
+  {
+   "file": "audio/112abbd750631d.mp3",
+   "text": "월급 통장을 만들려고 왔어요.",
+   "where": "t13s14"
+  },
+  {
+   "file": "audio/1845c58cfeb9d9.mp3",
+   "text": "려고",
+   "where": "t13s14"
+  },
+  {
+   "file": "audio/02ef3f1d9c0169.mp3",
+   "text": "인터넷 뱅킹도 신청해 드릴까요?",
+   "where": "t13s14"
+  },
+  {
+   "file": "audio/1968076eeae31f.mp3",
+   "text": "네, 신청해 주세요.",
+   "where": "t13s14"
+  },
+  {
+   "file": "audio/1b057a1fa727aa.mp3",
+   "text": "재직증명서가 필요해요. 있어요?",
+   "where": "t13s14"
+  },
+  {
+   "file": "audio/147b6848e644d0.mp3",
+   "text": "지금 없어요. 내일 다시 올게요.",
+   "where": "t13s14"
+  },
+  {
+   "file": "audio/06693f25e6d0a6.mp3",
+   "text": "고객센터입니다. 무엇을 도와드릴까요?",
+   "where": "t13s15"
+  },
+  {
+   "file": "audio/0b754e6db44b6a.mp3",
+   "text": "카드를 잃어버렸어요.",
+   "where": "t13s15"
+  },
+  {
+   "file": "audio/1769a69d96629a.mp3",
+   "text": "카드를 정지해 주세요",
+   "where": "t13s15"
+  },
+  {
+   "file": "audio/089ec4831245cd.mp3",
+   "text": "비밀번호가 틀렸어요. 다시 입력하세요.",
+   "where": "t13s15"
+  },
+  {
+   "file": "audio/0e2e92a4552652.mp3",
+   "text": "카드를 재발급해 드릴게요. 일주일쯤 걸려요.",
+   "where": "t13s15"
+  },
+  {
+   "file": "audio/1c27e1e4c6216f.mp3",
+   "text": "본인이 은행에 와야 돼요.",
+   "where": "t13s15"
+  },
+  {
+   "file": "audio/00467921426d53.mp3",
+   "text": "한도를 바꾸려고 해요.",
+   "where": "t13s15"
+  },
+  {
+   "file": "audio/1f0599d3b24719.mp3",
+   "text": "친구한테 돈을 보냈어요",
+   "where": "t13s16"
+  },
+  {
+   "file": "audio/08ed61e4e25d5d.mp3",
+   "text": "잔액 조회",
+   "where": "t13s16"
+  },
+  {
+   "file": "audio/0d0bfe84cfa634.mp3",
+   "text": "달러로 환전하려고 해요.",
+   "where": "t13s16"
+  },
+  {
+   "file": "audio/07e3485f1caf85.mp3",
+   "text": "수수료는 오천 원이에요.",
+   "where": "t13s16"
+  },
+  {
+   "file": "audio/05c4e2d368fed7.mp3",
+   "text": "여기에 받는 분 이름하고 계좌번호를 써 주세요.",
+   "where": "t13s16"
+  },
+  {
+   "file": "audio/170953d9d38b45.mp3",
+   "text": "카드를 만들어 드릴까요?",
+   "where": "t13s16"
+  },
+  {
+   "file": "audio/1827fd604b1336.mp3",
+   "text": "체크카드도 만들어 주세요",
+   "where": "t13 шпаргалка"
+  },
+  {
+   "file": "audio/0daf2ccb4c10a0.mp3",
+   "text": "돈을 보내려고 해요",
+   "where": "t13 шпаргалка"
+  },
+  {
+   "file": "audio/0fdefdf07fb3b4.mp3",
+   "text": "환전하고 싶어요",
+   "where": "t13 шпаргалка"
+  },
+  {
+   "file": "audio/0b30c89e5fa656.mp3",
+   "text": "카드를 잃어버렸어요",
+   "where": "t13 шпаргалка"
+  },
+  {
+   "file": "audio/1343ea07fe1550.mp3",
+   "text": "비밀번호를 잊어버렸어요",
+   "where": "t13 шпаргалка"
+  },
+  {
+   "file": "audio/1bd67ebb4efe6a.mp3",
+   "text": "한도를 바꾸려고 해요",
+   "where": "t13 шпаргалка"
+  },
+  {
+   "file": "audio/1c126b15eead00.mp3",
+   "text": "인터넷 뱅킹을 신청하려고 해요",
+   "where": "t13 шпаргалка"
   }
  ]
 }
