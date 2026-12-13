@@ -1,4 +1,6 @@
-import { useEffect, useMemo, useState } from 'react';
+import { Pronounce } from './Practice';
+import { db } from '../db';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Go } from '../App';
 import { speak, stopSpeaking } from '../audio';
 import { UNIT_BY_ID, UNITS, WORDS } from '../content';
@@ -147,6 +149,8 @@ export function Review({ onExit }: { onExit: () => void }) {
     };
   }, []);
 
+  const grading = useRef(false);
+  const [failed,setFailed] = useState(false);
   const item = queue?.[idx];
   const w = item && WORDS.get(item.row.ko);
   const dir = item ? (item.again ? 'kr' : direction(item.row)) : 'kr';
@@ -187,9 +191,17 @@ export function Review({ onExit }: { onExit: () => void }) {
   };
 
   const grade = async (g: Grade) => {
-    await rate(item.row.ko, g, 'review');
-    await awardReview();
-    if (count === 0) await markActive(Date.now());
+    if (grading.current) return;
+    grading.current = true;
+    try {
+      await db.transaction('rw', [db.kv,db.cards,db.steps,db.log], async () => {
+        await rate(item.row.ko, g, 'review');
+        await awardReview();
+        if (count === 0) await markActive(Date.now());
+      });
+      setFailed(false);
+    } catch {setFailed(true);return;}
+    finally {grading.current=false;}
     setCount((n) => n + 1);
     if (g === Rating.Again) setQueue((q) => (q ? [...q, { row: item.row, again: true }] : q));
     advance();
@@ -225,6 +237,7 @@ export function Review({ onExit }: { onExit: () => void }) {
               <div className="row" style={{ gap: 8 }}>
                 <SpeakButton text={w.ko} variant="big" />
                 <SlowButton text={w.ko} />
+                <Pronounce text={w.ko}/>
               </div>
             </>
           ) : (
@@ -240,7 +253,7 @@ export function Review({ onExit }: { onExit: () => void }) {
               <div style={{ height: 2, alignSelf: 'stretch', background: 'var(--line-soft)' }} />
               {dir === 'kr' ? (
                 <div className="word-ru" style={{ fontSize: 24 }}>
-                  {w.emoji ? `${w.emoji} ` : ''}
+                  <span className="thumb"><Art name={wordImage(w.ko)}>{w.emoji}</Art></span>{' '}
                   {w.ru}
                 </div>
               ) : (
@@ -249,6 +262,7 @@ export function Review({ onExit }: { onExit: () => void }) {
                   <div className="row" style={{ gap: 8 }}>
                     <SpeakButton text={w.ko} variant="big" />
                     <SlowButton text={w.ko} />
+                <Pronounce text={w.ko}/>
                   </div>
                 </>
               )}
@@ -267,6 +281,7 @@ export function Review({ onExit }: { onExit: () => void }) {
         {shown && w.note && <div className="note">{w.note}</div>}
       </div>
       <div className="learn-foot">
+        {failed && <p className="note" role="alert">Не удалось сохранить оценку. Повторите попытку.</p>}
         {!shown ? (
           <button type="button" className="btn" onClick={reveal}>
             Показать ответ

@@ -95,7 +95,7 @@ export function MapScreen({ go }: { go: Go }) {
         </div>
         <div className="card">
           <h2 className="h2">Второй район: работа, документы, TOPIK II</h2>
-          <p className="sub">Ещё {part2.length} тем: от собеседования и договоров до эссе для экзамена. Откроется после первого района.</p>
+          <p className="sub">Ещё {part2.length} тем: от собеседования и договоров до эссе для экзамена. Эти темы ещё в разработке.</p>
           <div className="word-chips">
             {part2.slice(0, 8).map((r) => (
               <span key={r.n} className="word-chip ko" style={{ display: 'inline-flex', alignItems: 'center', minHeight: 36, fontSize: 14 }}>
@@ -128,6 +128,11 @@ export function MapScreen({ go }: { go: Go }) {
                 <p className="sub">
                   Звёзд: {sheetStars} из {sheetProg.total * 3}. Нажмите на пройденный шаг, чтобы пройти его ещё раз и добрать звёзды.
                 </p>
+              )}
+              {sheetProg.complete && sheetUnit.dialogues.length > 0 && (
+                <button className="btn small" type="button" onClick={()=>go({name:'practice', unitId:sheetUnit.id})}>
+                  <Icon name="mic"/> Диалог с ИИ
+                </button>
               )}
               <div className="step-list">
                 {sheetUnit.steps.map((s) => {

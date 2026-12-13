@@ -5020,6 +5020,16 @@
    "where": "хангыль h4b"
   },
   {
+   "file": "audio/1bfd4f2ebdd553.mp3",
+   "text": "왜",
+   "where": "хангыль h4b"
+  },
+  {
+   "file": "audio/1882e091084daf.mp3",
+   "text": "웨",
+   "where": "хангыль h4b"
+  },
+  {
    "file": "audio/055c7c08f33a6a.mp3",
    "text": "위",
    "where": "хангыль h4b"
@@ -5067,11 +5077,6 @@
   {
    "file": "audio/0b3e05a3fd69da.mp3",
    "text": "회사",
-   "where": "хангыль h4b"
-  },
-  {
-   "file": "audio/1bfd4f2ebdd553.mp3",
-   "text": "왜",
    "where": "хангыль h4b"
   },
   {
@@ -5292,12 +5297,14 @@
   {
    "file": "audio/1725103e39ddf8.mp3",
    "text": "아니요, 괜찮아요.",
-   "where": "t1"
+   "where": "t1",
+   "speaker": "me"
   },
   {
    "file": "audio/034e1b1cd11b16.mp3",
    "text": "네, 감사합니다.",
-   "where": "t1"
+   "where": "t1",
+   "speaker": "me"
   },
   {
    "file": "audio/036048bf2aaab6.mp3",
@@ -5622,82 +5629,98 @@
   {
    "file": "audio/13f41f95d10a69.mp3",
    "text": "안녕하세요?",
-   "where": "t1 t1d1"
+   "where": "t1 t1d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/0e4b7009ec3698.mp3",
    "text": "네, 안녕하세요.",
-   "where": "t1 t1d1"
+   "where": "t1 t1d1",
+   "speaker": "me"
   },
   {
    "file": "audio/0621a7dda2e66d.mp3",
    "text": "어느 나라 사람이에요?",
-   "where": "t1 t1d1"
+   "where": "t1 t1d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/1fd2c011ecfc3b.mp3",
    "text": "저는 러시아 사람이에요.",
-   "where": "t1 t1d1"
+   "where": "t1 t1d1",
+   "speaker": "me"
   },
   {
    "file": "audio/01299fef9c0138.mp3",
    "text": "아, 그래요? 저는 김민수예요.",
-   "where": "t1 t1d1"
+   "where": "t1 t1d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/01d52e0773adbc.mp3",
    "text": "저는 사샤예요. 반갑습니다.",
-   "where": "t1 t1d1"
+   "where": "t1 t1d1",
+   "speaker": "me"
   },
   {
    "file": "audio/111784a20569a1.mp3",
    "text": "반갑습니다. 학생이에요?",
-   "where": "t1 t1d1"
+   "where": "t1 t1d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/0fbffd958e4121.mp3",
    "text": "아니요, 학생이 아니에요. 회사원이에요.",
-   "where": "t1 t1d1"
+   "where": "t1 t1d1",
+   "speaker": "me"
   },
   {
    "file": "audio/1181b04dfac377.mp3",
    "text": "한국어 잘하시네요!",
-   "where": "t1 t1d2"
+   "where": "t1 t1d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/0833d616d5dba7.mp3",
    "text": "아니에요. 조금 해요.",
-   "where": "t1 t1d2"
+   "where": "t1 t1d2",
+   "speaker": "me"
   },
   {
-   "file": "audio/1e6fe04b0676f0.mp3",
-   "text": "한국에서 무슨 일 하세요?",
-   "where": "t1 t1d2"
+   "file": "audio/0f3030bfc480fc.mp3",
+   "text": "한국에서 무슨 일을 하세요?",
+   "where": "t1 t1d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/064ffa80bd245e.mp3",
    "text": "죄송합니다. 잘 모르겠어요. 천천히 말해 주세요.",
-   "where": "t1 t1d2"
+   "where": "t1 t1d2",
+   "speaker": "me"
   },
   {
    "file": "audio/126d103a1ea4cc.mp3",
    "text": "아, 네. 학생이에요? 회사원이에요?",
-   "where": "t1 t1d2"
+   "where": "t1 t1d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/0b90924258db61.mp3",
    "text": "아, 저는 회사원이에요.",
-   "where": "t1 t1d2"
+   "where": "t1 t1d2",
+   "speaker": "me"
   },
   {
    "file": "audio/1d1919cb694a50.mp3",
    "text": "아, 그래요? 안녕히 가세요.",
-   "where": "t1 t1d2"
+   "where": "t1 t1d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/095584739ff73a.mp3",
    "text": "네, 안녕히 계세요.",
-   "where": "t1 t1d2"
+   "where": "t1 t1d2",
+   "speaker": "me"
   },
   {
    "file": "audio/198e952fac8b76.mp3",
@@ -6077,7 +6100,8 @@
   {
    "file": "audio/16b03076ffc275.mp3",
    "text": "두 명이에요.",
-   "where": "t2"
+   "where": "t2",
+   "speaker": "me"
   },
   {
    "file": "audio/0103c7689529b6.mp3",
@@ -6127,7 +6151,8 @@
   {
    "file": "audio/19a13cecae7fa1.mp3",
    "text": "카드 돼요?",
-   "where": "t2"
+   "where": "t2",
+   "speaker": "me"
   },
   {
    "file": "audio/0c7226b3963b96.mp3",
@@ -6212,7 +6237,8 @@
   {
    "file": "audio/13903ad7c525ba.mp3",
    "text": "네, 있어요.",
-   "where": "t2"
+   "where": "t2",
+   "speaker": "me"
   },
   {
    "file": "audio/1341ab96d6a1ba.mp3",
@@ -6227,57 +6253,68 @@
   {
    "file": "audio/00c4310b8a0a86.mp3",
    "text": "저기요, 사과 얼마예요?",
-   "where": "t2 t2d1"
+   "where": "t2 t2d1",
+   "speaker": "me"
   },
   {
    "file": "audio/056797907dac3e.mp3",
    "text": "한 개에 천 원이에요.",
-   "where": "t2 t2d1"
+   "where": "t2 t2d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/120b40ba4fcee3.mp3",
    "text": "다섯 개 주세요.",
-   "where": "t2 t2d1"
+   "where": "t2 t2d1",
+   "speaker": "me"
   },
   {
    "file": "audio/1fad31751bccfd.mp3",
    "text": "네, 모두 오천 원이에요.",
-   "where": "t2 t2d1"
+   "where": "t2 t2d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/0f2f3fd1fff48c.mp3",
    "text": "죄송해요, 카드는 안 돼요. 현금 있어요?",
-   "where": "t2 t2d1"
+   "where": "t2 t2d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/088d7fa3f3bfc4.mp3",
    "text": "네, 있어요. 여기요.",
-   "where": "t2 t2d1"
+   "where": "t2 t2d1",
+   "speaker": "me"
   },
   {
    "file": "audio/068d3a74233265.mp3",
    "text": "감사합니다. 맛있게 드세요!",
-   "where": "t2 t2d1"
+   "where": "t2 t2d1",
+   "speaker": "partner"
   },
   {
-   "file": "audio/00afec4c692a9d.mp3",
-   "text": "어서 오세요. 몇 명이에요?",
-   "where": "t2 t2d2"
+   "file": "audio/00febabb445391.mp3",
+   "text": "어서 오세요. 몇 분이세요?",
+   "where": "t2 t2d2",
+   "speaker": "partner"
   },
   {
-   "file": "audio/082ad5cdbae7d9.mp3",
-   "text": "지금 자리가 없어요. 전화번호가 뭐예요?",
-   "where": "t2 t2d2"
+   "file": "audio/15d2ed5373f4b9.mp3",
+   "text": "지금 자리가 없어요. 전화번호 좀 알려 주시겠어요?",
+   "where": "t2 t2d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/15480a2eb12b0c.mp3",
    "text": "공일공, 일이삼사, 오육칠팔이에요.",
-   "where": "t2 t2d2"
+   "where": "t2 t2d2",
+   "speaker": "me"
   },
   {
    "file": "audio/0c4e854a578bd1.mp3",
    "text": "네, 십 분 기다려 주세요.",
-   "where": "t2 t2d2"
+   "where": "t2 t2d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/1b65f34834b737.mp3",
@@ -6348,11 +6385,6 @@
    "file": "audio/15e9c9047d12c0.mp3",
    "text": "현금이 없어요",
    "where": "t2s12"
-  },
-  {
-   "file": "audio/1a6d2be01d7bca.mp3",
-   "text": "Китайскими: 일, 이, 삼…",
-   "where": "t2s13"
   },
   {
    "file": "audio/08ad2f6581ddb5.mp3",
@@ -6435,6 +6467,11 @@
    "where": "t3"
   },
   {
+   "file": "audio/00afec4c692a9d.mp3",
+   "text": "어서 오세요. 몇 명이에요?",
+   "where": "t3"
+  },
+  {
    "file": "audio/1dd3a365a3361a.mp3",
    "text": "봉투",
    "where": "t3"
@@ -6452,7 +6489,8 @@
   {
    "file": "audio/1a16f3137772e1.mp3",
    "text": "영수증 드릴까요?",
-   "where": "t3"
+   "where": "t3",
+   "speaker": "partner"
   },
   {
    "file": "audio/0f8456a46fd13e.mp3",
@@ -6472,7 +6510,8 @@
   {
    "file": "audio/0822a529f5bcc2.mp3",
    "text": "젓가락 필요하세요?",
-   "where": "t3"
+   "where": "t3",
+   "speaker": "partner"
   },
   {
    "file": "audio/0d01c78d60dc2b.mp3",
@@ -6622,7 +6661,8 @@
   {
    "file": "audio/0e1c93d68d98e5.mp3",
    "text": "데워 드릴까요?",
-   "where": "t3"
+   "where": "t3",
+   "speaker": "partner"
   },
   {
    "file": "audio/0d283b0a6b1520.mp3",
@@ -6657,7 +6697,8 @@
   {
    "file": "audio/13530c464ccf4c.mp3",
    "text": "포인트 적립하세요?",
-   "where": "t3"
+   "where": "t3",
+   "speaker": "partner"
   },
   {
    "file": "audio/11795c9d365bac.mp3",
@@ -6797,62 +6838,74 @@
   {
    "file": "audio/0404903e2866e1.mp3",
    "text": "어서 오세요.",
-   "where": "t3 t3d1"
+   "where": "t3 t3d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/1216c736ddc697.mp3",
    "text": "안녕하세요. 이거 계산해 주세요.",
-   "where": "t3 t3d1"
+   "where": "t3 t3d1",
+   "speaker": "me"
   },
   {
    "file": "audio/13a2e7e63b4a88.mp3",
    "text": "네. 봉투 필요하세요?",
-   "where": "t3 t3d1"
+   "where": "t3 t3d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/11e3275eb33cba.mp3",
    "text": "모두 사천오백 원입니다.",
-   "where": "t3 t3d1"
+   "where": "t3 t3d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/00a9e36b68a787.mp3",
    "text": "네, 여기에 꽂아 주세요.",
-   "where": "t3 t3d1"
+   "where": "t3 t3d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/1c42fa60e6ea63.mp3",
    "text": "아니요, 필요 없어요. 감사합니다.",
-   "where": "t3 t3d1"
+   "where": "t3 t3d1",
+   "speaker": "me"
   },
   {
    "file": "audio/1e116b3c52cebf.mp3",
    "text": "감사합니다. 안녕히 가세요.",
-   "where": "t3 t3d1"
+   "where": "t3 t3d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/05ef0a25116d5c.mp3",
    "text": "저기요, 휴지 어디에 있어요?",
-   "where": "t3 t3d2"
+   "where": "t3 t3d2",
+   "speaker": "me"
   },
   {
    "file": "audio/0f2443be861308.mp3",
    "text": "저쪽에 있어요.",
-   "where": "t3 t3d2"
+   "where": "t3 t3d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/1ff8168ae12d70.mp3",
    "text": "감사합니다. 그리고 이 도시락 주세요.",
-   "where": "t3 t3d2"
+   "where": "t3 t3d2",
+   "speaker": "me"
   },
   {
    "file": "audio/04c0cbd052db3f.mp3",
    "text": "네, 데워 주세요.",
-   "where": "t3 t3d2"
+   "where": "t3 t3d2",
+   "speaker": "me"
   },
   {
    "file": "audio/011cd59695e97e.mp3",
    "text": "네, 주세요.",
-   "where": "t3 t3d2"
+   "where": "t3 t3d2",
+   "speaker": "me"
   },
   {
    "file": "audio/0a80f77224410c.mp3",
@@ -7052,7 +7105,8 @@
   {
    "file": "audio/0cef90f2a4a562.mp3",
    "text": "드시고 가세요?",
-   "where": "t4"
+   "where": "t4",
+   "speaker": "partner"
   },
   {
    "file": "audio/1b85b81ba1e6c5.mp3",
@@ -7067,7 +7121,8 @@
   {
    "file": "audio/02beef3285f9c7.mp3",
    "text": "진동벨로 알려 드릴게요.",
-   "where": "t4"
+   "where": "t4",
+   "speaker": "partner"
   },
   {
    "file": "audio/1f047e7ea123a0.mp3",
@@ -7092,11 +7147,6 @@
   {
    "file": "audio/12d15db5e9915d.mp3",
    "text": "몇 분이세요?",
-   "where": "t4"
-  },
-  {
-   "file": "audio/00febabb445391.mp3",
-   "text": "어서 오세요. 몇 분이세요?",
    "where": "t4"
   },
   {
@@ -7187,7 +7237,8 @@
   {
    "file": "audio/1b2bc44cdea8be.mp3",
    "text": "덜 맵게 해 주세요.",
-   "where": "t4"
+   "where": "t4",
+   "speaker": "me"
   },
   {
    "file": "audio/03d6176d8024c1.mp3",
@@ -7332,62 +7383,74 @@
   {
    "file": "audio/1b83239c9edff7.mp3",
    "text": "어서 오세요. 주문하시겠어요?",
-   "where": "t4 t4d1"
+   "where": "t4 t4d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/0379e600641e31.mp3",
    "text": "아이스 아메리카노 한 잔하고 따뜻한 라떼 한 잔 주세요.",
-   "where": "t4 t4d1"
+   "where": "t4 t4d1",
+   "speaker": "me"
   },
   {
    "file": "audio/1c78a58b61cdaf.mp3",
    "text": "아니요, 포장이요.",
-   "where": "t4 t4d1"
+   "where": "t4 t4d1",
+   "speaker": "me"
   },
   {
    "file": "audio/16ff417fffd8a8.mp3",
    "text": "네, 모두 구천 원입니다.",
-   "where": "t4 t4d1"
+   "where": "t4 t4d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/091fe4d59286fa.mp3",
    "text": "여기요.",
-   "where": "t4 t4d1"
+   "where": "t4 t4d1",
+   "speaker": "me"
   },
   {
-   "file": "audio/065ead8ba6a86b.mp3",
-   "text": "이쪽으로 앉으세요.",
-   "where": "t4 t4d2"
+   "file": "audio/197e1d1c6ac585.mp3",
+   "text": "이쪽에 앉으세요.",
+   "where": "t4 t4d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/136e8c5be07860.mp3",
    "text": "저기요, 주문할게요. 김치찌개 하나하고 비빔밥 하나 주세요.",
-   "where": "t4 t4d2"
+   "where": "t4 t4d2",
+   "speaker": "me"
   },
   {
    "file": "audio/1fbcb204e4dc53.mp3",
    "text": "김치찌개는 조금 매워요. 괜찮으세요?",
-   "where": "t4 t4d2"
+   "where": "t4 t4d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/096d54079344b3.mp3",
    "text": "네, 알겠습니다.",
-   "where": "t4 t4d2"
+   "where": "t4 t4d2",
+   "speaker": "partner"
   },
   {
-   "file": "audio/14aae5ecc54cd6.mp3",
-   "text": "여기요, 물 좀 더 주세요.",
-   "where": "t4 t4d2"
+   "file": "audio/1f81aaea19ee68.mp3",
+   "text": "저기요, 물 좀 더 주세요.",
+   "where": "t4 t4d2",
+   "speaker": "me"
   },
   {
    "file": "audio/0b82af0e793938.mp3",
    "text": "계산할게요. 카드 돼요?",
-   "where": "t4 t4d2"
+   "where": "t4 t4d2",
+   "speaker": "me"
   },
   {
    "file": "audio/13f0427a04b25e.mp3",
    "text": "네, 만 팔천 원입니다.",
-   "where": "t4 t4d2"
+   "where": "t4 t4d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/1005b9e602329e.mp3",
@@ -7547,12 +7610,14 @@
   {
    "file": "audio/141b1e78447dd5.mp3",
    "text": "2호선을 타요.",
-   "where": "t5"
+   "where": "t5",
+   "readAs": "이호선을 타요."
   },
   {
    "file": "audio/1716808c5446d9.mp3",
    "text": "몇 번 출구예요?",
-   "where": "t5"
+   "where": "t5",
+   "speaker": "me"
   },
   {
    "file": "audio/15148d63d356af.mp3",
@@ -7800,9 +7865,10 @@
    "where": "t5"
   },
   {
-   "file": "audio/1afd562788ea11.mp3",
-   "text": "저기에서 세워 주세요.",
-   "where": "t5"
+   "file": "audio/1c86e9d5220a7f.mp3",
+   "text": "저기 세워 주세요.",
+   "where": "t5",
+   "speaker": "me"
   },
   {
    "file": "audio/00f8543633a096.mp3",
@@ -7832,7 +7898,8 @@
   {
    "file": "audio/06eb52e4f2aac1.mp3",
    "text": "얼마나 걸려요?",
-   "where": "t5"
+   "where": "t5",
+   "speaker": "me"
   },
   {
    "file": "audio/0d16d061e15d11.mp3",
@@ -7862,7 +7929,8 @@
   {
    "file": "audio/08b2099b7f8d7a.mp3",
    "text": "삼십 분쯤 걸려요.",
-   "where": "t5"
+   "where": "t5",
+   "speaker": "partner"
   },
   {
    "file": "audio/18b4345ae2215d.mp3",
@@ -7962,7 +8030,9 @@
   {
    "file": "audio/0dedcb13c21966.mp3",
    "text": "5번 출구로 나가세요.",
-   "where": "t5"
+   "where": "t5",
+   "readAs": "오번 출구로 나가세요.",
+   "speaker": "partner"
   },
   {
    "file": "audio/17c35d34eb144e.mp3",
@@ -7972,77 +8042,94 @@
   {
    "file": "audio/12bc28b9244e38.mp3",
    "text": "저기요, 경복궁에 어떻게 가요?",
-   "where": "t5 t5d1"
+   "where": "t5 t5d1",
+   "speaker": "me"
   },
   {
    "file": "audio/0892ce5bc467fa.mp3",
    "text": "여기에서 2호선을 타세요. 그리고 교대역에서 3호선으로 갈아타세요.",
-   "where": "t5 t5d1"
+   "where": "t5 t5d1",
+   "speaker": "partner",
+   "readAs": "여기에서 이호선을 타세요. 그리고 교대역에서 삼호선으로 갈아타세요."
   },
   {
    "file": "audio/18d1a1f8764dcc.mp3",
    "text": "교대역에서 3호선으로 갈아타요?",
-   "where": "t5 t5d1"
+   "where": "t5 t5d1",
+   "speaker": "me",
+   "readAs": "교대역에서 삼호선으로 갈아타요?"
   },
   {
    "file": "audio/14f7262e0c128a.mp3",
    "text": "네. 그리고 경복궁역에서 내리세요.",
-   "where": "t5 t5d1"
+   "where": "t5 t5d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/17a39086f78633.mp3",
    "text": "감사합니다.",
-   "where": "t5 t5d1"
+   "where": "t5 t5d1",
+   "speaker": "me"
   },
   {
    "file": "audio/06f5bcf9780c09.mp3",
    "text": "어서 오세요. 어디로 가세요?",
-   "where": "t5 t5d2"
+   "where": "t5 t5d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/0d68cfa94f857d.mp3",
    "text": "안녕하세요. 서울역으로 가 주세요.",
-   "where": "t5 t5d2"
+   "where": "t5 t5d2",
+   "speaker": "me"
   },
   {
    "file": "audio/07fe5f86197989.mp3",
    "text": "기사님, 얼마나 걸려요?",
-   "where": "t5 t5d2"
+   "where": "t5 t5d2",
+   "speaker": "me"
   },
   {
    "file": "audio/088bf7fed59118.mp3",
    "text": "길이 막혀요. 이십 분쯤 걸려요.",
-   "where": "t5 t5d2"
+   "where": "t5 t5d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/1e8d8622b723a6.mp3",
    "text": "여기요?",
-   "where": "t5 t5d2"
+   "where": "t5 t5d2",
+   "speaker": "partner"
   },
   {
-   "file": "audio/0eae8f5314d16a.mp3",
-   "text": "네, 여기에서 세워 주세요. 얼마예요?",
-   "where": "t5 t5d2"
+   "file": "audio/019c455e7bb8e9.mp3",
+   "text": "네, 여기 세워 주세요. 얼마예요?",
+   "where": "t5 t5d2",
+   "speaker": "me"
   },
   {
    "file": "audio/03bbf8e1fed652.mp3",
    "text": "만 이천 원입니다.",
-   "where": "t5 t5d2"
+   "where": "t5 t5d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/118c7e47ef4a03.mp3",
    "text": "네, 돼요.",
-   "where": "t5 t5d2"
+   "where": "t5 t5d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/1bea4bef0c25b3.mp3",
    "text": "영수증 주세요. 감사합니다.",
-   "where": "t5 t5d2"
+   "where": "t5 t5d2",
+   "speaker": "me"
   },
   {
    "file": "audio/007e72b480740a.mp3",
    "text": "2호선",
-   "where": "t5s2"
+   "where": "t5s2",
+   "readAs": "이호선"
   },
   {
    "file": "audio/1e65f2e3aa81f7.mp3",
@@ -8082,7 +8169,8 @@
   {
    "file": "audio/15630b8bbebe26.mp3",
    "text": "교대역에서 3호선으로 갈아타세요.",
-   "where": "t5s6"
+   "where": "t5s6",
+   "readAs": "교대역에서 삼호선으로 갈아타세요."
   },
   {
    "file": "audio/0553d11efb3869.mp3",
@@ -8092,7 +8180,8 @@
   {
    "file": "audio/048ef3dc499828.mp3",
    "text": "3호선으로 갈아타세요.",
-   "where": "t5s6"
+   "where": "t5s6",
+   "readAs": "삼호선으로 갈아타세요."
   },
   {
    "file": "audio/0045c88b579581.mp3",
@@ -8157,7 +8246,8 @@
   {
    "file": "audio/042b2446ff951f.mp3",
    "text": "3호선으로 갈아타요.",
-   "where": "t5s12"
+   "where": "t5s12",
+   "readAs": "삼호선으로 갈아타요."
   },
   {
    "file": "audio/029daef59878ae.mp3",
@@ -8185,14 +8275,15 @@
    "where": "t5s16"
   },
   {
-   "file": "audio/1374863872b873.mp3",
-   "text": "네, 여기에서 세워 주세요.",
+   "file": "audio/09978cb8e99884.mp3",
+   "text": "네, 여기 세워 주세요.",
    "where": "t5s16"
   },
   {
    "file": "audio/00a1a52dffa66b.mp3",
    "text": "교대역에서 3호선으로 갈아타요.",
-   "where": "t5s16"
+   "where": "t5s16",
+   "readAs": "교대역에서 삼호선으로 갈아타요."
   },
   {
    "file": "audio/18a8486c6fa5ee.mp3",
@@ -8317,12 +8408,14 @@
   {
    "file": "audio/042e0ec8b34539.mp3",
    "text": "화장실은 2층에 있어요.",
-   "where": "t6"
+   "where": "t6",
+   "readAs": "화장실은 이층에 있어요."
   },
   {
    "file": "audio/0bece55b9fccd2.mp3",
    "text": "주차장은 지하 1층에 있어요.",
-   "where": "t6"
+   "where": "t6",
+   "readAs": "주차장은 지하 일층에 있어요."
   },
   {
    "file": "audio/0f5ff6035283e5.mp3",
@@ -8672,77 +8765,92 @@
   {
    "file": "audio/1acfe02031b78c.mp3",
    "text": "저기요, 이 근처에 약국 있어요?",
-   "where": "t6 t6d1"
+   "where": "t6 t6d1",
+   "speaker": "me"
   },
   {
    "file": "audio/103efb37b8d7b1.mp3",
    "text": "네, 있어요. 은행 옆에 있어요.",
-   "where": "t6 t6d1"
+   "where": "t6 t6d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/11465cdbfe771b.mp3",
    "text": "은행이 어디에 있어요?",
-   "where": "t6 t6d1"
+   "where": "t6 t6d1",
+   "speaker": "me"
   },
   {
    "file": "audio/0620757b145bc6.mp3",
    "text": "이 길로 쭉 가세요. 그리고 사거리에서 오른쪽으로 가세요.",
-   "where": "t6 t6d1"
+   "where": "t6 t6d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/0103336aa8946f.mp3",
    "text": "사거리에서 오른쪽이요?",
-   "where": "t6 t6d1"
+   "where": "t6 t6d1",
+   "speaker": "me"
   },
   {
    "file": "audio/159ec657cadaa6.mp3",
    "text": "네, 맞아요. 은행이 보여요. 약국은 그 옆에 있어요.",
-   "where": "t6 t6d1"
+   "where": "t6 t6d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/123a2fe2c6b73b.mp3",
    "text": "여기에서 멀어요?",
-   "where": "t6 t6d1"
+   "where": "t6 t6d1",
+   "speaker": "me"
   },
   {
    "file": "audio/0099c6b07b76f9.mp3",
    "text": "아니요, 가까워요. 걸어서 오 분쯤 걸려요.",
-   "where": "t6 t6d1"
+   "where": "t6 t6d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/09d73fd6dbae41.mp3",
    "text": "저기요, 길을 잃었어요. 이 주소가 어디예요?",
-   "where": "t6 t6d2"
+   "where": "t6 t6d2",
+   "speaker": "me"
   },
   {
    "file": "audio/1f92dd27cf97a3.mp3",
    "text": "잠시만요. 아, 이 건물은 길 건너편에 있어요.",
-   "where": "t6 t6d2"
+   "where": "t6 t6d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/1bad604e3d2640.mp3",
    "text": "건너편이요?",
-   "where": "t6 t6d2"
+   "where": "t6 t6d2",
+   "speaker": "me"
   },
   {
    "file": "audio/09de816a01e210.mp3",
    "text": "네. 저 횡단보도를 건너세요. 그리고 왼쪽으로 가세요.",
-   "where": "t6 t6d2"
+   "where": "t6 t6d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/0dd38141cf64f8.mp3",
    "text": "횡단보도를 건너요. 그리고 왼쪽으로 가요. 맞아요?",
-   "where": "t6 t6d2"
+   "where": "t6 t6d2",
+   "speaker": "me"
   },
   {
    "file": "audio/0865acb3b97f46.mp3",
    "text": "네, 맞아요. 편의점 뒤에 있어요. 금방이에요.",
-   "where": "t6 t6d2"
+   "where": "t6 t6d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/122597404ce03c.mp3",
    "text": "감사합니다!",
-   "where": "t6 t6d2"
+   "where": "t6 t6d2",
+   "speaker": "me"
   },
   {
    "file": "audio/1c298cbd0ab6c3.mp3",
@@ -8777,7 +8885,8 @@
   {
    "file": "audio/0a58dda510963c.mp3",
    "text": "화장실은 이 건물 2층에 있어요.",
-   "where": "t6s4"
+   "where": "t6s4",
+   "readAs": "화장실은 이 건물 이층에 있어요."
   },
   {
    "file": "audio/0e36f55d6f4c81.mp3",
@@ -8867,7 +8976,8 @@
   {
    "file": "audio/1412811f7c0d4b.mp3",
    "text": "화장실은 이 층에 없어요. 3층에 있어요.",
-   "where": "t6s15"
+   "where": "t6s15",
+   "readAs": "화장실은 이 층에 없어요. 삼층에 있어요."
   },
   {
    "file": "audio/08e71be5b19e96.mp3",
@@ -9182,7 +9292,8 @@
   {
    "file": "audio/17c5bb10917e1f.mp3",
    "text": "어제부터 아파요.",
-   "where": "t7"
+   "where": "t7",
+   "speaker": "me"
   },
   {
    "file": "audio/1f1d003d1b0c2f.mp3",
@@ -9262,12 +9373,14 @@
   {
    "file": "audio/08b5d4ff516e8d.mp3",
    "text": "어디가 아프세요?",
-   "where": "t7"
+   "where": "t7",
+   "speaker": "partner"
   },
   {
    "file": "audio/18aed6f20b2c49.mp3",
    "text": "어서 오세요. 어디가 아프세요?",
-   "where": "t7"
+   "where": "t7",
+   "speaker": "partner"
   },
   {
    "file": "audio/11eae0168f95a9.mp3",
@@ -9287,7 +9400,8 @@
   {
    "file": "audio/0bbc9f20ba437b.mp3",
    "text": "성인 2정",
-   "where": "t7"
+   "where": "t7",
+   "readAs": "성인 이정"
   },
   {
    "file": "audio/189ed72d4098b3.mp3",
@@ -9297,12 +9411,14 @@
   {
    "file": "audio/0bf110c4d23501.mp3",
    "text": "어린이 1정",
-   "where": "t7"
+   "where": "t7",
+   "readAs": "어린이 일정"
   },
   {
    "file": "audio/1a6fbdc2ba940e.mp3",
    "text": "1일 3회",
-   "where": "t7"
+   "where": "t7",
+   "readAs": "일일 삼회"
   },
   {
    "file": "audio/16ce0a207cf21c.mp3",
@@ -9312,7 +9428,8 @@
   {
    "file": "audio/07d7825d604d06.mp3",
    "text": "1회 2정",
-   "where": "t7"
+   "where": "t7",
+   "readAs": "일회 이정"
   },
   {
    "file": "audio/0ba4fcd4394113.mp3",
@@ -9357,82 +9474,98 @@
   {
    "file": "audio/041bed51746a4c.mp3",
    "text": "안녕하세요. 목이 아파요. 그리고 기침을 해요.",
-   "where": "t7 t7d1"
+   "where": "t7 t7d1",
+   "speaker": "me"
   },
   {
    "file": "audio/044e5de421859b.mp3",
    "text": "열이 나요?",
-   "where": "t7 t7d1"
+   "where": "t7 t7d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/1eb4f8291bafa9.mp3",
    "text": "네, 조금 나요.",
-   "where": "t7 t7d1"
+   "where": "t7 t7d1",
+   "speaker": "me"
   },
   {
    "file": "audio/02cfecb2c475ac.mp3",
    "text": "언제부터 아프세요?",
-   "where": "t7 t7d1"
+   "where": "t7 t7d1",
+   "speaker": "partner"
   },
   {
-   "file": "audio/096b5c97fec8ea.mp3",
-   "text": "이 감기약을 드세요. 하루 세 번, 식후에 두 알 드세요.",
-   "where": "t7 t7d1"
+   "file": "audio/0c9ebce3614ffb.mp3",
+   "text": "이 감기약을 드세요. 하루에 세 번, 식후에 두 알씩 드세요.",
+   "where": "t7 t7d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/042799da80c032.mp3",
    "text": "하루 세 번, 두 알이요?",
-   "where": "t7 t7d1"
+   "where": "t7 t7d1",
+   "speaker": "me"
   },
   {
    "file": "audio/068fc2b56954f9.mp3",
    "text": "네, 맞아요. 삼천 원입니다.",
-   "where": "t7 t7d1"
+   "where": "t7 t7d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/0d1c0042218f9d.mp3",
    "text": "여기요. 감사합니다.",
-   "where": "t7 t7d1"
+   "where": "t7 t7d1",
+   "speaker": "me"
   },
   {
    "file": "audio/07fc322a8e40a4.mp3",
    "text": "안녕하세요. 배가 아파요. 속이 안 좋아요.",
-   "where": "t7 t7d2"
+   "where": "t7 t7d2",
+   "speaker": "me"
   },
   {
    "file": "audio/1bdf5c284fd69f.mp3",
    "text": "설사를 해요?",
-   "where": "t7 t7d2"
+   "where": "t7 t7d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/0c6d2c5f04d010.mp3",
    "text": "아니요, 설사는 안 해요.",
-   "where": "t7 t7d2"
+   "where": "t7 t7d2",
+   "speaker": "me"
   },
   {
    "file": "audio/040ba1941ad5bc.mp3",
    "text": "많이 아프세요?",
-   "where": "t7 t7d2"
+   "where": "t7 t7d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/1a907d9c403fa6.mp3",
    "text": "아니요, 조금 아파요.",
-   "where": "t7 t7d2"
+   "where": "t7 t7d2",
+   "speaker": "me"
   },
   {
    "file": "audio/0095347c6d65b7.mp3",
    "text": "이 소화제를 드세요. 식후에 한 알 드세요.",
-   "where": "t7 t7d2"
+   "where": "t7 t7d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/0d6e35a1acd2ea.mp3",
    "text": "얼마예요?",
-   "where": "t7 t7d2"
+   "where": "t7 t7d2",
+   "speaker": "me"
   },
   {
    "file": "audio/171fdc6d42913d.mp3",
    "text": "사천 원입니다. 많이 아플 때는 병원에 가세요.",
-   "where": "t7 t7d2"
+   "where": "t7 t7d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/059df5ded68f69.mp3",
@@ -9480,8 +9613,8 @@
    "where": "t7s7"
   },
   {
-   "file": "audio/1a15d1bd05a90f.mp3",
-   "text": "하루 세 번, 식후에 두 알 드세요.",
+   "file": "audio/08b74fc8ffc7a0.mp3",
+   "text": "하루에 세 번, 식후에 두 알씩 드세요.",
    "where": "t7s8"
   },
   {
@@ -9627,7 +9760,8 @@
   {
    "file": "audio/07fde0a23c6330.mp3",
    "text": "신분증 있으세요?",
-   "where": "t8"
+   "where": "t8",
+   "speaker": "partner"
   },
   {
    "file": "audio/1e20f7a8266b54.mp3",
@@ -9647,7 +9781,8 @@
   {
    "file": "audio/028184a94f6029.mp3",
    "text": "보험 있으세요?",
-   "where": "t8"
+   "where": "t8",
+   "speaker": "partner"
   },
   {
    "file": "audio/197826aa8b6c24.mp3",
@@ -10037,97 +10172,116 @@
   {
    "file": "audio/1f9fc28ca8c1b0.mp3",
    "text": "안녕하세요. 어떻게 오셨어요?",
-   "where": "t8 t8d1"
+   "where": "t8 t8d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/0a8376e3e3f13b.mp3",
    "text": "감기에 걸렸어요. 접수하고 싶어요.",
-   "where": "t8 t8d1"
+   "where": "t8 t8d1",
+   "speaker": "me"
   },
   {
    "file": "audio/15d89463bc8c9b.mp3",
    "text": "저희 병원은 처음이세요?",
-   "where": "t8 t8d1"
+   "where": "t8 t8d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/054d464f73b527.mp3",
    "text": "네, 처음이에요.",
-   "where": "t8 t8d1"
+   "where": "t8 t8d1",
+   "speaker": "me"
   },
   {
    "file": "audio/164c35a1adfb95.mp3",
    "text": "네, 외국인등록증 있어요. 여기요.",
-   "where": "t8 t8d1"
+   "where": "t8 t8d1",
+   "speaker": "me"
   },
   {
    "file": "audio/1bfaa63035f871.mp3",
    "text": "여기에 성함하고 전화번호를 써 주세요.",
-   "where": "t8 t8d1"
+   "where": "t8 t8d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/00ed1d0511f19b.mp3",
    "text": "네. 여기요.",
-   "where": "t8 t8d1"
+   "where": "t8 t8d1",
+   "speaker": "me"
   },
   {
-   "file": "audio/0b5ea52ceeefcd.mp3",
-   "text": "감사합니다. 저기에 앉으세요. 조금 기다리세요.",
-   "where": "t8 t8d1"
+   "file": "audio/19e77c3b40c604.mp3",
+   "text": "감사합니다. 저기 앉아서 잠시 기다려 주세요.",
+   "where": "t8 t8d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/032472bb17050b.mp3",
    "text": "어제부터 목이 많이 아파요. 그리고 열이 나요.",
-   "where": "t8 t8d2"
+   "where": "t8 t8d2",
+   "speaker": "me"
   },
   {
-   "file": "audio/17c43677813e44.mp3",
-   "text": "기침을 해요?",
-   "where": "t8 t8d2"
+   "file": "audio/11c497d0d934e3.mp3",
+   "text": "기침도 하세요?",
+   "where": "t8 t8d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/049244b7df497f.mp3",
    "text": "네. 어제 못 잤어요.",
-   "where": "t8 t8d2"
+   "where": "t8 t8d2",
+   "speaker": "me"
   },
   {
-   "file": "audio/14efe9ae07911f.mp3",
-   "text": "약을 먹었어요?",
-   "where": "t8 t8d2"
+   "file": "audio/0ed2e188269872.mp3",
+   "text": "약을 드셨어요?",
+   "where": "t8 t8d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/1cb7b992d0f01e.mp3",
    "text": "네, 감기약을 먹었어요.",
-   "where": "t8 t8d2"
+   "where": "t8 t8d2",
+   "speaker": "me"
   },
   {
    "file": "audio/0c1f7d4f180c49.mp3",
    "text": "입을 벌리세요. 목이 많이 부었어요. 감기예요.",
-   "where": "t8 t8d2"
+   "where": "t8 t8d2",
+   "speaker": "partner"
   },
   {
-   "file": "audio/1b929a6792ce14.mp3",
-   "text": "검사를 해요?",
-   "where": "t8 t8d2"
+   "file": "audio/1b46b712abbcbe.mp3",
+   "text": "검사도 받아야 돼요?",
+   "where": "t8 t8d2",
+   "speaker": "me"
   },
   {
    "file": "audio/0c1d96bb4c75f7.mp3",
    "text": "아니요, 괜찮아요. 약을 드세요. 그리고 푹 쉬세요.",
-   "where": "t8 t8d2"
+   "where": "t8 t8d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/147b6fea9a1561.mp3",
    "text": "술은 괜찮아요?",
-   "where": "t8 t8d2"
+   "where": "t8 t8d2",
+   "speaker": "me"
   },
   {
    "file": "audio/05deee1b5018e3.mp3",
    "text": "아니요, 술은 마시지 마세요. 삼 일 후에 다시 오세요.",
-   "where": "t8 t8d2"
+   "where": "t8 t8d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/0921771d2d83e6.mp3",
    "text": "네, 알겠습니다. 감사합니다.",
-   "where": "t8 t8d2"
+   "where": "t8 t8d2",
+   "speaker": "me"
   },
   {
    "file": "audio/1057c64e193e61.mp3",
@@ -10727,7 +10881,9 @@
   {
    "file": "audio/1b76abb758301d.mp3",
    "text": "여기는 홍대입구역 9번 출구 앞이에요.",
-   "where": "t9"
+   "where": "t9",
+   "readAs": "여기는 홍대입구역 구번 출구 앞이에요.",
+   "speaker": "me"
   },
   {
    "file": "audio/1563fbba4e1112.mp3",
@@ -10747,97 +10903,118 @@
   {
    "file": "audio/16328cc85b81f6.mp3",
    "text": "119입니다. 무슨 일이세요?",
-   "where": "t9 t9d1"
+   "where": "t9 t9d1",
+   "speaker": "partner",
+   "readAs": "일일구입니다. 무슨 일이세요?"
   },
   {
    "file": "audio/0deb8a1f6ea324.mp3",
    "text": "도와주세요! 사람이 쓰러졌어요.",
-   "where": "t9 t9d1"
+   "where": "t9 t9d1",
+   "speaker": "me"
   },
   {
    "file": "audio/1d329897518411.mp3",
    "text": "거기가 어디예요?",
-   "where": "t9 t9d1"
+   "where": "t9 t9d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/016cbd380c4e4b.mp3",
    "text": "의식이 있어요?",
-   "where": "t9 t9d1"
+   "where": "t9 t9d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/0d029859c4f20d.mp3",
    "text": "아니요, 의식이 없어요.",
-   "where": "t9 t9d1"
+   "where": "t9 t9d1",
+   "speaker": "me"
   },
   {
    "file": "audio/165cbd690f9f9d.mp3",
    "text": "숨을 쉬어요?",
-   "where": "t9 t9d1"
+   "where": "t9 t9d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/041ba101b37ea8.mp3",
    "text": "네, 숨을 쉬어요.",
-   "where": "t9 t9d1"
+   "where": "t9 t9d1",
+   "speaker": "me"
   },
   {
    "file": "audio/1260bd9cc3939a.mp3",
    "text": "구급차가 지금 가요. 움직이지 마세요.",
-   "where": "t9 t9d1"
+   "where": "t9 t9d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/0d1ccc0c894adc.mp3",
    "text": "네, 알겠습니다. 빨리 와 주세요.",
-   "where": "t9 t9d1"
+   "where": "t9 t9d1",
+   "speaker": "me"
   },
   {
    "file": "audio/009a3cddba0e42.mp3",
    "text": "안녕하세요. 지갑을 잃어버렸어요.",
-   "where": "t9 t9d2"
+   "where": "t9 t9d2",
+   "speaker": "me"
   },
   {
    "file": "audio/1af58719fe0804.mp3",
    "text": "어디에서 잃어버렸어요?",
-   "where": "t9 t9d2"
+   "where": "t9 t9d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/1d38f64fe1b2bb.mp3",
    "text": "지하철에서 잃어버렸어요. 2호선이에요.",
-   "where": "t9 t9d2"
+   "where": "t9 t9d2",
+   "speaker": "me",
+   "readAs": "지하철에서 잃어버렸어요. 이호선이에요."
   },
   {
    "file": "audio/0624b55a220ce5.mp3",
    "text": "언제 잃어버렸어요?",
-   "where": "t9 t9d2"
+   "where": "t9 t9d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/01784dc43f9df4.mp3",
    "text": "오늘 잃어버렸어요.",
-   "where": "t9 t9d2"
+   "where": "t9 t9d2",
+   "speaker": "me"
   },
   {
    "file": "audio/02c063313f501c.mp3",
    "text": "지갑 안에 뭐가 있어요?",
-   "where": "t9 t9d2"
+   "where": "t9 t9d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/142e14fa4b8e55.mp3",
    "text": "카드하고 외국인등록증이 있어요.",
-   "where": "t9 t9d2"
+   "where": "t9 t9d2",
+   "speaker": "me"
   },
   {
    "file": "audio/0eea3adb48b0c9.mp3",
    "text": "여기에 이름하고 전화번호를 써 주세요.",
-   "where": "t9 t9d2"
+   "where": "t9 t9d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/055584f7a71a24.mp3",
    "text": "네. 찾아 주세요.",
-   "where": "t9 t9d2"
+   "where": "t9 t9d2",
+   "speaker": "me"
   },
   {
    "file": "audio/1c27bdeb603489.mp3",
    "text": "네, 전화해 드릴게요.",
-   "where": "t9 t9d2"
+   "where": "t9 t9d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/089ae78bc9d867.mp3",
@@ -10882,7 +11059,8 @@
   {
    "file": "audio/1713cefddaa8cd.mp3",
    "text": "여기는 강남역 2번 출구 앞이에요",
-   "where": "t9s8"
+   "where": "t9s8",
+   "readAs": "여기는 강남역 이번 출구 앞이에요"
   },
   {
    "file": "audio/18a8ce817b94c2.mp3",
@@ -10902,7 +11080,8 @@
   {
    "file": "audio/0268be01070ccd.mp3",
    "text": "홍대입구역 9번 출구 앞이에요.",
-   "where": "t9s9"
+   "where": "t9s9",
+   "readAs": "홍대입구역 구번 출구 앞이에요."
   },
   {
    "file": "audio/1fa53848919879.mp3",
@@ -10937,11 +11116,6 @@
   {
    "file": "audio/0a0724dee6ed48.mp3",
    "text": "한국어를 잘 못해요",
-   "where": "t9s13"
-  },
-  {
-   "file": "audio/004c99efb96818.mp3",
-   "text": "못: не могу есть. 안: не ем, не хочу",
    "where": "t9s13"
   },
   {
@@ -11492,7 +11666,8 @@
   {
    "file": "audio/0ff9a890fa32a2.mp3",
    "text": "아침 아홉 시에 열어요.",
-   "where": "t10"
+   "where": "t10",
+   "speaker": "partner"
   },
   {
    "file": "audio/0e7741ff00bd9f.mp3",
@@ -11522,72 +11697,87 @@
   {
    "file": "audio/0656c480917f46.mp3",
    "text": "이번 주 토요일에 시간 있어요?",
-   "where": "t10 t10d1"
+   "where": "t10 t10d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/14a768b68b3c8c.mp3",
    "text": "토요일이요? 네, 있어요. 왜요?",
-   "where": "t10 t10d1"
+   "where": "t10 t10d1",
+   "speaker": "me"
   },
   {
    "file": "audio/0b55d17ce731a7.mp3",
    "text": "같이 저녁 먹어요.",
-   "where": "t10 t10d1"
+   "where": "t10 t10d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/12e9219be22373.mp3",
    "text": "좋아요! 몇 시에 만나요?",
-   "where": "t10 t10d1"
+   "where": "t10 t10d1",
+   "speaker": "me"
   },
   {
    "file": "audio/0e35856eda6185.mp3",
    "text": "여섯 시 반 어때요?",
-   "where": "t10 t10d1"
+   "where": "t10 t10d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/1a82fd984fa371.mp3",
    "text": "여섯 시 반, 좋아요. 어디에서 만나요?",
-   "where": "t10 t10d1"
+   "where": "t10 t10d1",
+   "speaker": "me"
   },
   {
    "file": "audio/1ad536c73e9187.mp3",
    "text": "강남역 10번 출구 앞에서 만나요.",
-   "where": "t10 t10d1"
+   "where": "t10 t10d1",
+   "speaker": "partner",
+   "readAs": "강남역 십 번 출구 앞에서 만나요."
   },
   {
    "file": "audio/124d1d55492615.mp3",
    "text": "네, 토요일에 만나요!",
-   "where": "t10 t10d1"
+   "where": "t10 t10d1",
+   "speaker": "me"
   },
   {
    "file": "audio/0aea0e1e1e0843.mp3",
    "text": "저기요, 오늘 몇 시까지 해요?",
-   "where": "t10 t10d2"
+   "where": "t10 t10d2",
+   "speaker": "me"
   },
   {
    "file": "audio/0557abb8fd00be.mp3",
    "text": "오늘은 오후 여섯 시까지 해요.",
-   "where": "t10 t10d2"
+   "where": "t10 t10d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/14b3d02cee82a9.mp3",
    "text": "내일도 해요?",
-   "where": "t10 t10d2"
+   "where": "t10 t10d2",
+   "speaker": "me"
   },
   {
    "file": "audio/186adc9205a79f.mp3",
    "text": "아니요, 내일은 일요일이에요. 쉬는 날이에요.",
-   "where": "t10 t10d2"
+   "where": "t10 t10d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/17c05cfe9ae4c5.mp3",
    "text": "그럼 월요일에는 몇 시에 열어요?",
-   "where": "t10 t10d2"
+   "where": "t10 t10d2",
+   "speaker": "me"
   },
   {
-   "file": "audio/0f39fff2f10afa.mp3",
-   "text": "네, 월요일에 올 거예요. 감사합니다.",
-   "where": "t10 t10d2"
+   "file": "audio/078569f0acfff8.mp3",
+   "text": "네, 월요일에 올게요. 감사합니다.",
+   "where": "t10 t10d2",
+   "speaker": "me"
   },
   {
    "file": "audio/1ff4fdcec3b56f.mp3",
@@ -11623,11 +11813,6 @@
    "file": "audio/1183d2220d2b32.mp3",
    "text": "열두 시",
    "where": "t10s3"
-  },
-  {
-   "file": "audio/17ef25ae6d8775.mp3",
-   "text": "두 시: два часа на часах. 두 시간: два часа подряд",
-   "where": "t10s4"
   },
   {
    "file": "audio/03d830c0298e84.mp3",
@@ -11852,7 +12037,8 @@
   {
    "file": "audio/1d0cd3d38fa6a9.mp3",
    "text": "월세가 얼마예요?",
-   "where": "t11"
+   "where": "t11",
+   "speaker": "me"
   },
   {
    "file": "audio/1fee76dac69cf0.mp3",
@@ -12197,7 +12383,8 @@
   {
    "file": "audio/03d3d60895bb3b.mp3",
    "text": "저는 201호에 살아요.",
-   "where": "t11"
+   "where": "t11",
+   "readAs": "저는 이백일 호에 살아요."
   },
   {
    "file": "audio/1454f0b9065875.mp3",
@@ -12302,92 +12489,111 @@
   {
    "file": "audio/0336eab93fad1b.mp3",
    "text": "안녕하세요. 원룸을 찾아요.",
-   "where": "t11 t11d1"
+   "where": "t11 t11d1",
+   "speaker": "me"
   },
   {
    "file": "audio/043a2b5ff16489.mp3",
    "text": "어서 오세요. 이 방 어때요? 역에서 걸어서 오 분이에요.",
-   "where": "t11 t11d1"
+   "where": "t11 t11d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/1a07e7f8c67be4.mp3",
    "text": "보증금 오백만 원에 월세 오십만 원이에요.",
-   "where": "t11 t11d1"
+   "where": "t11 t11d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/0823e1da2a2fbc.mp3",
    "text": "관리비도 내야 돼요?",
-   "where": "t11 t11d1"
+   "where": "t11 t11d1",
+   "speaker": "me"
   },
   {
    "file": "audio/0a3a90a0387962.mp3",
    "text": "네, 관리비는 오만 원이에요.",
-   "where": "t11 t11d1"
+   "where": "t11 t11d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/1abe7bf6b20d33.mp3",
    "text": "세탁기하고 에어컨 있어요?",
-   "where": "t11 t11d1"
+   "where": "t11 t11d1",
+   "speaker": "me"
   },
   {
    "file": "audio/0d2686ffa42a2f.mp3",
    "text": "네, 모두 있어요. 냉장고도 있어요.",
-   "where": "t11 t11d1"
+   "where": "t11 t11d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/03a3d0272abb3b.mp3",
    "text": "좋아요. 다음 주에 이사하고 싶어요.",
-   "where": "t11 t11d1"
+   "where": "t11 t11d1",
+   "speaker": "me"
   },
   {
    "file": "audio/1f33ea360f5bd0.mp3",
    "text": "네, 괜찮아요. 그럼 오늘 계약해요.",
-   "where": "t11 t11d1"
+   "where": "t11 t11d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/10e02a9e2c0551.mp3",
    "text": "안녕하세요. 201호예요.",
-   "where": "t11 t11d2"
+   "where": "t11 t11d2",
+   "speaker": "me",
+   "readAs": "안녕하세요. 이백일 호예요."
   },
   {
    "file": "audio/095bc897e89213.mp3",
    "text": "네, 안녕하세요. 무슨 일이에요?",
-   "where": "t11 t11d2"
+   "where": "t11 t11d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/1abf2367701fca.mp3",
    "text": "어제부터 온수가 안 나와요.",
-   "where": "t11 t11d2"
+   "where": "t11 t11d2",
+   "speaker": "me"
   },
   {
    "file": "audio/153b2665258dde.mp3",
    "text": "그래요? 보일러를 켰어요?",
-   "where": "t11 t11d2"
+   "where": "t11 t11d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/1a79ae316fe06f.mp3",
    "text": "네, 켰어요. 보일러가 고장 났어요.",
-   "where": "t11 t11d2"
+   "where": "t11 t11d2",
+   "speaker": "me"
   },
   {
    "file": "audio/146e0101840ae0.mp3",
    "text": "알겠어요. 내일 수리 기사님을 부를게요.",
-   "where": "t11 t11d2"
+   "where": "t11 t11d2",
+   "speaker": "partner"
   },
   {
-   "file": "audio/0a04edc286da36.mp3",
-   "text": "내일 몇 시에 와요?",
-   "where": "t11 t11d2"
+   "file": "audio/07eb95ab8c16c0.mp3",
+   "text": "내일 몇 시에 오세요?",
+   "where": "t11 t11d2",
+   "speaker": "me"
   },
   {
-   "file": "audio/1ac14eb0ea0c77.mp3",
-   "text": "오후 두 시쯤 갈 거예요. 집에 있어야 돼요.",
-   "where": "t11 t11d2"
+   "file": "audio/1405c0b342cb9b.mp3",
+   "text": "오후 두 시쯤 가실 거예요. 집에 계셔 주세요.",
+   "where": "t11 t11d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/0f5687a210b6d3.mp3",
    "text": "네, 집에 있을게요. 감사합니다.",
-   "where": "t11 t11d2"
+   "where": "t11 t11d2",
+   "speaker": "me"
   },
   {
    "file": "audio/04290d398db221.mp3",
@@ -12752,7 +12958,8 @@
   {
    "file": "audio/0842a8e2c7abe1.mp3",
    "text": "오늘 개통할 수 있어요?",
-   "where": "t12"
+   "where": "t12",
+   "speaker": "me"
   },
   {
    "file": "audio/06dedd5488854d.mp3",
@@ -13107,72 +13314,86 @@
   {
    "file": "audio/084bd2694c03eb.mp3",
    "text": "안녕하세요. 유심을 사고 싶어요.",
-   "where": "t12 t12d1"
+   "where": "t12 t12d1",
+   "speaker": "me"
   },
   {
    "file": "audio/16220c41c227ed.mp3",
    "text": "네. 외국인등록증 있어요?",
-   "where": "t12 t12d1"
+   "where": "t12 t12d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/12c8ecce4d7ab1.mp3",
    "text": "네, 여기 있어요.",
-   "where": "t12 t12d1"
+   "where": "t12 t12d1",
+   "speaker": "me"
   },
   {
    "file": "audio/18d1e4d1f1b7e2.mp3",
    "text": "어떤 요금제를 찾으세요?",
-   "where": "t12 t12d1"
+   "where": "t12 t12d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/11364e1b86992e.mp3",
    "text": "데이터를 많이 써요. 무제한 요금제 있어요?",
-   "where": "t12 t12d1"
+   "where": "t12 t12d1",
+   "speaker": "me"
   },
   {
    "file": "audio/050b600d72bc85.mp3",
    "text": "네, 있어요. 한 달에 오만 원이에요.",
-   "where": "t12 t12d1"
+   "where": "t12 t12d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/00ed3032ca8c31.mp3",
    "text": "네, 삼십 분쯤 걸려요. 여기에 이름하고 주소를 써 주세요.",
-   "where": "t12 t12d1"
+   "where": "t12 t12d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/1ec4752b84c3d1.mp3",
    "text": "저기요, 여기 와이파이 있어요?",
-   "where": "t12 t12d2"
+   "where": "t12 t12d2",
+   "speaker": "me"
   },
   {
    "file": "audio/06daad7d32a0d7.mp3",
    "text": "비밀번호가 뭐예요?",
-   "where": "t12 t12d2"
+   "where": "t12 t12d2",
+   "speaker": "me"
   },
   {
    "file": "audio/0bca7d00dc7451.mp3",
    "text": "영수증에 있어요. 여기 보세요.",
-   "where": "t12 t12d2"
+   "where": "t12 t12d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/1ef535c3646796.mp3",
    "text": "감사합니다. 어, 연결이 안 돼요.",
-   "where": "t12 t12d2"
+   "where": "t12 t12d2",
+   "speaker": "me"
   },
   {
    "file": "audio/0b1159b365982b.mp3",
    "text": "그래요? 와이파이를 끄고 다시 켜세요.",
-   "where": "t12 t12d2"
+   "where": "t12 t12d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/17e6580bc62ddd.mp3",
    "text": "아, 됐어요! 여기에서 충전도 할 수 있어요?",
-   "where": "t12 t12d2"
+   "where": "t12 t12d2",
+   "speaker": "me"
   },
   {
    "file": "audio/0df7f488537e7b.mp3",
    "text": "네, 저기 자리에서 충전할 수 있어요.",
-   "where": "t12 t12d2"
+   "where": "t12 t12d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/1e4b87ae3d44ea.mp3",
@@ -13822,7 +14043,8 @@
   {
    "file": "audio/108fcbba82a271.mp3",
    "text": "통장을 만들려고 해요.",
-   "where": "t13"
+   "where": "t13",
+   "speaker": "me"
   },
   {
    "file": "audio/16a09f180d524c.mp3",
@@ -13877,87 +14099,104 @@
   {
    "file": "audio/0e09732e519ff2.mp3",
    "text": "어서 오세요. 무엇을 도와드릴까요?",
-   "where": "t13 t13d1"
+   "where": "t13 t13d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/10f0197f863cae.mp3",
    "text": "네, 신분증 주세요.",
-   "where": "t13 t13d1"
+   "where": "t13 t13d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/0806dffabbd2f6.mp3",
    "text": "외국인등록증 여기 있어요.",
-   "where": "t13 t13d1"
+   "where": "t13 t13d1",
+   "speaker": "me"
   },
   {
    "file": "audio/0506d9489d4e5e.mp3",
    "text": "감사합니다. 이 신청서를 작성해 주세요.",
-   "where": "t13 t13d1"
+   "where": "t13 t13d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/197ecfdf3d1ded.mp3",
    "text": "여기에 서명해야 돼요?",
-   "where": "t13 t13d1"
+   "where": "t13 t13d1",
+   "speaker": "me"
   },
   {
    "file": "audio/0793660d670f5c.mp3",
    "text": "네, 여기에 서명해 주세요. 체크카드도 만들어 드릴까요?",
-   "where": "t13 t13d1"
+   "where": "t13 t13d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/09f90f5c7925ed.mp3",
    "text": "네, 만들어 주세요.",
-   "where": "t13 t13d1"
+   "where": "t13 t13d1",
+   "speaker": "me"
   },
   {
    "file": "audio/004a824115c596.mp3",
    "text": "비밀번호 네 자리를 눌러 주세요.",
-   "where": "t13 t13d1"
+   "where": "t13 t13d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/00a9b89feee76b.mp3",
    "text": "네, 눌렀어요.",
-   "where": "t13 t13d1"
+   "where": "t13 t13d1",
+   "speaker": "me"
   },
   {
    "file": "audio/108827ffaf72d2.mp3",
    "text": "다 됐습니다. 통장하고 카드 여기 있습니다.",
-   "where": "t13 t13d1"
+   "where": "t13 t13d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/0765aa0d7cdec7.mp3",
    "text": "가족한테 돈을 보내려고 해요.",
-   "where": "t13 t13d2"
+   "where": "t13 t13d2",
+   "speaker": "me"
   },
   {
    "file": "audio/02cf066ba1894d.mp3",
    "text": "해외 송금이에요? 얼마를 보내실 거예요?",
-   "where": "t13 t13d2"
+   "where": "t13 t13d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/1e7ce87b4045eb.mp3",
    "text": "오십만 원을 보내려고 해요. 수수료가 얼마예요?",
-   "where": "t13 t13d2"
+   "where": "t13 t13d2",
+   "speaker": "me"
   },
   {
    "file": "audio/127746879ac644.mp3",
    "text": "수수료는 만 원이에요.",
-   "where": "t13 t13d2"
+   "where": "t13 t13d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/0de7590c4102db.mp3",
    "text": "이삼 일쯤 걸려요. 여기에 계좌번호를 써 주세요.",
-   "where": "t13 t13d2"
+   "where": "t13 t13d2",
+   "speaker": "partner"
   },
   {
-   "file": "audio/07eb425fa3499d.mp3",
-   "text": "네. 통장에서 보낼 수 있어요?",
-   "where": "t13 t13d2"
+   "file": "audio/0c9da03532d780.mp3",
+   "text": "네. 제 계좌에서 바로 보낼 수 있어요?",
+   "where": "t13 t13d2",
+   "speaker": "me"
   },
   {
    "file": "audio/055fb9fe6301ab.mp3",
    "text": "네, 보내 드릴게요. 잠시만 기다리세요.",
-   "where": "t13 t13d2"
+   "where": "t13 t13d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/09e7a42e8d7750.mp3",
@@ -14038,11 +14277,6 @@
    "file": "audio/09522a39b11f8b.mp3",
    "text": "지금 보내 드릴게요. 잠시만 기다리세요.",
    "where": "t13s11"
-  },
-  {
-   "file": "audio/1428f3f82aecd4.mp3",
-   "text": "잊어버렸어요: забыл. 잃어버렸어요: потерял",
-   "where": "t13s13"
   },
   {
    "file": "audio/07a40ef7134fe6.mp3",
@@ -14662,72 +14896,87 @@
   {
    "file": "audio/12418c79ca2d89.mp3",
    "text": "여보세요? 택배입니다. 지금 집에 계세요?",
-   "where": "t14 t14d1"
+   "where": "t14 t14d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/01ce6406b6b634.mp3",
    "text": "아니요, 지금 회사에 있어요.",
-   "where": "t14 t14d1"
+   "where": "t14 t14d1",
+   "speaker": "me"
   },
   {
    "file": "audio/0ed1303e20ad0d.mp3",
    "text": "그럼 문 앞에 놓을게요.",
-   "where": "t14 t14d1"
+   "where": "t14 t14d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/1683799dc6a3ed.mp3",
    "text": "음, 물건이 비싸니까 경비실에 맡겨 주세요.",
-   "where": "t14 t14d1"
+   "where": "t14 t14d1",
+   "speaker": "me"
   },
   {
    "file": "audio/064edb968e8887.mp3",
    "text": "경비실에 사람이 없으면 어떻게 해요?",
-   "where": "t14 t14d1"
+   "where": "t14 t14d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/02b178d1f631d1.mp3",
    "text": "그럼 택배함에 넣어 주세요.",
-   "where": "t14 t14d1"
+   "where": "t14 t14d1",
+   "speaker": "me"
   },
   {
    "file": "audio/0abc340cd22a47.mp3",
    "text": "네, 택배함에 넣고 문자 보내 드릴게요.",
-   "where": "t14 t14d1"
+   "where": "t14 t14d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/05d29d2c24ab3f.mp3",
    "text": "네, 감사합니다. 수고하세요!",
-   "where": "t14 t14d1"
+   "where": "t14 t14d1",
+   "speaker": "me"
   },
   {
    "file": "audio/1094729e5f9524.mp3",
    "text": "여보세요? 한 시간 전에 치킨을 시켰어요. 아직 안 왔어요.",
-   "where": "t14 t14d2"
+   "where": "t14 t14d2",
+   "speaker": "me"
   },
   {
    "file": "audio/09fac752441f33.mp3",
    "text": "죄송합니다. 주소가 어떻게 되세요?",
-   "where": "t14 t14d2"
+   "where": "t14 t14d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/1476777f15ff17.mp3",
    "text": "행복아파트 101동 201호예요.",
-   "where": "t14 t14d2"
+   "where": "t14 t14d2",
+   "speaker": "me",
+   "readAs": "행복아파트 백일 동 이백일 호예요."
   },
   {
    "file": "audio/06e868a4ab4841.mp3",
    "text": "확인할게요. 아, 지금 출발했어요. 십 분쯤 걸려요.",
-   "where": "t14 t14d2"
+   "where": "t14 t14d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/1e248a8e0e1356.mp3",
    "text": "네. 도착하면 벨을 누르지 마세요. 아기가 자요.",
-   "where": "t14 t14d2"
+   "where": "t14 t14d2",
+   "speaker": "me"
   },
   {
    "file": "audio/0c0c930394822b.mp3",
    "text": "네, 문 앞에 놓고 문자 드릴게요.",
-   "where": "t14 t14d2"
+   "where": "t14 t14d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/1814c97250e50c.mp3",
@@ -15337,7 +15586,8 @@
   {
    "file": "audio/0998f05c5ebd16.mp3",
    "text": "무슨 문제가 있어요?",
-   "where": "t15"
+   "where": "t15",
+   "speaker": "partner"
   },
   {
    "file": "audio/0d1a9a8c6643e5.mp3",
@@ -15432,82 +15682,99 @@
   {
    "file": "audio/1a602bac543830.mp3",
    "text": "어서 오세요. 뭐 찾으세요?",
-   "where": "t15 t15d1"
+   "where": "t15 t15d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/1f5755ce89912e.mp3",
    "text": "재킷을 찾아요. 이거 입어 봐도 돼요?",
-   "where": "t15 t15d1"
+   "where": "t15 t15d1",
+   "speaker": "me"
   },
   {
    "file": "audio/07b7b03be27f0b.mp3",
    "text": "네, 입어 보세요. 탈의실은 저쪽이에요.",
-   "where": "t15 t15d1"
+   "where": "t15 t15d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/171fb9a4bc75a7.mp3",
    "text": "조금 작아요. 더 큰 사이즈 있어요?",
-   "where": "t15 t15d1"
+   "where": "t15 t15d1",
+   "speaker": "me"
   },
   {
    "file": "audio/09cb46ba4c3c60.mp3",
    "text": "네, L 사이즈 여기 있어요.",
-   "where": "t15 t15d1"
+   "where": "t15 t15d1",
+   "speaker": "partner",
+   "readAs": "네, 엘 사이즈 여기 있어요."
   },
   {
    "file": "audio/11a896ed900862.mp3",
    "text": "딱 맞아요. 검은색도 있어요?",
-   "where": "t15 t15d1"
+   "where": "t15 t15d1",
+   "speaker": "me"
   },
   {
    "file": "audio/1cc8b6e37e6c28.mp3",
    "text": "죄송합니다. 검은색은 품절이에요. 파란색은 어때요?",
-   "where": "t15 t15d1"
+   "where": "t15 t15d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/1127ec4494a907.mp3",
    "text": "파란색도 예뻐요. 이거 주세요. 얼마예요?",
-   "where": "t15 t15d1"
+   "where": "t15 t15d1",
+   "speaker": "me"
   },
   {
-   "file": "audio/0579d3d84718b7.mp3",
-   "text": "원래 오만 구천 원이에요. 세일이니까 사만 구천 원이에요.",
-   "where": "t15 t15d1"
+   "file": "audio/07fe9d67b48b1e.mp3",
+   "text": "원래 오만 구천 원인데 지금은 세일해서 사만 구천 원이에요.",
+   "where": "t15 t15d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/092f8df73eeaa7.mp3",
    "text": "안녕하세요. 어제 이 신발을 샀어요. 교환할 수 있어요?",
-   "where": "t15 t15d2"
+   "where": "t15 t15d2",
+   "speaker": "me"
   },
   {
    "file": "audio/078dbf49b8320d.mp3",
    "text": "집에서 신어 봤어요. 조금 커요.",
-   "where": "t15 t15d2"
+   "where": "t15 t15d2",
+   "speaker": "me"
   },
   {
    "file": "audio/1bb7ef2d39a267.mp3",
    "text": "영수증 있어요?",
-   "where": "t15 t15d2"
+   "where": "t15 t15d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/06ff86238eda32.mp3",
    "text": "네, 여기 있어요. 더 작은 사이즈로 바꿔 주세요.",
-   "where": "t15 t15d2"
+   "where": "t15 t15d2",
+   "speaker": "me"
   },
   {
    "file": "audio/138cbe31741919.mp3",
    "text": "잠시만요. 죄송합니다, 작은 사이즈가 없어요. 환불해 드릴까요?",
-   "where": "t15 t15d2"
+   "where": "t15 t15d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/1927a59c868fc5.mp3",
    "text": "네, 환불해 주세요.",
-   "where": "t15 t15d2"
+   "where": "t15 t15d2",
+   "speaker": "me"
   },
   {
    "file": "audio/04870a14c54948.mp3",
    "text": "카드로 결제하셨어요? 카드 주세요.",
-   "where": "t15 t15d2"
+   "where": "t15 t15d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/15a86844225e24.mp3",
@@ -16207,82 +16474,98 @@
   {
    "file": "audio/05f41d079e8027.mp3",
    "text": "안녕하세요. 오늘 처음 출근했어요?",
-   "where": "t16 t16d1"
+   "where": "t16 t16d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/0e771d69700467.mp3",
    "text": "네, 오늘부터 여기에서 일해요. 잘 부탁드립니다.",
-   "where": "t16 t16d1"
+   "where": "t16 t16d1",
+   "speaker": "me"
   },
   {
    "file": "audio/0061bd4d59c882.mp3",
    "text": "반가워요. 저는 민수예요. 회사가 어때요?",
-   "where": "t16 t16d1"
+   "where": "t16 t16d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/0b55b9716cfffc.mp3",
    "text": "아직 잘 모르겠어요. 조금 어렵지만 재미있어요.",
-   "where": "t16 t16d1"
+   "where": "t16 t16d1",
+   "speaker": "me"
   },
   {
    "file": "audio/0770a7c4608bef.mp3",
    "text": "근무 시간은 아홉 시부터 여섯 시까지예요. 점심시간은 열두 시예요.",
-   "where": "t16 t16d1"
+   "where": "t16 t16d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/076f05d2cf472c.mp3",
    "text": "야근도 많이 해요?",
-   "where": "t16 t16d1"
+   "where": "t16 t16d1",
+   "speaker": "me"
   },
   {
    "file": "audio/14879f8aedb764.mp3",
    "text": "가끔 해요. 요즘은 조금 바빠요.",
-   "where": "t16 t16d1"
+   "where": "t16 t16d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/148a4b424be5f5.mp3",
    "text": "그렇군요. 지금 뭐 하고 있어요?",
-   "where": "t16 t16d1"
+   "where": "t16 t16d1",
+   "speaker": "me"
   },
   {
    "file": "audio/0865afcb0387b6.mp3",
    "text": "회의 자료를 준비하고 있어요. 세 시에 회의가 있어요.",
-   "where": "t16 t16d1"
+   "where": "t16 t16d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/0e39afc173490f.mp3",
    "text": "팀장님, 안녕하세요. 아침부터 열이 나요.",
-   "where": "t16 t16d2"
+   "where": "t16 t16d2",
+   "speaker": "me"
   },
   {
    "file": "audio/0409cb7ed521da.mp3",
    "text": "그래요? 많이 아파요?",
-   "where": "t16 t16d2"
+   "where": "t16 t16d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/1f1ded522ba0d1.mp3",
    "text": "네, 목도 아프고 기침도 해요. 오늘 쉬어도 돼요?",
-   "where": "t16 t16d2"
+   "where": "t16 t16d2",
+   "speaker": "me"
   },
   {
    "file": "audio/0dd275f3feaccc.mp3",
    "text": "네, 쉬세요. 병원에 가 보세요.",
-   "where": "t16 t16d2"
+   "where": "t16 t16d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/07df7dc4cf842d.mp3",
    "text": "감사합니다. 오후 회의 자료는 이메일로 보낼게요.",
-   "where": "t16 t16d2"
+   "where": "t16 t16d2",
+   "speaker": "me"
   },
   {
    "file": "audio/0f8bfbb9fd2f82.mp3",
    "text": "괜찮아요. 자료는 민수 씨가 준비하고 있어요. 푹 쉬세요.",
-   "where": "t16 t16d2"
+   "where": "t16 t16d2",
+   "speaker": "partner"
   },
   {
-   "file": "audio/1209166c6802fd.mp3",
-   "text": "네, 내일은 출근할 수 있어요. 죄송합니다.",
-   "where": "t16 t16d2"
+   "file": "audio/11aba31a37e00b.mp3",
+   "text": "네, 감사합니다. 내일은 출근할 수 있을 것 같아요.",
+   "where": "t16 t16d2",
+   "speaker": "me"
   },
   {
    "file": "audio/040cc9166fc38c.mp3",
@@ -16343,11 +16626,6 @@
    "file": "audio/0f2c34848acc60.mp3",
    "text": "네, 좋아요!",
    "where": "t16s6"
-  },
-  {
-   "file": "audio/02219e0235754e.mp3",
-   "text": "쉬워요: легко. 쉬어요: отдыхаю",
-   "where": "t16s7"
   },
   {
    "file": "audio/11ed312dd095b2.mp3",
@@ -17015,9 +17293,10 @@
    "where": "t17"
   },
   {
-   "file": "audio/0d50a1669b7a2c.mp3",
-   "text": "신청한 후에 이 주 정도 기다려야 돼요.",
-   "where": "t17"
+   "file": "audio/04fcb3979cecc5.mp3",
+   "text": "신청한 후에 2주 정도 기다려야 돼요.",
+   "where": "t17",
+   "readAs": "신청한 후에 이주 정도 기다려야 돼요."
   },
   {
    "file": "audio/0073a1289e27ed.mp3",
@@ -17040,94 +17319,112 @@
    "where": "t17"
   },
   {
-   "file": "audio/10fbacaff7aff9.mp3",
-   "text": "한국에서 일하려면 취업 비자가 있어야 돼요.",
+   "file": "audio/10348554cfdf6d.mp3",
+   "text": "비자를 연장하려면 서류를 준비해야 돼요.",
    "where": "t17"
   },
   {
    "file": "audio/08fb8ce0ef215c.mp3",
    "text": "비자를 연장하려고 왔어요.",
-   "where": "t17 t17d1"
+   "where": "t17 t17d1",
+   "speaker": "me"
   },
   {
    "file": "audio/1dd86305ccf0a3.mp3",
    "text": "방문 예약을 했어요?",
-   "where": "t17 t17d1"
+   "where": "t17 t17d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/10497890596210.mp3",
    "text": "네, 오늘 두 시로 예약했어요.",
-   "where": "t17 t17d1"
+   "where": "t17 t17d1",
+   "speaker": "me"
   },
   {
    "file": "audio/10d52a9fbf455e.mp3",
    "text": "여권하고 외국인등록증을 보여 주세요.",
-   "where": "t17 t17d1"
+   "where": "t17 t17d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/02eaa3fee92e34.mp3",
    "text": "여기 있어요. 신청서도 미리 썼어요.",
-   "where": "t17 t17d1"
+   "where": "t17 t17d1",
+   "speaker": "me"
   },
   {
    "file": "audio/02c2b6e25846d8.mp3",
    "text": "체류 기간이 다음 달에 만료돼요. 만료되기 전에 잘 오셨어요.",
-   "where": "t17 t17d1"
+   "where": "t17 t17d1",
+   "speaker": "partner"
   },
   {
-   "file": "audio/1881f9b08241db.mp3",
-   "text": "이 주 정도 걸려요. 수수료를 낸 후에 번호표를 뽑고 기다리세요.",
-   "where": "t17 t17d1"
+   "file": "audio/17f362f76d27e7.mp3",
+   "text": "2주 정도 걸려요. 수수료를 낸 후에 번호표를 뽑고 기다리세요.",
+   "where": "t17 t17d1",
+   "speaker": "partner",
+   "readAs": "이주 정도 걸려요. 수수료를 낸 후에 번호표를 뽑고 기다리세요."
   },
   {
    "file": "audio/0037d65f1ca4e6.mp3",
    "text": "서류를 확인할게요. 재직증명서가 없어요.",
-   "where": "t17 t17d2"
+   "where": "t17 t17d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/1daa5e8636019c.mp3",
    "text": "아, 그래요? 그 서류도 필요해요?",
-   "where": "t17 t17d2"
+   "where": "t17 t17d2",
+   "speaker": "me"
   },
   {
    "file": "audio/13e4011c413dfa.mp3",
    "text": "네, 취업 비자를 연장하려면 그 서류를 제출해야 돼요.",
-   "where": "t17 t17d2"
+   "where": "t17 t17d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/1af8066ab68864.mp3",
    "text": "그럼 오늘은 신청할 수 없어요?",
-   "where": "t17 t17d2"
+   "where": "t17 t17d2",
+   "speaker": "me"
   },
   {
    "file": "audio/1116ea9b920081.mp3",
    "text": "네. 회사에서 서류를 받은 후에 다시 오세요.",
-   "where": "t17 t17d2"
+   "where": "t17 t17d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/06726d861236b3.mp3",
    "text": "다음 주에 와도 돼요? 비자가 이십 일 후에 만료돼요.",
-   "where": "t17 t17d2"
+   "where": "t17 t17d2",
+   "speaker": "me"
   },
   {
    "file": "audio/0e94af275cbf22.mp3",
    "text": "괜찮아요. 만료되기 전에 신청하면 문제가 없어요. 오기 전에 다시 예약하세요.",
-   "where": "t17 t17d2"
+   "where": "t17 t17d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/152dbc4818a7bc.mp3",
    "text": "늦으면 어떻게 돼요?",
-   "where": "t17 t17d2"
+   "where": "t17 t17d2",
+   "speaker": "me"
   },
   {
-   "file": "audio/022a8d11ce6142.mp3",
-   "text": "늦으면 벌금을 내야 돼요. 미리 준비하세요.",
-   "where": "t17 t17d2"
+   "file": "audio/1eca90db5231a6.mp3",
+   "text": "늦으면 문제가 생길 수 있어요. 미리 준비하세요.",
+   "where": "t17 t17d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/1578bd1532b403.mp3",
    "text": "알겠습니다. 감사합니다.",
-   "where": "t17 t17d2"
+   "where": "t17 t17d2",
+   "speaker": "me"
   },
   {
    "file": "audio/08a3cae38989ca.mp3",
@@ -17260,8 +17557,8 @@
    "where": "t17s12"
   },
   {
-   "file": "audio/028fa7be1dfeeb.mp3",
-   "text": "한국에서 일하려면 취업 비자가 있어야 돼요",
+   "file": "audio/17e054c7c85dea.mp3",
+   "text": "비자를 연장하려면 서류를 준비해야 돼요",
    "where": "t17s12"
   },
   {
@@ -17862,87 +18159,104 @@
   {
    "file": "audio/0f011e480748a8.mp3",
    "text": "안녕하세요. 오늘 날씨가 정말 춥네요.",
-   "where": "t18 t18d1"
+   "where": "t18 t18d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/10a4f5eefc7028.mp3",
    "text": "네, 바람도 많이 불어요.",
-   "where": "t18 t18d1"
+   "where": "t18 t18d1",
+   "speaker": "me"
   },
   {
    "file": "audio/11f2efd99234e6.mp3",
    "text": "일기예보 봤어요? 오후에 눈이 오겠어요.",
-   "where": "t18 t18d1"
+   "where": "t18 t18d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/120f4cad580b61.mp3",
    "text": "정말요? 우산을 안 가져왔어요.",
-   "where": "t18 t18d1"
+   "where": "t18 t18d1",
+   "speaker": "me"
   },
   {
    "file": "audio/0b83b411f03e34.mp3",
    "text": "기온도 영하 오 도예요. 따뜻하게 입으세요.",
-   "where": "t18 t18d1"
+   "where": "t18 t18d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/1da47f796041ad.mp3",
    "text": "네, 장갑하고 목도리도 있어요.",
-   "where": "t18 t18d1"
+   "where": "t18 t18d1",
+   "speaker": "me"
   },
   {
    "file": "audio/1133fc90326d4f.mp3",
    "text": "감기 조심하세요.",
-   "where": "t18 t18d1"
+   "where": "t18 t18d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/00da9edb71a58a.mp3",
    "text": "감사합니다. 좋은 하루 되세요.",
-   "where": "t18 t18d1"
+   "where": "t18 t18d1",
+   "speaker": "me"
   },
   {
    "file": "audio/1c2616ca566b6b.mp3",
    "text": "와, 비가 많이 오네요.",
-   "where": "t18 t18d2"
+   "where": "t18 t18d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/044b34de62ed35.mp3",
    "text": "네, 갑자기 소나기가 왔어요. 옷이 젖었어요.",
-   "where": "t18 t18d2"
+   "where": "t18 t18d2",
+   "speaker": "me"
   },
   {
    "file": "audio/02a42d5476acda.mp3",
    "text": "요즘 장마예요. 하루 종일 습해요.",
-   "where": "t18 t18d2"
+   "where": "t18 t18d2",
+   "speaker": "partner"
   },
   {
-   "file": "audio/11430120411bcc.mp3",
-   "text": "한국 여름은 정말 덥네요. 러시아는 여름에도 시원해요.",
-   "where": "t18 t18d2"
+   "file": "audio/1e8be6ea0b7ea3.mp3",
+   "text": "한국 여름은 정말 덥네요. 제 고향은 여름에도 시원해요.",
+   "where": "t18 t18d2",
+   "speaker": "me"
   },
   {
-   "file": "audio/1ea8c0976b25c8.mp3",
-   "text": "그래요? 러시아 겨울은 많이 춥겠어요.",
-   "where": "t18 t18d2"
+   "file": "audio/0d042b9df5dbbe.mp3",
+   "text": "그래요? 그럼 겨울에는 많이 춥겠어요.",
+   "where": "t18 t18d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/119a5ba70aa026.mp3",
    "text": "네, 영하 이십 도예요. 그래서 저는 겨울을 싫어해요.",
-   "where": "t18 t18d2"
+   "where": "t18 t18d2",
+   "speaker": "me"
   },
   {
    "file": "audio/041cf8286390c6.mp3",
    "text": "저는 가을을 제일 좋아해요. 하늘이 맑고 시원해요.",
-   "where": "t18 t18d2"
+   "where": "t18 t18d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/0dedce14a16d1d.mp3",
    "text": "어, 비가 그쳤네요. 날씨가 시원해졌어요.",
-   "where": "t18 t18d2"
+   "where": "t18 t18d2",
+   "speaker": "me"
   },
   {
    "file": "audio/0e757a0b7279b7.mp3",
    "text": "잘됐네요. 집에 갈 수 있겠어요.",
-   "where": "t18 t18d2"
+   "where": "t18 t18d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/1807067a99b9c4.mp3",
@@ -17977,11 +18291,6 @@
   {
    "file": "audio/0a54824c12c1be.mp3",
    "text": "네, 따뜻하네요.",
-   "where": "t18s4"
-  },
-  {
-   "file": "audio/035978132dd159.mp3",
-   "text": "추워요 сообщает факт, 춥네요 показывает, что вы это только что заметили",
    "where": "t18s4"
   },
   {
@@ -18652,7 +18961,8 @@
   {
    "file": "audio/0c766aa87dc206.mp3",
    "text": "몇 시에 만날까요?",
-   "where": "t19"
+   "where": "t19",
+   "speaker": "me"
   },
   {
    "file": "audio/0ca59423d94749.mp3",
@@ -18702,92 +19012,110 @@
   {
    "file": "audio/03666fc2b67b9a.mp3",
    "text": "이번 주말에 뭐 할 거예요?",
-   "where": "t19 t19d1"
+   "where": "t19 t19d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/0b25b833c4d339.mp3",
    "text": "아직 계획이 없어요. 보통 집에서 쉬어요.",
-   "where": "t19 t19d1"
+   "where": "t19 t19d1",
+   "speaker": "me"
   },
   {
    "file": "audio/1527c494dc287b.mp3",
    "text": "그럼 토요일에 같이 등산 갈까요?",
-   "where": "t19 t19d1"
+   "where": "t19 t19d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/1ae9296d2b3521.mp3",
    "text": "좋아요! 어디로 갈까요?",
-   "where": "t19 t19d1"
+   "where": "t19 t19d1",
+   "speaker": "me"
   },
   {
    "file": "audio/0eceb982bc530d.mp3",
    "text": "북한산이 어때요? 가을에는 정말 예뻐요.",
-   "where": "t19 t19d1"
+   "where": "t19 t19d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/10953f05461b94.mp3",
    "text": "아침 아홉 시에 지하철역에서 만납시다.",
-   "where": "t19 t19d1"
+   "where": "t19 t19d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/1c1d048357074b.mp3",
    "text": "네. 등산한 후에 뭐 할까요?",
-   "where": "t19 t19d1"
+   "where": "t19 t19d1",
+   "speaker": "me"
   },
   {
    "file": "audio/049f0458f4ca79.mp3",
    "text": "맛집에 점심 먹으러 갑시다.",
-   "where": "t19 t19d1"
+   "where": "t19 t19d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/1d519e04a00af1.mp3",
    "text": "좋아요. 그럼 토요일에 봐요!",
-   "where": "t19 t19d1"
+   "where": "t19 t19d1",
+   "speaker": "me"
   },
   {
    "file": "audio/1b8451f918b8a3.mp3",
    "text": "오늘 저녁에 시간 있어요? 같이 영화 보러 갈까요?",
-   "where": "t19 t19d2"
+   "where": "t19 t19d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/17a267b58b4a98.mp3",
    "text": "미안해요. 오늘은 약속이 있어요.",
-   "where": "t19 t19d2"
+   "where": "t19 t19d2",
+   "speaker": "me"
   },
   {
    "file": "audio/08412f2a74d41e.mp3",
    "text": "아쉬워요. 그럼 내일은 어때요?",
-   "where": "t19 t19d2"
+   "where": "t19 t19d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/0ad667d3df3ff3.mp3",
    "text": "내일은 괜찮아요. 무슨 영화를 볼까요?",
-   "where": "t19 t19d2"
+   "where": "t19 t19d2",
+   "speaker": "me"
   },
   {
    "file": "audio/163dcf842e267f.mp3",
    "text": "한국 영화가 어때요? 요즘 한국 영화가 재미있어요.",
-   "where": "t19 t19d2"
+   "where": "t19 t19d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/01be0a5da18558.mp3",
    "text": "좋아요. 제가 표를 예매할게요.",
-   "where": "t19 t19d2"
+   "where": "t19 t19d2",
+   "speaker": "me"
   },
   {
-   "file": "audio/13cb0383d3032a.mp3",
-   "text": "감사합니다. 영화 본 후에 치킨 먹으러 가요.",
-   "where": "t19 t19d2"
+   "file": "audio/1190ad7fb29893.mp3",
+   "text": "고마워요. 영화를 본 후에 치킨 먹으러 가요.",
+   "where": "t19 t19d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/025aedd218e718.mp3",
    "text": "물론이죠! 몇 시에 만날까요?",
-   "where": "t19 t19d2"
+   "where": "t19 t19d2",
+   "speaker": "me"
   },
   {
    "file": "audio/0eb729c5382fcc.mp3",
    "text": "일곱 시에 영화관 앞에서 만납시다.",
-   "where": "t19 t19d2"
+   "where": "t19 t19d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/091e19d5ea489f.mp3",
@@ -19137,7 +19465,8 @@
   {
    "file": "audio/071f6a19ff163e.mp3",
    "text": "형제가 있어요?",
-   "where": "t20"
+   "where": "t20",
+   "speaker": "partner"
   },
   {
    "file": "audio/07da58102aac3f.mp3",
@@ -19357,7 +19686,8 @@
   {
    "file": "audio/0f89ae7341793c.mp3",
    "text": "스물여덟 살이에요.",
-   "where": "t20"
+   "where": "t20",
+   "speaker": "me"
   },
   {
    "file": "audio/141a9eef396372.mp3",
@@ -19487,82 +19817,98 @@
   {
    "file": "audio/0c663bf2be7325.mp3",
    "text": "이거 가족사진이에요?",
-   "where": "t20 t20d1"
+   "where": "t20 t20d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/0afbaea08be7b7.mp3",
    "text": "네, 우리 가족이에요. 부모님하고 누나, 그리고 저예요.",
-   "where": "t20 t20d1"
+   "where": "t20 t20d1",
+   "speaker": "me"
   },
   {
    "file": "audio/0f822cb985bee5.mp3",
    "text": "안경을 쓴 분이 아버지세요?",
-   "where": "t20 t20d1"
+   "where": "t20 t20d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/17fc60f30f0c3f.mp3",
    "text": "네, 맞아요. 저는 아버지를 많이 닮았어요.",
-   "where": "t20 t20d1"
+   "where": "t20 t20d1",
+   "speaker": "me"
   },
   {
-   "file": "audio/10e4f9e0145ed7.mp3",
-   "text": "키가 큰 여자는 누구예요?",
-   "where": "t20 t20d1"
+   "file": "audio/14897bd7bb0f97.mp3",
+   "text": "키가 큰 분은 누구세요?",
+   "where": "t20 t20d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/0c7d462293a793.mp3",
    "text": "우리 누나예요. 활발하고 착한 사람이에요.",
-   "where": "t20 t20d1"
+   "where": "t20 t20d1",
+   "speaker": "me"
   },
   {
    "file": "audio/05b4ce7b032ecc.mp3",
    "text": "어머니는 어떤 분이세요?",
-   "where": "t20 t20d1"
+   "where": "t20 t20d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/1ead358c512cf4.mp3",
    "text": "조용하고 친절한 분이세요. 요리도 잘하세요.",
-   "where": "t20 t20d1"
+   "where": "t20 t20d1",
+   "speaker": "me"
   },
   {
    "file": "audio/1ebefeccbb9399.mp3",
    "text": "어서 오세요. 민수 친구세요?",
-   "where": "t20 t20d2"
+   "where": "t20 t20d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/0572c08b79c137.mp3",
    "text": "네, 안녕하세요. 민수하고 같이 일하는 사샤예요.",
-   "where": "t20 t20d2"
+   "where": "t20 t20d2",
+   "speaker": "me"
   },
   {
    "file": "audio/049ebab2adf712.mp3",
    "text": "반가워요. 나이가 어떻게 돼요?",
-   "where": "t20 t20d2"
+   "where": "t20 t20d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/09478f9a9ddce0.mp3",
    "text": "부모님은 어디에 계세요?",
-   "where": "t20 t20d2"
+   "where": "t20 t20d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/1165e0618d1d37.mp3",
    "text": "러시아에 계세요. 두 분 다 건강하세요.",
-   "where": "t20 t20d2"
+   "where": "t20 t20d2",
+   "speaker": "me"
   },
   {
    "file": "audio/04236de31f942e.mp3",
    "text": "네, 누나가 한 명 있어요.",
-   "where": "t20 t20d2"
+   "where": "t20 t20d2",
+   "speaker": "me"
   },
   {
    "file": "audio/0146000bc955a7.mp3",
    "text": "많이 드세요. 한국 음식을 좋아해요?",
-   "where": "t20 t20d2"
+   "where": "t20 t20d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/1efa887e864ec0.mp3",
    "text": "네, 정말 맛있어요. 잘 먹겠습니다!",
-   "where": "t20 t20d2"
+   "where": "t20 t20d2",
+   "speaker": "me"
   },
   {
    "file": "audio/12a30d50acf034.mp3",
@@ -20262,82 +20608,98 @@
   {
    "file": "audio/141709a0581177.mp3",
    "text": "사샤야, 지금 뭐 해?",
-   "where": "t21 t21d1"
+   "where": "t21 t21d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/1372dd01735321.mp3",
    "text": "그냥 집에 있어. 왜?",
-   "where": "t21 t21d1"
+   "where": "t21 t21d1",
+   "speaker": "me"
   },
   {
    "file": "audio/07ec6ea2e958a8.mp3",
    "text": "나 지금 홍대야. 너도 와!",
-   "where": "t21 t21d1"
+   "where": "t21 t21d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/08675e95afbfaf.mp3",
    "text": "진짜? 누구하고 있어?",
-   "where": "t21 t21d1"
+   "where": "t21 t21d1",
+   "speaker": "me"
   },
   {
    "file": "audio/16c0272294de17.mp3",
    "text": "회사 친구하고 있어. 같이 밥 먹자!",
-   "where": "t21 t21d1"
+   "where": "t21 t21d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/0e90b6762ede1d.mp3",
    "text": "그래, 갈게. 어디야?",
-   "where": "t21 t21d1"
+   "where": "t21 t21d1",
+   "speaker": "me"
   },
   {
    "file": "audio/0c72570326c9ed.mp3",
    "text": "지도 보낼게. 빨리 와!",
-   "where": "t21 t21d1"
+   "where": "t21 t21d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/17a8f3e089c252.mp3",
    "text": "응, 삼십 분 후에 봐.",
-   "where": "t21 t21d1"
+   "where": "t21 t21d1",
+   "speaker": "me"
   },
   {
    "file": "audio/113ab2a60bd77a.mp3",
    "text": "사샤 씨는 몇 살이에요?",
-   "where": "t21 t21d2"
+   "where": "t21 t21d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/065c5f1ed8e8b8.mp3",
    "text": "스물여덟 살이에요. 지호 씨는요?",
-   "where": "t21 t21d2"
+   "where": "t21 t21d2",
+   "speaker": "me"
   },
   {
    "file": "audio/1e47bec1bbd693.mp3",
    "text": "진짜요? 저도 스물여덟이에요. 우리 동갑이네요!",
-   "where": "t21 t21d2"
+   "where": "t21 t21d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/09e3964ab09182.mp3",
    "text": "대박! 그럼 말 편하게 해도 돼요?",
-   "where": "t21 t21d2"
+   "where": "t21 t21d2",
+   "speaker": "me"
   },
   {
    "file": "audio/19fa4815bccc13.mp3",
    "text": "그래, 우리 반말 하자.",
-   "where": "t21 t21d2"
+   "where": "t21 t21d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/11924180cd0c79.mp3",
    "text": "좋아. 근데 아직 반말이 좀 어려워.",
-   "where": "t21 t21d2"
+   "where": "t21 t21d2",
+   "speaker": "me"
   },
   {
    "file": "audio/1080a7f419606b.mp3",
    "text": "걱정하지 마. 내가 도와줄게.",
-   "where": "t21 t21d2"
+   "where": "t21 t21d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/1c918eb2607e62.mp3",
    "text": "고마워. 이따가 카톡 할게.",
-   "where": "t21 t21d2"
+   "where": "t21 t21d2",
+   "speaker": "me"
   },
   {
    "file": "audio/10fe02e93a28b9.mp3",
@@ -20392,11 +20754,6 @@
   {
    "file": "audio/0e2ae67d2b4d34.mp3",
    "text": "아까 메시지 보냈어",
-   "where": "t21s6"
-  },
-  {
-   "file": "audio/0294e8a0e20770.mp3",
-   "text": "이따가 только про сегодня, 나중에 про любое «потом»",
    "where": "t21s6"
   },
   {
@@ -20555,11 +20912,6 @@
    "where": "t21s16"
   },
   {
-   "file": "audio/1de8af6c02e108.mp3",
-   "text": "На «вы»: 이거 얼마예요?",
-   "where": "t21s16"
-  },
-  {
    "file": "audio/12a6a2b6c0ac79.mp3",
    "text": "우리 말 편하게 할까요?",
    "where": "t21s16"
@@ -20662,7 +21014,8 @@
   {
    "file": "audio/0540ae53b815c4.mp3",
    "text": "새해 복 많이 받으세요!",
-   "where": "t22"
+   "where": "t22",
+   "speaker": "me"
   },
   {
    "file": "audio/12056c57fe2337.mp3",
@@ -21092,97 +21445,116 @@
   {
    "file": "audio/0554afcf778d53.mp3",
    "text": "추석 연휴에 뭐 할 거예요?",
-   "where": "t22 t22d1"
+   "where": "t22 t22d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/0229785fca72fc.mp3",
    "text": "아직 계획이 없어요. 민지 씨는 고향에 가요?",
-   "where": "t22 t22d1"
+   "where": "t22 t22d1",
+   "speaker": "me"
   },
   {
    "file": "audio/164dca5bcd7252.mp3",
    "text": "네, 부산에 가요. 명절이라서 가족이 다 모여요.",
-   "where": "t22 t22d1"
+   "where": "t22 t22d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/0a391c2e3d66b9.mp3",
    "text": "길이 많이 막혀요?",
-   "where": "t22 t22d1"
+   "where": "t22 t22d1",
+   "speaker": "me"
   },
   {
    "file": "audio/057a41e287116c.mp3",
    "text": "네, 길이 막혀서 기차로 가요. 표를 미리 샀어요.",
-   "where": "t22 t22d1"
+   "where": "t22 t22d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/067798fe42ac70.mp3",
    "text": "추석에는 뭐 먹어요?",
-   "where": "t22 t22d1"
+   "where": "t22 t22d1",
+   "speaker": "me"
   },
   {
    "file": "audio/18b42475313446.mp3",
    "text": "송편을 만들어서 먹어요. 먹어 봤어요?",
-   "where": "t22 t22d1"
+   "where": "t22 t22d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/1897ac30e236da.mp3",
    "text": "아직 못 먹어 봤어요. 먹어 보고 싶어요.",
-   "where": "t22 t22d1"
+   "where": "t22 t22d1",
+   "speaker": "me"
   },
   {
    "file": "audio/06e2567602ec55.mp3",
    "text": "그럼 연휴 후에 좀 가져올게요.",
-   "where": "t22 t22d1"
+   "where": "t22 t22d1",
+   "speaker": "partner"
   },
   {
    "file": "audio/12ed5e9c383e0a.mp3",
    "text": "와, 감사합니다! 잘 다녀오세요.",
-   "where": "t22 t22d1"
+   "where": "t22 t22d1",
+   "speaker": "me"
   },
   {
    "file": "audio/062c49181facaa.mp3",
    "text": "사샤 씨도 새해 복 많이 받아요. 떡국 먹었어요?",
-   "where": "t22 t22d2"
+   "where": "t22 t22d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/074532f9196eeb.mp3",
    "text": "아니요, 아직 안 먹었어요.",
-   "where": "t22 t22d2"
+   "where": "t22 t22d2",
+   "speaker": "me"
   },
   {
    "file": "audio/192c54aac11cf2.mp3",
    "text": "설날에는 떡국을 먹어야 돼요. 많이 드세요.",
-   "where": "t22 t22d2"
+   "where": "t22 t22d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/170f74674c888c.mp3",
    "text": "잘 먹겠습니다. 정말 맛있어요!",
-   "where": "t22 t22d2"
+   "where": "t22 t22d2",
+   "speaker": "me"
   },
   {
    "file": "audio/0842b01d62acc9.mp3",
    "text": "한국 설날은 처음이에요?",
-   "where": "t22 t22d2"
+   "where": "t22 t22d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/12371ec74735bc.mp3",
    "text": "네, 처음이에요. 한복도 처음 입어 봤어요.",
-   "where": "t22 t22d2"
+   "where": "t22 t22d2",
+   "speaker": "me"
   },
   {
    "file": "audio/0cf939cfbb94d6.mp3",
    "text": "가족이 보고 싶어요?",
-   "where": "t22 t22d2"
+   "where": "t22 t22d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/087192d59b86b1.mp3",
    "text": "네, 멀리 있기 때문에 자주 못 만나요. 그래서 조금 외로워요.",
-   "where": "t22 t22d2"
+   "where": "t22 t22d2",
+   "speaker": "me"
   },
   {
    "file": "audio/1722ee54b5c9b7.mp3",
    "text": "오늘은 우리 가족하고 같이 놀아요. 올해도 건강하세요!",
-   "where": "t22 t22d2"
+   "where": "t22 t22d2",
+   "speaker": "partner"
   },
   {
    "file": "audio/1f788947008a22.mp3",

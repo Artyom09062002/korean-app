@@ -1,13 +1,15 @@
 import { hashText, normalizeText } from './hash';
 
 /**
- * Озвучка. Если для фразы есть готовый файл audio/<хеш>.mp3 (их делает OpenAI на следующем этапе),
+ * Озвучка. Если для фразы есть готовый файл audio/<хеш>.mp3,
  * играет файл. Иначе говорит встроенным корейским голосом устройства.
  */
 let fileIndex: Set<string> | null = null;
 let voice: SpeechSynthesisVoice | null = null;
 let current: HTMLAudioElement | null = null;
 let userRate = 1;
+let finishScene: (() => void) | null = null;
+let currentUtterance: SpeechSynthesisUtterance | null = null;
 
 const SYNTH_RATE: Record<string, number> = { '1': 0.9, '0.75': 0.7, '0.5': 0.5 };
 
@@ -52,7 +54,20 @@ export function voiceInfo(): { supported: boolean; name: string | null } {
 }
 
 export function stopSpeaking(): void {
-  current?.pause();
+  finishScene?.();
+  stopClip();
+}
+
+function stopClip(): void {
+  if (currentUtterance) {
+    currentUtterance.onend = currentUtterance.onerror = null;
+    currentUtterance = null;
+  }
+  if (current) {
+    current.onended = null;
+    current.onerror = null;
+    current.pause();
+  }
   current = null;
   if (typeof speechSynthesis !== 'undefined') speechSynthesis.cancel();
 }
@@ -67,29 +82,43 @@ function synth(text: string, rate: number, onEnd?: () => void): void {
   voice = voice ?? pickVoice();
   if (voice) u.voice = voice;
   u.rate = SYNTH_RATE[String(rate)] ?? 0.9;
-  if (onEnd) {
-    u.onend = onEnd;
-    u.onerror = onEnd;
-  }
+  currentUtterance = u;
+  u.onend = u.onerror = () => {
+    if (currentUtterance !== u) return;
+    currentUtterance = null;
+    onEnd?.();
+  };
   speechSynthesis.speak(u);
 }
 
 /** Произнести корейский текст. rate: 1, 0.75 или 0.5; по умолчанию скорость из настроек */
 export function speak(text: string, rate?: number, onEnd?: () => void): void {
+  finishScene?.();
+  playClip(text,rate,onEnd);
+}
+
+function playClip(text: string, rate?: number, onEnd?: () => void): void {
   const clean = normalizeText(text);
   if (!clean) {
     onEnd?.();
     return;
   }
   const r = rate ?? userRate;
-  stopSpeaking();
+  stopClip();
   const hash = hashText(clean);
   if (fileIndex?.has(hash)) {
     const audio = new Audio(`audio/${hash}.mp3`);
     audio.playbackRate = r;
     current = audio;
     if (onEnd) audio.onended = onEnd;
-    audio.play().catch(() => synth(clean, r, onEnd));
+    const fallback = () => {
+      if (current !== audio) return;
+      current = null;
+      audio.onended = audio.onerror = null;
+      synth(clean, r, onEnd);
+    };
+    audio.onerror = fallback;
+    audio.play().catch(fallback);
     return;
   }
   synth(clean, r, onEnd);
@@ -97,19 +126,25 @@ export function speak(text: string, rate?: number, onEnd?: () => void): void {
 
 /** Произнести реплики по очереди; возвращает функцию остановки */
 export function speakAll(lines: string[], onLine?: (i: number) => void, onDone?: () => void): () => void {
-  let stopped = false;
+  stopSpeaking();
+  let timer: number | undefined;
+  const finish = () => {
+    if (finishScene !== finish) return;
+    finishScene = null;
+    window.clearTimeout(timer);
+    onDone?.();
+  };
+  finishScene = finish;
   const step = (i: number) => {
-    if (stopped) return;
-    if (i >= lines.length) {
-      onDone?.();
-      return;
-    }
+    if (finishScene !== finish) return;
+    if (i >= lines.length) return finish();
     onLine?.(i);
-    speak(lines[i], undefined, () => window.setTimeout(() => step(i + 1), 350));
+    playClip(lines[i], undefined, () => {
+      timer = window.setTimeout(() => step(i + 1), 350);
+    });
   };
   step(0);
   return () => {
-    stopped = true;
-    stopSpeaking();
+    if (finishScene === finish) stopSpeaking();
   };
 }

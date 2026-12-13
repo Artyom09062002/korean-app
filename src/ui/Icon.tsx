@@ -5,6 +5,7 @@ const PATHS: Record<string, string[]> = {
   phrases: ['M5 4h10a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z', 'M9 9h5M9 13h5'],
   topik: ['M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z'],
   close: ['M6 6l12 12M18 6L6 18'],
+  mic: ['M9 5a3 3 0 0 1 6 0v6a3 3 0 1 1-6 0z', 'M5 10v1a7 7 0 0 0 14 0v-1M12 18v4M9 22h6'],
   speaker: ['M4 10v4h4l5 4V6L8 10z', 'M16 9a4 4 0 0 1 0 6'],
   play: ['M8 5l11 7-11 7z'],
   stop: ['M7 7h10v10H7z'],

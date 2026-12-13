@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import { Pronounce } from './Practice';
 import { speak, speakAll, stopSpeaking } from '../audio';
-import { getDialogue, getGrammar, WORDS } from '../content';
+import { getDialogue, getGrammar, HANGUL_LESSONS, WORDS } from '../content';
 import { shuffle } from '../engine';
 import { sfx } from '../sfx';
 import type { Grammar, Item } from '../types';
@@ -104,6 +105,7 @@ export function WordView({ item, onDone, autoplay }: { item: Extract<Item, { k: 
       <div className="word-actions">
         <SpeakButton text={w.ko} variant="big" />
         <SlowButton text={w.ko} />
+        <Pronounce text={w.ko} />
       </div>
       {w.ex && (
         <div className="example">
@@ -111,7 +113,7 @@ export function WordView({ item, onDone, autoplay }: { item: Extract<Item, { k: 
             <div className="ko">{w.ex[0]}</div>
             <div className="ru">{w.ex[1]}</div>
           </div>
-          <SpeakButton text={w.ex[0]} label="Слушать пример" />
+          <div className="col"><SpeakButton text={w.ex[0]} label="Слушать пример" /><Pronounce text={w.ex[0]}/></div>
         </div>
       )}
       {w.note && <div className="note">{w.note}</div>}
@@ -153,7 +155,7 @@ export function GrammarView({ item, onDone }: { item: Extract<Item, { k: 'gramma
             <div className="ko">{ko}</div>
             <div className="ru">{ru}</div>
           </div>
-          <SpeakButton text={ko} label="Слушать пример" />
+          <div className="col"><SpeakButton text={ko} label="Слушать пример" /><Pronounce text={ko}/></div>
         </div>
       ))}
       {g.mistakes?.map((m) => (
@@ -225,7 +227,10 @@ export function DialogueView({ item, onDone }: { item: Extract<Item, { k: 'dialo
             <div className={`bubble ${playing === i ? 'playing' : ''}`}>
               <div className="row" style={{ gap: 8 }}>
                 <div className="ko grow">{line.ko}</div>
-                <SpeakButton text={line.ko} label="Слушать реплику" />
+                <div className="col">
+                  <SpeakButton text={line.ko} label="Слушать реплику" />
+                  {me && playing < 0 && <Pronounce text={line.ko}/>}
+                </div>
               </div>
               {showRu && <div className="ru">{line.ru}</div>}
             </div>
@@ -240,11 +245,13 @@ export function DialogueView({ item, onDone }: { item: Extract<Item, { k: 'dialo
 
 type ChoiceItem = Extract<Item, { k: 'choice' }>;
 
+const letterAudio = new Map(HANGUL_LESSONS.flatMap(l=>l.letters.map(x=>[x.ch,x.say] as const)));
 function correctAudio(item: ChoiceItem): string | undefined {
   const answer = item.options[item.answer];
   if (item.stem.s === 'gap') return item.stem.q.replace(/_+/, answer);
-  if (item.koOptions) return answer;
-  if (item.stem.s === 'ko' || item.stem.s === 'listen') return item.stem.ko;
+  if (item.stem.s === 'listen') return item.stem.ko;
+  if (item.koOptions) return letterAudio.get(answer) ?? answer;
+  if (item.stem.s === 'ko') return letterAudio.get(item.stem.ko) ?? item.stem.ko;
   if (item.stem.s === 'chat') return item.stem.said;
   return undefined;
 }
@@ -256,7 +263,7 @@ function StemView({ item, checked }: { item: ChoiceItem; checked: boolean }) {
     return (
       <div className="stem-ko">
         <div className={`ko ${stem.ko.length > 7 ? 'long' : ''}`}>{stem.ko}</div>
-        {(!stem.mute || checked) && <SpeakButton text={stem.ko} variant="big" />}
+        {(!stem.mute || checked) && <SpeakButton text={letterAudio.get(stem.ko) ?? stem.ko} variant="big" />}
       </div>
     );
   }

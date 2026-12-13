@@ -1,4 +1,4 @@
-import { shuffle, type Rnd } from './engine';
+import { distinctMeaning, shuffle, type Rnd } from './engine';
 import type { Word } from './types';
 
 /** Вопросы для мини-игр. Чистые функции: слова приходят снаружи, случайность подменяется в тестах. */
@@ -29,7 +29,7 @@ export function makeQuiz(pool: readonly Word[], mode: 'ru' | 'ko', rnd: Rnd = Ma
   const wrong: string[] = [];
   for (const w of shuffle(pool, rnd)) {
     if (wrong.length === 3) break;
-    if (w.ko === target.ko || seen.has(face(w))) continue;
+    if (w.ko === target.ko || seen.has(face(w)) || (mode === 'ru' && !distinctMeaning(w.ko, target.ko))) continue;
     seen.add(face(w));
     wrong.push(face(w));
   }
@@ -43,7 +43,7 @@ export function makePairs(pool: readonly Word[], n: number, rnd: Rnd = Math.rand
   const seen = new Set<string>();
   for (const w of shuffle(pool, rnd)) {
     if (out.length === n) break;
-    if (seen.has(w.ru)) continue;
+    if (seen.has(w.ru) || out.some(([ko]) => !distinctMeaning(ko, w.ko))) continue;
     seen.add(w.ru);
     out.push([w.ko, w.ru]);
   }

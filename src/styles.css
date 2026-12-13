@@ -339,3 +339,49 @@ textarea.input { padding: 12px 14px; min-height: 96px; resize: vertical; }
   .stars.pop svg.on, .combo, .levelup, .unlocked, .shake { animation: none; }
 }
 .seg.four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+
+/* Голосовые упражнения и небольшие экраны */
+.ko, .pair, .option, .tile, .chip, .message { overflow-wrap: anywhere; min-width: 0; }
+.picture .art { object-fit: contain; background: #edf2f8; }
+.learn-body > .art, .scene-pick .art, .practice > .art { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: contain; border-radius: 20px; }
+.learn-foot .feedback { max-height: 34dvh; overflow: auto; }
+.step-row.tap { min-height: 46px; }
+.switch::before { content: ""; position:absolute; inset: -6px 0; }
+.switch-row { min-height: 44px; }
+.sheet { overscroll-behavior: contain; }
+.sheet > * { flex: none; }
+.show-big { overflow-y: auto; }
+.show-big .ko { font-size: clamp(28px, 10vw, 44px); }
+.app > .scrim { z-index: 7; }
+.spoken { font-size: 23px; line-height: 1.4; font-weight: 750; display: block; }
+.seg button { min-width: 0; padding: 2px; font-size: clamp(12px,3.5vw,16px); }
+.btn:active:not(:disabled),.icon-btn:active:not(:disabled),.scene-pick:active { filter: brightness(.93); }
+.practice { padding-bottom: calc(24px + var(--safe-bottom)); gap: 12px; }
+.key-label, .voice-pad { font-size: 15px; font-weight: 700; }
+.voice-pad { gap: 10px; }
+.voice-pad .sub { font-weight: 500; }
+.voice-pad .recording { background: var(--red); }
+.scene-pick { text-align: left; border: 0; padding: 10px; width:100%; }
+.scene-pick:disabled { opacity: .7; }
+.scene-pick .row { padding: 0 6px 6px; }
+.speech-match { background: var(--ground); gap: 6px; padding: 12px; }
+.speech-match .ko { font-size: 19px; }
+.differences { display: flex; gap: 2px; flex-wrap: wrap; }
+.differences span { padding: 2px; border-radius: 4px; }
+.expected { color: var(--green); background: var(--green-soft); font-weight: 800; }
+.heard { color: var(--red); background: var(--red-soft); font-weight: 800; text-decoration: underline; }
+.message { padding: 12px 16px; border-radius: 4px 20px 20px; background: #fff; width: 91%; line-height: 1.45; }
+.message.user { background: var(--primary-soft); align-self: flex-end; border-radius: 20px 4px 20px 20px; }
+.message .ko { font-size: 20px; font-weight: 700; }
+.practice summary { min-height: 44px; padding: 10px 0; cursor: pointer; font-weight: 750; color: var(--primary-ink); }
+.correction { color: var(--ink-2); border-bottom: 1px solid var(--line); padding-bottom: 10px; margin-bottom: 6px; }
+@media (max-width: 370px) {
+  .screen,.learn-body,.learn-foot { padding-inline: 12px; }
+  .tab { font-size: 10px; }
+  .card { padding: 14px; }
+  .word-actions, .flash .row, .show-big > .row { flex-wrap: wrap; }
+  .stem-listen { flex-wrap: wrap; }
+  .stem-listen .ko { flex-basis: 100%; }
+  .word-ko { font-size: 38px; }
+  .step-row .stars { gap: 0; }
+}

@@ -1,3 +1,4 @@
+import './restore-images.mjs';
 // Собирает списки готовых картинок и озвучки.
 // Запуск: node scripts/index-media.mjs → public/img/index.json и public/audio/index.json
 // Приложение показывает картинку и играет mp3 только для имён из этих списков.
