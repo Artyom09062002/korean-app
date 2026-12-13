@@ -1833,6 +1833,54 @@
    "ru": "обмен валюты",
    "unit": "t13",
    "prompt": "A currency exchange counter with a board of exchange rates. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/04c08883b13c08.webp",
+   "size": "1024x1024",
+   "ko": "택배",
+   "ru": "курьерская доставка, посылка",
+   "unit": "t14",
+   "prompt": "A delivery courier carrying a cardboard parcel to an apartment door. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1357f2f3b9d8b8.webp",
+   "size": "1024x1024",
+   "ko": "상자",
+   "ru": "коробка",
+   "unit": "t14",
+   "prompt": "A plain cardboard box sealed with tape. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0d20ff2ca02ae3.webp",
+   "size": "1024x1024",
+   "ko": "편지",
+   "ru": "письмо",
+   "unit": "t14",
+   "prompt": "A sealed paper envelope with a stamp. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/19bc68b2f32a62.webp",
+   "size": "1024x1024",
+   "ko": "경비실",
+   "ru": "комната охраны, консьерж",
+   "unit": "t14",
+   "prompt": "A small security office booth at the entrance of a Korean apartment complex. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/032e28edb5cf04.webp",
+   "size": "1024x1024",
+   "ko": "택배함",
+   "ru": "постамат, ящик для посылок",
+   "unit": "t14",
+   "prompt": "A wall of metal parcel lockers with a keypad in an apartment lobby. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/102683813026c6.webp",
+   "size": "1024x1024",
+   "ko": "배달",
+   "ru": "доставка еды",
+   "unit": "t14",
+   "prompt": "A delivery rider on a scooter with an insulated food box. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   }
  ],
  "scenes": [
@@ -2043,6 +2091,22 @@
    "title": "Перевод за границу",
    "unit": "t13",
    "prompt": "A bank clerk explaining an overseas remittance form to a foreign customer at a counter with a currency board behind. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/scene-t14d1.webp",
+   "size": "1536x1024",
+   "dialogue": "t14d1",
+   "title": "Курьер звонит",
+   "unit": "t14",
+   "prompt": "A delivery courier standing at an apartment door with a parcel, talking on the phone. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/scene-t14d2.webp",
+   "size": "1536x1024",
+   "dialogue": "t14d2",
+   "title": "Заказ не привезли",
+   "unit": "t14",
+   "prompt": "A hungry person at home on the phone looking at a food delivery app, an empty table in front. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   }
  ],
  "audio": [
@@ -11780,6 +11844,801 @@
    "file": "audio/1c126b15eead00.mp3",
    "text": "인터넷 뱅킹을 신청하려고 해요",
    "where": "t13 шпаргалка"
+  },
+  {
+   "file": "audio/04c08883b13c08.mp3",
+   "text": "택배",
+   "where": "t14"
+  },
+  {
+   "file": "audio/05841084e4cea4.mp3",
+   "text": "택배가 왔어요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/1357f2f3b9d8b8.mp3",
+   "text": "상자",
+   "where": "t14"
+  },
+  {
+   "file": "audio/1d50a29a17e83e.mp3",
+   "text": "상자가 두 개 있어요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/12566d4d721701.mp3",
+   "text": "소포",
+   "where": "t14"
+  },
+  {
+   "file": "audio/1f055c332b5d51.mp3",
+   "text": "러시아로 소포를 보내려고 해요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/0d20ff2ca02ae3.mp3",
+   "text": "편지",
+   "where": "t14"
+  },
+  {
+   "file": "audio/085e1d0b3bc61e.mp3",
+   "text": "편지를 보내요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/18d4d7bf4283e1.mp3",
+   "text": "물건",
+   "where": "t14"
+  },
+  {
+   "file": "audio/1d9e010887e33a.mp3",
+   "text": "물건이 안 왔어요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/141eb8f682268f.mp3",
+   "text": "무게",
+   "where": "t14"
+  },
+  {
+   "file": "audio/0051f5445d50af.mp3",
+   "text": "무게가 얼마예요?",
+   "where": "t14"
+  },
+  {
+   "file": "audio/0b390b8a3c62bc.mp3",
+   "text": "받는 사람",
+   "where": "t14"
+  },
+  {
+   "file": "audio/186d07ec7f5dfe.mp3",
+   "text": "받는 사람 이름을 써 주세요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/08dac6c2d0d750.mp3",
+   "text": "보내는 사람",
+   "where": "t14"
+  },
+  {
+   "file": "audio/133fe249f15a9a.mp3",
+   "text": "보내는 사람 주소도 써야 돼요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/05a41e0e4c7760.mp3",
+   "text": "우편번호",
+   "where": "t14"
+  },
+  {
+   "file": "audio/1db80ebea44e28.mp3",
+   "text": "우편번호가 뭐예요?",
+   "where": "t14"
+  },
+  {
+   "file": "audio/151a30789469b3.mp3",
+   "text": "국제",
+   "where": "t14"
+  },
+  {
+   "file": "audio/1132f706e94963.mp3",
+   "text": "국제 택배를 보내고 싶어요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/1125decf3c89da.mp3",
+   "text": "배송",
+   "where": "t14"
+  },
+  {
+   "file": "audio/1a3c8f3958d58b.mp3",
+   "text": "배송이 빨라요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/0e7c86e684ceda.mp3",
+   "text": "배송비",
+   "where": "t14"
+  },
+  {
+   "file": "audio/004b6cee19f9d1.mp3",
+   "text": "배송비가 삼천 원이에요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/1b9e1e7362f09b.mp3",
+   "text": "놓아 주세요",
+   "where": "t14"
+  },
+  {
+   "file": "audio/0d947e30f60263.mp3",
+   "text": "문 앞에 놓아 주세요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/032fce5652e82b.mp3",
+   "text": "맡겨 주세요",
+   "where": "t14"
+  },
+  {
+   "file": "audio/11ca506c395ef6.mp3",
+   "text": "경비실에 맡겨 주세요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/19bc68b2f32a62.mp3",
+   "text": "경비실",
+   "where": "t14"
+  },
+  {
+   "file": "audio/0c5398400756bb.mp3",
+   "text": "택배가 경비실에 있어요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/032e28edb5cf04.mp3",
+   "text": "택배함",
+   "where": "t14"
+  },
+  {
+   "file": "audio/0ff4dcce9a078a.mp3",
+   "text": "택배함에 넣어 주세요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/12b22a92ad32cf.mp3",
+   "text": "벨",
+   "where": "t14"
+  },
+  {
+   "file": "audio/07510b3423578d.mp3",
+   "text": "벨을 눌러 주세요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/0585cbd5277131.mp3",
+   "text": "직접",
+   "where": "t14"
+  },
+  {
+   "file": "audio/04074a9e3c4f7d.mp3",
+   "text": "직접 받을게요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/102683813026c6.mp3",
+   "text": "배달",
+   "where": "t14"
+  },
+  {
+   "file": "audio/19928839220dea.mp3",
+   "text": "배달 돼요?",
+   "where": "t14"
+  },
+  {
+   "file": "audio/0a842a3975a7be.mp3",
+   "text": "결제",
+   "where": "t14"
+  },
+  {
+   "file": "audio/058624f3f7b589.mp3",
+   "text": "카드로 결제할게요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/0b259947707249.mp3",
+   "text": "요청사항",
+   "where": "t14"
+  },
+  {
+   "file": "audio/0932df749591c2.mp3",
+   "text": "요청사항에 써 주세요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/003176fe8aeabe.mp3",
+   "text": "쿠폰",
+   "where": "t14"
+  },
+  {
+   "file": "audio/008dae60c4c93c.mp3",
+   "text": "쿠폰이 있어요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/14b091b4676eb8.mp3",
+   "text": "장바구니",
+   "where": "t14"
+  },
+  {
+   "file": "audio/0b5639f9869260.mp3",
+   "text": "장바구니에 넣었어요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/0da0dd1365b493.mp3",
+   "text": "배달비가 무료예요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/18338b5d9dcb79.mp3",
+   "text": "시켜요",
+   "where": "t14"
+  },
+  {
+   "file": "audio/11f513d6035f0f.mp3",
+   "text": "치킨을 시켰어요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/1a8783cfc42a57.mp3",
+   "text": "연락",
+   "where": "t14"
+  },
+  {
+   "file": "audio/00d6bfd8a179b5.mp3",
+   "text": "도착하면 연락 주세요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/13c6ac58e4237f.mp3",
+   "text": "급해요",
+   "where": "t14"
+  },
+  {
+   "file": "audio/12b95e903f579b.mp3",
+   "text": "조금 급해요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/066d0e849aa4e7.mp3",
+   "text": "무거워요",
+   "where": "t14"
+  },
+  {
+   "file": "audio/0f7421b6150cc6.mp3",
+   "text": "상자가 무거워요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/07462c82cbc01e.mp3",
+   "text": "가벼워요",
+   "where": "t14"
+  },
+  {
+   "file": "audio/006f88601b04c1.mp3",
+   "text": "이 소포는 가벼워요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/195b472cb791a0.mp3",
+   "text": "끝나요",
+   "where": "t14"
+  },
+  {
+   "file": "audio/1632f585141277.mp3",
+   "text": "일이 여섯 시에 끝나요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/18fb428534bbbc.mp3",
+   "text": "상품",
+   "where": "t14"
+  },
+  {
+   "file": "audio/18aa8f6cc29058.mp3",
+   "text": "이 상품은 품절이에요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/160915dd7c9757.mp3",
+   "text": "준비",
+   "where": "t14"
+  },
+  {
+   "file": "audio/1dfed383fa706d.mp3",
+   "text": "상품 준비 중이에요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/02b52e5b28a9eb.mp3",
+   "text": "출발",
+   "where": "t14"
+  },
+  {
+   "file": "audio/14d0c66e7c217a.mp3",
+   "text": "기사님이 출발했어요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/162951c6ed91ef.mp3",
+   "text": "완료",
+   "where": "t14"
+  },
+  {
+   "file": "audio/1cb27313305f18.mp3",
+   "text": "배송이 완료됐어요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/195d81452c2bf4.mp3",
+   "text": "예정",
+   "where": "t14"
+  },
+  {
+   "file": "audio/069be1e294a19e.mp3",
+   "text": "내일 도착 예정이에요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/0afc349659e4f5.mp3",
+   "text": "지연",
+   "where": "t14"
+  },
+  {
+   "file": "audio/06ce9835d3b4dc.mp3",
+   "text": "배송이 지연됐어요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/175c8fef5ccbad.mp3",
+   "text": "아직",
+   "where": "t14"
+  },
+  {
+   "file": "audio/009fb4ccc03f46.mp3",
+   "text": "아직 안 왔어요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/16b11a6012b006.mp3",
+   "text": "잘못",
+   "where": "t14"
+  },
+  {
+   "file": "audio/05628cdd3733d9.mp3",
+   "text": "음식이 잘못 왔어요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/1c90d8081384ba.mp3",
+   "text": "다른",
+   "where": "t14"
+  },
+  {
+   "file": "audio/044cf4a5a7ed69.mp3",
+   "text": "다른 물건이 왔어요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/12ecef3c1c41f8.mp3",
+   "text": "빠졌어요",
+   "where": "t14"
+  },
+  {
+   "file": "audio/1c74b45a09fa0a.mp3",
+   "text": "음료수가 빠졌어요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/1314d3540fa957.mp3",
+   "text": "반품",
+   "where": "t14"
+  },
+  {
+   "file": "audio/19810bb15c81f5.mp3",
+   "text": "반품하고 싶어요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/124abd54533002.mp3",
+   "text": "문의",
+   "where": "t14"
+  },
+  {
+   "file": "audio/17e1b6a9633d51.mp3",
+   "text": "문의는 고객센터로 해 주세요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/11652baecb9517.mp3",
+   "text": "집에 없으면 문 앞에 놓아 주세요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/013202e323af96.mp3",
+   "text": "시간이 있으면 같이 가요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/1269f0888064f0.mp3",
+   "text": "무거우면 경비실에 맡겨 주세요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/09fc9fa8cc8d25.mp3",
+   "text": "문 앞이나 경비실에 놓아 주세요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/0f82ba6a38a29f.mp3",
+   "text": "오늘이나 내일 도착해요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/1a5ee271eaeb55.mp3",
+   "text": "카드나 현금으로 결제할 수 있어요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/1a0aad23f5b74d.mp3",
+   "text": "토요일이나 일요일에 만나요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/1c51270ad25e1e.mp3",
+   "text": "지금 집에 없으니까 경비실에 맡겨 주세요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/04adea31359e69.mp3",
+   "text": "물건이 비싸니까 직접 받을게요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/0d87a344bf8b8c.mp3",
+   "text": "급하니까 빨리 보내 주세요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/0a47af7e344ac7.mp3",
+   "text": "시간이 없으니까 택시를 타요.",
+   "where": "t14"
+  },
+  {
+   "file": "audio/12418c79ca2d89.mp3",
+   "text": "여보세요? 택배입니다. 지금 집에 계세요?",
+   "where": "t14 t14d1"
+  },
+  {
+   "file": "audio/01ce6406b6b634.mp3",
+   "text": "아니요, 지금 회사에 있어요.",
+   "where": "t14 t14d1"
+  },
+  {
+   "file": "audio/0ed1303e20ad0d.mp3",
+   "text": "그럼 문 앞에 놓을게요.",
+   "where": "t14 t14d1"
+  },
+  {
+   "file": "audio/1683799dc6a3ed.mp3",
+   "text": "음, 물건이 비싸니까 경비실에 맡겨 주세요.",
+   "where": "t14 t14d1"
+  },
+  {
+   "file": "audio/064edb968e8887.mp3",
+   "text": "경비실에 사람이 없으면 어떻게 해요?",
+   "where": "t14 t14d1"
+  },
+  {
+   "file": "audio/02b178d1f631d1.mp3",
+   "text": "그럼 택배함에 넣어 주세요.",
+   "where": "t14 t14d1"
+  },
+  {
+   "file": "audio/0abc340cd22a47.mp3",
+   "text": "네, 택배함에 넣고 문자 보내 드릴게요.",
+   "where": "t14 t14d1"
+  },
+  {
+   "file": "audio/05d29d2c24ab3f.mp3",
+   "text": "네, 감사합니다. 수고하세요!",
+   "where": "t14 t14d1"
+  },
+  {
+   "file": "audio/1094729e5f9524.mp3",
+   "text": "여보세요? 한 시간 전에 치킨을 시켰어요. 아직 안 왔어요.",
+   "where": "t14 t14d2"
+  },
+  {
+   "file": "audio/09fac752441f33.mp3",
+   "text": "죄송합니다. 주소가 어떻게 되세요?",
+   "where": "t14 t14d2"
+  },
+  {
+   "file": "audio/1476777f15ff17.mp3",
+   "text": "행복아파트 101동 201호예요.",
+   "where": "t14 t14d2"
+  },
+  {
+   "file": "audio/06e868a4ab4841.mp3",
+   "text": "확인할게요. 아, 지금 출발했어요. 십 분쯤 걸려요.",
+   "where": "t14 t14d2"
+  },
+  {
+   "file": "audio/1e248a8e0e1356.mp3",
+   "text": "네. 도착하면 벨을 누르지 마세요. 아기가 자요.",
+   "where": "t14 t14d2"
+  },
+  {
+   "file": "audio/0c0c930394822b.mp3",
+   "text": "네, 문 앞에 놓고 문자 드릴게요.",
+   "where": "t14 t14d2"
+  },
+  {
+   "file": "audio/1814c97250e50c.mp3",
+   "text": "물건이 안 왔어요",
+   "where": "t14s2"
+  },
+  {
+   "file": "audio/00e834f14be2d9.mp3",
+   "text": "배송비가 얼마예요?",
+   "where": "t14s3"
+  },
+  {
+   "file": "audio/1268c8a7e6b361.mp3",
+   "text": "택배함에 넣어 주세요",
+   "where": "t14s4"
+  },
+  {
+   "file": "audio/121364377e0ffd.mp3",
+   "text": "도착하면",
+   "where": "t14s5"
+  },
+  {
+   "file": "audio/14e7c8f80d272b.mp3",
+   "text": "없으면",
+   "where": "t14s5"
+  },
+  {
+   "file": "audio/09e072137f4abb.mp3",
+   "text": "도착하면 벨을 눌러 주세요",
+   "where": "t14s5"
+  },
+  {
+   "file": "audio/05b796e437202c.mp3",
+   "text": "으면",
+   "where": "t14s5"
+  },
+  {
+   "file": "audio/0d45c9a51bf48c.mp3",
+   "text": "비싸면 안 사요.",
+   "where": "t14s5"
+  },
+  {
+   "file": "audio/159ff124a4b2b6.mp3",
+   "text": "집에 사람이 없으면 어떻게 해요?",
+   "where": "t14s5"
+  },
+  {
+   "file": "audio/0f69ef3262ee36.mp3",
+   "text": "어디로 보내세요?",
+   "where": "t14s6"
+  },
+  {
+   "file": "audio/143bfc86fc1e46.mp3",
+   "text": "안에 뭐가 있어요?",
+   "where": "t14s6"
+  },
+  {
+   "file": "audio/163848627ce137.mp3",
+   "text": "과자하고 차가 있어요.",
+   "where": "t14s6"
+  },
+  {
+   "file": "audio/0c311d98f2a760.mp3",
+   "text": "무게가 이 킬로예요.",
+   "where": "t14s6"
+  },
+  {
+   "file": "audio/079477dcbf8666.mp3",
+   "text": "배로 보내면 싸고, 비행기로 보내면 빨라요.",
+   "where": "t14s6"
+  },
+  {
+   "file": "audio/0cfb39da42d14b.mp3",
+   "text": "며칠 걸려요?",
+   "where": "t14s6"
+  },
+  {
+   "file": "audio/05b30266b1d50b.mp3",
+   "text": "일이 여섯 시에 끝나요",
+   "where": "t14s8"
+  },
+  {
+   "file": "audio/0fc371c8b2de8b.mp3",
+   "text": "집에 없으니까",
+   "where": "t14s9"
+  },
+  {
+   "file": "audio/05e4c12cfd70f1.mp3",
+   "text": "니까",
+   "where": "t14s9"
+  },
+  {
+   "file": "audio/1d79424e05ab49.mp3",
+   "text": "물건이 비싸니까 직접 받을게요",
+   "where": "t14s9"
+  },
+  {
+   "file": "audio/0ceeef863fc2d7.mp3",
+   "text": "지금 집에 계세요?",
+   "where": "t14s9"
+  },
+  {
+   "file": "audio/073719ce397443.mp3",
+   "text": "집에 없으니까 문 앞에 놓아 주세요.",
+   "where": "t14s9"
+  },
+  {
+   "file": "audio/1c84ac11e38719.mp3",
+   "text": "배송 완료",
+   "where": "t14s11"
+  },
+  {
+   "file": "audio/09443b6d6841f1.mp3",
+   "text": "기사님이 지금 출발했어요.",
+   "where": "t14s11"
+  },
+  {
+   "file": "audio/191b9a8ea3bb5a.mp3",
+   "text": "음료수가 빠졌어요",
+   "where": "t14s12"
+  },
+  {
+   "file": "audio/18e03e6f843893.mp3",
+   "text": "카드나 현금",
+   "where": "t14s13"
+  },
+  {
+   "file": "audio/1f6c8e075bda26.mp3",
+   "text": "이나",
+   "where": "t14s13"
+  },
+  {
+   "file": "audio/065b64c471bbfd.mp3",
+   "text": "문 앞이나 경비실에 놓아 주세요",
+   "where": "t14s13"
+  },
+  {
+   "file": "audio/1bf186c141e338.mp3",
+   "text": "월요일이나 화요일에",
+   "where": "t14s13"
+  },
+  {
+   "file": "audio/104a9f929a0e94.mp3",
+   "text": "택배입니다. 지금 집에 계세요?",
+   "where": "t14s15"
+  },
+  {
+   "file": "audio/1f5cac26779f38.mp3",
+   "text": "네, 집에 있어요. 직접 받을게요.",
+   "where": "t14s15"
+  },
+  {
+   "file": "audio/1eb73db4307d1b.mp3",
+   "text": "문 앞에 놓을게요.",
+   "where": "t14s15"
+  },
+  {
+   "file": "audio/045a100fa4a73d.mp3",
+   "text": "비싸니까 택배함에 넣어 주세요.",
+   "where": "t14s15"
+  },
+  {
+   "file": "audio/044a9236c087cd.mp3",
+   "text": "우면",
+   "where": "t14s15"
+  },
+  {
+   "file": "audio/1cbb7c0670ab64.mp3",
+   "text": "택배함에 넣고 문자 보내 드릴게요.",
+   "where": "t14s15"
+  },
+  {
+   "file": "audio/1af62aad1d2429.mp3",
+   "text": "지금 출발했어요. 십 분쯤 걸려요.",
+   "where": "t14s15"
+  },
+  {
+   "file": "audio/10ca3d43b3f6ce.mp3",
+   "text": "한 시간 전에 치킨을 시켰어요",
+   "where": "t14s15"
+  },
+  {
+   "file": "audio/154cbab11310cd.mp3",
+   "text": "수고하세요!",
+   "where": "t14s15"
+  },
+  {
+   "file": "audio/15c1b876e1792c.mp3",
+   "text": "여보세요? 택배입니다.",
+   "where": "t14s16"
+  },
+  {
+   "file": "audio/0b34bab6fe9141.mp3",
+   "text": "아직 안 왔어요",
+   "where": "t14s16"
+  },
+  {
+   "file": "audio/145367c3a6cdaa.mp3",
+   "text": "면",
+   "where": "t14s16"
+  },
+  {
+   "file": "audio/0d48e3d70eb85b.mp3",
+   "text": "음식이 잘못 왔어요. 다른 메뉴가 왔어요.",
+   "where": "t14s16"
+  },
+  {
+   "file": "audio/177b3a8472038b.mp3",
+   "text": "받는 사람 주소하고 우편번호를 써 주세요.",
+   "where": "t14s16"
+  },
+  {
+   "file": "audio/0f2326fe8e81c4.mp3",
+   "text": "문 앞에 놓아 주세요",
+   "where": "t14 шпаргалка"
+  },
+  {
+   "file": "audio/0d222d7eebea1e.mp3",
+   "text": "경비실에 맡겨 주세요",
+   "where": "t14 шпаргалка"
+  },
+  {
+   "file": "audio/1b185f89c03301.mp3",
+   "text": "도착하면 연락 주세요",
+   "where": "t14 шпаргалка"
+  },
+  {
+   "file": "audio/134d6d73d480bc.mp3",
+   "text": "택배가 아직 안 왔어요",
+   "where": "t14 шпаргалка"
+  },
+  {
+   "file": "audio/00e43ac3bf26e6.mp3",
+   "text": "언제 도착해요?",
+   "where": "t14 шпаргалка"
+  },
+  {
+   "file": "audio/1131405925d5aa.mp3",
+   "text": "음식이 잘못 왔어요",
+   "where": "t14 шпаргалка"
+  },
+  {
+   "file": "audio/1f40ffdd0daee5.mp3",
+   "text": "러시아로 소포를 보내려고 해요",
+   "where": "t14 шпаргалка"
+  },
+  {
+   "file": "audio/1f388c1e34ccc9.mp3",
+   "text": "반품하고 싶어요",
+   "where": "t14 шпаргалка"
+  },
+  {
+   "file": "audio/0a570c9dea1021.mp3",
+   "text": "수고하세요",
+   "where": "t14 шпаргалка"
   }
  ]
 }
