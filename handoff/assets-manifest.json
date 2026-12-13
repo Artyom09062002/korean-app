@@ -7,7 +7,7 @@
    "size": "1024x1024",
    "ko": "아이",
    "ru": "ребёнок",
-   "unit": "h",
+   "unit": "t20",
    "prompt": "small child. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   },
   {
@@ -71,7 +71,7 @@
    "size": "1024x1024",
    "ko": "어머니",
    "ru": "мама",
-   "unit": "h",
+   "unit": "t20",
    "prompt": "mother. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   },
   {
@@ -127,7 +127,7 @@
    "size": "1024x1024",
    "ko": "아버지",
    "ru": "папа",
-   "unit": "h",
+   "unit": "t20",
    "prompt": "father. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   },
   {
@@ -351,7 +351,7 @@
    "size": "1024x1024",
    "ko": "여자",
    "ru": "женщина",
-   "unit": "h",
+   "unit": "t20",
    "prompt": "woman. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   },
   {
@@ -2745,6 +2745,310 @@
    "ru": "долгий утренний сон",
    "unit": "t19",
    "prompt": "A person sleeping late in bed with sunlight in the room. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/14b233ffd9beb0.webp",
+   "size": "1024x1024",
+   "ko": "가족",
+   "ru": "семья",
+   "unit": "t20",
+   "prompt": "A family of five with grandparents posing together for a photo on a sofa. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1d3dce01259a64.webp",
+   "size": "1024x1024",
+   "ko": "우리",
+   "ru": "мы; наш",
+   "unit": "t20",
+   "prompt": "A group of people with arms around each other's shoulders pointing at themselves. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0486b6d9f2ee88.webp",
+   "size": "1024x1024",
+   "ko": "부모님",
+   "ru": "родители",
+   "unit": "t20",
+   "prompt": "A middle-aged mother and father standing side by side and smiling. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1863135a69b36b.webp",
+   "size": "1024x1024",
+   "ko": "엄마",
+   "ru": "мама (по-домашнему)",
+   "unit": "t20",
+   "prompt": "A young child hugging their mother. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/08d78194a8dfb8.webp",
+   "size": "1024x1024",
+   "ko": "형",
+   "ru": "старший брат (для мужчины)",
+   "unit": "t20",
+   "prompt": "Two brothers, the taller older one with a hand on the younger one's shoulder. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/04630a300cf32e.webp",
+   "size": "1024x1024",
+   "ko": "누나",
+   "ru": "старшая сестра (для мужчины)",
+   "unit": "t20",
+   "prompt": "A young man with his older sister laughing together. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1ef80e092e24c5.webp",
+   "size": "1024x1024",
+   "ko": "오빠",
+   "ru": "старший брат (для женщины)",
+   "unit": "t20",
+   "prompt": "A young woman with her older brother carrying her bag. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/07c0a91a2bb8ba.webp",
+   "size": "1024x1024",
+   "ko": "언니",
+   "ru": "старшая сестра (для женщины)",
+   "unit": "t20",
+   "prompt": "Two sisters, the older one braiding the younger one's hair. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1e0c60a63853dd.webp",
+   "size": "1024x1024",
+   "ko": "동생",
+   "ru": "младший брат или сестра",
+   "unit": "t20",
+   "prompt": "An older sibling holding the hand of a small younger sibling. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0fd834e2013691.webp",
+   "size": "1024x1024",
+   "ko": "형제",
+   "ru": "братья и сёстры",
+   "unit": "t20",
+   "prompt": "Three siblings of different ages standing in a row. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/07da58102aac3f.webp",
+   "size": "1024x1024",
+   "ko": "남자",
+   "ru": "мужчина",
+   "unit": "t20",
+   "prompt": "A man in a casual jacket standing and waving. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0cc886a3358794.webp",
+   "size": "1024x1024",
+   "ko": "키",
+   "ru": "рост",
+   "unit": "t20",
+   "prompt": "A tall person and a short person standing next to a height chart on the wall. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/135f7faa1d086e.webp",
+   "size": "1024x1024",
+   "ko": "안경",
+   "ru": "очки",
+   "unit": "t20",
+   "prompt": "A pair of round glasses lying on an open book. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/16b85e8ac3a068.webp",
+   "size": "1024x1024",
+   "ko": "닮았어요",
+   "ru": "похож",
+   "unit": "t20",
+   "prompt": "A father and a son with the same face and the same smile looking at each other. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0cd7d4e03d5fb3.webp",
+   "size": "1024x1024",
+   "ko": "잘생겼어요",
+   "ru": "красивый (о мужчине)",
+   "unit": "t20",
+   "prompt": "A handsome young man with neat hair smiling confidently. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1cc5022b93497e.webp",
+   "size": "1024x1024",
+   "ko": "남편",
+   "ru": "муж",
+   "unit": "t20",
+   "prompt": "A husband with a wedding ring holding his wife's hand. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/01cdcf2be3432e.webp",
+   "size": "1024x1024",
+   "ko": "아내",
+   "ru": "жена",
+   "unit": "t20",
+   "prompt": "A wife with a wedding ring leaning on her husband's shoulder. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/155a9ee75d146e.webp",
+   "size": "1024x1024",
+   "ko": "아들",
+   "ru": "сын",
+   "unit": "t20",
+   "prompt": "A father lifting his little son into the air. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/07298eb5be5ba1.webp",
+   "size": "1024x1024",
+   "ko": "딸",
+   "ru": "дочь",
+   "unit": "t20",
+   "prompt": "A mother holding hands with her little daughter in a dress. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0ce9df708fa3d1.webp",
+   "size": "1024x1024",
+   "ko": "아기",
+   "ru": "малыш, младенец",
+   "unit": "t20",
+   "prompt": "A baby sleeping in a crib. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/04f80b67c59241.webp",
+   "size": "1024x1024",
+   "ko": "성격",
+   "ru": "характер",
+   "unit": "t20",
+   "prompt": "Four faces showing different personalities: cheerful, calm, shy and serious. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/06a0157aa80a74.webp",
+   "size": "1024x1024",
+   "ko": "어떤",
+   "ru": "какой, что за",
+   "unit": "t20",
+   "prompt": "A person with a question mark looking at several different people. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/19b1f4db7e0388.webp",
+   "size": "1024x1024",
+   "ko": "착해요",
+   "ru": "добрый, хороший (о человеке)",
+   "unit": "t20",
+   "prompt": "A child sharing an umbrella with a wet kitten. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/141369728e3b0e.webp",
+   "size": "1024x1024",
+   "ko": "친절해요",
+   "ru": "приветливый, любезный",
+   "unit": "t20",
+   "prompt": "A shop clerk bowing slightly and smiling at a customer. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/14f800512d38a7.webp",
+   "size": "1024x1024",
+   "ko": "활발해요",
+   "ru": "живой, активный",
+   "unit": "t20",
+   "prompt": "An energetic child jumping and laughing in a playground. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/110d8668440c1f.webp",
+   "size": "1024x1024",
+   "ko": "귀여워요",
+   "ru": "милый, хорошенький",
+   "unit": "t20",
+   "prompt": "A cute toddler in a bear hat smiling. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/08225a135c0749.webp",
+   "size": "1024x1024",
+   "ko": "할아버지",
+   "ru": "дедушка",
+   "unit": "t20",
+   "prompt": "An elderly grandfather with white hair and a cane smiling. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/00170b6db55e42.webp",
+   "size": "1024x1024",
+   "ko": "할머니",
+   "ru": "бабушка",
+   "unit": "t20",
+   "prompt": "An elderly grandmother with grey hair in a cardigan smiling. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1b92d9d6bbf94a.webp",
+   "size": "1024x1024",
+   "ko": "나이",
+   "ru": "возраст",
+   "unit": "t20",
+   "prompt": "A birthday cake with many candles and a calendar. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0d5a1654d5738a.webp",
+   "size": "1024x1024",
+   "ko": "살",
+   "ru": "лет, год (о возрасте)",
+   "unit": "t20",
+   "prompt": "A child holding up three fingers to show their age. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/04edeeec8ae256.webp",
+   "size": "1024x1024",
+   "ko": "스물",
+   "ru": "двадцать (корейский счёт)",
+   "unit": "t20",
+   "prompt": "Number 20 made of birthday candles. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/141a9eef396372.webp",
+   "size": "1024x1024",
+   "ko": "서른",
+   "ru": "тридцать (корейский счёт)",
+   "unit": "t20",
+   "prompt": "Number 30 made of birthday candles. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0b6da52321a795.webp",
+   "size": "1024x1024",
+   "ko": "계세요",
+   "ru": "находится, есть (уважительно)",
+   "unit": "t20",
+   "prompt": "An elderly couple sitting at home on a sofa, seen through an open door. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0105b0f9e7926c.webp",
+   "size": "1024x1024",
+   "ko": "주무세요",
+   "ru": "спит; спите (уважительно)",
+   "unit": "t20",
+   "prompt": "A grandmother sleeping peacefully under a blanket with a night lamp. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0fe5ec706f49fd.webp",
+   "size": "1024x1024",
+   "ko": "연세",
+   "ru": "возраст (уважительно)",
+   "unit": "t20",
+   "prompt": "An elderly man blowing out candles on a cake with the number 70. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0d14dbb0e071aa.webp",
+   "size": "1024x1024",
+   "ko": "생신",
+   "ru": "день рождения (уважительно)",
+   "unit": "t20",
+   "prompt": "A family celebrating a grandmother's birthday with a cake and seaweed soup. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1e80c86a18c152.webp",
+   "size": "1024x1024",
+   "ko": "댁",
+   "ru": "дом (уважительно)",
+   "unit": "t20",
+   "prompt": "A traditional Korean house with a tiled roof and a welcoming open gate. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1f6fa4de6fe801.webp",
+   "size": "1024x1024",
+   "ko": "이분",
+   "ru": "этот человек (уважительно)",
+   "unit": "t20",
+   "prompt": "A person politely introducing an elderly gentleman with an open palm gesture. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   }
  ],
  "scenes": [
@@ -3051,6 +3355,22 @@
    "title": "Сходим в кино?",
    "unit": "t19",
    "prompt": "A person on the phone at home in the evening, smiling, with a movie poster visible on a laptop screen. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/scene-t20d1.webp",
+   "size": "1536x1024",
+   "dialogue": "t20d1",
+   "title": "Семейное фото",
+   "unit": "t20",
+   "prompt": "Two coworkers in a cafe, one showing a family photo on a phone to the other. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/scene-t20d2.webp",
+   "size": "1536x1024",
+   "dialogue": "t20d2",
+   "title": "В гостях у семьи друга",
+   "unit": "t20",
+   "prompt": "A foreign guest bowing at the door of a Korean home while the friend's mother welcomes him to a table full of dishes. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   }
  ],
  "audio": [
@@ -17633,6 +17953,776 @@
    "file": "audio/06b691b2e5cf5e.mp3",
    "text": "우리 집에 놀러 오세요",
    "where": "t19 шпаргалка"
+  },
+  {
+   "file": "audio/14b233ffd9beb0.mp3",
+   "text": "가족",
+   "where": "t20"
+  },
+  {
+   "file": "audio/0be179d7717865.mp3",
+   "text": "가족이 몇 명이에요?",
+   "where": "t20"
+  },
+  {
+   "file": "audio/1d3dce01259a64.mp3",
+   "text": "우리",
+   "where": "t20"
+  },
+  {
+   "file": "audio/1f596da845dbe4.mp3",
+   "text": "우리 가족은 네 명이에요.",
+   "where": "t20"
+  },
+  {
+   "file": "audio/0486b6d9f2ee88.mp3",
+   "text": "부모님",
+   "where": "t20"
+  },
+  {
+   "file": "audio/08199fbb17a00c.mp3",
+   "text": "부모님이 보고 싶어요.",
+   "where": "t20"
+  },
+  {
+   "file": "audio/1244a6d397d1e9.mp3",
+   "text": "아버지는 의사예요.",
+   "where": "t20"
+  },
+  {
+   "file": "audio/03ad0e7dd4f6cd.mp3",
+   "text": "어머니는 선생님이에요.",
+   "where": "t20"
+  },
+  {
+   "file": "audio/1863135a69b36b.mp3",
+   "text": "엄마",
+   "where": "t20"
+  },
+  {
+   "file": "audio/1f931a6e252cd0.mp3",
+   "text": "엄마한테 전화했어요.",
+   "where": "t20"
+  },
+  {
+   "file": "audio/08d78194a8dfb8.mp3",
+   "text": "형",
+   "where": "t20"
+  },
+  {
+   "file": "audio/1b782a85296c7a.mp3",
+   "text": "형은 서울에 살아요.",
+   "where": "t20"
+  },
+  {
+   "file": "audio/04630a300cf32e.mp3",
+   "text": "누나",
+   "where": "t20"
+  },
+  {
+   "file": "audio/0b4798f100f87c.mp3",
+   "text": "누나는 회사원이에요.",
+   "where": "t20"
+  },
+  {
+   "file": "audio/1651e5c5a48cf4.mp3",
+   "text": "오빠가 한 명 있어요.",
+   "where": "t20"
+  },
+  {
+   "file": "audio/07c0a91a2bb8ba.mp3",
+   "text": "언니",
+   "where": "t20"
+  },
+  {
+   "file": "audio/14e07700e6da0f.mp3",
+   "text": "언니하고 같이 살아요.",
+   "where": "t20"
+  },
+  {
+   "file": "audio/1e0c60a63853dd.mp3",
+   "text": "동생",
+   "where": "t20"
+  },
+  {
+   "file": "audio/191c8e18f23680.mp3",
+   "text": "동생이 두 명 있어요.",
+   "where": "t20"
+  },
+  {
+   "file": "audio/0fd834e2013691.mp3",
+   "text": "형제",
+   "where": "t20"
+  },
+  {
+   "file": "audio/071f6a19ff163e.mp3",
+   "text": "형제가 있어요?",
+   "where": "t20"
+  },
+  {
+   "file": "audio/07da58102aac3f.mp3",
+   "text": "남자",
+   "where": "t20"
+  },
+  {
+   "file": "audio/1a98170a292b98.mp3",
+   "text": "저 남자는 누구예요?",
+   "where": "t20"
+  },
+  {
+   "file": "audio/07a7712e857a56.mp3",
+   "text": "여자 화장실이 어디예요?",
+   "where": "t20"
+  },
+  {
+   "file": "audio/0cc886a3358794.mp3",
+   "text": "키",
+   "where": "t20"
+  },
+  {
+   "file": "audio/11dd768e3dc614.mp3",
+   "text": "키가 커요.",
+   "where": "t20"
+  },
+  {
+   "file": "audio/135f7faa1d086e.mp3",
+   "text": "안경",
+   "where": "t20"
+  },
+  {
+   "file": "audio/08a72c31b7b4a5.mp3",
+   "text": "안경을 써요.",
+   "where": "t20"
+  },
+  {
+   "file": "audio/16b85e8ac3a068.mp3",
+   "text": "닮았어요",
+   "where": "t20"
+  },
+  {
+   "file": "audio/0bd4ee037ce461.mp3",
+   "text": "저는 엄마를 닮았어요.",
+   "where": "t20"
+  },
+  {
+   "file": "audio/0cd7d4e03d5fb3.mp3",
+   "text": "잘생겼어요",
+   "where": "t20"
+  },
+  {
+   "file": "audio/13c2eb4e727c43.mp3",
+   "text": "형이 정말 잘생겼어요.",
+   "where": "t20"
+  },
+  {
+   "file": "audio/1cc5022b93497e.mp3",
+   "text": "남편",
+   "where": "t20"
+  },
+  {
+   "file": "audio/0136e736924456.mp3",
+   "text": "남편은 한국 사람이에요.",
+   "where": "t20"
+  },
+  {
+   "file": "audio/01cdcf2be3432e.mp3",
+   "text": "아내",
+   "where": "t20"
+  },
+  {
+   "file": "audio/0ba060263687b8.mp3",
+   "text": "아내하고 시장에 가요.",
+   "where": "t20"
+  },
+  {
+   "file": "audio/155a9ee75d146e.mp3",
+   "text": "아들",
+   "where": "t20"
+  },
+  {
+   "file": "audio/0b5611b6eb2649.mp3",
+   "text": "아들은 학생이에요.",
+   "where": "t20"
+  },
+  {
+   "file": "audio/07298eb5be5ba1.mp3",
+   "text": "딸",
+   "where": "t20"
+  },
+  {
+   "file": "audio/10552db3bdcd6e.mp3",
+   "text": "딸이 한 명 있어요.",
+   "where": "t20"
+  },
+  {
+   "file": "audio/07249e702c5f8d.mp3",
+   "text": "아이가 있어요?",
+   "where": "t20"
+  },
+  {
+   "file": "audio/0ce9df708fa3d1.mp3",
+   "text": "아기",
+   "where": "t20"
+  },
+  {
+   "file": "audio/0c108128fd5ad2.mp3",
+   "text": "아기가 자고 있어요.",
+   "where": "t20"
+  },
+  {
+   "file": "audio/04f80b67c59241.mp3",
+   "text": "성격",
+   "where": "t20"
+  },
+  {
+   "file": "audio/15d730a74efc0a.mp3",
+   "text": "성격이 좋아요.",
+   "where": "t20"
+  },
+  {
+   "file": "audio/06a0157aa80a74.mp3",
+   "text": "어떤",
+   "where": "t20"
+  },
+  {
+   "file": "audio/1a79c9f9045c69.mp3",
+   "text": "어떤 사람이에요?",
+   "where": "t20"
+  },
+  {
+   "file": "audio/19b1f4db7e0388.mp3",
+   "text": "착해요",
+   "where": "t20"
+  },
+  {
+   "file": "audio/0b67f614338e00.mp3",
+   "text": "동생이 정말 착해요.",
+   "where": "t20"
+  },
+  {
+   "file": "audio/141369728e3b0e.mp3",
+   "text": "친절해요",
+   "where": "t20"
+  },
+  {
+   "file": "audio/13ce024b1df44a.mp3",
+   "text": "직원이 친절해요.",
+   "where": "t20"
+  },
+  {
+   "file": "audio/14f800512d38a7.mp3",
+   "text": "활발해요",
+   "where": "t20"
+  },
+  {
+   "file": "audio/16109b3d16db9b.mp3",
+   "text": "딸은 성격이 활발해요.",
+   "where": "t20"
+  },
+  {
+   "file": "audio/110d8668440c1f.mp3",
+   "text": "귀여워요",
+   "where": "t20"
+  },
+  {
+   "file": "audio/19566a44646dd9.mp3",
+   "text": "아기가 너무 귀여워요.",
+   "where": "t20"
+  },
+  {
+   "file": "audio/08225a135c0749.mp3",
+   "text": "할아버지",
+   "where": "t20"
+  },
+  {
+   "file": "audio/19732484b99092.mp3",
+   "text": "할아버지 댁에 가요.",
+   "where": "t20"
+  },
+  {
+   "file": "audio/00170b6db55e42.mp3",
+   "text": "할머니",
+   "where": "t20"
+  },
+  {
+   "file": "audio/0c65623e411cd0.mp3",
+   "text": "할머니, 여기 앉으세요.",
+   "where": "t20"
+  },
+  {
+   "file": "audio/1b92d9d6bbf94a.mp3",
+   "text": "나이",
+   "where": "t20"
+  },
+  {
+   "file": "audio/0b830d3d737fcc.mp3",
+   "text": "나이가 어떻게 돼요?",
+   "where": "t20"
+  },
+  {
+   "file": "audio/0d5a1654d5738a.mp3",
+   "text": "살",
+   "where": "t20"
+  },
+  {
+   "file": "audio/168d8423748147.mp3",
+   "text": "아이가 몇 살이에요?",
+   "where": "t20"
+  },
+  {
+   "file": "audio/04edeeec8ae256.mp3",
+   "text": "스물",
+   "where": "t20"
+  },
+  {
+   "file": "audio/0f89ae7341793c.mp3",
+   "text": "스물여덟 살이에요.",
+   "where": "t20"
+  },
+  {
+   "file": "audio/141a9eef396372.mp3",
+   "text": "서른",
+   "where": "t20"
+  },
+  {
+   "file": "audio/02a7262cbf8f7c.mp3",
+   "text": "서른 살이에요.",
+   "where": "t20"
+  },
+  {
+   "file": "audio/0b6da52321a795.mp3",
+   "text": "계세요",
+   "where": "t20"
+  },
+  {
+   "file": "audio/0dcc9979534f27.mp3",
+   "text": "부모님은 러시아에 계세요.",
+   "where": "t20"
+  },
+  {
+   "file": "audio/0105b0f9e7926c.mp3",
+   "text": "주무세요",
+   "where": "t20"
+  },
+  {
+   "file": "audio/17ac15eeec0a0c.mp3",
+   "text": "안녕히 주무세요.",
+   "where": "t20"
+  },
+  {
+   "file": "audio/0fe5ec706f49fd.mp3",
+   "text": "연세",
+   "where": "t20"
+  },
+  {
+   "file": "audio/03969ad2d71bdb.mp3",
+   "text": "할머니 연세가 어떻게 되세요?",
+   "where": "t20"
+  },
+  {
+   "file": "audio/0d14dbb0e071aa.mp3",
+   "text": "생신",
+   "where": "t20"
+  },
+  {
+   "file": "audio/011e73510d70a0.mp3",
+   "text": "오늘은 어머니 생신이에요.",
+   "where": "t20"
+  },
+  {
+   "file": "audio/1e80c86a18c152.mp3",
+   "text": "댁",
+   "where": "t20"
+  },
+  {
+   "file": "audio/024f9a1ac699ac.mp3",
+   "text": "선생님 댁이 어디세요?",
+   "where": "t20"
+  },
+  {
+   "file": "audio/1f6fa4de6fe801.mp3",
+   "text": "이분",
+   "where": "t20"
+  },
+  {
+   "file": "audio/177276f5973cd9.mp3",
+   "text": "이분은 누구세요?",
+   "where": "t20"
+  },
+  {
+   "file": "audio/1993ae1d9a6bb0.mp3",
+   "text": "좋은 사람이에요.",
+   "where": "t20"
+  },
+  {
+   "file": "audio/03e997abc0fb85.mp3",
+   "text": "키가 큰 남자가 우리 형이에요.",
+   "where": "t20"
+  },
+  {
+   "file": "audio/090ba59037cdf9.mp3",
+   "text": "머리가 긴 여자가 누구예요?",
+   "where": "t20"
+  },
+  {
+   "file": "audio/187c99151fced8.mp3",
+   "text": "큰 가방이 필요해요.",
+   "where": "t20"
+  },
+  {
+   "file": "audio/1c741ee0b7af1f.mp3",
+   "text": "저기 커피를 마시는 사람이 누구예요?",
+   "where": "t20"
+  },
+  {
+   "file": "audio/07fa9fcf7f827f.mp3",
+   "text": "부산에 사는 누나가 있어요.",
+   "where": "t20"
+  },
+  {
+   "file": "audio/1cdb5507d36b02.mp3",
+   "text": "안경을 쓴 남자가 우리 아버지예요.",
+   "where": "t20"
+  },
+  {
+   "file": "audio/02255058515bb6.mp3",
+   "text": "좋아하는 음식이 뭐예요?",
+   "where": "t20"
+  },
+  {
+   "file": "audio/042111c390a8d0.mp3",
+   "text": "어머니는 요리를 잘하세요.",
+   "where": "t20"
+  },
+  {
+   "file": "audio/1e6beb021bc19b.mp3",
+   "text": "할머니, 많이 드세요.",
+   "where": "t20"
+  },
+  {
+   "file": "audio/028f922deeb55b.mp3",
+   "text": "할아버지가 어제 오셨어요.",
+   "where": "t20"
+  },
+  {
+   "file": "audio/0c663bf2be7325.mp3",
+   "text": "이거 가족사진이에요?",
+   "where": "t20 t20d1"
+  },
+  {
+   "file": "audio/0afbaea08be7b7.mp3",
+   "text": "네, 우리 가족이에요. 부모님하고 누나, 그리고 저예요.",
+   "where": "t20 t20d1"
+  },
+  {
+   "file": "audio/0f822cb985bee5.mp3",
+   "text": "안경을 쓴 분이 아버지세요?",
+   "where": "t20 t20d1"
+  },
+  {
+   "file": "audio/17fc60f30f0c3f.mp3",
+   "text": "네, 맞아요. 저는 아버지를 많이 닮았어요.",
+   "where": "t20 t20d1"
+  },
+  {
+   "file": "audio/10e4f9e0145ed7.mp3",
+   "text": "키가 큰 여자는 누구예요?",
+   "where": "t20 t20d1"
+  },
+  {
+   "file": "audio/0c7d462293a793.mp3",
+   "text": "우리 누나예요. 활발하고 착한 사람이에요.",
+   "where": "t20 t20d1"
+  },
+  {
+   "file": "audio/05b4ce7b032ecc.mp3",
+   "text": "어머니는 어떤 분이세요?",
+   "where": "t20 t20d1"
+  },
+  {
+   "file": "audio/1ead358c512cf4.mp3",
+   "text": "조용하고 친절한 분이세요. 요리도 잘하세요.",
+   "where": "t20 t20d1"
+  },
+  {
+   "file": "audio/1ebefeccbb9399.mp3",
+   "text": "어서 오세요. 민수 친구세요?",
+   "where": "t20 t20d2"
+  },
+  {
+   "file": "audio/0572c08b79c137.mp3",
+   "text": "네, 안녕하세요. 민수하고 같이 일하는 사샤예요.",
+   "where": "t20 t20d2"
+  },
+  {
+   "file": "audio/049ebab2adf712.mp3",
+   "text": "반가워요. 나이가 어떻게 돼요?",
+   "where": "t20 t20d2"
+  },
+  {
+   "file": "audio/09478f9a9ddce0.mp3",
+   "text": "부모님은 어디에 계세요?",
+   "where": "t20 t20d2"
+  },
+  {
+   "file": "audio/1165e0618d1d37.mp3",
+   "text": "러시아에 계세요. 두 분 다 건강하세요.",
+   "where": "t20 t20d2"
+  },
+  {
+   "file": "audio/04236de31f942e.mp3",
+   "text": "네, 누나가 한 명 있어요.",
+   "where": "t20 t20d2"
+  },
+  {
+   "file": "audio/0146000bc955a7.mp3",
+   "text": "많이 드세요. 한국 음식을 좋아해요?",
+   "where": "t20 t20d2"
+  },
+  {
+   "file": "audio/1efa887e864ec0.mp3",
+   "text": "네, 정말 맛있어요. 잘 먹겠습니다!",
+   "where": "t20 t20d2"
+  },
+  {
+   "file": "audio/12a30d50acf034.mp3",
+   "text": "우리 엄마 사진이에요",
+   "where": "t20s2"
+  },
+  {
+   "file": "audio/150ce132d0583c.mp3",
+   "text": "아버지는 회사원이에요.",
+   "where": "t20s2"
+  },
+  {
+   "file": "audio/18cb12d1c56e38.mp3",
+   "text": "형하고 같이 살아요.",
+   "where": "t20s3"
+  },
+  {
+   "file": "audio/1b827fa830659d.mp3",
+   "text": "아버지는 안경을 써요",
+   "where": "t20s4"
+  },
+  {
+   "file": "audio/013594feb3205b.mp3",
+   "text": "잘생겼어요.",
+   "where": "t20s4"
+  },
+  {
+   "file": "audio/1cffe214851550.mp3",
+   "text": "큰 가방",
+   "where": "t20s5"
+  },
+  {
+   "file": "audio/19c077c89634eb.mp3",
+   "text": "키가 큰 남자가 우리 형이에요",
+   "where": "t20s5"
+  },
+  {
+   "file": "audio/0b2ebba841c98b.mp3",
+   "text": "추운 날씨",
+   "where": "t20s5"
+  },
+  {
+   "file": "audio/0f24d1b7f87baa.mp3",
+   "text": "맛있는 김치",
+   "where": "t20s5"
+  },
+  {
+   "file": "audio/0082a80bb35301.mp3",
+   "text": "아들이 아버지를 닮았어요",
+   "where": "t20s6"
+  },
+  {
+   "file": "audio/154e4e99cf9130.mp3",
+   "text": "누나는 성격이 좋아요",
+   "where": "t20s7"
+  },
+  {
+   "file": "audio/129edec721d67c.mp3",
+   "text": "착한 사람",
+   "where": "t20s7"
+  },
+  {
+   "file": "audio/12a8cd6ad9fe4e.mp3",
+   "text": "일하는 사람",
+   "where": "t20s8"
+  },
+  {
+   "file": "audio/05990e336934f4.mp3",
+   "text": "커피를 마시는 사람이 누구예요?",
+   "where": "t20s8"
+  },
+  {
+   "file": "audio/1e40ac0af1e998.mp3",
+   "text": "비빔밥을 좋아해요.",
+   "where": "t20s8"
+  },
+  {
+   "file": "audio/0b6274c9de4525.mp3",
+   "text": "네, 우리 가족이에요.",
+   "where": "t20s9"
+  },
+  {
+   "file": "audio/033367b508e291.mp3",
+   "text": "저는 아버지를 많이 닮았어요",
+   "where": "t20s9"
+  },
+  {
+   "file": "audio/00b4a8b5db5611.mp3",
+   "text": "우리 누나예요.",
+   "where": "t20s9"
+  },
+  {
+   "file": "audio/105ed460b106bd.mp3",
+   "text": "활발하고 착한 사람이에요.",
+   "where": "t20s9"
+  },
+  {
+   "file": "audio/191e8049084163.mp3",
+   "text": "저는 스물여덟 살이에요",
+   "where": "t20s10"
+  },
+  {
+   "file": "audio/0eddedc8d30e1c.mp3",
+   "text": "스무 살",
+   "where": "t20s10"
+  },
+  {
+   "file": "audio/19f16417fed5ef.mp3",
+   "text": "아버지는 회사에 가세요.",
+   "where": "t20s12"
+  },
+  {
+   "file": "audio/0abe2e31050b55.mp3",
+   "text": "세요",
+   "where": "t20s12"
+  },
+  {
+   "file": "audio/04bb698382c86d.mp3",
+   "text": "서울에 살아요.",
+   "where": "t20s12"
+  },
+  {
+   "file": "audio/07851e1c14238d.mp3",
+   "text": "할아버지가 어제 오셨어요",
+   "where": "t20s12"
+  },
+  {
+   "file": "audio/071b6f90eccc74.mp3",
+   "text": "어머니 집에 계세요?",
+   "where": "t20s13"
+  },
+  {
+   "file": "audio/08ba7eaccfe119.mp3",
+   "text": "오늘은 할아버지 생신이에요",
+   "where": "t20s13"
+  },
+  {
+   "file": "audio/0817a317c1e66a.mp3",
+   "text": "배우자",
+   "where": "t20s14"
+  },
+  {
+   "file": "audio/1cce98c8bf0498.mp3",
+   "text": "러시아에 계세요.",
+   "where": "t20s15"
+  },
+  {
+   "file": "audio/1b732c4eacb303.mp3",
+   "text": "누나가 한 명 있어요",
+   "where": "t20s15"
+  },
+  {
+   "file": "audio/116ecbaf0b12d4.mp3",
+   "text": "두 분 다 건강하세요.",
+   "where": "t20s15"
+  },
+  {
+   "file": "audio/01cb12bc365ee2.mp3",
+   "text": "많이 드세요.",
+   "where": "t20s15"
+  },
+  {
+   "file": "audio/18d63d8e810680.mp3",
+   "text": "서울에 사는 친구는 정말 착해요",
+   "where": "t20s16"
+  },
+  {
+   "file": "audio/16b7b8e16a7f5d.mp3",
+   "text": "큰",
+   "where": "t20s16"
+  },
+  {
+   "file": "audio/10227e1043b27a.mp3",
+   "text": "할아버지는 댁에 계세요.",
+   "where": "t20s16"
+  },
+  {
+   "file": "audio/1a60f9688b68bf.mp3",
+   "text": "잘 먹겠습니다!",
+   "where": "t20s16"
+  },
+  {
+   "file": "audio/113ffc8d53a318.mp3",
+   "text": "부모님은 건강하세요?",
+   "where": "t20s16"
+  },
+  {
+   "file": "audio/0402575f6e0e36.mp3",
+   "text": "네, 건강하세요.",
+   "where": "t20s16"
+  },
+  {
+   "file": "audio/1d95e0f60c7dc4.mp3",
+   "text": "우리 가족은 네 명이에요",
+   "where": "t20 шпаргалка"
+  },
+  {
+   "file": "audio/17fe47ee70e541.mp3",
+   "text": "스물여덟 살이에요",
+   "where": "t20 шпаргалка"
+  },
+  {
+   "file": "audio/146dbe11931b57.mp3",
+   "text": "결혼했어요?",
+   "where": "t20 шпаргалка"
+  },
+  {
+   "file": "audio/11e1ecee0074f5.mp3",
+   "text": "아직 안 했어요",
+   "where": "t20 шпаргалка"
+  },
+  {
+   "file": "audio/145a22de1f66fe.mp3",
+   "text": "부모님은 러시아에 계세요",
+   "where": "t20 шпаргалка"
+  },
+  {
+   "file": "audio/1d1b7f4e1280ed.mp3",
+   "text": "저는 엄마를 닮았어요",
+   "where": "t20 шпаргалка"
+  },
+  {
+   "file": "audio/0dbae763680bc4.mp3",
+   "text": "많이 드세요",
+   "where": "t20 шпаргалка"
+  },
+  {
+   "file": "audio/02c307fc152a49.mp3",
+   "text": "잘 먹겠습니다",
+   "where": "t20 шпаргалка"
+  },
+  {
+   "file": "audio/0aa406d44ed448.mp3",
+   "text": "안녕히 주무세요",
+   "where": "t20 шпаргалка"
+  },
+  {
+   "file": "audio/156632da36e941.mp3",
+   "text": "건강하세요",
+   "where": "t20 шпаргалка"
   }
  ]
 }
