@@ -4,7 +4,8 @@ import { getDialogue, getGrammar, WORDS } from '../content';
 import { shuffle } from '../engine';
 import { sfx } from '../sfx';
 import type { Grammar, Item } from '../types';
-import { sizeClass, SlowButton, SpeakButton } from '../ui/common';
+import { sceneImage, wordImage } from '../images';
+import { Art, sizeClass, SlowButton, SpeakButton } from '../ui/common';
 import { Icon } from '../ui/Icon';
 
 type Done = (ok: boolean) => void;
@@ -93,7 +94,7 @@ export function WordView({ item, onDone, autoplay }: { item: Extract<Item, { k: 
   return (
     <Frame label={item.label} foot={<Next onClick={() => onDone(true)} />}>
       <div className="picture" role="img" aria-label={w.ru}>
-        {w.emoji ?? w.ko.slice(0, 1)}
+        <Art name={wordImage(w.ko)}>{w.emoji ?? w.ko.slice(0, 1)}</Art>
       </div>
       <div className="word-head">
         <div className={`word-ko ko ${sizeClass(w.ko)}`}>{w.ko}</div>
@@ -196,6 +197,7 @@ export function DialogueView({ item, onDone }: { item: Extract<Item, { k: 'dialo
   };
   return (
     <Frame label={item.label} foot={<Next onClick={() => onDone(true)} />}>
+      <Art name={sceneImage(d.id)} alt={d.title} />
       <div className="col" style={{ gap: 4 }}>
         <h2 className="gram-title">{d.title}</h2>
         <div className="sub">{d.place}. Послушайте сцену целиком, потом откройте перевод.</div>

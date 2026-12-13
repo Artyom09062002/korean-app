@@ -1,5 +1,6 @@
-import type { ReactNode } from 'react';
+import { useState, type ReactNode } from 'react';
 import { speak } from '../audio';
+import { useImage } from '../images';
 import { Icon } from './Icon';
 
 export function SpeakButton({ text, variant = 'soft', label = 'Слушать', rate }: { text: string; variant?: 'soft' | 'big'; label?: string; rate?: number }) {
@@ -45,4 +46,12 @@ export function sizeClass(ko: string): string {
   if (ko.length > 9) return 'xlong';
   if (ko.length > 5) return 'long';
   return '';
+}
+
+/** Готовая картинка img/<name>.webp, если она есть, иначе запасной рисунок (эмодзи) */
+export function Art({ name, alt = '', children }: { name: string; alt?: string; children?: ReactNode }) {
+  const src = useImage(name);
+  const [broken, setBroken] = useState(false);
+  if (src && !broken) return <img className="art" src={src} alt={alt} loading="lazy" decoding="async" onError={() => setBroken(true)} />;
+  return <>{children}</>;
 }

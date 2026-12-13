@@ -96,6 +96,11 @@ h1, h2, h3, p { margin: 0; }
 .label { font-size: 13px; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); }
 .prompt { font-size: 24px; line-height: 1.2; font-weight: 800; }
 .picture { height: 180px; border-radius: 24px; background: color-mix(in srgb, var(--topic) 14%, #fff); display: flex; align-items: center; justify-content: center; font-size: 88px; line-height: 1; }
+.picture { overflow: hidden; }
+.art { display: block; width: 100%; height: 100%; object-fit: cover; }
+.learn-body > .art { height: 180px; flex: none; border-radius: 24px; }
+.thumb { flex: none; width: 32px; height: 32px; display: inline-flex; align-items: center; justify-content: center; font-size: 24px; line-height: 1; border-radius: 8px; overflow: hidden; }
+.badge { overflow: hidden; }
 .picture.letter { font-size: 120px; font-weight: 700; color: var(--topic); height: 200px; }
 .word-ko { font-size: 46px; font-weight: 700; line-height: 1.15; }
 .word-ko.long { font-size: 34px; }
@@ -208,6 +213,7 @@ h1, h2, h3, p { margin: 0; }
 /* Карточки и шпаргалка */
 .flash { background: var(--surface); border-radius: 24px; padding: 24px 20px; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; min-height: 260px; justify-content: center; }
 .flash .emoji { font-size: 64px; line-height: 1; }
+.flash .emoji .art { width: 160px; height: 160px; border-radius: 20px; }
 .grades { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
 .grade { min-height: 64px; border-radius: 14px; border: 2px solid var(--line); background: var(--surface); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; font-size: 13px; font-weight: 800; padding: 4px 2px; }
 .grade small { font-size: 11px; font-weight: 700; color: var(--muted); }

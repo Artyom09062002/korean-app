@@ -62,11 +62,27 @@ for (const t of topics) {
   for (const p of t.phrasebook) say(p[0], `${t.id} шпаргалка`);
 }
 
+// значки достижений: список берётся прямо из src/game.ts
+const BADGE_STYLE =
+  'Round achievement badge for a mobile language-learning app, flat vector, soft rounded shapes, one clear symbol in the center, warm gold rim, light background #F3F5F8, dark navy outlines #162033, no text, no letters.';
+const gameSrc = readFileSync(join(root, 'src/game.ts'), 'utf8');
+const badges = [...gameSrc.matchAll(/\{ id: '([^']+)', group: '([^']+)', emoji: '([^']+)', title: '([^']+)', text: '([^']+)'/g)].map((m) => ({
+  file: `img/badge-${m[1]}.webp`,
+  size: '512x512',
+  id: m[1],
+  group: m[2],
+  emoji: m[3],
+  title: m[4],
+  text: m[5],
+  prompt: `Symbol idea: ${m[3]} (achievement "${m[4]}": ${m[5]}). ${BADGE_STYLE}`,
+}));
+
 const manifest = {
-  note: 'Имя файла = хеш корейского текста (scripts/hash.mjs). Готовые mp3 кладутся в public/audio, их хеши перечисляются в public/audio/index.json. Картинки кладутся в public/img.',
+  note: 'Имя файла = хеш корейского текста (scripts/hash.mjs). Готовые mp3 кладутся в public/audio, их хеши перечисляются в public/audio/index.json. Картинки кладутся в public/img, их имена без расширения перечисляются в public/img/index.json. Оба списка собирает команда npm run media.',
   style: STYLE,
   images: [...images.values()],
   scenes,
+  badges,
   audio: [...audio.values()],
 };
 mkdirSync(join(root, 'handoff'), { recursive: true });
@@ -74,7 +90,7 @@ writeFileSync(join(root, 'handoff/assets-manifest.json'), JSON.stringify(manifes
 const md = [
   '# Ассеты для генерации',
   '',
-  `Картинок к словам: ${manifest.images.length}. Иллюстраций к диалогам: ${scenes.length}. Фраз для озвучки: ${manifest.audio.length}.`,
+  `Картинок к словам: ${manifest.images.length}. Иллюстраций к диалогам: ${scenes.length}. Значков достижений: ${badges.length}. Фраз для озвучки: ${manifest.audio.length}.`,
   '',
   'Полный список с готовыми промптами лежит в `handoff/assets-manifest.json`.',
   '',
@@ -86,11 +102,17 @@ const md = [
   '',
   '- Картинки: `public/img/<имя из поля file>`, формат WebP, квадрат 1024 для слов и 1536×1024 для сцен.',
   '- Озвучка: `public/audio/<хеш>.mp3`, естественный корейский голос, обычная скорость. Замедление делает само приложение.',
-  '- После добавления mp3 впишите их хеши (без расширения) массивом в `public/audio/index.json`: приложение начнёт играть файлы вместо встроенного голоса.',
+  '- Значки достижений: `public/img/badge-<id>.webp`, квадрат 512, рисунок по центру (приложение обрезает его кругом).',
+  '- После добавления файлов запустите `npm run media`: команда сама перечислит найденные файлы в `public/img/index.json` и `public/audio/index.json`. Приложение показывает картинку и играет mp3 только для файлов из этих списков, для остальных остаются эмодзи и встроенный голос телефона.',
+  '- Картинки и озвучку можно добавлять частями: всё, чего ещё нет, работает по-старому.',
   '',
   '## Иллюстрации к диалогам',
   '',
   ...scenes.map((s) => `- \`${s.file}\` · ${s.title}: ${s.prompt}`),
+  '',
+  '## Значки достижений',
+  '',
+  ...badges.map((b) => `- \`${b.file}\` · ${b.emoji} ${b.title}: ${b.text}`),
   '',
 ].join('\n');
 writeFileSync(join(root, 'handoff/ASSETS.md'), md);

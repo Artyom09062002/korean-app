@@ -5,9 +5,10 @@ import { UNIT_BY_ID, UNITS, WORDS } from '../content';
 import { markActive, type CardRow } from '../db';
 import { awardReview, awardReviewDone, type Award } from '../game';
 import { useCards, useDueCards, useNow, useSettings } from '../hooks';
+import { wordImage } from '../images';
 import { sfx } from '../sfx';
 import { direction, dueCards, dueCount, humanDue, preview, rate, Rating, type Grade } from '../srs';
-import { plural, sizeClass, SlowButton, SpeakButton, wordsN } from '../ui/common';
+import { Art, plural, sizeClass, SlowButton, SpeakButton, wordsN } from '../ui/common';
 import { AwardSummary, pointsN } from '../ui/Game';
 import { Icon } from '../ui/Icon';
 
@@ -84,8 +85,8 @@ export function Cards({ go }: { go: Go }) {
           <div className="list">
             {rows.map(({ c, w }) => (
               <button type="button" key={c.ko} className="list-row" onClick={() => speak(c.ko)}>
-                <span style={{ fontSize: 24, width: 32, textAlign: 'center' }} aria-hidden="true">
-                  {w!.emoji ?? '·'}
+                <span className="thumb" aria-hidden="true">
+                  <Art name={wordImage(c.ko)}>{w!.emoji ?? '·'}</Art>
                 </span>
                 <span className="col grow">
                   <span className="ko">{c.ko}</span>
@@ -229,7 +230,7 @@ export function Review({ onExit }: { onExit: () => void }) {
           ) : (
             <>
               <div className="emoji" aria-hidden="true">
-                {w.emoji ?? ''}
+                <Art name={wordImage(w.ko)}>{w.emoji ?? ''}</Art>
               </div>
               <div className="word-ru" style={{ fontSize: 26 }}>{w.ru}</div>
             </>

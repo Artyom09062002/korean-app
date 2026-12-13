@@ -30,9 +30,11 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,webp,woff2,json}'],
+        // картинок и озвучки будут тысячи: в кэш они попадают по мере показа, а не при установке
+        globIgnores: ['img/*.webp', 'audio/*.mp3'],
         runtimeCaching: [
           {
-            urlPattern: ({ url }) => url.pathname.includes('/audio/') || url.pathname.includes('/assets/img/'),
+            urlPattern: ({ url }) => url.pathname.includes('/audio/') || url.pathname.includes('/img/'),
             handler: 'CacheFirst',
             options: { cacheName: 'media', expiration: { maxEntries: 6000 } }
           }

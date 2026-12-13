@@ -1,6 +1,6 @@
 # Ассеты для генерации
 
-Картинок к словам: 463. Иллюстраций к диалогам: 44. Фраз для озвучки: 3406.
+Картинок к словам: 463. Иллюстраций к диалогам: 44. Значков достижений: 39. Фраз для озвучки: 3406.
 
 Полный список с готовыми промптами лежит в `handoff/assets-manifest.json`.
 
@@ -12,7 +12,9 @@ Flat vector illustration, soft rounded shapes, calm limited palette, light backg
 
 - Картинки: `public/img/<имя из поля file>`, формат WebP, квадрат 1024 для слов и 1536×1024 для сцен.
 - Озвучка: `public/audio/<хеш>.mp3`, естественный корейский голос, обычная скорость. Замедление делает само приложение.
-- После добавления mp3 впишите их хеши (без расширения) массивом в `public/audio/index.json`: приложение начнёт играть файлы вместо встроенного голоса.
+- Значки достижений: `public/img/badge-<id>.webp`, квадрат 512, рисунок по центру (приложение обрезает его кругом).
+- После добавления файлов запустите `npm run media`: команда сама перечислит найденные файлы в `public/img/index.json` и `public/audio/index.json`. Приложение показывает картинку и играет mp3 только для файлов из этих списков, для остальных остаются эмодзи и встроенный голос телефона.
+- Картинки и озвучку можно добавлять частями: всё, чего ещё нет, работает по-старому.
 
 ## Иллюстрации к диалогам
 
@@ -60,3 +62,45 @@ Flat vector illustration, soft rounded shapes, calm limited palette, light backg
 - `img/scene-t21d2.webp` · Переходим на «ты»: Two young people at a cafe table laughing after discovering they are the same age, coffee cups between them. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
 - `img/scene-t22d1.webp` · Планы на Чхусок: Two coworkers talking near a window with an autumn view, one holding a train ticket and a gift set box. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
 - `img/scene-t22d2.webp` · Соллаль в гостях: A foreign guest in hanbok bowing to the friend's elderly father in a living room with a low table and bowls of rice cake soup. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
+
+## Значки достижений
+
+- `img/badge-step-1.webp` · 👣 Первый шаг: Пройти первый шаг.
+- `img/badge-step-10.webp` · 🚶 Десять шагов: Пройти 10 шагов.
+- `img/badge-step-50.webp` · 🏃 Полсотни шагов: Пройти 50 шагов.
+- `img/badge-step-150.webp` · 🏅 Марафонец: Пройти 150 шагов.
+- `img/badge-topic-1.webp` · 🏠 Первая тема: Пройти тему целиком.
+- `img/badge-topic-5.webp` · 🏘️ Пять тем: Пройти 5 тем.
+- `img/badge-survival.webp` · 🧭 Набор выживания: Пройти все темы первой необходимости.
+- `img/badge-district.webp` · 🏙️ Свой район: Пройти все 22 темы первого района.
+- `img/badge-words-50.webp` · 🌱 Первые 50 слов: Собрать 50 слов в карточках.
+- `img/badge-words-200.webp` · 🌿 Двести слов: Собрать 200 слов в карточках.
+- `img/badge-words-500.webp` · 🌳 Пятьсот слов: Собрать 500 слов в карточках.
+- `img/badge-words-1000.webp` · 🌲 Тысяча слов: Собрать 1000 слов в карточках.
+- `img/badge-strong-50.webp` · 🧠 Долгая память: 50 слов помнятся дольше трёх недель.
+- `img/badge-review-100.webp` · 🔁 Сто повторений: Повторить карточки 100 раз.
+- `img/badge-review-1000.webp` · ♻️ Тысяча повторений: Повторить карточки 1000 раз.
+- `img/badge-cleared.webp` · 🧹 Чистый стол: Повторить все слова, которые ждали, до последнего.
+- `img/badge-rules-10.webp` · 📐 Десять правил: Пройти 10 правил грамматики.
+- `img/badge-rules-30.webp` · 📚 Тридцать правил: Пройти 30 правил грамматики.
+- `img/badge-rules-60.webp` · 🎓 Шестьдесят правил: Пройти 60 правил грамматики.
+- `img/badge-streak-3.webp` · 🔥 Три дня подряд: Заниматься 3 дня подряд.
+- `img/badge-streak-7.webp` · 📅 Неделя подряд: Заниматься 7 дней подряд.
+- `img/badge-streak-30.webp` · 🗓️ Месяц подряд: Заниматься 30 дней подряд.
+- `img/badge-streak-100.webp` · 💯 Сто дней: Заниматься 100 дней подряд.
+- `img/badge-night.webp` · 🦉 Сова: Пройти шаг после одиннадцати вечера.
+- `img/badge-early.webp` · 🐦 Жаворонок: Пройти шаг до семи утра.
+- `img/badge-comeback.webp` · 🚪 С возвращением: Вернуться к занятиям после перерыва в неделю или больше.
+- `img/badge-perfect-1.webp` · ⭐ Без единой ошибки: Пройти шаг на три звезды.
+- `img/badge-perfect-10.webp` · 🎯 Снайпер: Пройти 10 шагов на три звезды.
+- `img/badge-perfect-50.webp` · 💎 Ювелир: Пройти 50 шагов на три звезды.
+- `img/badge-combo-10.webp` · ⚡ Десять подряд: Дать 10 верных ответов подряд.
+- `img/badge-combo-30.webp` · 🌩️ Тридцать подряд: Дать 30 верных ответов подряд.
+- `img/badge-sprint-15.webp` · ⏱️ Спринтер: Набрать 15 верных ответов в спринте.
+- `img/badge-sprint-25.webp` · 🚀 Молния: Набрать 25 верных ответов в спринте.
+- `img/badge-pairs-fast.webp` · 🃏 Ловкие руки: Найти шесть пар быстрее 20 секунд.
+- `img/badge-listen-10.webp` · 👂 Абсолютный слух: Узнать на слух 10 слов из 10.
+- `img/badge-level-5.webp` · 🥉 Пятый уровень: Дойти до уровня 5.
+- `img/badge-level-10.webp` · 🥈 Десятый уровень: Дойти до уровня 10.
+- `img/badge-level-20.webp` · 🥇 Двадцатый уровень: Дойти до уровня 20.
+- `img/badge-level-30.webp` · 👑 Местный: Дойти до уровня 30.

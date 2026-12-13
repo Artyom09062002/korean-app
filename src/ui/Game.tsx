@@ -1,8 +1,9 @@
 import { useMemo } from 'react';
 import { dayKey } from '../db';
 import { levelOf, type Achievement, type Award, type GameState } from '../game';
+import { badgeImage } from '../images';
 import { Icon } from './Icon';
-import { plural } from './common';
+import { Art, plural } from './common';
 
 export const pointsN = (n: number) => `${n} ${plural(n, 'очко', 'очка', 'очков')}`;
 
@@ -107,7 +108,7 @@ export function LevelCard({ game, goal, now, onOpen }: { game: GameState; goal: 
 export function Badge({ a, on, size = 48 }: { a: Achievement; on: boolean; size?: number }) {
   return (
     <span className={`badge ${on ? 'on' : ''}`} style={{ width: size, height: size, fontSize: Math.round(size * 0.5) }} aria-hidden="true">
-      {a.emoji}
+      <Art name={badgeImage(a.id)}>{a.emoji}</Art>
     </span>
   );
 }

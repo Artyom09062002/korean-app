@@ -1,5 +1,5 @@
 {
- "note": "Имя файла = хеш корейского текста (scripts/hash.mjs). Готовые mp3 кладутся в public/audio, их хеши перечисляются в public/audio/index.json. Картинки кладутся в public/img.",
+ "note": "Имя файла = хеш корейского текста (scripts/hash.mjs). Готовые mp3 кладутся в public/audio, их хеши перечисляются в public/audio/index.json. Картинки кладутся в public/img, их имена без расширения перечисляются в public/img/index.json. Оба списка собирает команда npm run media.",
  "style": "Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.",
  "images": [
   {
@@ -4059,6 +4059,398 @@
    "title": "Соллаль в гостях",
    "unit": "t22",
    "prompt": "A foreign guest in hanbok bowing to the friend's elderly father in a living room with a low table and bowls of rice cake soup. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  }
+ ],
+ "badges": [
+  {
+   "file": "img/badge-step-1.webp",
+   "size": "512x512",
+   "id": "step-1",
+   "group": "Путь",
+   "emoji": "👣",
+   "title": "Первый шаг",
+   "text": "Пройти первый шаг.",
+   "prompt": "Symbol idea: 👣 (achievement \"Первый шаг\": Пройти первый шаг.). Round achievement badge for a mobile language-learning app, flat vector, soft rounded shapes, one clear symbol in the center, warm gold rim, light background #F3F5F8, dark navy outlines #162033, no text, no letters."
+  },
+  {
+   "file": "img/badge-step-10.webp",
+   "size": "512x512",
+   "id": "step-10",
+   "group": "Путь",
+   "emoji": "🚶",
+   "title": "Десять шагов",
+   "text": "Пройти 10 шагов.",
+   "prompt": "Symbol idea: 🚶 (achievement \"Десять шагов\": Пройти 10 шагов.). Round achievement badge for a mobile language-learning app, flat vector, soft rounded shapes, one clear symbol in the center, warm gold rim, light background #F3F5F8, dark navy outlines #162033, no text, no letters."
+  },
+  {
+   "file": "img/badge-step-50.webp",
+   "size": "512x512",
+   "id": "step-50",
+   "group": "Путь",
+   "emoji": "🏃",
+   "title": "Полсотни шагов",
+   "text": "Пройти 50 шагов.",
+   "prompt": "Symbol idea: 🏃 (achievement \"Полсотни шагов\": Пройти 50 шагов.). Round achievement badge for a mobile language-learning app, flat vector, soft rounded shapes, one clear symbol in the center, warm gold rim, light background #F3F5F8, dark navy outlines #162033, no text, no letters."
+  },
+  {
+   "file": "img/badge-step-150.webp",
+   "size": "512x512",
+   "id": "step-150",
+   "group": "Путь",
+   "emoji": "🏅",
+   "title": "Марафонец",
+   "text": "Пройти 150 шагов.",
+   "prompt": "Symbol idea: 🏅 (achievement \"Марафонец\": Пройти 150 шагов.). Round achievement badge for a mobile language-learning app, flat vector, soft rounded shapes, one clear symbol in the center, warm gold rim, light background #F3F5F8, dark navy outlines #162033, no text, no letters."
+  },
+  {
+   "file": "img/badge-topic-1.webp",
+   "size": "512x512",
+   "id": "topic-1",
+   "group": "Путь",
+   "emoji": "🏠",
+   "title": "Первая тема",
+   "text": "Пройти тему целиком.",
+   "prompt": "Symbol idea: 🏠 (achievement \"Первая тема\": Пройти тему целиком.). Round achievement badge for a mobile language-learning app, flat vector, soft rounded shapes, one clear symbol in the center, warm gold rim, light background #F3F5F8, dark navy outlines #162033, no text, no letters."
+  },
+  {
+   "file": "img/badge-topic-5.webp",
+   "size": "512x512",
+   "id": "topic-5",
+   "group": "Путь",
+   "emoji": "🏘️",
+   "title": "Пять тем",
+   "text": "Пройти 5 тем.",
+   "prompt": "Symbol idea: 🏘️ (achievement \"Пять тем\": Пройти 5 тем.). Round achievement badge for a mobile language-learning app, flat vector, soft rounded shapes, one clear symbol in the center, warm gold rim, light background #F3F5F8, dark navy outlines #162033, no text, no letters."
+  },
+  {
+   "file": "img/badge-survival.webp",
+   "size": "512x512",
+   "id": "survival",
+   "group": "Путь",
+   "emoji": "🧭",
+   "title": "Набор выживания",
+   "text": "Пройти все темы первой необходимости.",
+   "prompt": "Symbol idea: 🧭 (achievement \"Набор выживания\": Пройти все темы первой необходимости.). Round achievement badge for a mobile language-learning app, flat vector, soft rounded shapes, one clear symbol in the center, warm gold rim, light background #F3F5F8, dark navy outlines #162033, no text, no letters."
+  },
+  {
+   "file": "img/badge-district.webp",
+   "size": "512x512",
+   "id": "district",
+   "group": "Путь",
+   "emoji": "🏙️",
+   "title": "Свой район",
+   "text": "Пройти все 22 темы первого района.",
+   "prompt": "Symbol idea: 🏙️ (achievement \"Свой район\": Пройти все 22 темы первого района.). Round achievement badge for a mobile language-learning app, flat vector, soft rounded shapes, one clear symbol in the center, warm gold rim, light background #F3F5F8, dark navy outlines #162033, no text, no letters."
+  },
+  {
+   "file": "img/badge-words-50.webp",
+   "size": "512x512",
+   "id": "words-50",
+   "group": "Слова",
+   "emoji": "🌱",
+   "title": "Первые 50 слов",
+   "text": "Собрать 50 слов в карточках.",
+   "prompt": "Symbol idea: 🌱 (achievement \"Первые 50 слов\": Собрать 50 слов в карточках.). Round achievement badge for a mobile language-learning app, flat vector, soft rounded shapes, one clear symbol in the center, warm gold rim, light background #F3F5F8, dark navy outlines #162033, no text, no letters."
+  },
+  {
+   "file": "img/badge-words-200.webp",
+   "size": "512x512",
+   "id": "words-200",
+   "group": "Слова",
+   "emoji": "🌿",
+   "title": "Двести слов",
+   "text": "Собрать 200 слов в карточках.",
+   "prompt": "Symbol idea: 🌿 (achievement \"Двести слов\": Собрать 200 слов в карточках.). Round achievement badge for a mobile language-learning app, flat vector, soft rounded shapes, one clear symbol in the center, warm gold rim, light background #F3F5F8, dark navy outlines #162033, no text, no letters."
+  },
+  {
+   "file": "img/badge-words-500.webp",
+   "size": "512x512",
+   "id": "words-500",
+   "group": "Слова",
+   "emoji": "🌳",
+   "title": "Пятьсот слов",
+   "text": "Собрать 500 слов в карточках.",
+   "prompt": "Symbol idea: 🌳 (achievement \"Пятьсот слов\": Собрать 500 слов в карточках.). Round achievement badge for a mobile language-learning app, flat vector, soft rounded shapes, one clear symbol in the center, warm gold rim, light background #F3F5F8, dark navy outlines #162033, no text, no letters."
+  },
+  {
+   "file": "img/badge-words-1000.webp",
+   "size": "512x512",
+   "id": "words-1000",
+   "group": "Слова",
+   "emoji": "🌲",
+   "title": "Тысяча слов",
+   "text": "Собрать 1000 слов в карточках.",
+   "prompt": "Symbol idea: 🌲 (achievement \"Тысяча слов\": Собрать 1000 слов в карточках.). Round achievement badge for a mobile language-learning app, flat vector, soft rounded shapes, one clear symbol in the center, warm gold rim, light background #F3F5F8, dark navy outlines #162033, no text, no letters."
+  },
+  {
+   "file": "img/badge-strong-50.webp",
+   "size": "512x512",
+   "id": "strong-50",
+   "group": "Слова",
+   "emoji": "🧠",
+   "title": "Долгая память",
+   "text": "50 слов помнятся дольше трёх недель.",
+   "prompt": "Symbol idea: 🧠 (achievement \"Долгая память\": 50 слов помнятся дольше трёх недель.). Round achievement badge for a mobile language-learning app, flat vector, soft rounded shapes, one clear symbol in the center, warm gold rim, light background #F3F5F8, dark navy outlines #162033, no text, no letters."
+  },
+  {
+   "file": "img/badge-review-100.webp",
+   "size": "512x512",
+   "id": "review-100",
+   "group": "Слова",
+   "emoji": "🔁",
+   "title": "Сто повторений",
+   "text": "Повторить карточки 100 раз.",
+   "prompt": "Symbol idea: 🔁 (achievement \"Сто повторений\": Повторить карточки 100 раз.). Round achievement badge for a mobile language-learning app, flat vector, soft rounded shapes, one clear symbol in the center, warm gold rim, light background #F3F5F8, dark navy outlines #162033, no text, no letters."
+  },
+  {
+   "file": "img/badge-review-1000.webp",
+   "size": "512x512",
+   "id": "review-1000",
+   "group": "Слова",
+   "emoji": "♻️",
+   "title": "Тысяча повторений",
+   "text": "Повторить карточки 1000 раз.",
+   "prompt": "Symbol idea: ♻️ (achievement \"Тысяча повторений\": Повторить карточки 1000 раз.). Round achievement badge for a mobile language-learning app, flat vector, soft rounded shapes, one clear symbol in the center, warm gold rim, light background #F3F5F8, dark navy outlines #162033, no text, no letters."
+  },
+  {
+   "file": "img/badge-cleared.webp",
+   "size": "512x512",
+   "id": "cleared",
+   "group": "Слова",
+   "emoji": "🧹",
+   "title": "Чистый стол",
+   "text": "Повторить все слова, которые ждали, до последнего.",
+   "prompt": "Symbol idea: 🧹 (achievement \"Чистый стол\": Повторить все слова, которые ждали, до последнего.). Round achievement badge for a mobile language-learning app, flat vector, soft rounded shapes, one clear symbol in the center, warm gold rim, light background #F3F5F8, dark navy outlines #162033, no text, no letters."
+  },
+  {
+   "file": "img/badge-rules-10.webp",
+   "size": "512x512",
+   "id": "rules-10",
+   "group": "Грамматика",
+   "emoji": "📐",
+   "title": "Десять правил",
+   "text": "Пройти 10 правил грамматики.",
+   "prompt": "Symbol idea: 📐 (achievement \"Десять правил\": Пройти 10 правил грамматики.). Round achievement badge for a mobile language-learning app, flat vector, soft rounded shapes, one clear symbol in the center, warm gold rim, light background #F3F5F8, dark navy outlines #162033, no text, no letters."
+  },
+  {
+   "file": "img/badge-rules-30.webp",
+   "size": "512x512",
+   "id": "rules-30",
+   "group": "Грамматика",
+   "emoji": "📚",
+   "title": "Тридцать правил",
+   "text": "Пройти 30 правил грамматики.",
+   "prompt": "Symbol idea: 📚 (achievement \"Тридцать правил\": Пройти 30 правил грамматики.). Round achievement badge for a mobile language-learning app, flat vector, soft rounded shapes, one clear symbol in the center, warm gold rim, light background #F3F5F8, dark navy outlines #162033, no text, no letters."
+  },
+  {
+   "file": "img/badge-rules-60.webp",
+   "size": "512x512",
+   "id": "rules-60",
+   "group": "Грамматика",
+   "emoji": "🎓",
+   "title": "Шестьдесят правил",
+   "text": "Пройти 60 правил грамматики.",
+   "prompt": "Symbol idea: 🎓 (achievement \"Шестьдесят правил\": Пройти 60 правил грамматики.). Round achievement badge for a mobile language-learning app, flat vector, soft rounded shapes, one clear symbol in the center, warm gold rim, light background #F3F5F8, dark navy outlines #162033, no text, no letters."
+  },
+  {
+   "file": "img/badge-streak-3.webp",
+   "size": "512x512",
+   "id": "streak-3",
+   "group": "Ритм",
+   "emoji": "🔥",
+   "title": "Три дня подряд",
+   "text": "Заниматься 3 дня подряд.",
+   "prompt": "Symbol idea: 🔥 (achievement \"Три дня подряд\": Заниматься 3 дня подряд.). Round achievement badge for a mobile language-learning app, flat vector, soft rounded shapes, one clear symbol in the center, warm gold rim, light background #F3F5F8, dark navy outlines #162033, no text, no letters."
+  },
+  {
+   "file": "img/badge-streak-7.webp",
+   "size": "512x512",
+   "id": "streak-7",
+   "group": "Ритм",
+   "emoji": "📅",
+   "title": "Неделя подряд",
+   "text": "Заниматься 7 дней подряд.",
+   "prompt": "Symbol idea: 📅 (achievement \"Неделя подряд\": Заниматься 7 дней подряд.). Round achievement badge for a mobile language-learning app, flat vector, soft rounded shapes, one clear symbol in the center, warm gold rim, light background #F3F5F8, dark navy outlines #162033, no text, no letters."
+  },
+  {
+   "file": "img/badge-streak-30.webp",
+   "size": "512x512",
+   "id": "streak-30",
+   "group": "Ритм",
+   "emoji": "🗓️",
+   "title": "Месяц подряд",
+   "text": "Заниматься 30 дней подряд.",
+   "prompt": "Symbol idea: 🗓️ (achievement \"Месяц подряд\": Заниматься 30 дней подряд.). Round achievement badge for a mobile language-learning app, flat vector, soft rounded shapes, one clear symbol in the center, warm gold rim, light background #F3F5F8, dark navy outlines #162033, no text, no letters."
+  },
+  {
+   "file": "img/badge-streak-100.webp",
+   "size": "512x512",
+   "id": "streak-100",
+   "group": "Ритм",
+   "emoji": "💯",
+   "title": "Сто дней",
+   "text": "Заниматься 100 дней подряд.",
+   "prompt": "Symbol idea: 💯 (achievement \"Сто дней\": Заниматься 100 дней подряд.). Round achievement badge for a mobile language-learning app, flat vector, soft rounded shapes, one clear symbol in the center, warm gold rim, light background #F3F5F8, dark navy outlines #162033, no text, no letters."
+  },
+  {
+   "file": "img/badge-night.webp",
+   "size": "512x512",
+   "id": "night",
+   "group": "Ритм",
+   "emoji": "🦉",
+   "title": "Сова",
+   "text": "Пройти шаг после одиннадцати вечера.",
+   "prompt": "Symbol idea: 🦉 (achievement \"Сова\": Пройти шаг после одиннадцати вечера.). Round achievement badge for a mobile language-learning app, flat vector, soft rounded shapes, one clear symbol in the center, warm gold rim, light background #F3F5F8, dark navy outlines #162033, no text, no letters."
+  },
+  {
+   "file": "img/badge-early.webp",
+   "size": "512x512",
+   "id": "early",
+   "group": "Ритм",
+   "emoji": "🐦",
+   "title": "Жаворонок",
+   "text": "Пройти шаг до семи утра.",
+   "prompt": "Symbol idea: 🐦 (achievement \"Жаворонок\": Пройти шаг до семи утра.). Round achievement badge for a mobile language-learning app, flat vector, soft rounded shapes, one clear symbol in the center, warm gold rim, light background #F3F5F8, dark navy outlines #162033, no text, no letters."
+  },
+  {
+   "file": "img/badge-comeback.webp",
+   "size": "512x512",
+   "id": "comeback",
+   "group": "Ритм",
+   "emoji": "🚪",
+   "title": "С возвращением",
+   "text": "Вернуться к занятиям после перерыва в неделю или больше.",
+   "prompt": "Symbol idea: 🚪 (achievement \"С возвращением\": Вернуться к занятиям после перерыва в неделю или больше.). Round achievement badge for a mobile language-learning app, flat vector, soft rounded shapes, one clear symbol in the center, warm gold rim, light background #F3F5F8, dark navy outlines #162033, no text, no letters."
+  },
+  {
+   "file": "img/badge-perfect-1.webp",
+   "size": "512x512",
+   "id": "perfect-1",
+   "group": "Точность",
+   "emoji": "⭐",
+   "title": "Без единой ошибки",
+   "text": "Пройти шаг на три звезды.",
+   "prompt": "Symbol idea: ⭐ (achievement \"Без единой ошибки\": Пройти шаг на три звезды.). Round achievement badge for a mobile language-learning app, flat vector, soft rounded shapes, one clear symbol in the center, warm gold rim, light background #F3F5F8, dark navy outlines #162033, no text, no letters."
+  },
+  {
+   "file": "img/badge-perfect-10.webp",
+   "size": "512x512",
+   "id": "perfect-10",
+   "group": "Точность",
+   "emoji": "🎯",
+   "title": "Снайпер",
+   "text": "Пройти 10 шагов на три звезды.",
+   "prompt": "Symbol idea: 🎯 (achievement \"Снайпер\": Пройти 10 шагов на три звезды.). Round achievement badge for a mobile language-learning app, flat vector, soft rounded shapes, one clear symbol in the center, warm gold rim, light background #F3F5F8, dark navy outlines #162033, no text, no letters."
+  },
+  {
+   "file": "img/badge-perfect-50.webp",
+   "size": "512x512",
+   "id": "perfect-50",
+   "group": "Точность",
+   "emoji": "💎",
+   "title": "Ювелир",
+   "text": "Пройти 50 шагов на три звезды.",
+   "prompt": "Symbol idea: 💎 (achievement \"Ювелир\": Пройти 50 шагов на три звезды.). Round achievement badge for a mobile language-learning app, flat vector, soft rounded shapes, one clear symbol in the center, warm gold rim, light background #F3F5F8, dark navy outlines #162033, no text, no letters."
+  },
+  {
+   "file": "img/badge-combo-10.webp",
+   "size": "512x512",
+   "id": "combo-10",
+   "group": "Точность",
+   "emoji": "⚡",
+   "title": "Десять подряд",
+   "text": "Дать 10 верных ответов подряд.",
+   "prompt": "Symbol idea: ⚡ (achievement \"Десять подряд\": Дать 10 верных ответов подряд.). Round achievement badge for a mobile language-learning app, flat vector, soft rounded shapes, one clear symbol in the center, warm gold rim, light background #F3F5F8, dark navy outlines #162033, no text, no letters."
+  },
+  {
+   "file": "img/badge-combo-30.webp",
+   "size": "512x512",
+   "id": "combo-30",
+   "group": "Точность",
+   "emoji": "🌩️",
+   "title": "Тридцать подряд",
+   "text": "Дать 30 верных ответов подряд.",
+   "prompt": "Symbol idea: 🌩️ (achievement \"Тридцать подряд\": Дать 30 верных ответов подряд.). Round achievement badge for a mobile language-learning app, flat vector, soft rounded shapes, one clear symbol in the center, warm gold rim, light background #F3F5F8, dark navy outlines #162033, no text, no letters."
+  },
+  {
+   "file": "img/badge-sprint-15.webp",
+   "size": "512x512",
+   "id": "sprint-15",
+   "group": "Игры",
+   "emoji": "⏱️",
+   "title": "Спринтер",
+   "text": "Набрать 15 верных ответов в спринте.",
+   "prompt": "Symbol idea: ⏱️ (achievement \"Спринтер\": Набрать 15 верных ответов в спринте.). Round achievement badge for a mobile language-learning app, flat vector, soft rounded shapes, one clear symbol in the center, warm gold rim, light background #F3F5F8, dark navy outlines #162033, no text, no letters."
+  },
+  {
+   "file": "img/badge-sprint-25.webp",
+   "size": "512x512",
+   "id": "sprint-25",
+   "group": "Игры",
+   "emoji": "🚀",
+   "title": "Молния",
+   "text": "Набрать 25 верных ответов в спринте.",
+   "prompt": "Symbol idea: 🚀 (achievement \"Молния\": Набрать 25 верных ответов в спринте.). Round achievement badge for a mobile language-learning app, flat vector, soft rounded shapes, one clear symbol in the center, warm gold rim, light background #F3F5F8, dark navy outlines #162033, no text, no letters."
+  },
+  {
+   "file": "img/badge-pairs-fast.webp",
+   "size": "512x512",
+   "id": "pairs-fast",
+   "group": "Игры",
+   "emoji": "🃏",
+   "title": "Ловкие руки",
+   "text": "Найти шесть пар быстрее 20 секунд.",
+   "prompt": "Symbol idea: 🃏 (achievement \"Ловкие руки\": Найти шесть пар быстрее 20 секунд.). Round achievement badge for a mobile language-learning app, flat vector, soft rounded shapes, one clear symbol in the center, warm gold rim, light background #F3F5F8, dark navy outlines #162033, no text, no letters."
+  },
+  {
+   "file": "img/badge-listen-10.webp",
+   "size": "512x512",
+   "id": "listen-10",
+   "group": "Игры",
+   "emoji": "👂",
+   "title": "Абсолютный слух",
+   "text": "Узнать на слух 10 слов из 10.",
+   "prompt": "Symbol idea: 👂 (achievement \"Абсолютный слух\": Узнать на слух 10 слов из 10.). Round achievement badge for a mobile language-learning app, flat vector, soft rounded shapes, one clear symbol in the center, warm gold rim, light background #F3F5F8, dark navy outlines #162033, no text, no letters."
+  },
+  {
+   "file": "img/badge-level-5.webp",
+   "size": "512x512",
+   "id": "level-5",
+   "group": "Уровни",
+   "emoji": "🥉",
+   "title": "Пятый уровень",
+   "text": "Дойти до уровня 5.",
+   "prompt": "Symbol idea: 🥉 (achievement \"Пятый уровень\": Дойти до уровня 5.). Round achievement badge for a mobile language-learning app, flat vector, soft rounded shapes, one clear symbol in the center, warm gold rim, light background #F3F5F8, dark navy outlines #162033, no text, no letters."
+  },
+  {
+   "file": "img/badge-level-10.webp",
+   "size": "512x512",
+   "id": "level-10",
+   "group": "Уровни",
+   "emoji": "🥈",
+   "title": "Десятый уровень",
+   "text": "Дойти до уровня 10.",
+   "prompt": "Symbol idea: 🥈 (achievement \"Десятый уровень\": Дойти до уровня 10.). Round achievement badge for a mobile language-learning app, flat vector, soft rounded shapes, one clear symbol in the center, warm gold rim, light background #F3F5F8, dark navy outlines #162033, no text, no letters."
+  },
+  {
+   "file": "img/badge-level-20.webp",
+   "size": "512x512",
+   "id": "level-20",
+   "group": "Уровни",
+   "emoji": "🥇",
+   "title": "Двадцатый уровень",
+   "text": "Дойти до уровня 20.",
+   "prompt": "Symbol idea: 🥇 (achievement \"Двадцатый уровень\": Дойти до уровня 20.). Round achievement badge for a mobile language-learning app, flat vector, soft rounded shapes, one clear symbol in the center, warm gold rim, light background #F3F5F8, dark navy outlines #162033, no text, no letters."
+  },
+  {
+   "file": "img/badge-level-30.webp",
+   "size": "512x512",
+   "id": "level-30",
+   "group": "Уровни",
+   "emoji": "👑",
+   "title": "Местный",
+   "text": "Дойти до уровня 30.",
+   "prompt": "Symbol idea: 👑 (achievement \"Местный\": Дойти до уровня 30.). Round achievement badge for a mobile language-learning app, flat vector, soft rounded shapes, one clear symbol in the center, warm gold rim, light background #F3F5F8, dark navy outlines #162033, no text, no letters."
   }
  ],
  "audio": [
