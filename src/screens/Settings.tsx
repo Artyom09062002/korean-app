@@ -3,10 +3,18 @@ import type { Go } from '../App';
 import { speak, voiceInfo } from '../audio';
 import { HANGUL_UNIT, TOPIC_UNITS, UNITS } from '../content';
 import { dayKey, db, exportBackup, importBackup, isBackup, kvSet, resetAll, type Backup } from '../db';
+import { ensureGame } from '../game';
 import { useCards, useDone, useHangulSkipped, useSettings } from '../hooks';
 import { restoreHangul } from '../srs';
 import { SkipHangulSheet } from '../ui/SkipHangul';
 import { Icon } from '../ui/Icon';
+
+const GOALS: { v: number; label: string }[] = [
+  { v: 0, label: 'Нет' },
+  { v: 30, label: '30' },
+  { v: 60, label: '60' },
+  { v: 100, label: '100' },
+];
 
 const RATES: { v: number; label: string }[] = [
   { v: 1, label: 'Обычная' },
@@ -76,12 +84,14 @@ export function SettingsScreen({ go }: { go: Go }) {
   const restore = async () => {
     if (!pending) return;
     await importBackup(pending);
+    await ensureGame();
     setPending(null);
     setMessage('Прогресс восстановлен из копии.');
   };
 
   const reset = async () => {
     await resetAll();
+    await ensureGame();
     setConfirmReset(false);
     setMessage('Прогресс сброшен. Можно начать сначала.');
   };
@@ -97,6 +107,27 @@ export function SettingsScreen({ go }: { go: Go }) {
           <Icon name="back" size={22} stroke={2.5} />
         </button>
         <h1 className="h1">Настройки</h1>
+      </div>
+
+      <div className="card">
+        <h2 className="h2">Игра</h2>
+        <div className="sub">Цель на день в очках. Один шаг даёт 15–25 очков. Без цели приложение просто считает очки и ничего не требует.</div>
+        <div className="seg four">
+          {GOALS.map((g) => (
+            <button type="button" key={g.v} className={settings.goal === g.v ? 'on' : ''} aria-pressed={settings.goal === g.v} onClick={() => update({ goal: g.v })}>
+              {g.label}
+            </button>
+          ))}
+        </div>
+        <div className="switch-row">
+          <span className="grow" style={{ fontSize: 15, fontWeight: 700 }}>Звуки ответов и побед</span>
+          <button type="button" className={`switch ${settings.sounds ? 'on' : ''}`} role="switch" aria-checked={settings.sounds} aria-label="Звуки ответов и побед" onClick={() => update({ sounds: !settings.sounds })}>
+            <i />
+          </button>
+        </div>
+        <button type="button" className="btn ghost small" onClick={() => go({ name: 'awards' })}>
+          Открыть достижения
+        </button>
       </div>
 
       <div className="card">
@@ -173,7 +204,7 @@ export function SettingsScreen({ go }: { go: Go }) {
         <div className="kv"><span>Готовый контент</span><span>хангыль и темы 1–{TOPIC_UNITS.length}</span></div>
         <div className="kv"><span>Защита данных от очистки</span><span>{persisted === null ? 'неизвестно' : persisted ? 'включена' : 'появится после установки на экран «Домой»'}</span></div>
         <div className="kv"><span>Заметок об ошибках в уроках</span><span>{reports}</span></div>
-        <div className="kv"><span>Версия</span><span>0.2 · этап 3</span></div>
+        <div className="kv"><span>Версия</span><span>0.3 · этап 3</span></div>
       </div>
 
       <div className="card">

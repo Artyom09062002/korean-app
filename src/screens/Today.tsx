@@ -4,9 +4,10 @@ import { speak } from '../audio';
 import { STEP_BY_ID, TOPIC_UNITS, UNIT_BY_ID, unitLabel, UNITS } from '../content';
 import { kvSet, streakOf } from '../db';
 import { estimateMinutes, nextStepFor, unitProgress } from '../engine';
-import { useCards, useDone, useDueCards, useKv, useNow } from '../hooks';
+import { useCards, useDone, useDueCards, useGame, useKv, useNow, useSettings } from '../hooks';
 import type { Session } from '../types';
 import { minutesN, plural, wordsN } from '../ui/common';
+import { LevelCard } from '../ui/Game';
 import { Icon } from '../ui/Icon';
 import { SkipHangulSheet } from '../ui/SkipHangul';
 
@@ -26,6 +27,8 @@ export function Today({ go }: { go: Go }) {
   const session = useKv<Session | null>('session', null);
   const days = useKv<Record<string, number>>('days', {});
   const hintOff = useKv<boolean>('installHintOff', false);
+  const game = useGame();
+  const settings = useSettings();
   const [standalone, setStandalone] = useState(true);
   const [skip, setSkip] = useState(false);
   useEffect(() => setStandalone(isStandalone()), []);
@@ -93,6 +96,8 @@ export function Today({ go }: { go: Go }) {
         </button>
       )}
 
+      <LevelCard game={game} goal={settings.goal} now={now} onOpen={() => go({ name: 'awards' })} />
+
       <div className="stats">
         <div className="stat">
           <span style={{ color: 'var(--primary)' }}>
@@ -143,6 +148,16 @@ export function Today({ go }: { go: Go }) {
           </>
         )}
       </div>
+
+      <button type="button" className="link-card" onClick={() => go({ name: 'games' })}>
+        <span className="grow">
+          <b>Игры на слова</b>
+          <span>Спринт на минуту, пары на скорость и слова на слух. Из тех слов, что уже в карточках.</span>
+        </span>
+        <span style={{ color: 'var(--muted)' }}>
+          <Icon name="chevron" />
+        </span>
+      </button>
 
       <button type="button" className="link-card" onClick={() => go({ name: 'map' })}>
         <span className="grow">

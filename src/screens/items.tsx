@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { speak, speakAll, stopSpeaking } from '../audio';
 import { getDialogue, getGrammar, WORDS } from '../content';
 import { shuffle } from '../engine';
+import { sfx } from '../sfx';
 import type { Item } from '../types';
 import { sizeClass, SlowButton, SpeakButton } from '../ui/common';
 import { Icon } from '../ui/Icon';
@@ -307,6 +308,7 @@ export function ChoiceView({ item, onDone }: { item: ChoiceItem; onDone: Done })
   const pick = (i: number) => {
     if (checked) return;
     setPicked(i);
+    sfx(i === item.answer ? 'ok' : 'bad');
     const auto = stem.s === 'gap' || item.koOptions || (stem.s === 'ko' && stem.mute);
     if (auto && hear) speak(hear);
   };
@@ -347,6 +349,7 @@ export function BuildView({ item, onDone }: { item: Extract<Item, { k: 'build' }
   const ok = built.map((i) => item.tiles[i]).join(' ') === target;
   const check = () => {
     setChecked(true);
+    sfx(ok ? 'ok' : 'bad');
     speak(target);
   };
   return (
@@ -393,8 +396,10 @@ export function PairsView({ item, onDone }: { item: Extract<Item, { k: 'pairs' }
   const tryMatch = (ko: string | null, ru: string | null) => {
     if (!ko || !ru) return;
     if (map.get(ko) === ru) {
+      sfx('ok');
       setMatched((m) => [...m, ko]);
     } else {
+      sfx('bad');
       setMistakes((n) => n + 1);
       setMiss([ko, ru]);
       window.setTimeout(() => setMiss(null), 600);

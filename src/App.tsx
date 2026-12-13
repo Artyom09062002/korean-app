@@ -1,17 +1,21 @@
 import { useEffect, useState } from 'react';
 import { setUserRate } from './audio';
+import { ensureGame } from './game';
 import { useSettings } from './hooks';
+import { Awards } from './screens/Awards';
 import { Cards, Review } from './screens/Cards';
+import { Games } from './screens/Games';
 import { Learn } from './screens/Learn';
 import { MapScreen } from './screens/MapScreen';
 import { Reference } from './screens/Reference';
 import { SettingsScreen } from './screens/Settings';
 import { Today } from './screens/Today';
 import { Topik } from './screens/Topik';
+import { setSfxEnabled } from './sfx';
 import { Icon } from './ui/Icon';
 
 export type Route =
-  | { name: 'today' | 'map' | 'cards' | 'phrases' | 'topik' | 'settings' | 'review' }
+  | { name: 'today' | 'map' | 'cards' | 'phrases' | 'topik' | 'settings' | 'review' | 'awards' | 'games' }
   | { name: 'learn'; stepId: string };
 
 export type Go = (route: Route) => void;
@@ -28,6 +32,10 @@ export function App() {
   const [route, setRoute] = useState<Route>({ name: 'today' });
   const settings = useSettings();
   useEffect(() => setUserRate(settings.rate), [settings.rate]);
+  useEffect(() => setSfxEnabled(settings.sounds), [settings.sounds]);
+  useEffect(() => {
+    void ensureGame();
+  }, []);
   const go: Go = (r) => setRoute(r);
 
   if (route.name === 'learn') {
@@ -44,7 +52,14 @@ export function App() {
       </div>
     );
   }
-  const tab = route.name === 'settings' ? 'today' : route.name;
+  if (route.name === 'games') {
+    return (
+      <div className="app">
+        <Games onExit={() => go({ name: 'today' })} />
+      </div>
+    );
+  }
+  const tab = route.name === 'settings' || route.name === 'awards' ? 'today' : route.name;
   return (
     <div className="app">
       {route.name === 'today' && <Today go={go} />}
@@ -53,6 +68,7 @@ export function App() {
       {route.name === 'phrases' && <Reference />}
       {route.name === 'topik' && <Topik />}
       {route.name === 'settings' && <SettingsScreen go={go} />}
+      {route.name === 'awards' && <Awards go={go} />}
       <nav className="tabs" aria-label="Разделы">
         {TABS.map((t) => (
           <button type="button" key={t.name} className={`tab ${tab === t.name ? 'on' : ''}`} aria-current={tab === t.name ? 'page' : undefined} onClick={() => go({ name: t.name })}>

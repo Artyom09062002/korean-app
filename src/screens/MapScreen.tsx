@@ -3,9 +3,11 @@ import type { Go } from '../App';
 import { HANGUL_UNIT, hasContent, PRIORITIES, ROADMAP, TOPIC_UNITS, unitLabel } from '../content';
 import { kvSet } from '../db';
 import { nextStepFor, unitProgress } from '../engine';
-import { useDone, useKv } from '../hooks';
+import { starsOf } from '../game';
+import { useDone, useKv, useStepRows } from '../hooks';
 import type { RoadmapTopic, Unit } from '../types';
 import { plural, Sheet } from '../ui/common';
+import { Stars } from '../ui/Game';
 import { Icon } from '../ui/Icon';
 import { SkipHangulSheet } from '../ui/SkipHangul';
 
@@ -14,6 +16,7 @@ type Block = { key: string; sign: string; name: string; color: string; unit?: Un
 export function MapScreen({ go }: { go: Go }) {
   const done = useDone();
   const focus = useKv<string | null>('focus', null);
+  const rows = useStepRows();
   const [open, setOpen] = useState<Block | null>(null);
   const [skip, setSkip] = useState(false);
   if (!done || focus === undefined) return <div className="screen" />;
@@ -46,9 +49,18 @@ export function MapScreen({ go }: { go: Go }) {
     go({ name: 'learn', stepId: step.id });
   };
 
+  const replay = (stepId: string) => {
+    setOpen(null);
+    go({ name: 'learn', stepId });
+  };
+
   const sheetUnit = open?.unit;
   const sheetProg = sheetUnit ? unitProgress(sheetUnit, done) : null;
   const nextInSheet = sheetUnit?.steps.find((s) => !done.has(s.id));
+  const sheetStars = sheetUnit ? sheetUnit.steps.reduce((n, s) => {
+    const row = rows?.get(s.id);
+    return n + (row && !row.skipped ? starsOf(row.correct, row.total) : 0);
+  }, 0) : 0;
 
   return (
     <>
@@ -112,14 +124,30 @@ export function MapScreen({ go }: { go: Go }) {
               </div>
               <p style={{ fontSize: 14, lineHeight: 1.45 }}>{sheetUnit.summary}</p>
               <p className="sub">Грамматика: {sheetUnit.grammarLine}.</p>
+              {sheetStars > 0 && (
+                <p className="sub">
+                  Звёзд: {sheetStars} из {sheetProg.total * 3}. Нажмите на пройденный шаг, чтобы пройти его ещё раз и добрать звёзды.
+                </p>
+              )}
               <div className="step-list">
                 {sheetUnit.steps.map((s) => {
                   const isDone = done.has(s.id);
                   const isNext = s.id === nextInSheet?.id;
-                  return (
-                    <div key={s.id} className={`step-row ${isDone ? 'done' : isNext ? 'next' : ''}`}>
+                  const row = rows?.get(s.id);
+                  const label = (
+                    <>
                       <span className="dot">{isDone && <Icon name="check" size={14} stroke={3} />}</span>
                       <span>{s.title}</span>
+                      {row && !row.skipped && <Stars n={starsOf(row.correct, row.total)} size={14} />}
+                    </>
+                  );
+                  return isDone ? (
+                    <button type="button" key={s.id} className="step-row tap done" onClick={() => replay(s.id)}>
+                      {label}
+                    </button>
+                  ) : (
+                    <div key={s.id} className={`step-row ${isNext ? 'next' : ''}`}>
+                      {label}
                     </div>
                   );
                 })}

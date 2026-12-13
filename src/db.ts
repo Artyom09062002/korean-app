@@ -40,8 +40,12 @@ export type Settings = {
   rate: number;
   /** проговаривать новое слово автоматически */
   autoplay: boolean;
+  /** цель на день в очках; 0 значит свободный темп без цели */
+  goal: number;
+  /** короткие звуки игры: верно, ошибка, шаг пройден */
+  sounds: boolean;
 };
-export const DEFAULT_SETTINGS: Settings = { rate: 1, autoplay: true };
+export const DEFAULT_SETTINGS: Settings = { rate: 1, autoplay: true, goal: 0, sounds: true };
 
 export async function kvGet<T>(k: string, fallback: T): Promise<T> {
   const row = await db.kv.get(k);

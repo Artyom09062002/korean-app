@@ -1,6 +1,7 @@
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useEffect, useState } from 'react';
-import { db, DEFAULT_SETTINGS, startOfDay, type CardRow, type Settings } from './db';
+import { db, DEFAULT_SETTINGS, startOfDay, type CardRow, type Settings, type StepRow } from './db';
+import { EMPTY_GAME, type GameState } from './game';
 
 /** Множество пройденных шагов; undefined, пока база читается */
 export function useDone(): Set<string> | undefined {
@@ -47,4 +48,16 @@ export function useDueCards(now: number): CardRow[] | undefined {
 /** Сколько шагов хангыля отмечено пропущенными */
 export function useHangulSkipped(): number | undefined {
   return useLiveQuery(() => db.steps.where('unit').equals('h').filter((r) => r.skipped === true).count(), []);
+}
+
+/** Пройденные шаги с результатами: для звёзд на карте тем */
+export function useStepRows(): Map<string, StepRow> | undefined {
+  const rows = useLiveQuery(() => db.steps.toArray(), []);
+  return rows && new Map(rows.map((r) => [r.id, r]));
+}
+
+/** Игровое состояние: очки, серия ответов, достижения, рекорды */
+export function useGame(): GameState {
+  const stored = useKv<GameState | null>('game', null);
+  return stored ? { ...EMPTY_GAME, ...stored, records: { ...EMPTY_GAME.records, ...stored.records }, counts: { ...EMPTY_GAME.counts, ...stored.counts } } : EMPTY_GAME;
 }

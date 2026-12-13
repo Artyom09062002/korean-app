@@ -3,9 +3,12 @@ import type { Go } from '../App';
 import { speak, stopSpeaking } from '../audio';
 import { UNIT_BY_ID, UNITS, WORDS } from '../content';
 import { markActive, type CardRow } from '../db';
+import { awardReview, awardReviewDone, type Award } from '../game';
 import { useCards, useDueCards, useNow, useSettings } from '../hooks';
-import { direction, dueCards, humanDue, preview, rate, Rating, type Grade } from '../srs';
+import { sfx } from '../sfx';
+import { direction, dueCards, dueCount, humanDue, preview, rate, Rating, type Grade } from '../srs';
 import { plural, sizeClass, SlowButton, SpeakButton, wordsN } from '../ui/common';
+import { AwardSummary, pointsN } from '../ui/Game';
 import { Icon } from '../ui/Icon';
 
 export function Cards({ go }: { go: Go }) {
@@ -114,6 +117,23 @@ export function Review({ onExit }: { onExit: () => void }) {
   const [idx, setIdx] = useState(0);
   const [shown, setShown] = useState(false);
   const [count, setCount] = useState(0);
+  const [summary, setSummary] = useState<Award | null>(null);
+  const finished = Boolean(queue) && idx >= (queue?.length ?? 0);
+
+  // повторение закончено: бонус за пустую очередь и проверка достижений, один раз
+  useEffect(() => {
+    if (!finished || count === 0 || summary) return;
+    let alive = true;
+    (async () => {
+      const award = await awardReviewDone((await dueCount()) === 0);
+      if (!alive) return;
+      sfx(award.levelUp ? 'level' : 'win');
+      setSummary(award);
+    })();
+    return () => {
+      alive = false;
+    };
+  }, [finished, count, summary]);
 
   useEffect(() => {
     let alive = true;
@@ -145,9 +165,13 @@ export function Review({ onExit }: { onExit: () => void }) {
           <Icon name="check" size={46} stroke={2.5} />
         </div>
         <h1 className="h1" style={{ fontSize: 32 }}>{count > 0 ? 'Повторение закончено' : 'Повторять пока нечего'}</h1>
+        {count > 0 && <span className="xp-pill">+{pointsN(count + (summary?.gained ?? 0))}</span>}
         <p style={{ fontSize: 16, lineHeight: 1.5, color: 'var(--ink-2)' }}>
-          {count > 0 ? `Вы повторили ${wordsN(count)}. Каждое слово вернётся в тот день, когда начнёт забываться.` : 'Новые карточки появляются после шагов со словами.'}
+          {count > 0
+            ? `Вы повторили ${wordsN(count)}. ${summary && summary.gained > 0 ? 'Очередь пуста: за это бонус. ' : ''}Каждое слово вернётся в тот день, когда начнёт забываться.`
+            : 'Новые карточки появляются после шагов со словами.'}
         </p>
+        {summary && <AwardSummary award={summary} />}
         <button type="button" className="btn" onClick={onExit}>
           Готово
         </button>
@@ -163,6 +187,7 @@ export function Review({ onExit }: { onExit: () => void }) {
 
   const grade = async (g: Grade) => {
     await rate(item.row.ko, g, 'review');
+    await awardReview();
     if (count === 0) await markActive(Date.now());
     setCount((n) => n + 1);
     if (g === Rating.Again) setQueue((q) => (q ? [...q, { row: item.row, again: true }] : q));

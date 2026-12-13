@@ -3,14 +3,17 @@ import { stopSpeaking } from '../audio';
 import { STEP_BY_ID, UNIT_BY_ID, unitLabel } from '../content';
 import { clearSession, db, getSession, kvDel, kvGet, markActive, saveSession } from '../db';
 import { applyAnswer, introducedWords, isExercise, isFinished, newSession, nextStepFor, shuffle } from '../engine';
-import { useSettings } from '../hooks';
+import { awardAnswer, awardStep, ensureGame, starsOf, type Award } from '../game';
+import { useGame, useSettings } from '../hooks';
+import { sfx } from '../sfx';
 import { dueCards, introduce, touch } from '../srs';
 import type { Session, Step } from '../types';
 import { Sheet, wordsN } from '../ui/common';
+import { AwardSummary, ComboBadge, Confetti, pointsN, Stars } from '../ui/Game';
 import { Icon } from '../ui/Icon';
 import { BuildView, ChoiceView, DialogueView, GrammarView, IntroView, LetterView, PairsView, WordView } from './items';
 
-type DoneInfo = { added: number; firstTry: number; exercises: number; next: Step | null; unitComplete: boolean };
+type DoneInfo = { added: number; firstTry: number; exercises: number; next: Step | null; unitComplete: boolean; stars: number; replay: boolean; award: Award };
 
 /** Одно-два старых слова в конец шага: сначала те, что пора повторять */
 async function pickRecall(step: Step): Promise<string[]> {
@@ -26,6 +29,7 @@ export function Learn({ stepId, onExit, onNext }: { stepId: string; onExit: () =
   const step = STEP_BY_ID.get(stepId);
   const unit = step && UNIT_BY_ID.get(step.unit);
   const settings = useSettings();
+  const game = useGame();
   const [session, setSession] = useState<Session | null>(null);
   const [done, setDone] = useState<DoneInfo | null>(null);
   const [reporting, setReporting] = useState(false);
@@ -67,19 +71,30 @@ export function Learn({ stepId, onExit, onNext }: { stepId: string; onExit: () =
 
   const finish = async (final: Session) => {
     const now = Date.now();
-    const prev = await db.steps.get(stepId);
+    // игровая запись должна появиться до записи шага: иначе шаг посчитался бы дважды (как старый прогресс и как новый)
+    await ensureGame(now);
+    const rows = await db.steps.toArray();
+    const prev = rows.find((r) => r.id === stepId);
+    const before = new Set(rows.map((r) => r.id));
+    const wasComplete = unit.steps.every((s) => before.has(s.id));
+    const replay = Boolean(prev && !prev.skipped);
     const exercises = final.items.filter((i) => isExercise(i) && !('retry' in i && i.retry)).length;
-    await db.steps.put({ id: stepId, unit: step.unit, doneAt: prev?.doneAt ?? now, correct: exercises - final.firstWrong, total: exercises });
+    const firstTry = exercises - final.firstWrong;
+    // при повторном прохождении в базе остаётся лучший результат: звёзды не пропадают
+    const keepOld = replay && prev!.total > 0 && prev!.correct / prev!.total > firstTry / Math.max(1, exercises);
+    await db.steps.put({ id: stepId, unit: step.unit, doneAt: prev?.doneAt ?? now, correct: keepOld ? prev!.correct : firstTry, total: keepOld ? prev!.total : exercises });
     const added = await introduce(introducedWords(final), new Set(final.missed), now);
+    const doneIds = new Set([...before, stepId]);
+    const unitComplete = unit.steps.every((s) => doneIds.has(s.id));
+    const award = await awardStep({ firstTry, exercises, replay, topicBonus: unitComplete && !wasComplete }, now);
     await markActive(now);
     await clearSession();
     void navigator.storage?.persist?.();
-    const doneIds = new Set((await db.steps.toArray()).map((r) => r.id));
-    const unitComplete = unit.steps.every((s) => doneIds.has(s.id));
     const focus = await kvGet<string | null>('focus', null);
     if (unitComplete && focus === unit.id) await kvDel('focus');
     const next = nextStepFor(doneIds, unitComplete ? null : unit.id);
-    setDone({ added, firstTry: exercises - final.firstWrong, exercises, next, unitComplete });
+    sfx(award.levelUp ? 'level' : 'win');
+    setDone({ added, firstTry, exercises, next, unitComplete, stars: starsOf(firstTry, exercises), replay, award });
   };
 
   const answer = async (ok: boolean) => {
@@ -87,6 +102,10 @@ export function Learn({ stepId, onExit, onNext }: { stepId: string; onExit: () =
     stopSpeaking();
     const item = session.items[session.idx];
     if (item.k === 'choice' && item.word && !item.retry) void touch(item.word, ok);
+    if (isExercise(item)) {
+      const res = await awardAnswer(ok);
+      if (res.gained > 0) sfx('combo');
+    }
     const next = applyAnswer(session, ok);
     if (isFinished(next)) {
       await finish(next);
@@ -97,15 +116,27 @@ export function Learn({ stepId, onExit, onNext }: { stepId: string; onExit: () =
   };
 
   if (done) {
+    const party = done.stars === 3 || done.unitComplete || done.award.levelUp;
     return (
       <div className="done" style={{ ['--topic' as string]: unit.color }}>
-        <div className="done-mark">
-          <Icon name="check" size={46} stroke={2.5} />
+        {party && <Confetti />}
+        <div className="row" style={{ gap: 16 }}>
+          <div className="done-mark">
+            <Icon name="check" size={46} stroke={2.5} />
+          </div>
+          <div className="col" style={{ gap: 8 }}>
+            <Stars n={done.stars} size={36} pop />
+            <span className="xp-pill">+{pointsN(done.award.gained)}</span>
+          </div>
         </div>
         <h1 className="h1" style={{ fontSize: 32 }}>{done.unitComplete ? `${unitLabel(unit)} пройден${unit.id === 'h' ? '' : 'а'}` : 'Шаг пройден'}</h1>
         <p style={{ fontSize: 16, lineHeight: 1.5, color: 'var(--ink-2)' }}>
-          Прогресс сохранён.{' '}
-          {done.added > 0 ? `В карточки ${done.added === 1 ? 'ушло' : 'ушли'} ${wordsN(done.added)}, первое повторение завтра.` : 'Новых слов в этом шаге не было.'}
+          {done.stars === 3 ? 'Без единой ошибки. ' : done.stars === 2 ? 'Почти без ошибок. ' : ''}
+          {done.added > 0
+            ? `В карточки ${done.added === 1 ? 'ушло' : 'ушли'} ${wordsN(done.added)}, первое повторение завтра.`
+            : done.replay
+              ? 'Шаг пройден повторно, в карточках всё на месте.'
+              : 'Новых слов в этом шаге не было.'}
         </p>
         <div className="tiles2">
           <div>
@@ -121,6 +152,7 @@ export function Learn({ stepId, onExit, onNext }: { stepId: string; onExit: () =
             <span>{unit.short}</span>
           </div>
         </div>
+        <AwardSummary award={done.award} />
         {done.next && (
           <button type="button" className="btn" onClick={() => onNext(done.next!.id)}>
             Ещё один шаг
@@ -154,6 +186,7 @@ export function Learn({ stepId, onExit, onNext }: { stepId: string; onExit: () =
         <div className="bar light grow" role="progressbar" aria-valuenow={progress} aria-valuemin={0} aria-valuemax={100} aria-label="Прогресс шага">
           <i style={{ width: `${progress}%` }} />
         </div>
+        <ComboBadge combo={game.combo} />
         <button
           type="button"
           className="icon-btn"
