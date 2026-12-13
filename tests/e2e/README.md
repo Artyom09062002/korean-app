@@ -8,8 +8,8 @@ npx vite preview --port 4173 --host 127.0.0.1 &
 npm install --no-save playwright && npx playwright install chromium
 mkdir -p /tmp/e2e/shots
 node tests/e2e/course.cjs     # хангыль и все темы, позиции в базе, ширина экрана
-node tests/e2e/conversation.cjs  # обе очерёдности реплик, длинная пауза, отмена и сбои
-node tests/e2e/rehearsal.cjs  # 24 финала, пикник, репетиции, офлайн-повтор на следующий день
+node tests/e2e/conversation.cjs  # оба порядка реплик, чтение истории, пауза, отмена и сбои
+node tests/e2e/rehearsal.cjs  # 24 финала, история диалогов, пикник, репетиции, офлайн-повтор
 node tests/e2e/practice.cjs   # имитация микрофона и API, проверка офлайн-запуска
 node tests/e2e/audio.cjs      # реальная загрузка MP3, пауза и воспроизведение без сети
 node tests/e2e/tutor.cjs      # разбор ошибки, разделение ключей по профилям и удаление

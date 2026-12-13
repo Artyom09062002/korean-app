@@ -1,4 +1,5 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { PastLine } from '../ui/DialogueHistory';
 import type { Go } from '../App';
 import { speak, speakAll, stopSpeaking } from '../audio';
 import { useKv, useSettings } from '../hooks';
@@ -49,9 +50,22 @@ export function Stories({ go, scene }: { go: Go; scene: string }) {
   const last = ending === undefined ? undefined : story.endings[ending];
   const index = STORIES.indexOf(story);
   const next = STORIES[(index + 1) % STORIES.length];
-  useEffect(() => {
-    body.current?.scrollTo(0, 0);
-  }, [first, ending, story, albumOpen]);
+  const readingSecond = first !== undefined && ending === undefined && !albumOpen;
+  useLayoutEffect(() => {
+    const el = body.current;
+    if (el) el.scrollTop = readingSecond ? el.scrollHeight : 0;
+  }, [first, ending, story, albumOpen, readingSecond, translate]);
+
+  function exchange(turn: typeof story.first, choice: number, recap = false) {
+    const [ko, ru] = turn.replies[choice];
+    const translation = translate || recap ? 'open' : 'hidden';
+    return (
+      <>
+        <PastLine name={story.who} mine={false} ko={turn.ask[0]} ru={turn.ask[1]} translation={translation} />
+        <PastLine name="Вы" mine ko={ko} ru={ru} translation={translation} />
+      </>
+    );
+  }
   useEffect(() => {
     const stop = () => {
       if (document.hidden) stopSpeaking();
@@ -154,18 +168,9 @@ export function Stories({ go, scene }: { go: Go; scene: string }) {
               <p>{last[1]}</p>
             </article>
             {error && <p role="alert">Открытка не сохранилась. Проверьте свободное место на устройстве.</p>}
-            <div className="card story-recap">
-              {[story.first.replies[first], turn.replies[ending % 2]].map(([ko, ru], i) => (
-                <div className="row" key={i}>
-                  <div className="grow">
-                    <div className="ko" lang="ko">
-                      {ko}
-                    </div>
-                    <div className="sub">{ru}</div>
-                  </div>
-                  <SpeakButton speaker="me" text={ko} />
-                </div>
-              ))}
+            <div className="line-list story-recap" role="region" aria-label="Весь диалог">
+              {exchange(story.first, first, true)}
+              {exchange(turn, ending % 2, true)}
             </div>
             <button type="button" className="link-card" onClick={() => go({ name: 'rehearse', id: story.scene })}>
               <Icon name="headphones" />
@@ -175,9 +180,15 @@ export function Stories({ go, scene }: { go: Go; scene: string }) {
           </>
         ) : (
           <>
-            <div className="story-scene">
-              <Art name={sceneImage(story.scene)} />
-            </div>
+            {first === undefined ? (
+              <div className="story-scene">
+                <Art name={sceneImage(story.scene)} />
+              </div>
+            ) : (
+              <div className="line-list" role="region" aria-label="Предыдущие реплики">
+                {exchange(story.first, first)}
+              </div>
+            )}
             <div className="story-moment" key={story.scene + (first ?? 'start')} aria-live="polite">
               <p>{first === undefined ? story.lead : story.follow[first]}</p>
               <div className="story-ask">

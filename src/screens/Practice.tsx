@@ -1,4 +1,5 @@
 import { SaveLine } from './Repeat';
+import { JumpToLine, useDialogueScroll } from '../ui/DialogueHistory';
 import { createPortal } from 'react-dom';
 import { useKeyState, useKv, useSettings } from '../hooks';
 import { applyKey, keyForRequest } from '../key';
@@ -508,18 +509,19 @@ function Chat({ unit, scene, translate }: { unit: Unit; scene: Dialogue; transla
   const busy = !!pending;
   const count = messages.filter((m) => m.role === 'user').length;
   const hint = scene.lines.find((l) => l.who === 'me');
-  const end = useRef<HTMLDivElement>(null);
+  const transcript = useRef<HTMLDivElement>(null);
   const listening = stage === 'waiting' || stage === 'hearing';
   const fixes = messages.flatMap((m, i) =>
     m.correction ? [{ original: messages[i - 1]?.text, correction: m.correction, ko: m.fixKo, ru: m.fixRu }] : []
   );
-  useEffect(() => {
-    if (count || busy || active) end.current?.scrollIntoView({ block: 'nearest' });
-  }, [count, busy, active, manual, chat.notice]);
+  const history = useDialogueScroll(
+    transcript,
+    count || busy || active ? [count, busy, active, manual, recording, translate, chat.notice].join(':') : null
+  );
 
   return (
     <>
-      <div className="talk-history" role="region" aria-label="История разговора">
+      <div className="talk-history" ref={transcript} onScroll={history.onScroll} role="region" aria-label="История разговора">
         <div className="talk-place">
           <Art name={sceneImage(scene.id)} alt={scene.place} />
           <span>{Object.values(scene.cast).join(' · ')}</span>
@@ -599,9 +601,8 @@ function Chat({ unit, scene, translate }: { unit: Unit; scene: Dialogue; transla
             )}
           </section>
         )}
-        <div ref={end} />
       </div>
-
+      {history.reading && <JumpToLine onClick={history.latest} />}
       <div className="talk-dock">
         {(chat.notice || !online) && (
           <div role="alert" className="talk-alert">
