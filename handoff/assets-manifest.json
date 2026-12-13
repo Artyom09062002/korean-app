@@ -471,7 +471,7 @@
    "size": "1024x1024",
    "ko": "회사",
    "ru": "компания, фирма",
-   "unit": "h",
+   "unit": "t16",
    "prompt": "office building. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   },
   {
@@ -1977,6 +1977,46 @@
    "ru": "зеркало",
    "unit": "t15",
    "prompt": "A tall mirror in a clothing shop. Accent color #0E6E8C. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0fd41b8c8a2e55.webp",
+   "size": "1024x1024",
+   "ko": "사무실",
+   "ru": "офис, кабинет",
+   "unit": "t16",
+   "prompt": "An open-plan office with desks and computers. Accent color #B3261E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1b1b6218a177f8.webp",
+   "size": "1024x1024",
+   "ko": "회의",
+   "ru": "совещание",
+   "unit": "t16",
+   "prompt": "People sitting around a meeting table with laptops. Accent color #B3261E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/16991557e0fa12.webp",
+   "size": "1024x1024",
+   "ko": "회식",
+   "ru": "ужин с коллегами",
+   "unit": "t16",
+   "prompt": "Coworkers sharing a Korean barbecue dinner at a restaurant table. Accent color #B3261E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1e033dcee804cc.webp",
+   "size": "1024x1024",
+   "ko": "교실",
+   "ru": "класс, аудитория",
+   "unit": "t16",
+   "prompt": "A classroom with desks and a whiteboard. Accent color #B3261E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/04285dfae6748e.webp",
+   "size": "1024x1024",
+   "ko": "대학교",
+   "ru": "университет",
+   "unit": "t16",
+   "prompt": "A university campus main gate with students walking. Accent color #B3261E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   }
  ],
  "scenes": [
@@ -2219,6 +2259,22 @@
    "title": "Обмен и возврат",
    "unit": "t15",
    "prompt": "A customer at a shoe store counter holding a shoebox and a receipt, talking to the cashier. Accent color #0E6E8C. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/scene-t16d1.webp",
+   "size": "1536x1024",
+   "dialogue": "t16d1",
+   "title": "Первый день на работе",
+   "unit": "t16",
+   "prompt": "A new foreign employee being greeted by a friendly Korean coworker at a desk in an office. Accent color #B3261E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/scene-t16d2.webp",
+   "size": "1536x1024",
+   "dialogue": "t16d2",
+   "title": "Заболел: звоним руководителю",
+   "unit": "t16",
+   "prompt": "A sick person in bed with a thermometer calling their manager on the phone in the morning. Accent color #B3261E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   }
  ],
  "audio": [
@@ -13496,6 +13552,846 @@
    "file": "audio/05edf0d77f6909.mp3",
    "text": "환불해 주세요",
    "where": "t15 шпаргалка"
+  },
+  {
+   "file": "audio/108363e5971529.mp3",
+   "text": "회사에 가요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/0fd41b8c8a2e55.mp3",
+   "text": "사무실",
+   "where": "t16"
+  },
+  {
+   "file": "audio/18e4b1ad9dc3ae.mp3",
+   "text": "사무실은 삼 층에 있어요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/0297ac00907a8d.mp3",
+   "text": "사장님",
+   "where": "t16"
+  },
+  {
+   "file": "audio/1c339b8d7863cc.mp3",
+   "text": "사장님은 지금 사무실에 없어요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/0102d635a9feb3.mp3",
+   "text": "팀장님",
+   "where": "t16"
+  },
+  {
+   "file": "audio/13da54cc035e96.mp3",
+   "text": "팀장님한테 전화할게요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/0f41b27d3ea2ce.mp3",
+   "text": "동료",
+   "where": "t16"
+  },
+  {
+   "file": "audio/1abcdfa2d79c20.mp3",
+   "text": "동료하고 점심을 먹어요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/1b1b6218a177f8.mp3",
+   "text": "회의",
+   "where": "t16"
+  },
+  {
+   "file": "audio/163558511abfa4.mp3",
+   "text": "세 시에 회의가 있어요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/03f353250532ff.mp3",
+   "text": "출근",
+   "where": "t16"
+  },
+  {
+   "file": "audio/187745718dc7ab.mp3",
+   "text": "아홉 시에 출근해요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/1c247d8c7f5804.mp3",
+   "text": "퇴근",
+   "where": "t16"
+  },
+  {
+   "file": "audio/0f9a22cfc5b6f7.mp3",
+   "text": "여섯 시에 퇴근해요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/0ffab47175cf13.mp3",
+   "text": "야근",
+   "where": "t16"
+  },
+  {
+   "file": "audio/0abc2c0c261fb7.mp3",
+   "text": "오늘 야근해야 돼요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/12c13d9feff33d.mp3",
+   "text": "점심시간",
+   "where": "t16"
+  },
+  {
+   "file": "audio/08dd72f0356a22.mp3",
+   "text": "점심시간은 열두 시부터예요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/0b14b27e59be62.mp3",
+   "text": "휴가",
+   "where": "t16"
+  },
+  {
+   "file": "audio/1c2b5a4942426f.mp3",
+   "text": "다음 주에 휴가예요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/116f9a64d0c77b.mp3",
+   "text": "근무",
+   "where": "t16"
+  },
+  {
+   "file": "audio/00edf7d84ed57d.mp3",
+   "text": "근무 시간이 어떻게 돼요?",
+   "where": "t16"
+  },
+  {
+   "file": "audio/1fb59ef6977585.mp3",
+   "text": "해요",
+   "where": "t16"
+  },
+  {
+   "file": "audio/12a8f0fbba12ec.mp3",
+   "text": "지금 뭐 해요?",
+   "where": "t16"
+  },
+  {
+   "file": "audio/0d4b0fed35ba22.mp3",
+   "text": "시작해요",
+   "where": "t16"
+  },
+  {
+   "file": "audio/12c83ce68bad32.mp3",
+   "text": "회의를 시작해요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/11fa47fc6c9b91.mp3",
+   "text": "이메일",
+   "where": "t16"
+  },
+  {
+   "file": "audio/16e85ed0ed8ccf.mp3",
+   "text": "이메일로 보내 주세요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/0ada3e83a07a42.mp3",
+   "text": "자료",
+   "where": "t16"
+  },
+  {
+   "file": "audio/094502841fdf00.mp3",
+   "text": "회의 자료를 준비해요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/1d6b47373308f0.mp3",
+   "text": "출장",
+   "where": "t16"
+  },
+  {
+   "file": "audio/11983d2c7150b1.mp3",
+   "text": "다음 주에 부산으로 출장을 가요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/16991557e0fa12.mp3",
+   "text": "회식",
+   "where": "t16"
+  },
+  {
+   "file": "audio/16b804d58681d8.mp3",
+   "text": "오늘 저녁에 회식이 있어요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/14678d96d246b6.mp3",
+   "text": "힘들어요",
+   "where": "t16"
+  },
+  {
+   "file": "audio/13b8605768cba4.mp3",
+   "text": "일이 힘들어요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/1b0d5d5c3bcf33.mp3",
+   "text": "재미있어요",
+   "where": "t16"
+  },
+  {
+   "file": "audio/0aa8998c942566.mp3",
+   "text": "한국어 공부가 재미있어요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/14e75b2e31ec18.mp3",
+   "text": "어려워요",
+   "where": "t16"
+  },
+  {
+   "file": "audio/1674e48679a9b5.mp3",
+   "text": "한국어가 조금 어려워요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/18c32d5b1ac397.mp3",
+   "text": "쉬워요",
+   "where": "t16"
+  },
+  {
+   "file": "audio/00e1f39692bfbd.mp3",
+   "text": "이 일은 쉬워요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/1ab9faa0333621.mp3",
+   "text": "요즘",
+   "where": "t16"
+  },
+  {
+   "file": "audio/1f72a048c34715.mp3",
+   "text": "요즘 많이 바빠요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/0d76c5837c7de6.mp3",
+   "text": "가끔",
+   "where": "t16"
+  },
+  {
+   "file": "audio/066458e2866c62.mp3",
+   "text": "가끔 야근해요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/010102d2fb35f2.mp3",
+   "text": "수업",
+   "where": "t16"
+  },
+  {
+   "file": "audio/0f825ee936c73d.mp3",
+   "text": "한국어 수업이 있어요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/19cd2291340424.mp3",
+   "text": "숙제",
+   "where": "t16"
+  },
+  {
+   "file": "audio/02f3cb377f412b.mp3",
+   "text": "숙제를 해야 돼요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/0487e3393b234d.mp3",
+   "text": "시험",
+   "where": "t16"
+  },
+  {
+   "file": "audio/0c09fae811d10b.mp3",
+   "text": "다음 달에 시험을 봐요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/1e033dcee804cc.mp3",
+   "text": "교실",
+   "where": "t16"
+  },
+  {
+   "file": "audio/1481c714fcb532.mp3",
+   "text": "교실이 어디예요?",
+   "where": "t16"
+  },
+  {
+   "file": "audio/137bb05aa755bd.mp3",
+   "text": "학원",
+   "where": "t16"
+  },
+  {
+   "file": "audio/0f0cd7ca7a1c42.mp3",
+   "text": "한국어 학원에 다녀요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/04285dfae6748e.mp3",
+   "text": "대학교",
+   "where": "t16"
+  },
+  {
+   "file": "audio/14f9a79fc28e19.mp3",
+   "text": "대학교에서 공부해요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/0cec2c08cec974.mp3",
+   "text": "배워요",
+   "where": "t16"
+  },
+  {
+   "file": "audio/0f75f3cbc5b08c.mp3",
+   "text": "한국어를 배워요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/06a6f9cbc19f7b.mp3",
+   "text": "가르쳐요",
+   "where": "t16"
+  },
+  {
+   "file": "audio/02769aa16d41df.mp3",
+   "text": "영어를 가르쳐요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/00fdce0e431e83.mp3",
+   "text": "질문",
+   "where": "t16"
+  },
+  {
+   "file": "audio/0eecb79a63af70.mp3",
+   "text": "질문이 있어요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/145494a9530a4b.mp3",
+   "text": "단어",
+   "where": "t16"
+  },
+  {
+   "file": "audio/15ebbb10006c74.mp3",
+   "text": "이 단어를 몰라요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/089bf9bb501a2d.mp3",
+   "text": "연습",
+   "where": "t16"
+  },
+  {
+   "file": "audio/1647a3000c2a50.mp3",
+   "text": "매일 발음을 연습해요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/1d57af40b09087.mp3",
+   "text": "열심히",
+   "where": "t16"
+  },
+  {
+   "file": "audio/10e258007c3885.mp3",
+   "text": "열심히 공부하고 있어요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/0da7dad4ba22ec.mp3",
+   "text": "아르바이트",
+   "where": "t16"
+  },
+  {
+   "file": "audio/191b958a959cd2.mp3",
+   "text": "카페에서 아르바이트를 해요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/13e069e317c78d.mp3",
+   "text": "시급",
+   "where": "t16"
+  },
+  {
+   "file": "audio/07a08d166f7e89.mp3",
+   "text": "시급이 얼마예요?",
+   "where": "t16"
+  },
+  {
+   "file": "audio/1875c2a6f1d01f.mp3",
+   "text": "근로계약서",
+   "where": "t16"
+  },
+  {
+   "file": "audio/0592cff88b0d38.mp3",
+   "text": "근로계약서를 썼어요?",
+   "where": "t16"
+  },
+  {
+   "file": "audio/0f6d687d502c23.mp3",
+   "text": "지각",
+   "where": "t16"
+  },
+  {
+   "file": "audio/11573998a1b1bd.mp3",
+   "text": "오늘 지각했어요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/0916db335e0cb8.mp3",
+   "text": "조퇴",
+   "where": "t16"
+  },
+  {
+   "file": "audio/101572363aa8af.mp3",
+   "text": "아파요. 조퇴해도 돼요?",
+   "where": "t16"
+  },
+  {
+   "file": "audio/1107e4d8950ce1.mp3",
+   "text": "그만둬요",
+   "where": "t16"
+  },
+  {
+   "file": "audio/1cef6b43e08335.mp3",
+   "text": "다음 달에 회사를 그만둬요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/13f140303f6d7f.mp3",
+   "text": "지금 일하고 있어요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/1bde7fa506e781.mp3",
+   "text": "회의 자료를 준비하고 있어요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/04d552e39c969e.mp3",
+   "text": "요즘 한국어를 배우고 있어요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/00a5593078d784.mp3",
+   "text": "지금 뭐 하고 있어요?",
+   "where": "t16"
+  },
+  {
+   "file": "audio/1113b97ab602ab.mp3",
+   "text": "일이 힘들지만 재미있어요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/0010fd2bcf86ad.mp3",
+   "text": "한국어는 어렵지만 열심히 공부해요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/055b57adb36ccf.mp3",
+   "text": "죄송하지만 다시 말해 주세요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/0eee1aa99b29ec.mp3",
+   "text": "어제는 바빴지만 오늘은 괜찮아요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/124dbcb8cf5e9a.mp3",
+   "text": "한국어를 할 줄 알아요?",
+   "where": "t16"
+  },
+  {
+   "file": "audio/1eb1bbdf44c0e2.mp3",
+   "text": "조금 할 줄 알아요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/0eb782d869efb7.mp3",
+   "text": "운전할 줄 몰라요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/1bb3074ed8e60d.mp3",
+   "text": "한글을 읽을 줄 알아요.",
+   "where": "t16"
+  },
+  {
+   "file": "audio/05f41d079e8027.mp3",
+   "text": "안녕하세요. 오늘 처음 출근했어요?",
+   "where": "t16 t16d1"
+  },
+  {
+   "file": "audio/0e771d69700467.mp3",
+   "text": "네, 오늘부터 여기에서 일해요. 잘 부탁드립니다.",
+   "where": "t16 t16d1"
+  },
+  {
+   "file": "audio/0061bd4d59c882.mp3",
+   "text": "반가워요. 저는 민수예요. 회사가 어때요?",
+   "where": "t16 t16d1"
+  },
+  {
+   "file": "audio/0b55b9716cfffc.mp3",
+   "text": "아직 잘 모르겠어요. 조금 어렵지만 재미있어요.",
+   "where": "t16 t16d1"
+  },
+  {
+   "file": "audio/0770a7c4608bef.mp3",
+   "text": "근무 시간은 아홉 시부터 여섯 시까지예요. 점심시간은 열두 시예요.",
+   "where": "t16 t16d1"
+  },
+  {
+   "file": "audio/076f05d2cf472c.mp3",
+   "text": "야근도 많이 해요?",
+   "where": "t16 t16d1"
+  },
+  {
+   "file": "audio/14879f8aedb764.mp3",
+   "text": "가끔 해요. 요즘은 조금 바빠요.",
+   "where": "t16 t16d1"
+  },
+  {
+   "file": "audio/148a4b424be5f5.mp3",
+   "text": "그렇군요. 지금 뭐 하고 있어요?",
+   "where": "t16 t16d1"
+  },
+  {
+   "file": "audio/0865afcb0387b6.mp3",
+   "text": "회의 자료를 준비하고 있어요. 세 시에 회의가 있어요.",
+   "where": "t16 t16d1"
+  },
+  {
+   "file": "audio/0e39afc173490f.mp3",
+   "text": "팀장님, 안녕하세요. 아침부터 열이 나요.",
+   "where": "t16 t16d2"
+  },
+  {
+   "file": "audio/0409cb7ed521da.mp3",
+   "text": "그래요? 많이 아파요?",
+   "where": "t16 t16d2"
+  },
+  {
+   "file": "audio/1f1ded522ba0d1.mp3",
+   "text": "네, 목도 아프고 기침도 해요. 오늘 쉬어도 돼요?",
+   "where": "t16 t16d2"
+  },
+  {
+   "file": "audio/0dd275f3feaccc.mp3",
+   "text": "네, 쉬세요. 병원에 가 보세요.",
+   "where": "t16 t16d2"
+  },
+  {
+   "file": "audio/07df7dc4cf842d.mp3",
+   "text": "감사합니다. 오후 회의 자료는 이메일로 보낼게요.",
+   "where": "t16 t16d2"
+  },
+  {
+   "file": "audio/0f8bfbb9fd2f82.mp3",
+   "text": "괜찮아요. 자료는 민수 씨가 준비하고 있어요. 푹 쉬세요.",
+   "where": "t16 t16d2"
+  },
+  {
+   "file": "audio/1209166c6802fd.mp3",
+   "text": "네, 내일은 출근할 수 있어요. 죄송합니다.",
+   "where": "t16 t16d2"
+  },
+  {
+   "file": "audio/040cc9166fc38c.mp3",
+   "text": "일하고 있어요",
+   "where": "t16s5"
+  },
+  {
+   "file": "audio/1e4f34f12d2ca3.mp3",
+   "text": "자료를 준비하고 있어요",
+   "where": "t16s5"
+  },
+  {
+   "file": "audio/1a433ffb805176.mp3",
+   "text": "지금 점심을 먹고 있어요.",
+   "where": "t16s5"
+  },
+  {
+   "file": "audio/065cf523f5e980.mp3",
+   "text": "고",
+   "where": "t16s5"
+  },
+  {
+   "file": "audio/181907b92ab3b4.mp3",
+   "text": "팀장님은 지금 회의하고 있어요.",
+   "where": "t16s5"
+  },
+  {
+   "file": "audio/12845a9f3c949e.mp3",
+   "text": "이메일을 쓰고 있어요.",
+   "where": "t16s5"
+  },
+  {
+   "file": "audio/08e3d25b20402d.mp3",
+   "text": "오늘 처음 출근했어요?",
+   "where": "t16s6"
+  },
+  {
+   "file": "audio/1d3a54b84d3eed.mp3",
+   "text": "네, 잘 부탁드립니다.",
+   "where": "t16s6"
+  },
+  {
+   "file": "audio/1ce3419a575b10.mp3",
+   "text": "근무 시간은 아홉 시부터 여섯 시까지예요.",
+   "where": "t16s6"
+  },
+  {
+   "file": "audio/173d5455819d45.mp3",
+   "text": "오늘 야근해야 돼요",
+   "where": "t16s6"
+  },
+  {
+   "file": "audio/1c39539d37800b.mp3",
+   "text": "같이 점심 먹어요!",
+   "where": "t16s6"
+  },
+  {
+   "file": "audio/0f2c34848acc60.mp3",
+   "text": "네, 좋아요!",
+   "where": "t16s6"
+  },
+  {
+   "file": "audio/02219e0235754e.mp3",
+   "text": "쉬워요: легко. 쉬어요: отдыхаю",
+   "where": "t16s7"
+  },
+  {
+   "file": "audio/11ed312dd095b2.mp3",
+   "text": "일이 힘들어요",
+   "where": "t16s7"
+  },
+  {
+   "file": "audio/13c35a234e435a.mp3",
+   "text": "힘들지만 재미있어요",
+   "where": "t16s8"
+  },
+  {
+   "file": "audio/10e17c747e9a92.mp3",
+   "text": "비싸지만 맛있어요.",
+   "where": "t16s8"
+  },
+  {
+   "file": "audio/172fd94a554a63.mp3",
+   "text": "지만",
+   "where": "t16s8"
+  },
+  {
+   "file": "audio/1fc1fee80a1c1d.mp3",
+   "text": "한국어는 어렵지만 재미있어요",
+   "where": "t16s8"
+  },
+  {
+   "file": "audio/19708c5bed6865.mp3",
+   "text": "회사 일이 어때요?",
+   "where": "t16s8"
+  },
+  {
+   "file": "audio/09c55863a85406.mp3",
+   "text": "바쁘지만 괜찮아요.",
+   "where": "t16s8"
+  },
+  {
+   "file": "audio/0f8a40b7cfd63f.mp3",
+   "text": "하지만",
+   "where": "t16s8"
+  },
+  {
+   "file": "audio/0640eb87dc396c.mp3",
+   "text": "이 단어를 몰라요",
+   "where": "t16s11"
+  },
+  {
+   "file": "audio/18c3b5601f5955.mp3",
+   "text": "한국어를 할 줄 알아요.",
+   "where": "t16s12"
+  },
+  {
+   "file": "audio/0a5d7244611e4e.mp3",
+   "text": "운전할 줄 몰라요",
+   "where": "t16s12"
+  },
+  {
+   "file": "audio/01d9195236fc7c.mp3",
+   "text": "컴퓨터를 쓸 줄 알아요?",
+   "where": "t16s12"
+  },
+  {
+   "file": "audio/0fd3392edd7128.mp3",
+   "text": "영어를 할 줄 알아요?",
+   "where": "t16s12"
+  },
+  {
+   "file": "audio/0f5df1e205b692.mp3",
+   "text": "네, 조금 할 줄 알아요.",
+   "where": "t16s12"
+  },
+  {
+   "file": "audio/1db469c5aaadc1.mp3",
+   "text": "오늘은 운전할 수 없어요.",
+   "where": "t16s12"
+  },
+  {
+   "file": "audio/098b42cadd586e.mp3",
+   "text": "다음 달에 회사를 그만둬요",
+   "where": "t16s13"
+  },
+  {
+   "file": "audio/083aa58622b7e4.mp3",
+   "text": "많이 아파요?",
+   "where": "t16s15"
+  },
+  {
+   "file": "audio/1223e09225fca3.mp3",
+   "text": "네, 열이 나고 기침도 해요. 오늘 쉬어도 돼요?",
+   "where": "t16s15"
+  },
+  {
+   "file": "audio/1e482dd3d64f38.mp3",
+   "text": "죄송하지만 오늘 조금 늦을 거예요",
+   "where": "t16s15"
+  },
+  {
+   "file": "audio/0061530f052663.mp3",
+   "text": "자료는 언제 보낼 수 있어요?",
+   "where": "t16s15"
+  },
+  {
+   "file": "audio/0146c89222b143.mp3",
+   "text": "오늘 오후에 이메일로 보낼게요.",
+   "where": "t16s15"
+  },
+  {
+   "file": "audio/120047aabc147d.mp3",
+   "text": "지금 회의하고 있어요. 조금 후에 전화할게요.",
+   "where": "t16s15"
+  },
+  {
+   "file": "audio/133243c4f5e6fb.mp3",
+   "text": "다음 주 금요일에 휴가를 내도 돼요?",
+   "where": "t16s15"
+  },
+  {
+   "file": "audio/04d135b35e4065.mp3",
+   "text": "오늘 야근할 수 있어요?",
+   "where": "t16s15"
+  },
+  {
+   "file": "audio/0cda2fa5911963.mp3",
+   "text": "죄송하지만 오늘은 약속이 있어요.",
+   "where": "t16s15"
+  },
+  {
+   "file": "audio/1add0f35da4c1f.mp3",
+   "text": "먼저 가 보겠습니다.",
+   "where": "t16s15"
+  },
+  {
+   "file": "audio/17bc50ef0fe15a.mp3",
+   "text": "일이 힘들지만 재미있어요",
+   "where": "t16s16"
+  },
+  {
+   "file": "audio/1093403c3a9e07.mp3",
+   "text": "운전할 줄 알아요?",
+   "where": "t16s16"
+  },
+  {
+   "file": "audio/1d1d08ea94e581.mp3",
+   "text": "줄",
+   "where": "t16s16"
+  },
+  {
+   "file": "audio/1ce275a1a27c3c.mp3",
+   "text": "요즘 야근이 많지만 괜찮아요.",
+   "where": "t16s16"
+  },
+  {
+   "file": "audio/1b4851078ad3af.mp3",
+   "text": "내일 아홉 시에 회의를 시작해요. 늦지 마세요.",
+   "where": "t16s16"
+  },
+  {
+   "file": "audio/19b25abe6550e0.mp3",
+   "text": "한국어를 배우고 있어요.",
+   "where": "t16s16"
+  },
+  {
+   "file": "audio/00012dd3a6c739.mp3",
+   "text": "영어를 할 줄 몰라요.",
+   "where": "t16s16"
+  },
+  {
+   "file": "audio/184a7df5703415.mp3",
+   "text": "처음 뵙겠습니다. 잘 부탁드립니다.",
+   "where": "t16s16"
+  },
+  {
+   "file": "audio/0f002c0f1b5061.mp3",
+   "text": "반갑습니다. 저도 잘 부탁드립니다.",
+   "where": "t16s16"
+  },
+  {
+   "file": "audio/0a253123ef488f.mp3",
+   "text": "잘 부탁드립니다",
+   "where": "t16 шпаргалка"
+  },
+  {
+   "file": "audio/130c351e6c3e72.mp3",
+   "text": "회의 중이에요",
+   "where": "t16 шпаргалка"
+  },
+  {
+   "file": "audio/0d76c6a07b3cd2.mp3",
+   "text": "몸이 안 좋아요. 오늘 쉬어도 돼요?",
+   "where": "t16 шпаргалка"
+  },
+  {
+   "file": "audio/01ad759fcd649e.mp3",
+   "text": "조퇴해도 돼요?",
+   "where": "t16 шпаргалка"
+  },
+  {
+   "file": "audio/13ad178efbbd60.mp3",
+   "text": "휴가를 내고 싶어요",
+   "where": "t16 шпаргалка"
+  },
+  {
+   "file": "audio/014bc2976e677b.mp3",
+   "text": "이메일로 보낼게요",
+   "where": "t16 шпаргалка"
+  },
+  {
+   "file": "audio/152d4e49c8dee0.mp3",
+   "text": "질문이 있어요",
+   "where": "t16 шпаргалка"
+  },
+  {
+   "file": "audio/1de6d76dddd7e5.mp3",
+   "text": "먼저 가 보겠습니다",
+   "where": "t16 шпаргалка"
+  },
+  {
+   "file": "audio/175a174e0abf02.mp3",
+   "text": "수고하셨습니다",
+   "where": "t16 шпаргалка"
   }
  ]
 }

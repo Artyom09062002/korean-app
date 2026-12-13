@@ -1,6 +1,6 @@
 # Ассеты для генерации
 
-Картинок к словам: 247. Иллюстраций к диалогам: 30. Фраз для озвучки: 2255.
+Картинок к словам: 252. Иллюстраций к диалогам: 32. Фраз для озвучки: 2423.
 
 Полный список с готовыми промптами лежит в `handoff/assets-manifest.json`.
 
@@ -46,3 +46,5 @@ Flat vector illustration, soft rounded shapes, calm limited palette, light backg
 - `img/scene-t14d2.webp` · Заказ не привезли: A hungry person at home on the phone looking at a food delivery app, an empty table in front. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
 - `img/scene-t15d1.webp` · Покупаем куртку: A customer trying on a jacket in front of a mirror while a shop assistant holds another size. Accent color #0E6E8C. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
 - `img/scene-t15d2.webp` · Обмен и возврат: A customer at a shoe store counter holding a shoebox and a receipt, talking to the cashier. Accent color #0E6E8C. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
+- `img/scene-t16d1.webp` · Первый день на работе: A new foreign employee being greeted by a friendly Korean coworker at a desk in an office. Accent color #B3261E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
+- `img/scene-t16d2.webp` · Заболел: звоним руководителю: A sick person in bed with a thermometer calling their manager on the phone in the morning. Accent color #B3261E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
