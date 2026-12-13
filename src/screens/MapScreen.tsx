@@ -1,12 +1,13 @@
 import { useState } from 'react';
 import type { Go } from '../App';
-import { HANGUL_UNIT, hasContent, PRIORITIES, ROADMAP, unitLabel } from '../content';
+import { HANGUL_UNIT, hasContent, PRIORITIES, ROADMAP, TOPIC_UNITS, unitLabel } from '../content';
 import { kvSet } from '../db';
 import { nextStepFor, unitProgress } from '../engine';
 import { useDone, useKv } from '../hooks';
 import type { RoadmapTopic, Unit } from '../types';
 import { plural, Sheet } from '../ui/common';
 import { Icon } from '../ui/Icon';
+import { SkipHangulSheet } from '../ui/SkipHangul';
 
 type Block = { key: string; sign: string; name: string; color: string; unit?: Unit; road?: RoadmapTopic };
 
@@ -14,6 +15,7 @@ export function MapScreen({ go }: { go: Go }) {
   const done = useDone();
   const focus = useKv<string | null>('focus', null);
   const [open, setOpen] = useState<Block | null>(null);
+  const [skip, setSkip] = useState(false);
   if (!done || focus === undefined) return <div className="screen" />;
 
   const current = nextStepFor(done, focus)?.unit;
@@ -126,7 +128,9 @@ export function MapScreen({ go }: { go: Go }) {
                 {sheetProg.complete ? 'Пройти ещё раз' : sheetProg.done > 0 ? 'Продолжить тему' : sheetUnit.id === current ? 'Начать' : 'Открыть вне очереди'}
               </button>
               {sheetUnit.id === 'h' && !sheetProg.complete && (
-                <p className="sub">Уже читаете по-корейски? Откройте тему «Знакомство» вне очереди, блок можно пропустить.</p>
+                <button type="button" className="btn quiet" style={{ alignSelf: 'center' }} onClick={() => { setOpen(null); setSkip(true); }}>
+                  Я уже знаю хангыль, пропустить
+                </button>
               )}
             </>
           ) : (
@@ -137,12 +141,13 @@ export function MapScreen({ go }: { go: Go }) {
                 </div>
                 <p style={{ fontSize: 14, lineHeight: 1.45 }}>{open.road.summary}</p>
                 <p className="sub">Грамматика: {open.road.grammarLine}.</p>
-                <div className="note">Тема появится на следующем этапе. Сейчас готовы хангыль и темы 1–4.</div>
+                <div className="note">Тема появится в одном из следующих обновлений. Сейчас готовы хангыль и темы 1–{TOPIC_UNITS.length}.</div>
               </>
             )
           )}
         </Sheet>
       )}
+      {skip && <SkipHangulSheet onClose={() => setSkip(false)} />}
     </>
   );
 }

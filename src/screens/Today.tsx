@@ -1,13 +1,14 @@
 import { useEffect, useState } from 'react';
 import type { Go } from '../App';
 import { speak } from '../audio';
-import { STEP_BY_ID, UNIT_BY_ID, unitLabel, UNITS } from '../content';
+import { STEP_BY_ID, TOPIC_UNITS, UNIT_BY_ID, unitLabel, UNITS } from '../content';
 import { kvSet, streakOf } from '../db';
 import { estimateMinutes, nextStepFor, unitProgress } from '../engine';
 import { useCards, useDone, useDueCards, useKv, useNow } from '../hooks';
 import type { Session } from '../types';
 import { minutesN, plural, wordsN } from '../ui/common';
 import { Icon } from '../ui/Icon';
+import { SkipHangulSheet } from '../ui/SkipHangul';
 
 const DATE_FMT = new Intl.DateTimeFormat('ru-RU', { weekday: 'long', day: 'numeric', month: 'long' });
 
@@ -26,6 +27,7 @@ export function Today({ go }: { go: Go }) {
   const days = useKv<Record<string, number>>('days', {});
   const hintOff = useKv<boolean>('installHintOff', false);
   const [standalone, setStandalone] = useState(true);
+  const [skip, setSkip] = useState(false);
   useEffect(() => setStandalone(isStandalone()), []);
 
   if (!done || !cards || !due || focus === undefined || session === undefined || !days) return <div className="screen" />;
@@ -43,6 +45,7 @@ export function Today({ go }: { go: Go }) {
   const allSteps = UNITS.reduce((n, u) => n + u.steps.length, 0);
 
   return (
+    <>
     <div className="screen">
       <div className="row" style={{ alignItems: 'flex-start' }}>
         <div className="col grow" style={{ gap: 4 }}>
@@ -80,8 +83,14 @@ export function Today({ go }: { go: Go }) {
       ) : (
         <div className="card">
           <h2 className="h2">Готово: {allSteps} шагов из {allSteps}</h2>
-          <p className="sub">Хангыль и первые четыре темы пройдены. Новые темы появятся со следующим обновлением, а пока держите слова в памяти через карточки.</p>
+          <p className="sub">Хангыль и темы 1–{TOPIC_UNITS.length} пройдены. Новые темы появятся со следующим обновлением, а пока держите слова в памяти через карточки.</p>
         </div>
+      )}
+
+      {unit?.id === 'h' && (
+        <button type="button" className="btn quiet" onClick={() => setSkip(true)}>
+          Я уже знаю хангыль, пропустить
+        </button>
       )}
 
       <div className="stats">
@@ -157,5 +166,7 @@ export function Today({ go }: { go: Go }) {
         </div>
       )}
     </div>
+    {skip && <SkipHangulSheet onClose={() => setSkip(false)} />}
+    </>
   );
 }

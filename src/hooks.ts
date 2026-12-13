@@ -43,3 +43,8 @@ export function useDueCards(now: number): CardRow[] | undefined {
   const day = startOfDay(now);
   return useLiveQuery(() => db.cards.where('due').belowOrEqual(day).sortBy('due'), [day]);
 }
+
+/** Сколько шагов хангыля отмечено пропущенными */
+export function useHangulSkipped(): number | undefined {
+  return useLiveQuery(() => db.steps.where('unit').equals('h').filter((r) => r.skipped === true).count(), []);
+}

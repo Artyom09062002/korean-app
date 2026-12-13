@@ -1,10 +1,10 @@
 import { beforeEach, describe, expect, it } from 'vitest';
 import { hashText as hashNode } from '../scripts/hash.mjs';
-import { STEP_BY_ID, TOPIC_UNITS, UNITS, WORDS } from '../src/content';
+import { HANGUL_UNIT, STEP_BY_ID, TOPIC_UNITS, UNITS, WORDS } from '../src/content';
 import { db, dayKey, exportBackup, importBackup, isBackup, resetAll, startOfDay, streakOf } from '../src/db';
 import { applyAnswer, buildItems, introducedWords, isExercise, isFinished, newSession, nextStepFor } from '../src/engine';
 import { hashText } from '../src/hash';
-import { direction, dueCards, humanDue, introduce, rate, Rating, schedule, touch } from '../src/srs';
+import { direction, dueCards, hangulOnlyWords, humanDue, introduce, rate, Rating, restoreHangul, schedule, SEED_PER_DAY, skipHangul, touch } from '../src/srs';
 
 const DAY = 86_400_000;
 const NOW = new Date(2026, 11, 13, 14, 0, 0).getTime();
@@ -23,8 +23,10 @@ beforeEach(async () => {
 });
 
 describe('контент', () => {
-  it('содержит хангыль и четыре темы', () => {
-    expect(UNITS.map((u) => u.id)).toEqual(['h', 't1', 't2', 't3', 't4']);
+  it('содержит хангыль и темы по порядку номеров', () => {
+    expect(UNITS[0].id).toBe('h');
+    expect(TOPIC_UNITS.length).toBeGreaterThanOrEqual(4);
+    expect(TOPIC_UNITS.map((u) => u.id)).toEqual(TOPIC_UNITS.map((_, i) => `t${i + 1}`));
     expect(TOPIC_UNITS.every((u) => u.steps.at(-1)?.kind === 'final')).toBe(true);
     expect(WORDS.size).toBeGreaterThan(200);
   });
@@ -188,5 +190,46 @@ describe('имена файлов озвучки', () => {
       expect(hashText(text)).toMatch(/^[0-9a-f]{14}$/);
     }
     expect(hashText('물')).not.toBe(hashText('불'));
+  });
+});
+
+describe('пропуск блока хангыля', () => {
+  beforeEach(async () => {
+    await resetAll();
+  });
+
+  it('отмечает уроки пройденными и переводит очередь на первую тему', async () => {
+    await db.steps.put({ id: HANGUL_UNIT.steps[0].id, unit: 'h', doneAt: NOW, correct: 5, total: 5 });
+    await db.kv.put({ k: 'session', v: newSession(HANGUL_UNIT.steps[1], [], NOW, seeded(1)) });
+    const res = await skipHangul(false, NOW);
+    expect(res.steps).toBe(HANGUL_UNIT.steps.length - 1);
+    expect(res.words).toBe(0);
+    const done = new Set((await db.steps.toArray()).map((r) => r.id));
+    expect(nextStepFor(done, null)?.id).toBe(TOPIC_UNITS[0].steps[0].id);
+    expect(await db.kv.get('session')).toBeUndefined();
+    expect(await db.cards.count()).toBe(0);
+  });
+
+  it('раздаёт слова блока в карточки порциями по дням', async () => {
+    const words = hangulOnlyWords();
+    expect(words.length).toBeGreaterThan(SEED_PER_DAY);
+    await rate(words[0], Rating.Good, 'review', NOW);
+    const res = await skipHangul(true, NOW);
+    expect(res.words).toBe(words.length - 1);
+    expect((await dueCards(NOW)).length).toBe(SEED_PER_DAY);
+    expect((await dueCards(NOW + DAY)).length).toBe(SEED_PER_DAY * 2);
+    const seeded = await db.cards.get(words[1]);
+    expect(seeded?.reps).toBe(0);
+    const next = await rate(words[1], Rating.Good, 'review', NOW);
+    expect(next.reps).toBe(1);
+    expect(next.due).toBeGreaterThan(NOW);
+  });
+
+  it('возвращает только пропущенные уроки', async () => {
+    await db.steps.put({ id: HANGUL_UNIT.steps[0].id, unit: 'h', doneAt: NOW, correct: 5, total: 5 });
+    await skipHangul(false, NOW);
+    expect(await restoreHangul()).toBe(HANGUL_UNIT.steps.length - 1);
+    const left = await db.steps.toArray();
+    expect(left.map((r) => r.id)).toEqual([HANGUL_UNIT.steps[0].id]);
   });
 });

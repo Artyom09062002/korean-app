@@ -1,9 +1,11 @@
 import { useEffect, useRef, useState } from 'react';
 import type { Go } from '../App';
 import { speak, voiceInfo } from '../audio';
-import { UNITS } from '../content';
+import { HANGUL_UNIT, TOPIC_UNITS, UNITS } from '../content';
 import { dayKey, db, exportBackup, importBackup, isBackup, kvSet, resetAll, type Backup } from '../db';
-import { useCards, useDone, useSettings } from '../hooks';
+import { useCards, useDone, useHangulSkipped, useSettings } from '../hooks';
+import { restoreHangul } from '../srs';
+import { SkipHangulSheet } from '../ui/SkipHangul';
 import { Icon } from '../ui/Icon';
 
 const RATES: { v: number; label: string }[] = [
@@ -21,6 +23,8 @@ export function SettingsScreen({ go }: { go: Go }) {
   const [pending, setPending] = useState<Backup | null>(null);
   const [message, setMessage] = useState('');
   const [confirmReset, setConfirmReset] = useState(false);
+  const [skip, setSkip] = useState(false);
+  const skipped = useHangulSkipped();
   const [persisted, setPersisted] = useState<boolean | null>(null);
   const [reports, setReports] = useState(0);
 
@@ -83,8 +87,10 @@ export function SettingsScreen({ go }: { go: Go }) {
   };
 
   const totalSteps = UNITS.reduce((n, u) => n + u.steps.length, 0);
+  const hangulLeft = done ? HANGUL_UNIT.steps.filter((s) => !done.has(s.id)).length : 0;
 
   return (
+    <>
     <div className="screen">
       <div className="row">
         <button type="button" className="icon-btn" aria-label="Назад" onClick={() => go({ name: 'today' })}>
@@ -164,10 +170,31 @@ export function SettingsScreen({ go }: { go: Go }) {
         <h2 className="h2">О приложении</h2>
         <div className="kv"><span>Пройдено шагов</span><span>{done?.size ?? 0} из {totalSteps}</span></div>
         <div className="kv"><span>Слов в карточках</span><span>{cards?.length ?? 0}</span></div>
-        <div className="kv"><span>Готовый контент</span><span>хангыль и темы 1–4</span></div>
+        <div className="kv"><span>Готовый контент</span><span>хангыль и темы 1–{TOPIC_UNITS.length}</span></div>
         <div className="kv"><span>Защита данных от очистки</span><span>{persisted === null ? 'неизвестно' : persisted ? 'включена' : 'появится после установки на экран «Домой»'}</span></div>
         <div className="kv"><span>Заметок об ошибках в уроках</span><span>{reports}</span></div>
-        <div className="kv"><span>Версия</span><span>0.1 · этап 2</span></div>
+        <div className="kv"><span>Версия</span><span>0.2 · этап 3</span></div>
+      </div>
+
+      <div className="card">
+        <h2 className="h2">Блок хангыля</h2>
+        {skipped === undefined ? null : skipped > 0 ? (
+          <>
+            <div className="sub">Вы пропустили уроки алфавита. Их можно вернуть в очередь: карточки и пройденные темы останутся на месте.</div>
+            <button type="button" className="btn ghost small" onClick={() => void restoreHangul()}>
+              Вернуть уроки хангыля
+            </button>
+          </>
+        ) : hangulLeft > 0 ? (
+          <>
+            <div className="sub">Уже читаете по-корейски? Блок алфавита можно пропустить и сразу перейти к темам.</div>
+            <button type="button" className="btn ghost small" onClick={() => setSkip(true)}>
+              Я уже знаю хангыль
+            </button>
+          </>
+        ) : (
+          <div className="sub">Все уроки алфавита пройдены. Открыть любой из них снова можно на вкладке «Темы».</div>
+        )}
       </div>
 
       <div className="card">
@@ -191,5 +218,7 @@ export function SettingsScreen({ go }: { go: Go }) {
         )}
       </div>
     </div>
+    {skip && <SkipHangulSheet onClose={() => setSkip(false)} />}
+    </>
   );
 }

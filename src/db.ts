@@ -1,7 +1,7 @@
 import Dexie, { type EntityTable } from 'dexie';
 import type { Session } from './types';
 
-export type StepRow = { id: string; unit: string; doneAt: number; correct: number; total: number };
+export type StepRow = { id: string; unit: string; doneAt: number; correct: number; total: number; /** шаг не пройден, а пропущен (блок хангыля) */ skipped?: boolean };
 export type CardRow = {
   ko: string;
   unit: string;

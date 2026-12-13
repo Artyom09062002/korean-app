@@ -1,6 +1,6 @@
 import { createEmptyCard, fsrs, generatorParameters, Rating, type Card, type Grade } from 'ts-fsrs';
-import { WORDS } from './content';
-import { db, startOfDay, type CardRow, type LogRow } from './db';
+import { HANGUL_UNIT, STEP_BY_ID, WORDS } from './content';
+import { db, getSession, startOfDay, type CardRow, type LogRow, type StepRow } from './db';
 
 // Долгосрочный режим FSRS: без «шагов заучивания» внутри дня, интервалы в целых днях.
 // Короткие повторы внутри занятия делает сам урок (ошибки возвращаются в конец шага).
@@ -117,4 +117,49 @@ export function humanDue(due: number, now: number): string {
   if (days < 30) return `через ${Math.round(days / 7)} нед.`;
   if (days < 365) return `через ${Math.round(days / 30)} мес.`;
   return 'через год';
+}
+
+/** Сколько слов из пропущенного блока хангыля приходит в карточки за один день */
+export const SEED_PER_DAY = 12;
+
+/** Слова блока хангыля, которые не вводятся заново ни в одной теме */
+export function hangulOnlyWords(): string[] {
+  return [...WORDS.values()].filter((w) => w.unit === 'h').map((w) => w.ko);
+}
+
+/**
+ * Пропуск блока хангыля для тех, кто уже читает: все его шаги отмечаются пройденными.
+ * Слова из уроков чтения по желанию уходят в карточки как новые, порциями по SEED_PER_DAY в день,
+ * чтобы не свалиться на повторение разом.
+ */
+export async function skipHangul(withWords: boolean, now = Date.now()): Promise<{ steps: number; words: number }> {
+  const done = new Set(await db.steps.where('unit').equals('h').primaryKeys());
+  const rows: StepRow[] = HANGUL_UNIT.steps
+    .filter((s) => !done.has(s.id))
+    .map((s) => ({ id: s.id, unit: 'h', doneAt: now, correct: 0, total: 0, skipped: true }));
+  const seeds: CardRow[] = [];
+  if (withWords) {
+    const have = new Set((await db.cards.toCollection().primaryKeys()) as string[]);
+    const day0 = startOfDay(now);
+    for (const ko of hangulOnlyWords()) {
+      if (have.has(ko)) continue;
+      const due = startOfDay(day0 + Math.floor(seeds.length / SEED_PER_DAY) * 86_400_000 + 12 * 3_600_000);
+      seeds.push(toRow(ko, 'h', createEmptyCard(new Date(due)), now));
+    }
+  }
+  const session = await getSession();
+  const dropSession = session ? STEP_BY_ID.get(session.stepId)?.unit === 'h' : false;
+  await db.transaction('rw', [db.steps, db.cards, db.kv], async () => {
+    if (rows.length) await db.steps.bulkPut(rows);
+    if (seeds.length) await db.cards.bulkPut(seeds);
+    if (dropSession) await db.kv.delete('session');
+  });
+  return { steps: rows.length, words: seeds.length };
+}
+
+/** Возвращает пропущенные уроки хангыля в очередь. Карточки и пройденные уроки не трогает. */
+export async function restoreHangul(): Promise<number> {
+  const ids = await db.steps.where('unit').equals('h').filter((r) => r.skipped === true).primaryKeys();
+  await db.steps.bulkDelete(ids);
+  return ids.length;
 }

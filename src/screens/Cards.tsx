@@ -191,7 +191,7 @@ export function Review({ onExit }: { onExit: () => void }) {
         </div>
       </div>
       <div className="learn-body">
-        <div className="label">{item.again ? 'Ещё раз: слово, которое не вспомнилось' : dir === 'kr' ? 'Что значит это слово?' : 'Как это по-корейски?'}</div>
+        <div className="label">{item.again ? 'Ещё раз: слово, которое не вспомнилось' : item.row.reps === 0 ? 'Новое слово из уроков чтения. Знаете его?' : dir === 'kr' ? 'Что значит это слово?' : 'Как это по-корейски?'}</div>
         <div className="flash">
           {dir === 'kr' ? (
             <>
