@@ -39,7 +39,7 @@
    "size": "1024x1024",
    "ko": "가게",
    "ru": "магазинчик, лавка",
-   "unit": "h",
+   "unit": "t15",
    "prompt": "small shop. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   },
   {
@@ -111,7 +111,7 @@
    "size": "1024x1024",
    "ko": "바지",
    "ru": "брюки",
-   "unit": "h",
+   "unit": "t15",
    "prompt": "trousers. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   },
   {
@@ -167,7 +167,7 @@
    "size": "1024x1024",
    "ko": "모자",
    "ru": "шапка, кепка",
-   "unit": "h",
+   "unit": "t15",
    "prompt": "cap. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   },
   {
@@ -687,7 +687,7 @@
    "size": "1024x1024",
    "ko": "시장",
    "ru": "рынок",
-   "unit": "h",
+   "unit": "t15",
    "prompt": "traditional Korean market. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   },
   {
@@ -1881,6 +1881,102 @@
    "ru": "доставка еды",
    "unit": "t14",
    "prompt": "A delivery rider on a scooter with an insulated food box. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0023030ecfe5b0.webp",
+   "size": "1024x1024",
+   "ko": "옷",
+   "ru": "одежда",
+   "unit": "t15",
+   "prompt": "Clothes hanging on a rack in a small clothing shop. Accent color #0E6E8C. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/113389534bc0e7.webp",
+   "size": "1024x1024",
+   "ko": "티셔츠",
+   "ru": "футболка",
+   "unit": "t15",
+   "prompt": "A plain white T-shirt on a hanger. Accent color #0E6E8C. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1a89d833c39179.webp",
+   "size": "1024x1024",
+   "ko": "치마",
+   "ru": "юбка",
+   "unit": "t15",
+   "prompt": "A knee-length skirt on a hanger. Accent color #0E6E8C. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1d8a6177df551c.webp",
+   "size": "1024x1024",
+   "ko": "원피스",
+   "ru": "платье",
+   "unit": "t15",
+   "prompt": "A simple dress on a mannequin. Accent color #0E6E8C. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/05043cba42c2dd.webp",
+   "size": "1024x1024",
+   "ko": "재킷",
+   "ru": "куртка, пиджак",
+   "unit": "t15",
+   "prompt": "A casual jacket on a hanger. Accent color #0E6E8C. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0f5fe1faae13e5.webp",
+   "size": "1024x1024",
+   "ko": "신발",
+   "ru": "обувь",
+   "unit": "t15",
+   "prompt": "A pair of shoes on a shop shelf. Accent color #0E6E8C. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/03f6de39d9056f.webp",
+   "size": "1024x1024",
+   "ko": "운동화",
+   "ru": "кроссовки",
+   "unit": "t15",
+   "prompt": "A pair of sneakers on a white background. Accent color #0E6E8C. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0487543c08dfd4.webp",
+   "size": "1024x1024",
+   "ko": "양말",
+   "ru": "носки",
+   "unit": "t15",
+   "prompt": "A pair of folded socks. Accent color #0E6E8C. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/04a207571cb690.webp",
+   "size": "1024x1024",
+   "ko": "코트",
+   "ru": "пальто",
+   "unit": "t15",
+   "prompt": "A long wool coat on a hanger. Accent color #0E6E8C. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/16a25f1fd88b19.webp",
+   "size": "1024x1024",
+   "ko": "패딩",
+   "ru": "пуховик",
+   "unit": "t15",
+   "prompt": "A long padded winter coat. Accent color #0E6E8C. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/17526243c2fa6b.webp",
+   "size": "1024x1024",
+   "ko": "탈의실",
+   "ru": "примерочная",
+   "unit": "t15",
+   "prompt": "A fitting room with a curtain in a clothing store. Accent color #0E6E8C. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1381f1dc34f000.webp",
+   "size": "1024x1024",
+   "ko": "거울",
+   "ru": "зеркало",
+   "unit": "t15",
+   "prompt": "A tall mirror in a clothing shop. Accent color #0E6E8C. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   }
  ],
  "scenes": [
@@ -2107,6 +2203,22 @@
    "title": "Заказ не привезли",
    "unit": "t14",
    "prompt": "A hungry person at home on the phone looking at a food delivery app, an empty table in front. Accent color #5A6B1E. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/scene-t15d1.webp",
+   "size": "1536x1024",
+   "dialogue": "t15d1",
+   "title": "Покупаем куртку",
+   "unit": "t15",
+   "prompt": "A customer trying on a jacket in front of a mirror while a shop assistant holds another size. Accent color #0E6E8C. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/scene-t15d2.webp",
+   "size": "1536x1024",
+   "dialogue": "t15d2",
+   "title": "Обмен и возврат",
+   "unit": "t15",
+   "prompt": "A customer at a shoe store counter holding a shoebox and a receipt, talking to the cashier. Accent color #0E6E8C. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   }
  ],
  "audio": [
@@ -12639,6 +12751,751 @@
    "file": "audio/0a570c9dea1021.mp3",
    "text": "수고하세요",
    "where": "t14 шпаргалка"
+  },
+  {
+   "file": "audio/0cefb3be91874d.mp3",
+   "text": "옷을 사고 싶어요.",
+   "where": "t15"
+  },
+  {
+   "file": "audio/113389534bc0e7.mp3",
+   "text": "티셔츠",
+   "where": "t15"
+  },
+  {
+   "file": "audio/0f5bdbbb2944af.mp3",
+   "text": "이 티셔츠 얼마예요?",
+   "where": "t15"
+  },
+  {
+   "file": "audio/1127546ecd11f4.mp3",
+   "text": "바지를 찾아요.",
+   "where": "t15"
+  },
+  {
+   "file": "audio/1a89d833c39179.mp3",
+   "text": "치마",
+   "where": "t15"
+  },
+  {
+   "file": "audio/00168177e86404.mp3",
+   "text": "이 치마 얼마예요?",
+   "where": "t15"
+  },
+  {
+   "file": "audio/1d8a6177df551c.mp3",
+   "text": "원피스",
+   "where": "t15"
+  },
+  {
+   "file": "audio/0037a4c2174237.mp3",
+   "text": "원피스를 사려고 해요.",
+   "where": "t15"
+  },
+  {
+   "file": "audio/05043cba42c2dd.mp3",
+   "text": "재킷",
+   "where": "t15"
+  },
+  {
+   "file": "audio/01639b335c6d53.mp3",
+   "text": "재킷을 찾아요.",
+   "where": "t15"
+  },
+  {
+   "file": "audio/0f5fe1faae13e5.mp3",
+   "text": "신발",
+   "where": "t15"
+  },
+  {
+   "file": "audio/19002692579cec.mp3",
+   "text": "신발을 사야 돼요.",
+   "where": "t15"
+  },
+  {
+   "file": "audio/03f6de39d9056f.mp3",
+   "text": "운동화",
+   "where": "t15"
+  },
+  {
+   "file": "audio/0b0132f0aa8ab2.mp3",
+   "text": "운동화를 사려고 해요.",
+   "where": "t15"
+  },
+  {
+   "file": "audio/0487543c08dfd4.mp3",
+   "text": "양말",
+   "where": "t15"
+  },
+  {
+   "file": "audio/189bfca5aceda3.mp3",
+   "text": "양말 한 켤레 주세요.",
+   "where": "t15"
+  },
+  {
+   "file": "audio/1d8d0dd028bf16.mp3",
+   "text": "모자를 써요.",
+   "where": "t15"
+  },
+  {
+   "file": "audio/04a207571cb690.mp3",
+   "text": "코트",
+   "where": "t15"
+  },
+  {
+   "file": "audio/115b6f7c897f70.mp3",
+   "text": "코트가 필요해요.",
+   "where": "t15"
+  },
+  {
+   "file": "audio/16a25f1fd88b19.mp3",
+   "text": "패딩",
+   "where": "t15"
+  },
+  {
+   "file": "audio/04dd957d5402b6.mp3",
+   "text": "패딩이 따뜻해요.",
+   "where": "t15"
+  },
+  {
+   "file": "audio/186ac8dd307829.mp3",
+   "text": "사이즈",
+   "where": "t15"
+  },
+  {
+   "file": "audio/0e9c3c2c580c2f.mp3",
+   "text": "사이즈가 뭐예요?",
+   "where": "t15"
+  },
+  {
+   "file": "audio/04820050c9d56b.mp3",
+   "text": "커요",
+   "where": "t15"
+  },
+  {
+   "file": "audio/097ebe0bf775f3.mp3",
+   "text": "이 옷은 커요.",
+   "where": "t15"
+  },
+  {
+   "file": "audio/0125ebfd02f7bc.mp3",
+   "text": "작아요",
+   "where": "t15"
+  },
+  {
+   "file": "audio/0616558b929ee6.mp3",
+   "text": "신발이 작아요.",
+   "where": "t15"
+  },
+  {
+   "file": "audio/0f3c8dc096529a.mp3",
+   "text": "길어요",
+   "where": "t15"
+  },
+  {
+   "file": "audio/138803e4b8ca8e.mp3",
+   "text": "바지가 너무 길어요.",
+   "where": "t15"
+  },
+  {
+   "file": "audio/043ff4ba27b40c.mp3",
+   "text": "짧아요",
+   "where": "t15"
+  },
+  {
+   "file": "audio/0461a5113e2d6b.mp3",
+   "text": "치마가 짧아요.",
+   "where": "t15"
+  },
+  {
+   "file": "audio/0c834bb3cde6a7.mp3",
+   "text": "너무",
+   "where": "t15"
+  },
+  {
+   "file": "audio/0409d5144453db.mp3",
+   "text": "입어요",
+   "where": "t15"
+  },
+  {
+   "file": "audio/0e57194eca90cc.mp3",
+   "text": "재킷을 입어요.",
+   "where": "t15"
+  },
+  {
+   "file": "audio/066e4131675d3a.mp3",
+   "text": "신어요",
+   "where": "t15"
+  },
+  {
+   "file": "audio/09bd91fe24e2dc.mp3",
+   "text": "운동화를 신어요.",
+   "where": "t15"
+  },
+  {
+   "file": "audio/1a7c2ffd26ab9f.mp3",
+   "text": "벗어요",
+   "where": "t15"
+  },
+  {
+   "file": "audio/07837a428aecd2.mp3",
+   "text": "신발을 벗어요.",
+   "where": "t15"
+  },
+  {
+   "file": "audio/17526243c2fa6b.mp3",
+   "text": "탈의실",
+   "where": "t15"
+  },
+  {
+   "file": "audio/1e6acd17d964b5.mp3",
+   "text": "탈의실이 어디예요?",
+   "where": "t15"
+  },
+  {
+   "file": "audio/1381f1dc34f000.mp3",
+   "text": "거울",
+   "where": "t15"
+  },
+  {
+   "file": "audio/1213eabf6e96be.mp3",
+   "text": "거울이 어디에 있어요?",
+   "where": "t15"
+  },
+  {
+   "file": "audio/1596d006e54f98.mp3",
+   "text": "어울려요",
+   "where": "t15"
+  },
+  {
+   "file": "audio/1aeab88638f36b.mp3",
+   "text": "잘 어울려요.",
+   "where": "t15"
+  },
+  {
+   "file": "audio/18eef0f44af6fb.mp3",
+   "text": "색",
+   "where": "t15"
+  },
+  {
+   "file": "audio/096afa45eec431.mp3",
+   "text": "다른 색 있어요?",
+   "where": "t15"
+  },
+  {
+   "file": "audio/0d70f9151c2ebc.mp3",
+   "text": "검은색",
+   "where": "t15"
+  },
+  {
+   "file": "audio/02409a559fc902.mp3",
+   "text": "검은색 바지를 찾아요.",
+   "where": "t15"
+  },
+  {
+   "file": "audio/171fe1359f5a52.mp3",
+   "text": "흰색",
+   "where": "t15"
+  },
+  {
+   "file": "audio/1f5f42375601be.mp3",
+   "text": "흰색 티셔츠 있어요?",
+   "where": "t15"
+  },
+  {
+   "file": "audio/1f7f30697e2949.mp3",
+   "text": "빨간색",
+   "where": "t15"
+  },
+  {
+   "file": "audio/1dc663b53603a9.mp3",
+   "text": "빨간색은 없어요.",
+   "where": "t15"
+  },
+  {
+   "file": "audio/1cc4b58f114912.mp3",
+   "text": "파란색",
+   "where": "t15"
+  },
+  {
+   "file": "audio/1ee86bb08a697e.mp3",
+   "text": "파란색이 예뻐요.",
+   "where": "t15"
+  },
+  {
+   "file": "audio/16e8cda7860d92.mp3",
+   "text": "예뻐요",
+   "where": "t15"
+  },
+  {
+   "file": "audio/08096d4c0e3eb2.mp3",
+   "text": "이 원피스 예뻐요.",
+   "where": "t15"
+  },
+  {
+   "file": "audio/1344a6b52bccc4.mp3",
+   "text": "시장에서 옷을 샀어요.",
+   "where": "t15"
+  },
+  {
+   "file": "audio/1995a6fd3733cf.mp3",
+   "text": "이 가게는 싸요.",
+   "where": "t15"
+  },
+  {
+   "file": "audio/190cdc73bba55f.mp3",
+   "text": "가격",
+   "where": "t15"
+  },
+  {
+   "file": "audio/0e6c7194962dde.mp3",
+   "text": "가격이 얼마예요?",
+   "where": "t15"
+  },
+  {
+   "file": "audio/114742fcfeceeb.mp3",
+   "text": "깎아 주세요",
+   "where": "t15"
+  },
+  {
+   "file": "audio/186073bd90dc65.mp3",
+   "text": "조금만 깎아 주세요.",
+   "where": "t15"
+  },
+  {
+   "file": "audio/12fad07d2c5881.mp3",
+   "text": "세일",
+   "where": "t15"
+  },
+  {
+   "file": "audio/193cd8ad461ca5.mp3",
+   "text": "지금 세일해요.",
+   "where": "t15"
+  },
+  {
+   "file": "audio/0d53dbf15cdd88.mp3",
+   "text": "이 색이 좋아요.",
+   "where": "t15"
+  },
+  {
+   "file": "audio/17e65e7ae98884.mp3",
+   "text": "교환",
+   "where": "t15"
+  },
+  {
+   "file": "audio/1d8d40a40ff57d.mp3",
+   "text": "교환할 수 있어요?",
+   "where": "t15"
+  },
+  {
+   "file": "audio/1876c08d76afd9.mp3",
+   "text": "환불",
+   "where": "t15"
+  },
+  {
+   "file": "audio/0cf71db1a1fff7.mp3",
+   "text": "환불해 주세요.",
+   "where": "t15"
+  },
+  {
+   "file": "audio/0a268c9fcbb5a4.mp3",
+   "text": "문제",
+   "where": "t15"
+  },
+  {
+   "file": "audio/0998f05c5ebd16.mp3",
+   "text": "무슨 문제가 있어요?",
+   "where": "t15"
+  },
+  {
+   "file": "audio/0d1a9a8c6643e5.mp3",
+   "text": "마음에 들어요",
+   "where": "t15"
+  },
+  {
+   "file": "audio/028df46f6a7e98.mp3",
+   "text": "이 옷이 마음에 들어요.",
+   "where": "t15"
+  },
+  {
+   "file": "audio/01f233c8335142.mp3",
+   "text": "찢어졌어요",
+   "where": "t15"
+  },
+  {
+   "file": "audio/0f2976c24ba016.mp3",
+   "text": "바지가 찢어졌어요.",
+   "where": "t15"
+  },
+  {
+   "file": "audio/1f0a2785ec4735.mp3",
+   "text": "새",
+   "where": "t15"
+  },
+  {
+   "file": "audio/0f8ecba925c102.mp3",
+   "text": "새 신발을 샀어요.",
+   "where": "t15"
+  },
+  {
+   "file": "audio/07f6a57271cc1f.mp3",
+   "text": "이거 입어 보세요.",
+   "where": "t15"
+  },
+  {
+   "file": "audio/113c2977b3e51a.mp3",
+   "text": "신발을 신어 봤어요.",
+   "where": "t15"
+  },
+  {
+   "file": "audio/130d204a5fddf5.mp3",
+   "text": "한번 먹어 보세요.",
+   "where": "t15"
+  },
+  {
+   "file": "audio/08aaa6f1fe2734.mp3",
+   "text": "확인해 볼게요.",
+   "where": "t15"
+  },
+  {
+   "file": "audio/089f93e73c535e.mp3",
+   "text": "이거 입어 봐도 돼요?",
+   "where": "t15"
+  },
+  {
+   "file": "audio/006e893da17fa6.mp3",
+   "text": "카드로 내도 돼요?",
+   "where": "t15"
+  },
+  {
+   "file": "audio/0981fc437285e7.mp3",
+   "text": "여기 앉아도 돼요?",
+   "where": "t15"
+  },
+  {
+   "file": "audio/1167fcb728fc04.mp3",
+   "text": "사진을 찍으면 안 돼요.",
+   "where": "t15"
+  },
+  {
+   "file": "audio/151e809365241c.mp3",
+   "text": "이거보다 큰 사이즈 있어요?",
+   "where": "t15"
+  },
+  {
+   "file": "audio/0b9630673058cb.mp3",
+   "text": "시장이 마트보다 싸요.",
+   "where": "t15"
+  },
+  {
+   "file": "audio/1094a0f2a86842.mp3",
+   "text": "검은색이 흰색보다 더 예뻐요.",
+   "where": "t15"
+  },
+  {
+   "file": "audio/048100c30c9388.mp3",
+   "text": "더 싼 거 없어요?",
+   "where": "t15"
+  },
+  {
+   "file": "audio/1a602bac543830.mp3",
+   "text": "어서 오세요. 뭐 찾으세요?",
+   "where": "t15 t15d1"
+  },
+  {
+   "file": "audio/1f5755ce89912e.mp3",
+   "text": "재킷을 찾아요. 이거 입어 봐도 돼요?",
+   "where": "t15 t15d1"
+  },
+  {
+   "file": "audio/07b7b03be27f0b.mp3",
+   "text": "네, 입어 보세요. 탈의실은 저쪽이에요.",
+   "where": "t15 t15d1"
+  },
+  {
+   "file": "audio/171fb9a4bc75a7.mp3",
+   "text": "조금 작아요. 더 큰 사이즈 있어요?",
+   "where": "t15 t15d1"
+  },
+  {
+   "file": "audio/09cb46ba4c3c60.mp3",
+   "text": "네, L 사이즈 여기 있어요.",
+   "where": "t15 t15d1"
+  },
+  {
+   "file": "audio/11a896ed900862.mp3",
+   "text": "딱 맞아요. 검은색도 있어요?",
+   "where": "t15 t15d1"
+  },
+  {
+   "file": "audio/1cc8b6e37e6c28.mp3",
+   "text": "죄송합니다. 검은색은 품절이에요. 파란색은 어때요?",
+   "where": "t15 t15d1"
+  },
+  {
+   "file": "audio/1127ec4494a907.mp3",
+   "text": "파란색도 예뻐요. 이거 주세요. 얼마예요?",
+   "where": "t15 t15d1"
+  },
+  {
+   "file": "audio/0579d3d84718b7.mp3",
+   "text": "원래 오만 구천 원이에요. 세일이니까 사만 구천 원이에요.",
+   "where": "t15 t15d1"
+  },
+  {
+   "file": "audio/092f8df73eeaa7.mp3",
+   "text": "안녕하세요. 어제 이 신발을 샀어요. 교환할 수 있어요?",
+   "where": "t15 t15d2"
+  },
+  {
+   "file": "audio/078dbf49b8320d.mp3",
+   "text": "집에서 신어 봤어요. 조금 커요.",
+   "where": "t15 t15d2"
+  },
+  {
+   "file": "audio/1bb7ef2d39a267.mp3",
+   "text": "영수증 있어요?",
+   "where": "t15 t15d2"
+  },
+  {
+   "file": "audio/06ff86238eda32.mp3",
+   "text": "네, 여기 있어요. 더 작은 사이즈로 바꿔 주세요.",
+   "where": "t15 t15d2"
+  },
+  {
+   "file": "audio/138cbe31741919.mp3",
+   "text": "잠시만요. 죄송합니다, 작은 사이즈가 없어요. 환불해 드릴까요?",
+   "where": "t15 t15d2"
+  },
+  {
+   "file": "audio/1927a59c868fc5.mp3",
+   "text": "네, 환불해 주세요.",
+   "where": "t15 t15d2"
+  },
+  {
+   "file": "audio/04870a14c54948.mp3",
+   "text": "카드로 결제하셨어요? 카드 주세요.",
+   "where": "t15 t15d2"
+  },
+  {
+   "file": "audio/15a86844225e24.mp3",
+   "text": "남성",
+   "where": "t15s2"
+  },
+  {
+   "file": "audio/1394b0a2701d22.mp3",
+   "text": "양말 한 켤레 주세요",
+   "where": "t15s3"
+  },
+  {
+   "file": "audio/0c203f1e030256.mp3",
+   "text": "너무 커요.",
+   "where": "t15s4"
+  },
+  {
+   "file": "audio/0a850efd636414.mp3",
+   "text": "너무 길어요.",
+   "where": "t15s4"
+  },
+  {
+   "file": "audio/1f6ae328130b00.mp3",
+   "text": "더 큰 사이즈 있어요?",
+   "where": "t15s4"
+  },
+  {
+   "file": "audio/06337affe074bd.mp3",
+   "text": "입어 보세요",
+   "where": "t15s6"
+  },
+  {
+   "file": "audio/095b40a2954518.mp3",
+   "text": "신발을 신어 봤어요",
+   "where": "t15s6"
+  },
+  {
+   "file": "audio/015ccfa947ed02.mp3",
+   "text": "이거 한번 먹어 보세요.",
+   "where": "t15s6"
+  },
+  {
+   "file": "audio/1cfec0355a5030.mp3",
+   "text": "보세요",
+   "where": "t15s6"
+  },
+  {
+   "file": "audio/02c74f24ac048f.mp3",
+   "text": "한국 음식을 먹어 봤어요?",
+   "where": "t15s6"
+  },
+  {
+   "file": "audio/1f3c146f788684.mp3",
+   "text": "이 재킷 한번 입어 보세요.",
+   "where": "t15s6"
+  },
+  {
+   "file": "audio/07dfa4eb4cf81a.mp3",
+   "text": "아도",
+   "where": "t15s7"
+  },
+  {
+   "file": "audio/12989264425799.mp3",
+   "text": "여기에서 사진을 찍으면 안 돼요.",
+   "where": "t15s7"
+  },
+  {
+   "file": "audio/1b2630780e893d.mp3",
+   "text": "네, 입어 봐도 돼요. 탈의실은 저쪽이에요.",
+   "where": "t15s7"
+  },
+  {
+   "file": "audio/0cbd5a263845e0.mp3",
+   "text": "뭐 찾으세요?",
+   "where": "t15s8"
+  },
+  {
+   "file": "audio/189e489c3ae902.mp3",
+   "text": "사이즈가 어떻게 되세요?",
+   "where": "t15s8"
+  },
+  {
+   "file": "audio/1677ee65b1c90c.mp3",
+   "text": "잘 모르겠어요. 입어 봐도 돼요?",
+   "where": "t15s8"
+  },
+  {
+   "file": "audio/1f9d7145ac5e4d.mp3",
+   "text": "조금 작아요",
+   "where": "t15s8"
+  },
+  {
+   "file": "audio/0bf67025105ca1.mp3",
+   "text": "더 작은 사이즈 있어요?",
+   "where": "t15s8"
+  },
+  {
+   "file": "audio/048b0c3e0d1290.mp3",
+   "text": "작은",
+   "where": "t15s8"
+  },
+  {
+   "file": "audio/12032ba8e59668.mp3",
+   "text": "딱 맞아요.",
+   "where": "t15s8"
+  },
+  {
+   "file": "audio/01b0d3aaf7e04d.mp3",
+   "text": "잘 어울려요!",
+   "where": "t15s8"
+  },
+  {
+   "file": "audio/1b91d0acb1f043.mp3",
+   "text": "감사합니다. 이거 주세요.",
+   "where": "t15s8"
+  },
+  {
+   "file": "audio/1ecb240a0d4c5f.mp3",
+   "text": "검은색 바지를 찾아요",
+   "where": "t15s9"
+  },
+  {
+   "file": "audio/1f6815301bf428.mp3",
+   "text": "보다",
+   "where": "t15s11"
+  },
+  {
+   "file": "audio/1f7c5618b2d24e.mp3",
+   "text": "이 재킷이 저 재킷보다 만 원 더 싸요.",
+   "where": "t15s11"
+  },
+  {
+   "file": "audio/0c0f6eb59ebb84.mp3",
+   "text": "마음에 들어요.",
+   "where": "t15s13"
+  },
+  {
+   "file": "audio/094e6bfe95d7a0.mp3",
+   "text": "새 신발을 샀어요",
+   "where": "t15s13"
+  },
+  {
+   "file": "audio/1191e4bb411da2.mp3",
+   "text": "네, 있어요. 더 큰 사이즈로 바꿔 주세요.",
+   "where": "t15s15"
+  },
+  {
+   "file": "audio/017dbed582d809.mp3",
+   "text": "바지가 찢어졌어요. 환불해 주세요.",
+   "where": "t15s15"
+  },
+  {
+   "file": "audio/00b806a03afb5d.mp3",
+   "text": "두 개 사면 만 오천 원에 드릴게요.",
+   "where": "t15s15"
+  },
+  {
+   "file": "audio/0f9bd0dd8c8e58.mp3",
+   "text": "환불해 드릴까요, 교환해 드릴까요?",
+   "where": "t15s15"
+  },
+  {
+   "file": "audio/0859b3ccad934c.mp3",
+   "text": "이 운동화 신어 봐도 돼요?",
+   "where": "t15s16"
+  },
+  {
+   "file": "audio/06c3e931acd1bd.mp3",
+   "text": "어때요? 사이즈가 맞아요?",
+   "where": "t15s16"
+  },
+  {
+   "file": "audio/0e65b48500931f.mp3",
+   "text": "조금 커요. 더 작은 사이즈 있어요?",
+   "where": "t15s16"
+  },
+  {
+   "file": "audio/01ad4de73e0ca7.mp3",
+   "text": "이거보다 싼 거 있어요?",
+   "where": "t15s16"
+  },
+  {
+   "file": "audio/1097a8c97b93d9.mp3",
+   "text": "이 색이 마음에 들어요.",
+   "where": "t15s16"
+  },
+  {
+   "file": "audio/02ff3b3f677e49.mp3",
+   "text": "검은색은 품절이에요. 흰색은 어때요?",
+   "where": "t15s16"
+  },
+  {
+   "file": "audio/04143e3b625670.mp3",
+   "text": "한번 입어 보세요.",
+   "where": "t15s16"
+  },
+  {
+   "file": "audio/1fb40ee4cd8264.mp3",
+   "text": "삼만 원이에요.",
+   "where": "t15s16"
+  },
+  {
+   "file": "audio/0e291fa9b1b1f1.mp3",
+   "text": "너무 비싸요. 조금만 깎아 주세요.",
+   "where": "t15s16"
+  },
+  {
+   "file": "audio/1e8473509d1e6e.mp3",
+   "text": "그냥 볼게요",
+   "where": "t15 шпаргалка"
+  },
+  {
+   "file": "audio/144c20550170f8.mp3",
+   "text": "조금만 깎아 주세요",
+   "where": "t15 шпаргалка"
+  },
+  {
+   "file": "audio/05edf0d77f6909.mp3",
+   "text": "환불해 주세요",
+   "where": "t15 шпаргалка"
   }
  ]
 }
