@@ -487,7 +487,7 @@
    "size": "1024x1024",
    "ko": "왜",
    "ru": "почему",
-   "unit": "h",
+   "unit": "t21",
    "prompt": "puzzled person. Accent color #3B4A6B. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   },
   {
@@ -3049,6 +3049,334 @@
    "ru": "этот человек (уважительно)",
    "unit": "t20",
    "prompt": "A person politely introducing an elderly gentleman with an open palm gesture. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0aac7534d57c3b.webp",
+   "size": "1024x1024",
+   "ko": "카톡",
+   "ru": "KakaoTalk; сообщение в нём",
+   "unit": "t21",
+   "prompt": "A smartphone screen with a yellow chat app and speech bubbles. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0fd37e51f990a5.webp",
+   "size": "1024x1024",
+   "ko": "메시지",
+   "ru": "сообщение",
+   "unit": "t21",
+   "prompt": "An envelope icon with a notification badge on a phone screen. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0262dbe8751bde.webp",
+   "size": "1024x1024",
+   "ko": "답장",
+   "ru": "ответ (на сообщение, письмо)",
+   "unit": "t21",
+   "prompt": "Two speech bubbles, the second one being typed in reply to the first. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0f30ae863c5a79.webp",
+   "size": "1024x1024",
+   "ko": "단톡방",
+   "ru": "групповой чат",
+   "unit": "t21",
+   "prompt": "A chat screen with many different profile pictures talking together. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1e30e724ae1e5b.webp",
+   "size": "1024x1024",
+   "ko": "이모티콘",
+   "ru": "смайлик, стикер",
+   "unit": "t21",
+   "prompt": "A set of cute animal chat stickers with different emotions. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/07da954af70e03.webp",
+   "size": "1024x1024",
+   "ko": "프로필",
+   "ru": "профиль",
+   "unit": "t21",
+   "prompt": "A round profile picture with a name and a status line under it. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1f5fa7bc28dc5d.webp",
+   "size": "1024x1024",
+   "ko": "나",
+   "ru": "я (на «ты»)",
+   "unit": "t21",
+   "prompt": "A person pointing at themselves with a thumb, relaxed and smiling. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/10392942a0068c.webp",
+   "size": "1024x1024",
+   "ko": "너",
+   "ru": "ты",
+   "unit": "t21",
+   "prompt": "A person pointing a finger at a friend in a friendly way. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/14bc8c4084dd22.webp",
+   "size": "1024x1024",
+   "ko": "내",
+   "ru": "мой (на «ты»)",
+   "unit": "t21",
+   "prompt": "A person hugging their own backpack protectively. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0fd965f650a25b.webp",
+   "size": "1024x1024",
+   "ko": "응",
+   "ru": "ага, да (на «ты»)",
+   "unit": "t21",
+   "prompt": "A person nodding with a relaxed smile. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/053f43830443ee.webp",
+   "size": "1024x1024",
+   "ko": "아니",
+   "ru": "нет (на «ты»)",
+   "unit": "t21",
+   "prompt": "A person shaking their head and waving a hand. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/02bd9047d9c4a2.webp",
+   "size": "1024x1024",
+   "ko": "안녕",
+   "ru": "привет; пока",
+   "unit": "t21",
+   "prompt": "Two friends waving at each other across the street. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/10e2b1d40836f7.webp",
+   "size": "1024x1024",
+   "ko": "진짜",
+   "ru": "правда, серьёзно; очень",
+   "unit": "t21",
+   "prompt": "A person with wide eyes and raised eyebrows asking if something is true. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1b029f89251b7d.webp",
+   "size": "1024x1024",
+   "ko": "대박",
+   "ru": "вау, круто, обалдеть",
+   "unit": "t21",
+   "prompt": "A person jumping with excitement with fireworks behind. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0adfbb7b59bfa4.webp",
+   "size": "1024x1024",
+   "ko": "헐",
+   "ru": "ого, ничего себе",
+   "unit": "t21",
+   "prompt": "A person with a dropped jaw staring at a phone screen. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1a25c85487d2d4.webp",
+   "size": "1024x1024",
+   "ko": "그래",
+   "ru": "ладно, давай; да?",
+   "unit": "t21",
+   "prompt": "Two friends shaking hands in agreement. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/11ee4ad1deb327.webp",
+   "size": "1024x1024",
+   "ko": "그냥",
+   "ru": "просто, просто так",
+   "unit": "t21",
+   "prompt": "A person shrugging while lying on a sofa. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/064b7e1503913d.webp",
+   "size": "1024x1024",
+   "ko": "이따가",
+   "ru": "попозже (сегодня)",
+   "unit": "t21",
+   "prompt": "A clock with an arrow pointing a few hours ahead on the same day. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/16843a99fbc320.webp",
+   "size": "1024x1024",
+   "ko": "곧",
+   "ru": "скоро",
+   "unit": "t21",
+   "prompt": "A bus almost arriving at a bus stop. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0c2da15281546a.webp",
+   "size": "1024x1024",
+   "ko": "벌써",
+   "ru": "уже (так быстро)",
+   "unit": "t21",
+   "prompt": "A surprised person looking at a watch showing late time. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1582236dd7adeb.webp",
+   "size": "1024x1024",
+   "ko": "아까",
+   "ru": "недавно, раньше (сегодня)",
+   "unit": "t21",
+   "prompt": "A clock with an arrow pointing a little back on the same day. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1d8dac5afd01dc.webp",
+   "size": "1024x1024",
+   "ko": "방금",
+   "ru": "только что",
+   "unit": "t21",
+   "prompt": "A person just stepping out of a subway door. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0b43324ab145fe.webp",
+   "size": "1024x1024",
+   "ko": "잠깐",
+   "ru": "минутку, ненадолго",
+   "unit": "t21",
+   "prompt": "A person holding up one finger asking to wait a moment. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/079a3d8089a4a9.webp",
+   "size": "1024x1024",
+   "ko": "확인해요",
+   "ru": "проверять, смотреть",
+   "unit": "t21",
+   "prompt": "A person checking a phone notification with a check mark. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/12a6aaff75aac6.webp",
+   "size": "1024x1024",
+   "ko": "연락해요",
+   "ru": "связываться, писать или звонить",
+   "unit": "t21",
+   "prompt": "Two phones connected by a dotted line with a call and a chat icon. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/06e22753b1b1b5.webp",
+   "size": "1024x1024",
+   "ko": "저장해요",
+   "ru": "сохранять",
+   "unit": "t21",
+   "prompt": "A finger tapping a save icon next to a new phone contact. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1677b10fcace7a.webp",
+   "size": "1024x1024",
+   "ko": "삭제해요",
+   "ru": "удалять",
+   "unit": "t21",
+   "prompt": "A message bubble being dragged into a trash bin. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/082d6d3f60515b.webp",
+   "size": "1024x1024",
+   "ko": "링크",
+   "ru": "ссылка",
+   "unit": "t21",
+   "prompt": "A chain link icon inside a chat bubble. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0c90a48b8ce39c.webp",
+   "size": "1024x1024",
+   "ko": "알림",
+   "ru": "уведомление",
+   "unit": "t21",
+   "prompt": "A bell icon with a red badge on a phone lock screen. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/18fd015592d8e2.webp",
+   "size": "1024x1024",
+   "ko": "반말",
+   "ru": "речь на «ты»",
+   "unit": "t21",
+   "prompt": "Two close friends chatting casually with arms on each other's shoulders. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0f74ed348de4bc.webp",
+   "size": "1024x1024",
+   "ko": "존댓말",
+   "ru": "вежливая речь, на «вы»",
+   "unit": "t21",
+   "prompt": "Two people in suits bowing slightly to each other while talking. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0cd4a6051de16b.webp",
+   "size": "1024x1024",
+   "ko": "동갑",
+   "ru": "ровесник, одного года",
+   "unit": "t21",
+   "prompt": "Two people showing ID cards with the same birth year. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0c97ec9c15ec93.webp",
+   "size": "1024x1024",
+   "ko": "선배",
+   "ru": "старший по учёбе или работе",
+   "unit": "t21",
+   "prompt": "An experienced office worker showing a newcomer how to use a machine. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1fb206b7bb0fab.webp",
+   "size": "1024x1024",
+   "ko": "후배",
+   "ru": "младший по учёбе или работе",
+   "unit": "t21",
+   "prompt": "A newcomer with a notebook listening to a senior colleague. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/07651ccc20002d.webp",
+   "size": "1024x1024",
+   "ko": "친해요",
+   "ru": "близки, дружим",
+   "unit": "t21",
+   "prompt": "Two best friends laughing and sharing earphones. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/02c980f62dd2e0.webp",
+   "size": "1024x1024",
+   "ko": "근데",
+   "ru": "но, только; кстати",
+   "unit": "t21",
+   "prompt": "A person raising a finger to add something in a conversation. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/00488e95b58453.webp",
+   "size": "1024x1024",
+   "ko": "혹시",
+   "ru": "случайно, может быть",
+   "unit": "t21",
+   "prompt": "A person politely approaching a stranger with a hesitant question. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/12c73a6f6ded80.webp",
+   "size": "1024x1024",
+   "ko": "사실",
+   "ru": "на самом деле, честно говоря",
+   "unit": "t21",
+   "prompt": "A person with a hand on the chest telling the truth. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/1fe3c98260bf00.webp",
+   "size": "1024x1024",
+   "ko": "농담",
+   "ru": "шутка",
+   "unit": "t21",
+   "prompt": "A person winking and laughing after telling a joke. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/04e12654b91030.webp",
+   "size": "1024x1024",
+   "ko": "웃겨요",
+   "ru": "смешно, смешной",
+   "unit": "t21",
+   "prompt": "A person laughing to tears at a phone screen. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/18cbc992889ca6.webp",
+   "size": "1024x1024",
+   "ko": "걱정",
+   "ru": "беспокойство, тревога",
+   "unit": "t21",
+   "prompt": "A worried person biting nails while looking at a phone. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   }
  ],
  "scenes": [
@@ -3371,6 +3699,22 @@
    "title": "В гостях у семьи друга",
    "unit": "t20",
    "prompt": "A foreign guest bowing at the door of a Korean home while the friend's mother welcomes him to a table full of dishes. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/scene-t21d1.webp",
+   "size": "1536x1024",
+   "dialogue": "t21d1",
+   "title": "Переписка с другом",
+   "unit": "t21",
+   "prompt": "A chat screen on a phone with a friend's messages inviting to come out, city night lights in the background. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/scene-t21d2.webp",
+   "size": "1536x1024",
+   "dialogue": "t21d2",
+   "title": "Переходим на «ты»",
+   "unit": "t21",
+   "prompt": "Two young people at a cafe table laughing after discovering they are the same age, coffee cups between them. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   }
  ],
  "audio": [
@@ -18723,6 +19067,826 @@
    "file": "audio/156632da36e941.mp3",
    "text": "건강하세요",
    "where": "t20 шпаргалка"
+  },
+  {
+   "file": "audio/0aac7534d57c3b.mp3",
+   "text": "카톡",
+   "where": "t21"
+  },
+  {
+   "file": "audio/15c0f37657ecfb.mp3",
+   "text": "카톡 보낼게요.",
+   "where": "t21"
+  },
+  {
+   "file": "audio/0fd37e51f990a5.mp3",
+   "text": "메시지",
+   "where": "t21"
+  },
+  {
+   "file": "audio/0b21c86c53722f.mp3",
+   "text": "메시지 받았어요?",
+   "where": "t21"
+  },
+  {
+   "file": "audio/0262dbe8751bde.mp3",
+   "text": "답장",
+   "where": "t21"
+  },
+  {
+   "file": "audio/072d9f3c1d0fd4.mp3",
+   "text": "답장이 없어요.",
+   "where": "t21"
+  },
+  {
+   "file": "audio/0f30ae863c5a79.mp3",
+   "text": "단톡방",
+   "where": "t21"
+  },
+  {
+   "file": "audio/0efd61fd37709c.mp3",
+   "text": "단톡방에 초대할게요.",
+   "where": "t21"
+  },
+  {
+   "file": "audio/1e30e724ae1e5b.mp3",
+   "text": "이모티콘",
+   "where": "t21"
+  },
+  {
+   "file": "audio/1141c316b1d817.mp3",
+   "text": "이모티콘이 귀여워요.",
+   "where": "t21"
+  },
+  {
+   "file": "audio/07da954af70e03.mp3",
+   "text": "프로필",
+   "where": "t21"
+  },
+  {
+   "file": "audio/0df94126bb9761.mp3",
+   "text": "프로필 사진을 바꿨어요.",
+   "where": "t21"
+  },
+  {
+   "file": "audio/14aeba94c33b7b.mp3",
+   "text": "나 지금 집이야.",
+   "where": "t21"
+  },
+  {
+   "file": "audio/07204bf1a06ce9.mp3",
+   "text": "너 어디야?",
+   "where": "t21"
+  },
+  {
+   "file": "audio/0507c7d26de624.mp3",
+   "text": "내 친구야.",
+   "where": "t21"
+  },
+  {
+   "file": "audio/0fd965f650a25b.mp3",
+   "text": "응",
+   "where": "t21"
+  },
+  {
+   "file": "audio/075245eca02499.mp3",
+   "text": "응, 알았어.",
+   "where": "t21"
+  },
+  {
+   "file": "audio/053f43830443ee.mp3",
+   "text": "아니",
+   "where": "t21"
+  },
+  {
+   "file": "audio/097e0cb7880e27.mp3",
+   "text": "아니, 괜찮아.",
+   "where": "t21"
+  },
+  {
+   "file": "audio/02bd9047d9c4a2.mp3",
+   "text": "안녕",
+   "where": "t21"
+  },
+  {
+   "file": "audio/134e71b37d85b6.mp3",
+   "text": "안녕! 내일 봐.",
+   "where": "t21"
+  },
+  {
+   "file": "audio/10e2b1d40836f7.mp3",
+   "text": "진짜",
+   "where": "t21"
+  },
+  {
+   "file": "audio/1feb98aefc5afc.mp3",
+   "text": "진짜 맛있어!",
+   "where": "t21"
+  },
+  {
+   "file": "audio/1b029f89251b7d.mp3",
+   "text": "대박",
+   "where": "t21"
+  },
+  {
+   "file": "audio/0fa55dabb38e98.mp3",
+   "text": "대박! 진짜야?",
+   "where": "t21"
+  },
+  {
+   "file": "audio/0adfbb7b59bfa4.mp3",
+   "text": "헐",
+   "where": "t21"
+  },
+  {
+   "file": "audio/0eeb4639d63223.mp3",
+   "text": "헐, 벌써 열두 시야.",
+   "where": "t21"
+  },
+  {
+   "file": "audio/1a25c85487d2d4.mp3",
+   "text": "그래",
+   "where": "t21"
+  },
+  {
+   "file": "audio/0ea94a20820e26.mp3",
+   "text": "그래, 내일 보자.",
+   "where": "t21"
+  },
+  {
+   "file": "audio/11ee4ad1deb327.mp3",
+   "text": "그냥",
+   "where": "t21"
+  },
+  {
+   "file": "audio/18eec5df336a4e.mp3",
+   "text": "그냥 집에 있어.",
+   "where": "t21"
+  },
+  {
+   "file": "audio/1cc489872be77a.mp3",
+   "text": "왜 안 와?",
+   "where": "t21"
+  },
+  {
+   "file": "audio/064b7e1503913d.mp3",
+   "text": "이따가",
+   "where": "t21"
+  },
+  {
+   "file": "audio/089f66baac130f.mp3",
+   "text": "이따가 전화할게.",
+   "where": "t21"
+  },
+  {
+   "file": "audio/16843a99fbc320.mp3",
+   "text": "곧",
+   "where": "t21"
+  },
+  {
+   "file": "audio/19aa52330304af.mp3",
+   "text": "곧 도착해.",
+   "where": "t21"
+  },
+  {
+   "file": "audio/0c2da15281546a.mp3",
+   "text": "벌써",
+   "where": "t21"
+  },
+  {
+   "file": "audio/0b4038c7828dcd.mp3",
+   "text": "벌써 왔어?",
+   "where": "t21"
+  },
+  {
+   "file": "audio/1582236dd7adeb.mp3",
+   "text": "아까",
+   "where": "t21"
+  },
+  {
+   "file": "audio/0e7ef4233e4ea5.mp3",
+   "text": "아까 카톡 보냈어.",
+   "where": "t21"
+  },
+  {
+   "file": "audio/1d8dac5afd01dc.mp3",
+   "text": "방금",
+   "where": "t21"
+  },
+  {
+   "file": "audio/16ad50f02a0730.mp3",
+   "text": "방금 도착했어.",
+   "where": "t21"
+  },
+  {
+   "file": "audio/0b43324ab145fe.mp3",
+   "text": "잠깐",
+   "where": "t21"
+  },
+  {
+   "file": "audio/047915077afa06.mp3",
+   "text": "잠깐만!",
+   "where": "t21"
+  },
+  {
+   "file": "audio/079a3d8089a4a9.mp3",
+   "text": "확인해요",
+   "where": "t21"
+  },
+  {
+   "file": "audio/1b14e53d2eb484.mp3",
+   "text": "카톡 확인했어요?",
+   "where": "t21"
+  },
+  {
+   "file": "audio/12a6aaff75aac6.mp3",
+   "text": "연락해요",
+   "where": "t21"
+  },
+  {
+   "file": "audio/16a97b56e3061f.mp3",
+   "text": "나중에 연락할게요.",
+   "where": "t21"
+  },
+  {
+   "file": "audio/06e22753b1b1b5.mp3",
+   "text": "저장해요",
+   "where": "t21"
+  },
+  {
+   "file": "audio/05ce616a5aea5d.mp3",
+   "text": "번호를 저장했어요.",
+   "where": "t21"
+  },
+  {
+   "file": "audio/1677b10fcace7a.mp3",
+   "text": "삭제해요",
+   "where": "t21"
+  },
+  {
+   "file": "audio/177ed80cbaf906.mp3",
+   "text": "메시지를 삭제했어요.",
+   "where": "t21"
+  },
+  {
+   "file": "audio/082d6d3f60515b.mp3",
+   "text": "링크",
+   "where": "t21"
+  },
+  {
+   "file": "audio/125f5fc4002cfe.mp3",
+   "text": "링크를 보내 주세요.",
+   "where": "t21"
+  },
+  {
+   "file": "audio/0c90a48b8ce39c.mp3",
+   "text": "알림",
+   "where": "t21"
+  },
+  {
+   "file": "audio/1a05f0ed163b08.mp3",
+   "text": "알림을 껐어요.",
+   "where": "t21"
+  },
+  {
+   "file": "audio/18fd015592d8e2.mp3",
+   "text": "반말",
+   "where": "t21"
+  },
+  {
+   "file": "audio/06b0c566ac5265.mp3",
+   "text": "우리 반말 할까요?",
+   "where": "t21"
+  },
+  {
+   "file": "audio/0f74ed348de4bc.mp3",
+   "text": "존댓말",
+   "where": "t21"
+  },
+  {
+   "file": "audio/0ce431e08d46d8.mp3",
+   "text": "처음에는 존댓말을 해요.",
+   "where": "t21"
+  },
+  {
+   "file": "audio/0cd4a6051de16b.mp3",
+   "text": "동갑",
+   "where": "t21"
+  },
+  {
+   "file": "audio/1104f4a10c0e1f.mp3",
+   "text": "우리 동갑이에요.",
+   "where": "t21"
+  },
+  {
+   "file": "audio/0c97ec9c15ec93.mp3",
+   "text": "선배",
+   "where": "t21"
+  },
+  {
+   "file": "audio/03c320a07453e6.mp3",
+   "text": "회사 선배예요.",
+   "where": "t21"
+  },
+  {
+   "file": "audio/1fb206b7bb0fab.mp3",
+   "text": "후배",
+   "where": "t21"
+  },
+  {
+   "file": "audio/08cdc71e10e6bc.mp3",
+   "text": "대학교 후배를 만났어요.",
+   "where": "t21"
+  },
+  {
+   "file": "audio/07651ccc20002d.mp3",
+   "text": "친해요",
+   "where": "t21"
+  },
+  {
+   "file": "audio/1d85030fa5b36c.mp3",
+   "text": "민수하고 친해요.",
+   "where": "t21"
+  },
+  {
+   "file": "audio/02c980f62dd2e0.mp3",
+   "text": "근데",
+   "where": "t21"
+  },
+  {
+   "file": "audio/1d068bdee7d1f0.mp3",
+   "text": "근데 지금 어디야?",
+   "where": "t21"
+  },
+  {
+   "file": "audio/00488e95b58453.mp3",
+   "text": "혹시",
+   "where": "t21"
+  },
+  {
+   "file": "audio/0de574ddcfef66.mp3",
+   "text": "혹시 시간 있어요?",
+   "where": "t21"
+  },
+  {
+   "file": "audio/12c73a6f6ded80.mp3",
+   "text": "사실",
+   "where": "t21"
+  },
+  {
+   "file": "audio/068e49b8aec910.mp3",
+   "text": "사실 좀 피곤해요.",
+   "where": "t21"
+  },
+  {
+   "file": "audio/1fe3c98260bf00.mp3",
+   "text": "농담",
+   "where": "t21"
+  },
+  {
+   "file": "audio/0f3a57ff97f331.mp3",
+   "text": "농담이야!",
+   "where": "t21"
+  },
+  {
+   "file": "audio/04e12654b91030.mp3",
+   "text": "웃겨요",
+   "where": "t21"
+  },
+  {
+   "file": "audio/0a80d3322b2275.mp3",
+   "text": "그 사람 진짜 웃겨요.",
+   "where": "t21"
+  },
+  {
+   "file": "audio/18cbc992889ca6.mp3",
+   "text": "걱정",
+   "where": "t21"
+  },
+  {
+   "file": "audio/1855894cac931e.mp3",
+   "text": "지금 뭐 해?",
+   "where": "t21"
+  },
+  {
+   "file": "audio/1fdeff1b57a557.mp3",
+   "text": "나 집이야.",
+   "where": "t21"
+  },
+  {
+   "file": "audio/05f858dcf1cfee.mp3",
+   "text": "밥 먹었어?",
+   "where": "t21"
+  },
+  {
+   "file": "audio/16a72178d71fc6.mp3",
+   "text": "내일 시간 있어?",
+   "where": "t21"
+  },
+  {
+   "file": "audio/04905a4df02fa0.mp3",
+   "text": "내일 같이 밥 먹자.",
+   "where": "t21"
+  },
+  {
+   "file": "audio/17386c1e8e095c.mp3",
+   "text": "빨리 와!",
+   "where": "t21"
+  },
+  {
+   "file": "audio/056997001c37b2.mp3",
+   "text": "걱정하지 마.",
+   "where": "t21"
+  },
+  {
+   "file": "audio/1f622165321858.mp3",
+   "text": "사진 좀 보내 줘.",
+   "where": "t21"
+  },
+  {
+   "file": "audio/19c83b57503fc2.mp3",
+   "text": "뭐 마실래요?",
+   "where": "t21"
+  },
+  {
+   "file": "audio/07fdfaa347fa61.mp3",
+   "text": "저는 아이스 아메리카노 마실래요.",
+   "where": "t21"
+  },
+  {
+   "file": "audio/1b7d4fd21a6b41.mp3",
+   "text": "주말에 같이 등산 갈래?",
+   "where": "t21"
+  },
+  {
+   "file": "audio/00a0a5d663c039.mp3",
+   "text": "오늘은 집에서 쉴래.",
+   "where": "t21"
+  },
+  {
+   "file": "audio/141709a0581177.mp3",
+   "text": "사샤야, 지금 뭐 해?",
+   "where": "t21 t21d1"
+  },
+  {
+   "file": "audio/1372dd01735321.mp3",
+   "text": "그냥 집에 있어. 왜?",
+   "where": "t21 t21d1"
+  },
+  {
+   "file": "audio/07ec6ea2e958a8.mp3",
+   "text": "나 지금 홍대야. 너도 와!",
+   "where": "t21 t21d1"
+  },
+  {
+   "file": "audio/08675e95afbfaf.mp3",
+   "text": "진짜? 누구하고 있어?",
+   "where": "t21 t21d1"
+  },
+  {
+   "file": "audio/16c0272294de17.mp3",
+   "text": "회사 친구하고 있어. 같이 밥 먹자!",
+   "where": "t21 t21d1"
+  },
+  {
+   "file": "audio/0e90b6762ede1d.mp3",
+   "text": "그래, 갈게. 어디야?",
+   "where": "t21 t21d1"
+  },
+  {
+   "file": "audio/0c72570326c9ed.mp3",
+   "text": "지도 보낼게. 빨리 와!",
+   "where": "t21 t21d1"
+  },
+  {
+   "file": "audio/17a8f3e089c252.mp3",
+   "text": "응, 삼십 분 후에 봐.",
+   "where": "t21 t21d1"
+  },
+  {
+   "file": "audio/113ab2a60bd77a.mp3",
+   "text": "사샤 씨는 몇 살이에요?",
+   "where": "t21 t21d2"
+  },
+  {
+   "file": "audio/065c5f1ed8e8b8.mp3",
+   "text": "스물여덟 살이에요. 지호 씨는요?",
+   "where": "t21 t21d2"
+  },
+  {
+   "file": "audio/1e47bec1bbd693.mp3",
+   "text": "진짜요? 저도 스물여덟이에요. 우리 동갑이네요!",
+   "where": "t21 t21d2"
+  },
+  {
+   "file": "audio/09e3964ab09182.mp3",
+   "text": "대박! 그럼 말 편하게 해도 돼요?",
+   "where": "t21 t21d2"
+  },
+  {
+   "file": "audio/19fa4815bccc13.mp3",
+   "text": "그래, 우리 반말 하자.",
+   "where": "t21 t21d2"
+  },
+  {
+   "file": "audio/11924180cd0c79.mp3",
+   "text": "좋아. 근데 아직 반말이 좀 어려워.",
+   "where": "t21 t21d2"
+  },
+  {
+   "file": "audio/1080a7f419606b.mp3",
+   "text": "걱정하지 마. 내가 도와줄게.",
+   "where": "t21 t21d2"
+  },
+  {
+   "file": "audio/1c918eb2607e62.mp3",
+   "text": "고마워. 이따가 카톡 할게.",
+   "where": "t21 t21d2"
+  },
+  {
+   "file": "audio/10fe02e93a28b9.mp3",
+   "text": "친구한테 메시지를 보냈어요",
+   "where": "t21s2"
+  },
+  {
+   "file": "audio/19a71c9760514b.mp3",
+   "text": "단톡방에 초대했어요.",
+   "where": "t21s2"
+  },
+  {
+   "file": "audio/1834d24065bdcc.mp3",
+   "text": "내 친구야",
+   "where": "t21s3"
+  },
+  {
+   "file": "audio/0111d7f1910da7.mp3",
+   "text": "뭐 해?",
+   "where": "t21s4"
+  },
+  {
+   "file": "audio/0e9556755f0610.mp3",
+   "text": "나 학생이야.",
+   "where": "t21s4"
+  },
+  {
+   "file": "audio/08716c572e4c6b.mp3",
+   "text": "이야",
+   "where": "t21s4"
+  },
+  {
+   "file": "audio/1db755d328dbdf.mp3",
+   "text": "친구야",
+   "where": "t21s4"
+  },
+  {
+   "file": "audio/1419a683f33858.mp3",
+   "text": "말 편하게 해도 돼요?",
+   "where": "t21s4"
+  },
+  {
+   "file": "audio/0ed1360f381358.mp3",
+   "text": "대박!",
+   "where": "t21s5"
+  },
+  {
+   "file": "audio/1427f01d6b9641.mp3",
+   "text": "헐!",
+   "where": "t21s5"
+  },
+  {
+   "file": "audio/0e2ae67d2b4d34.mp3",
+   "text": "아까 메시지 보냈어",
+   "where": "t21s6"
+  },
+  {
+   "file": "audio/0294e8a0e20770.mp3",
+   "text": "이따가 только про сегодня, 나중에 про любое «потом»",
+   "where": "t21s6"
+  },
+  {
+   "file": "audio/09d069ce090246.mp3",
+   "text": "어디야? 다 기다려!",
+   "where": "t21s6"
+  },
+  {
+   "file": "audio/127c57a179eef1.mp3",
+   "text": "미안, 방금 집에서 나왔어!",
+   "where": "t21s6"
+  },
+  {
+   "file": "audio/1d37c7251f839f.mp3",
+   "text": "가자",
+   "where": "t21s7"
+  },
+  {
+   "file": "audio/0bcbdab0cab12f.mp3",
+   "text": "지 마",
+   "where": "t21s7"
+  },
+  {
+   "file": "audio/04f1c0701d7509.mp3",
+   "text": "사진 좀 보내 줘",
+   "where": "t21s7"
+  },
+  {
+   "file": "audio/106f2a8deab8eb.mp3",
+   "text": "나 너무 피곤해.",
+   "where": "t21s7"
+  },
+  {
+   "file": "audio/07945530eb4f13.mp3",
+   "text": "오늘은 집에서 쉬자.",
+   "where": "t21s7"
+  },
+  {
+   "file": "audio/13a7b32c667204.mp3",
+   "text": "같이 밥 먹자!",
+   "where": "t21s8"
+  },
+  {
+   "file": "audio/084c10483ee84b.mp3",
+   "text": "그래, 갈게.",
+   "where": "t21s8"
+  },
+  {
+   "file": "audio/1df89190c3f967.mp3",
+   "text": "게",
+   "where": "t21s8"
+  },
+  {
+   "file": "audio/1fae5aa16249c4.mp3",
+   "text": "링크를 보내 주세요",
+   "where": "t21s9"
+  },
+  {
+   "file": "audio/1952a16e664295.mp3",
+   "text": "확인했어요",
+   "where": "t21s9"
+  },
+  {
+   "file": "audio/1f31c862a8dbb9.mp3",
+   "text": "민수하고 친해요",
+   "where": "t21s10"
+  },
+  {
+   "file": "audio/15de283fa74fd6.mp3",
+   "text": "처음 만난 사람한테는 존댓말을 해요.",
+   "where": "t21s10"
+  },
+  {
+   "file": "audio/1f3fa68bef640a.mp3",
+   "text": "같이 저녁 먹을래요?",
+   "where": "t21s12"
+  },
+  {
+   "file": "audio/1b2c3d4b2c5fa8.mp3",
+   "text": "을래요",
+   "where": "t21s12"
+  },
+  {
+   "file": "audio/025191322a4a6b.mp3",
+   "text": "저는 커피 마실래요",
+   "where": "t21s12"
+  },
+  {
+   "file": "audio/1eadc9f0acbd2c.mp3",
+   "text": "영화 볼래?",
+   "where": "t21s12"
+  },
+  {
+   "file": "audio/0c1c601c64ad51.mp3",
+   "text": "미안, 오늘은 집에서 쉴래.",
+   "where": "t21s12"
+  },
+  {
+   "file": "audio/07cb4e24ee5355.mp3",
+   "text": "사실 좀 피곤해요",
+   "where": "t21s13"
+  },
+  {
+   "file": "audio/1c0ffcff64a8c3.mp3",
+   "text": "진짜 웃겨!",
+   "where": "t21s13"
+  },
+  {
+   "file": "audio/020f3ce64ba25b.mp3",
+   "text": "친구 추가",
+   "where": "t21s14"
+  },
+  {
+   "file": "audio/06ec9dae401abf.mp3",
+   "text": "저도 스물여덟이에요. 우리 동갑이네요!",
+   "where": "t21s15"
+  },
+  {
+   "file": "audio/07d9470535e222.mp3",
+   "text": "걱정하지 마. 내가 도와줄게",
+   "where": "t21s15"
+  },
+  {
+   "file": "audio/1c5ea73b3a313c.mp3",
+   "text": "아직 반말이 좀 어려워.",
+   "where": "t21s15"
+  },
+  {
+   "file": "audio/1020feeeb852bb.mp3",
+   "text": "어려워",
+   "where": "t21s15"
+  },
+  {
+   "file": "audio/0352d3157d51b1.mp3",
+   "text": "내가 도와줄게.",
+   "where": "t21s15"
+  },
+  {
+   "file": "audio/066e6c209fc509.mp3",
+   "text": "집에서 영화 봐.",
+   "where": "t21s16"
+  },
+  {
+   "file": "audio/0c8d971fe836bc.mp3",
+   "text": "내일 일곱 시에 보자",
+   "where": "t21s16"
+  },
+  {
+   "file": "audio/0ac4135579c7b3.mp3",
+   "text": "너 학생이야?",
+   "where": "t21s16"
+  },
+  {
+   "file": "audio/12429b61642779.mp3",
+   "text": "혹시 내일 시간 있어? 같이 밥 먹을래?",
+   "where": "t21s16"
+  },
+  {
+   "file": "audio/1de8af6c02e108.mp3",
+   "text": "На «вы»: 이거 얼마예요?",
+   "where": "t21s16"
+  },
+  {
+   "file": "audio/12a6a2b6c0ac79.mp3",
+   "text": "우리 말 편하게 할까요?",
+   "where": "t21s16"
+  },
+  {
+   "file": "audio/09e166e6c4dc61.mp3",
+   "text": "네, 좋아요. 말 편하게 하세요.",
+   "where": "t21s16"
+  },
+  {
+   "file": "audio/1a09d94e5129aa.mp3",
+   "text": "어디야?",
+   "where": "t21 шпаргалка"
+  },
+  {
+   "file": "audio/16863b2ba43549.mp3",
+   "text": "나 지금 집이야",
+   "where": "t21 шпаргалка"
+  },
+  {
+   "file": "audio/09f54e9cd6cb19.mp3",
+   "text": "금방 갈게",
+   "where": "t21 шпаргалка"
+  },
+  {
+   "file": "audio/0fb0557bf5e100.mp3",
+   "text": "이따가 연락할게",
+   "where": "t21 шпаргалка"
+  },
+  {
+   "file": "audio/012ab444d075dc.mp3",
+   "text": "같이 밥 먹자",
+   "where": "t21 шпаргалка"
+  },
+  {
+   "file": "audio/179556d6ec5856.mp3",
+   "text": "걱정하지 마",
+   "where": "t21 шпаргалка"
+  },
+  {
+   "file": "audio/1e494eed0fcb32.mp3",
+   "text": "고마워",
+   "where": "t21 шпаргалка"
+  },
+  {
+   "file": "audio/0b4ec526405633.mp3",
+   "text": "미안",
+   "where": "t21 шпаргалка"
+  },
+  {
+   "file": "audio/1d7652442459b1.mp3",
+   "text": "말 편하게 하세요",
+   "where": "t21 шпаргалка"
+  },
+  {
+   "file": "audio/0ced3ad7109732.mp3",
+   "text": "뭐 먹을래요?",
+   "where": "t21 шпаргалка"
+  },
+  {
+   "file": "audio/1d634c5a1dfc39.mp3",
+   "text": "카톡 아이디가 뭐예요?",
+   "where": "t21 шпаргалка"
   }
  ]
 }

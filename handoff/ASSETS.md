@@ -1,6 +1,6 @@
 # Ассеты для генерации
 
-Картинок к словам: 381. Иллюстраций к диалогам: 40. Фраз для озвучки: 3070.
+Картинок к словам: 422. Иллюстраций к диалогам: 42. Фраз для озвучки: 3234.
 
 Полный список с готовыми промптами лежит в `handoff/assets-manifest.json`.
 
@@ -56,3 +56,5 @@ Flat vector illustration, soft rounded shapes, calm limited palette, light backg
 - `img/scene-t19d2.webp` · Сходим в кино?: A person on the phone at home in the evening, smiling, with a movie poster visible on a laptop screen. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
 - `img/scene-t20d1.webp` · Семейное фото: Two coworkers in a cafe, one showing a family photo on a phone to the other. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
 - `img/scene-t20d2.webp` · В гостях у семьи друга: A foreign guest bowing at the door of a Korean home while the friend's mother welcomes him to a table full of dishes. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
+- `img/scene-t21d1.webp` · Переписка с другом: A chat screen on a phone with a friend's messages inviting to come out, city night lights in the background. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
+- `img/scene-t21d2.webp` · Переходим на «ты»: Two young people at a cafe table laughing after discovering they are the same age, coffee cups between them. Accent color #2952E3. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
