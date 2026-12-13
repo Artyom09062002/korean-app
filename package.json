@@ -1,20 +1,22 @@
 {
   "name": "korean-app",
   "private": true,
-  "version": "0.4.0",
+  "version": "0.5.0",
   "type": "module",
   "scripts": {
     "art": "node scripts/restore-images.mjs",
-    "predev": "node scripts/restore-images.mjs",
+    "audio:pack": "node scripts/course-audio.mjs --pack && node scripts/index-media.mjs",
+    "predev": "node scripts/restore-images.mjs && node scripts/course-audio.mjs",
     "dev": "vite",
-    "prebuild": "node scripts/restore-images.mjs",
+    "prebuild": "node scripts/restore-images.mjs && node scripts/course-audio.mjs",
     "build": "node scripts/validate-content.mjs && tsc --noEmit && vite build",
     "preview": "vite preview",
     "validate": "node scripts/validate-content.mjs",
     "assets": "node scripts/asset-manifest.mjs",
-    "pretest": "node scripts/restore-images.mjs",
+    "pretest": "node scripts/restore-images.mjs && node scripts/course-audio.mjs",
     "test": "vitest run",
     "media": "node scripts/index-media.mjs",
+    "preaudio": "node scripts/course-audio.mjs",
     "audio": "node scripts/generate-audio.mjs"
   },
   "dependencies": {

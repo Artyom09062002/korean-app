@@ -1,11 +1,11 @@
 import { useState, type ReactNode } from 'react';
-import { speak } from '../audio';
+import { speak, type Speaker } from '../audio';
 import { useImage } from '../images';
 import { Icon } from './Icon';
 
-export function SpeakButton({ text, variant = 'soft', label = 'Слушать', rate }: { text: string; variant?: 'soft' | 'big'; label?: string; rate?: number }) {
+export function SpeakButton({ text, variant = 'soft', label = 'Слушать', rate, speaker }: { text: string; variant?: 'soft' | 'big'; label?: string; rate?: number; speaker?: Speaker }) {
   return (
-    <button type="button" className={`icon-btn ${variant}`} aria-label={label} onClick={() => speak(text, rate)}>
+    <button type="button" className={`icon-btn ${variant}`} aria-label={label} onClick={() => speak(text, rate, undefined, speaker)}>
       <Icon name="speaker" size={variant === 'big' ? 24 : 22} />
     </button>
   );

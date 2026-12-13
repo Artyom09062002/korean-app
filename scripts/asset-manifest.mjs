@@ -15,6 +15,7 @@ const STYLE =
 
 const images = new Map();
 const audio = new Map();
+const variants = new Map();
 const say = (text, where, speaker) => {
   const clean = normalizeText(text);
   if (!clean || /[а-яё]/i.test(clean)) return;
@@ -28,6 +29,10 @@ const say = (text, where, speaker) => {
     .replace(/10번/g,'십 번').replace(/([1-9])(?=호선|층|번|주|정|회|일)/g, d => '영일이삼사오육칠팔구'[Number(d)])
     .replace(/L 사이즈/g, '엘 사이즈');
   if (spoken !== clean) item.readAs = spoken;
+  if (speaker && speaker !== item.speaker) {
+    const file = `audio/${hash}-${speaker}.mp3`;
+    variants.set(file, { ...item, file, speaker, where });
+  }
 };
 const picture = (ko, ru, en, unit, color) => {
   if (!en) return;
@@ -70,6 +75,11 @@ for (const t of topics) {
   for (const p of t.phrasebook) say(p[0], `${t.id} шпаргалка`);
 }
 
+for (const group of read('content/grammar-map.json').verbs.groups)
+  for (const row of group.rows)
+    for (const form of row.f) say(form, 'справочник глаголов');
+say('안녕하세요. 만나서 반갑습니다.', 'проверка звука');
+
 // значки достижений: список берётся прямо из src/game.ts
 const BADGE_STYLE =
   'Round achievement badge for a mobile language-learning app, flat vector, soft rounded shapes, one clear symbol in the center, warm gold rim, light background #F3F5F8, dark navy outlines #162033, no text, no letters.';
@@ -92,6 +102,7 @@ const manifest = {
   scenes,
   badges,
   audio: [...audio.values()],
+  variants: [...variants.values()],
 };
 mkdirSync(join(root, 'handoff'), { recursive: true });
 writeFileSync(join(root, 'handoff/assets-manifest.json'), JSON.stringify(manifest, null, 1));
@@ -110,6 +121,7 @@ const md = [
   '',
   '- Картинки: `public/img/<имя из поля file>`, формат WebP, квадрат 1024 для слов и 1536×1024 для сцен.',
   '- Озвучка: `public/audio/<хеш>.mp3`, естественный корейский голос, обычная скорость. Замедление делает само приложение.',
+  '- Если одну фразу произносят оба персонажа, в variants хранится файл для второй роли с суффиксом -partner или -me.',
   '- Значки достижений: `public/img/badge-<id>.webp`, квадрат 512, рисунок по центру (приложение обрезает его кругом).',
   '- После добавления файлов запустите `npm run media`: команда сама перечислит найденные файлы в `public/img/index.json` и `public/audio/index.json`. Приложение показывает картинку и играет mp3 только для файлов из этих списков, для остальных остаются эмодзи и встроенный голос телефона.',
   '- Картинки и озвучку можно добавлять частями: всё, чего ещё нет, работает по-старому.',

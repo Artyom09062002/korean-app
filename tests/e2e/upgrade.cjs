@@ -36,9 +36,16 @@ const oldUrl = process.env.OLD_URL || url;
     assert.equal(original.steps.length, 29);
     const page = await make(url);
     await click(page, 'Настройки');
+    await page.route('https://api.openai.com/**', (route) =>
+      route.fulfill({
+        status: 200,
+        headers: { 'access-control-allow-origin': '*', 'access-control-allow-headers': 'authorization' },
+        json: { data: [{ id: 'gpt-5.4-mini' }, { id: 'gpt-transcribe' }] },
+      })
+    );
     await page.fill('#practice-key', 'test-only-on-destination');
-    await click(page, 'Сохранить ключ');
-    await page.getByText('Ключ сохранён на устройстве').waitFor();
+    await click(page, 'Применить');
+    await page.getByText('Ключ сохранён', { exact: true }).waitFor();
     const restore = async () => {
       await page
         .locator('input[type=file]')
@@ -54,13 +61,13 @@ const oldUrl = process.env.OLD_URL || url;
       assert(!JSON.stringify(next).includes('test-only-on-destination'));
     };
     await restore();
-    await page.getByText('Ключ сохранён на устройстве').waitFor();
+    await page.getByText('Ключ сохранён', { exact: true }).waitFor();
     await click(page, 'Сбросить прогресс');
     await click(page, 'Удалить прогресс');
     await page.getByText(/Прогресс сброшен/).waitFor();
     assert.equal(JSON.parse(await copy(page)).cards.length, 0);
     await restore();
-    assert.equal(await page.getByText('Ключ сохранён на устройстве').count(), 0);
+    assert.equal(await page.getByText('Ключ сохранён', { exact: true }).count(), 0);
     await click(page, 'Назад');
     await page.locator('.hero .btn').click();
     await page.locator('.learn[data-step="t1s1"][data-idx="1"]').waitFor();

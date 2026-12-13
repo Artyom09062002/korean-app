@@ -4,6 +4,7 @@ import { hashText, normalizeText } from './hash';
  * Озвучка. Если для фразы есть готовый файл audio/<хеш>.mp3,
  * играет файл. Иначе говорит встроенным корейским голосом устройства.
  */
+export type Speaker = 'me' | 'partner';
 let fileIndex: Set<string> | null = null;
 let voice: SpeechSynthesisVoice | null = null;
 let current: HTMLAudioElement | null = null;
@@ -92,12 +93,12 @@ function synth(text: string, rate: number, onEnd?: () => void): void {
 }
 
 /** Произнести корейский текст. rate: 1, 0.75 или 0.5; по умолчанию скорость из настроек */
-export function speak(text: string, rate?: number, onEnd?: () => void): void {
+export function speak(text: string, rate?: number, onEnd?: () => void, speaker?: Speaker): void {
   finishScene?.();
-  playClip(text,rate,onEnd);
+  playClip(text, rate, onEnd, speaker);
 }
 
-function playClip(text: string, rate?: number, onEnd?: () => void): void {
+function playClip(text: string, rate?: number, onEnd?: () => void, speaker?: Speaker): void {
   const clean = normalizeText(text);
   if (!clean) {
     onEnd?.();
@@ -107,10 +108,16 @@ function playClip(text: string, rate?: number, onEnd?: () => void): void {
   stopClip();
   const hash = hashText(clean);
   if (fileIndex?.has(hash)) {
-    const audio = new Audio(`audio/${hash}.mp3`);
+    const name = speaker && fileIndex.has(hash + '-' + speaker) ? hash + '-' + speaker : hash;
+    const audio = new Audio(`audio/${name}.mp3`);
     audio.playbackRate = r;
     current = audio;
-    if (onEnd) audio.onended = onEnd;
+    audio.onended = () => {
+      if (current !== audio) return;
+      current = null;
+      audio.onended = audio.onerror = null;
+      onEnd?.();
+    };
     const fallback = () => {
       if (current !== audio) return;
       current = null;
@@ -125,7 +132,11 @@ function playClip(text: string, rate?: number, onEnd?: () => void): void {
 }
 
 /** Произнести реплики по очереди; возвращает функцию остановки */
-export function speakAll(lines: string[], onLine?: (i: number) => void, onDone?: () => void): () => void {
+export function speakAll(
+  lines: (string | { ko: string; who: string })[],
+  onLine?: (i: number) => void,
+  onDone?: () => void
+): () => void {
   stopSpeaking();
   let timer: number | undefined;
   const finish = () => {
@@ -139,9 +150,16 @@ export function speakAll(lines: string[], onLine?: (i: number) => void, onDone?:
     if (finishScene !== finish) return;
     if (i >= lines.length) return finish();
     onLine?.(i);
-    playClip(lines[i], undefined, () => {
-      timer = window.setTimeout(() => step(i + 1), 350);
-    });
+    const line = lines[i];
+    const speaker = typeof line === 'string' ? undefined : line.who === 'me' ? 'me' : 'partner';
+    playClip(
+      typeof line === 'string' ? line : line.ko,
+      undefined,
+      () => {
+        timer = window.setTimeout(() => step(i + 1), 280);
+      },
+      speaker
+    );
   };
   step(0);
   return () => {

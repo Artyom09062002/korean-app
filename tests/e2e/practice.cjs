@@ -19,6 +19,8 @@ const url = process.env.URL || 'http://127.0.0.1:4173/';
     const errors = [],
       sent = [];
     const key = 'test-on-device-' + Date.now();
+    const { readKv } = require('./lib.cjs');
+    let probes = 0;
     const photo = async (name) => {
       if (process.env.SHOTS) await page.screenshot({ path: process.env.SHOTS + '/' + name + '.png' });
     };
@@ -30,7 +32,9 @@ const url = process.env.URL || 'http://127.0.0.1:4173/';
     };
     const fits = async (selector) =>
       assert.deepEqual(
-        await page.locator(selector).evaluateAll((els) => els.filter((e) => e.scrollWidth > e.clientWidth + 2).map((e) => e.className)),
+        await page
+          .locator(selector)
+          .evaluateAll((els) => els.filter((e) => e.scrollWidth > e.clientWidth + 2).map((e) => e.className)),
         []
       );
     page.on('pageerror', (err) => errors.push(err.message));
@@ -39,11 +43,19 @@ const url = process.env.URL || 'http://127.0.0.1:4173/';
       const headers = {
         'access-control-allow-origin': '*',
         'access-control-allow-headers': 'authorization, content-type',
-        'access-control-allow-methods': 'POST,OPTIONS',
+        'access-control-allow-methods': 'GET,POST,OPTIONS',
       };
       if (request.method() === 'OPTIONS') return route.fulfill({ status: 204, headers });
       const path = new URL(request.url()).pathname;
       const body = request.postDataBuffer()?.toString() || '';
+      if (path === '/v1/models') {
+        probes++;
+        assert.equal(request.method(), 'GET');
+        assert.equal(body, '');
+        if (request.headers().authorization !== 'Bearer ' + key)
+          return route.fulfill({ status: 401, headers, json: { error: { message: 'Do not display this private diagnostic' } } });
+        return route.fulfill({ status: 200, headers, json: { data: [{ id: 'gpt-5.4-mini' }, { id: 'gpt-transcribe' }] } });
+      }
       sent.push({ path, valid: request.headers()['authorization'] === 'Bearer ' + key && !body.includes(key), body });
       const reply = {
         ko: '반갑습니다. 학생이에요?',
@@ -110,9 +122,32 @@ const url = process.env.URL || 'http://127.0.0.1:4173/';
     await openTopic();
     await click('Диалог с ИИ');
     await click('Открыть настройки');
-    await page.fill('#practice-key', key);
-    await click('Сохранить ключ');
-    await page.getByText('Ключ сохранён на устройстве').waitFor();
+    await photo('openai-start');
+    assert.equal(await page.locator('#practice-key').getAttribute('type'), 'password');
+    await page.fill('#practice-key', 'test-wrong');
+    await click('Применить');
+    await page.getByText(/не принял ключ/).waitFor();
+    assert.equal(await readKv(page, 'private.openai'), null);
+    assert(!(await page.locator('body').innerText()).includes('private diagnostic'));
+    await page.fill('#practice-key', '  ' + key + ' ');
+    await click('Применить');
+    await page.getByText('Ключ сохранён', { exact: true }).waitFor();
+    assert.equal(await readKv(page, 'private.openai'), key);
+    await fits('.key-card,.key-demo,.key-actions');
+    await photo('openai-ready');
+    await click('Заменить ключ');
+    await page.fill('#practice-key', 'test-wrong');
+    await page.locator('#practice-key').press('Enter');
+    await page.getByText(/Прежний ключ сохранён/).waitFor();
+    assert.equal(await readKv(page, 'private.openai'), key);
+    assert.equal(probes, 3);
+    await click('Отмена');
+    await click('Попробовать диалог');
+    await page.locator('.scene-pick').first().waitFor();
+    await click('Назад');
+    await click('Сегодня');
+    await click('Настройки');
+    await page.getByText('Ключ сохранён', { exact: true }).waitFor();
     const download = page.waitForEvent('download');
     await click('Сохранить копию');
     const file = await readFile(await (await download).path(), 'utf8');

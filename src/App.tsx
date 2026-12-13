@@ -17,7 +17,8 @@ import { setSfxEnabled } from './sfx';
 import { Icon } from './ui/Icon';
 
 export type Route =
-  | { name: 'today' | 'map' | 'cards' | 'phrases' | 'topik' | 'settings' | 'review' | 'awards' | 'games' }
+  | { name: 'today' | 'map' | 'cards' | 'phrases' | 'topik' | 'review' | 'awards' | 'games' }
+  | { name: 'settings'; practiceUnit?: string }
   | { name: 'practice'; unitId: string }
   | { name: 'learn'; stepId: string };
 
@@ -32,14 +33,25 @@ const TABS: { name: 'today' | 'map' | 'cards' | 'phrases' | 'topik'; label: stri
 ];
 
 export function App() {
-  const [route, setRoute] = useState<Route>({ name: 'today' });
+  const [route, setRoute] = useState<Route>(() => ({name: location.hash === '#openai' ? 'settings' : 'today'}));
   const settings = useSettings();
   useEffect(() => setUserRate(settings.rate), [settings.rate]);
   useEffect(() => setSfxEnabled(settings.sounds), [settings.sounds]);
   useEffect(() => {
     void ensureGame();
   }, []);
-  const go: Go = (r) => { stopSpeaking(); setRoute(r); };
+  const go: Go = (r) => {
+    stopSpeaking();
+    if (location.hash === '#openai') history.replaceState(null, '', location.pathname + location.search);
+    setRoute(r);
+  };
+  useEffect(() => {
+    const openSettings = () => {
+      if (location.hash === '#openai') { stopSpeaking(); setRoute({ name: 'settings' }); }
+    };
+    window.addEventListener('hashchange', openSettings);
+    return () => window.removeEventListener('hashchange', openSettings);
+  }, []);
 
   if (route.name === 'practice') {
     const unit = UNIT_BY_ID.get(route.unitId);
@@ -75,7 +87,7 @@ export function App() {
       {route.name === 'cards' && <Cards go={go} />}
       {route.name === 'phrases' && <Reference />}
       {route.name === 'topik' && <Topik />}
-      {route.name === 'settings' && <SettingsScreen go={go} />}
+      {route.name === 'settings' && <SettingsScreen go={go} practiceUnit={route.practiceUnit} />}
       {route.name === 'awards' && <Awards go={go} />}
       <nav className="tabs" aria-label="Разделы">
         {TABS.map((t) => (

@@ -2,7 +2,17 @@ import { createPortal } from 'react-dom';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useEffect, useRef, useState } from 'react';
 import type { Go } from '../App';
-import { compareSpeech, converse, messageOf, transcribe, type Turn, type TutorReply } from '../ai';
+import {
+  checkKey,
+  compareSpeech,
+  converse,
+  explainMistake,
+  messageOf,
+  transcribe,
+  type Mistake,
+  type Turn,
+  type TutorReply,
+} from '../ai';
 import { stopSpeaking } from '../audio';
 import { AI_KEY, db, kvDel, kvGet, kvSet } from '../db';
 import type { Dialogue, Unit } from '../types';
@@ -25,77 +35,209 @@ function useAccess() {
   return { connected, online };
 }
 
-export function KeySettings() {
-  const { connected } = useAccess();
-  const [value, setValue] = useState('');
-  const [status, setStatus] = useState('');
-  const [saving, setSaving] = useState(false);
-  async function save(remove: boolean) {
-    const key = value.trim();
-    if (!remove && (!key || /[^!-~]/.test(key))) {
-      setStatus('Проверьте ключ. В нём не должно быть пробелов или переносов строки.');
-      return;
-    }
-    setSaving(true);
+export function KeySettings({ onChat }: { onChat: () => void }) {
+  const { connected, online } = useAccess();
+  const field = useRef<HTMLInputElement>(null);
+  const pending = useRef<AbortController | null>(null);
+  const [editing, setEditing] = useState(false);
+  const [filled, setFilled] = useState(false);
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState('');
+  const [notice, setNotice] = useState('');
+
+  useEffect(() => () => pending.current?.abort(), []);
+  function reset() {
+    if (field.current) field.current.value = '';
+    setFilled(false);
+    setError('');
+    setNotice('');
+    setEditing(false);
+  }
+  async function apply() {
+    const key = field.current?.value.trim();
+    if (!key || pending.current) return;
+    const controller = new AbortController();
+    pending.current = controller;
+    setBusy(true);
+    setError('');
+    setNotice('');
+    let saving = false;
     try {
-      if (remove) await kvDel(AI_KEY);
-      else await kvSet(AI_KEY, key);
-      setValue('');
-      setStatus(remove ? 'Ключ удалён.' : 'Ключ сохранён. Доступ проверится при первом запросе.');
-    } catch {
-      setStatus('Не удалось изменить ключ. Проверьте доступ к хранилищу браузера.');
+      const info = await checkKey(key, controller.signal);
+      if (controller.signal.aborted) return;
+      saving = true;
+      await kvSet(AI_KEY, key);
+      reset();
+      setNotice(info || 'Ключ проверен. Можно начинать практику.');
+    } catch (e) {
+      if (!controller.signal.aborted)
+        setError((saving ? 'Не удалось сохранить ключ на устройстве.' : messageOf(e)) + (connected ? ' Прежний ключ сохранён.' : ''));
     } finally {
-      setSaving(false);
+      pending.current = null;
+      setBusy(false);
+    }
+  }
+  async function remove() {
+    if (pending.current) return;
+    setBusy(true);
+    try {
+      await kvDel(AI_KEY);
+      reset();
+      setNotice('Ключ удалён с этого устройства.');
+    } catch {
+      setError('Не удалось удалить ключ. Проверьте доступ к хранилищу браузера.');
+    } finally {
+      setBusy(false);
     }
   }
   return (
-    <section className="card">
-      <h2 className="h2">Разговорная практика</h2>
-      <p className="sub">
-        С ключом OpenAI можно сверить произношение и поговорить с ИИ после каждой темы. Запросы оплачиваются отдельно по тарифу API.
-      </p>
-      <p className="sub">
-        Ключ хранится в этом браузере без шифрования и не попадает в копию прогресса. Его могут прочитать другие страницы на том же
-        домене. Используйте отдельный ключ с ограниченными правами на личном устройстве.
-      </p>
-      <label className="key-label" htmlFor="practice-key">
-        {connected ? 'Ключ сохранён на устройстве' : 'Ключ OpenAI API'}
-      </label>
-      <input
-        className="input"
-        id="practice-key"
-        type="password"
-        autoComplete="off"
-        autoCapitalize="none"
-        autoCorrect="off"
-        spellCheck={false}
-        value={value}
-        onChange={(e) => {
-          setValue(e.target.value);
-          setStatus('');
-        }}
-        placeholder={connected ? 'Введите новый ключ для замены' : 'Вставьте ключ'}
-      />
+    <section className="card key-card" aria-label="Личный ключ OpenAI">
       <div className="row">
-        <button className="btn small grow" type="button" disabled={saving || !value.trim()} onClick={() => save(false)}>
-          {connected ? 'Заменить' : 'Сохранить ключ'}
-        </button>
-        {connected && (
-          <button className="btn small ghost grow" type="button" disabled={saving} onClick={() => save(true)}>
-            Удалить ключ
-          </button>
-        )}
+        <h2 className="h2 grow">OpenAI</h2>
+        <span className={'key-state' + (connected && online ? ' active' : '')}>
+          {connected && online && <Icon name="check" size={16} stroke={3} />}
+          {!online ? 'Без сети' : connected === undefined ? 'Загрузка…' : connected ? 'Ключ сохранён' : 'По желанию'}
+        </span>
       </div>
-      {status && (
-        <p className="note" role="status">
-          {status}
+      <p className="sub">Для диалогов, проверки произношения и разбора ошибок. Записи курса доступны всем без ключа.</p>
+      {connected !== undefined && (!connected || editing) && (
+        <>
+          <div className="row key-head">
+            <label className="key-label grow" htmlFor="practice-key">
+              {connected ? 'Новый ключ API' : 'Личный ключ API'}
+            </label>
+            <a href="https://platform.openai.com/api-keys" target="_blank" rel="noopener noreferrer">
+              Создать ключ ↗
+            </a>
+          </div>
+          <input
+            ref={field}
+            className="input"
+            id="practice-key"
+            type="password"
+            autoComplete="off"
+            autoCapitalize="none"
+            autoCorrect="off"
+            spellCheck={false}
+            enterKeyHint="done"
+            placeholder="Вставьте ключ OpenAI"
+            disabled={busy}
+            onKeyDown={(e) => {
+              if (e.key === 'Enter' && online) void apply();
+            }}
+            onChange={(e) => {
+              setFilled(!!e.currentTarget.value.trim());
+              setError('');
+              setNotice('');
+            }}
+          />
+          <p className="sub">
+            Ключ останется в этом браузере и не попадёт в копию прогресса. Используйте личное устройство. ИИ-запросы оплачиваются с
+            вашего баланса API.
+          </p>
+          <div className="row">
+            <button className="btn small grow" type="button" disabled={busy || !online || !filled} onClick={apply}>
+              {busy ? 'Проверяем…' : 'Применить'}
+            </button>
+            {connected && (
+              <button className="btn quiet" type="button" disabled={busy} onClick={reset}>
+                Отмена
+              </button>
+            )}
+          </div>
+        </>
+      )}
+      {!online && <p className="sub">Для проверки ключа и работы с ИИ нужен интернет.</p>}
+      {error && (
+        <p className="note key-error" role="alert">
+          {error}
         </p>
       )}
-      <p className="sub">
-        Записи и реплики отправляются прямо в OpenAI только по вашей команде. Используйте вымышленные данные. Уроки и повторения
-        доступны без ключа.
-      </p>
+      {notice && (
+        <p className="note" role="status">
+          {notice}
+        </p>
+      )}
+      {connected && !editing && (
+        <>
+          <div className="row key-demo">
+            <button className="btn small grow" type="button" disabled={!online || busy} onClick={onChat}>
+              Попробовать диалог
+            </button>
+            <Pronounce text="안녕하세요?" />
+          </div>
+          <div className="row key-actions">
+            <button
+              className="btn quiet"
+              type="button"
+              disabled={busy}
+              onClick={() => {
+                reset();
+                setEditing(true);
+              }}
+            >
+              Заменить ключ
+            </button>
+            <button className="btn quiet" type="button" disabled={busy} onClick={remove}>
+              Удалить ключ
+            </button>
+          </div>
+        </>
+      )}
+      <details className="sub">
+        <summary>Как используются данные</summary>
+        <p>
+          Ключ хранится без шифрования. Его могут прочитать другие страницы на этом домене. Каждый профиль браузера использует свой
+          ключ. На общем устройстве удалите ключ после занятия.
+        </p>
+        <p>
+          При применении приложение запрашивает список моделей OpenAI. Проверка не расходует токены и не проверяет баланс. Аудиозаписи,
+          реплики и задания отправляются напрямую в OpenAI только при использовании соответствующей функции.
+        </p>
+      </details>
     </section>
+  );
+}
+
+export function MistakeHelp({ mistake }: { mistake: Mistake }) {
+  const { connected, online } = useAccess();
+  const pending = useRef<AbortController | null>(null);
+  const [busy, setBusy] = useState(false);
+  const [help, setHelp] = useState('');
+  const [error, setError] = useState('');
+  useEffect(() => () => pending.current?.abort(), []);
+  async function explain() {
+    if (pending.current) return;
+    const controller = new AbortController();
+    pending.current = controller;
+    setBusy(true);
+    setError('');
+    try {
+      const key = await kvGet(AI_KEY, '');
+      if (controller.signal.aborted) return;
+      const reply = await explainMistake(key, mistake, controller.signal);
+      if (!controller.signal.aborted) setHelp(reply);
+    } catch (e) {
+      if (!controller.signal.aborted) setError(messageOf(e));
+    } finally {
+      pending.current = null;
+      setBusy(false);
+    }
+  }
+  if (!connected) return null;
+  if (help)
+    return (
+      <p className="ai-explanation" role="status">
+        <b>Разбор ИИ</b> {help}
+      </p>
+    );
+  return (
+    <>
+      <button className="ask-tutor" type="button" disabled={!online || busy} onClick={explain}>
+        {!online ? 'Для разбора нужен интернет' : busy ? 'Разбираем ошибку…' : 'Объяснить ошибку с ИИ'}
+      </button>
+      {error && <p role="alert">{error}</p>}
+    </>
   );
 }
 
@@ -397,7 +539,7 @@ function Chat({ unit, scene }: { unit: Unit; scene: Dialogue }) {
             <span lang="ko" className="ko grow">
               {m.text}
             </span>
-            <SpeakButton text={m.text} label="Слушать реплику" />
+            <SpeakButton speaker={m.role === 'user' ? 'me' : 'partner'} text={m.text} label="Слушать реплику" />
           </div>
           {m.ru && (
             <details>
@@ -475,7 +617,7 @@ export function Practice({ unit, go }: { unit: Unit; go: Go }) {
       {connected === false ? (
         <section className="card">
           <p>Для разговора добавьте свой ключ OpenAI. После этого в словах и фразах появится кнопка микрофона.</p>
-          <button type="button" className="btn small" onClick={() => go({ name: 'settings' })}>
+          <button type="button" className="btn small" onClick={() => go({ name: 'settings', practiceUnit: unit.id })}>
             Открыть настройки
           </button>
         </section>

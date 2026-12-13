@@ -1,3 +1,4 @@
+import './course-audio.mjs';
 import './restore-images.mjs';
 // Собирает списки готовых картинок и озвучки.
 // Запуск: node scripts/index-media.mjs → public/img/index.json и public/audio/index.json
