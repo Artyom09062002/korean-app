@@ -1,6 +1,6 @@
 # Ассеты для генерации
 
-Картинок к словам: 219. Иллюстраций к диалогам: 22. Фраз для озвучки: 1636.
+Картинок к словам: 224. Иллюстраций к диалогам: 24. Фраз для озвучки: 1790.
 
 Полный список с готовыми промптами лежит в `handoff/assets-manifest.json`.
 
@@ -38,3 +38,5 @@ Flat vector illustration, soft rounded shapes, calm limited palette, light backg
 - `img/scene-t10d2.webp` · До скольки вы работаете?: A foreign customer asking a clerk at a service counter, a wall clock and an opening hours sign behind. Accent color #9A4B0A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
 - `img/scene-t11d1.webp` · Ищем комнату: A foreign tenant and a Korean real estate agent looking at a studio apartment listing on a desk in a small office. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
 - `img/scene-t11d2.webp` · Нет горячей воды: A tenant on the phone standing next to a wall-mounted boiler panel in a small apartment, looking worried. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
+- `img/scene-t12d1.webp` · Покупаем SIM-карту: A foreign customer at the counter of a Korean mobile carrier shop handing an ID card to a clerk. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.
+- `img/scene-t12d2.webp` · Wi-Fi в кафе: A customer in a cafe showing a phone to the barista while holding a receipt with the Wi-Fi password. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app.

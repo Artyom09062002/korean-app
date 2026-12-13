@@ -1753,6 +1753,46 @@
    "ru": "пищевые отходы",
    "unit": "t11",
    "prompt": "A small food waste bin with a lid next to an apartment building. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0b3d68cee2fd7f.webp",
+   "size": "1024x1024",
+   "ko": "휴대폰",
+   "ru": "мобильный телефон",
+   "unit": "t12",
+   "prompt": "A modern smartphone lying on a wooden desk. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/0d2cb80c7dda19.webp",
+   "size": "1024x1024",
+   "ko": "충전기",
+   "ru": "зарядное устройство",
+   "unit": "t12",
+   "prompt": "A phone charger with a cable plugged into a wall socket. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/143d49b271783b.webp",
+   "size": "1024x1024",
+   "ko": "대리점",
+   "ru": "салон связи",
+   "unit": "t12",
+   "prompt": "A Korean mobile carrier shop storefront with phone posters in the window. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/147a36b1a4c4ff.webp",
+   "size": "1024x1024",
+   "ko": "유심",
+   "ru": "SIM-карта",
+   "unit": "t12",
+   "prompt": "A small SIM card held between two fingers next to a smartphone. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/071b6d8d14e619.webp",
+   "size": "1024x1024",
+   "ko": "서비스 센터",
+   "ru": "сервисный центр",
+   "unit": "t12",
+   "prompt": "A phone repair service center counter with a technician examining a smartphone. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   }
  ],
  "scenes": [
@@ -1931,6 +1971,22 @@
    "title": "Нет горячей воды",
    "unit": "t11",
    "prompt": "A tenant on the phone standing next to a wall-mounted boiler panel in a small apartment, looking worried. Accent color #0B7A53. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/scene-t12d1.webp",
+   "size": "1536x1024",
+   "dialogue": "t12d1",
+   "title": "Покупаем SIM-карту",
+   "unit": "t12",
+   "prompt": "A foreign customer at the counter of a Korean mobile carrier shop handing an ID card to a clerk. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
+  },
+  {
+   "file": "img/scene-t12d2.webp",
+   "size": "1536x1024",
+   "dialogue": "t12d2",
+   "title": "Wi-Fi в кафе",
+   "unit": "t12",
+   "prompt": "A customer in a cafe showing a phone to the barista while holding a receipt with the Wi-Fi password. Accent color #A3324A. Flat vector illustration, soft rounded shapes, calm limited palette, light background #F3F5F8, dark navy outlines #162033, one clear subject in the center, generous empty space around it, no text, no letters, no logos, friendly and modern, consistent with a mobile language-learning app."
   }
  ],
  "audio": [
@@ -10113,6 +10169,776 @@
    "file": "audio/02c9a1f6abd6f4.mp3",
    "text": "조용히 해 주세요",
    "where": "t11 шпаргалка"
+  },
+  {
+   "file": "audio/0b3d68cee2fd7f.mp3",
+   "text": "휴대폰",
+   "where": "t12"
+  },
+  {
+   "file": "audio/02356fafe77a33.mp3",
+   "text": "휴대폰이 고장 났어요.",
+   "where": "t12"
+  },
+  {
+   "file": "audio/1689f0a33aaacb.mp3",
+   "text": "전화",
+   "where": "t12"
+  },
+  {
+   "file": "audio/0ca108836a0bbb.mp3",
+   "text": "전화가 왔어요.",
+   "where": "t12"
+  },
+  {
+   "file": "audio/1e4957012094e5.mp3",
+   "text": "문자",
+   "where": "t12"
+  },
+  {
+   "file": "audio/024053a8b46f9f.mp3",
+   "text": "문자가 왔어요.",
+   "where": "t12"
+  },
+  {
+   "file": "audio/0a3b6f5511c3a5.mp3",
+   "text": "번호",
+   "where": "t12"
+  },
+  {
+   "file": "audio/1fb96885207337.mp3",
+   "text": "번호가 뭐예요?",
+   "where": "t12"
+  },
+  {
+   "file": "audio/1fe7da6dad12e3.mp3",
+   "text": "배터리",
+   "where": "t12"
+  },
+  {
+   "file": "audio/072dd6635494b1.mp3",
+   "text": "배터리가 없어요.",
+   "where": "t12"
+  },
+  {
+   "file": "audio/0d2cb80c7dda19.mp3",
+   "text": "충전기",
+   "where": "t12"
+  },
+  {
+   "file": "audio/11b20117c01230.mp3",
+   "text": "충전기 있어요?",
+   "where": "t12"
+  },
+  {
+   "file": "audio/143d49b271783b.mp3",
+   "text": "대리점",
+   "where": "t12"
+  },
+  {
+   "file": "audio/12bc7b9dfeecc2.mp3",
+   "text": "대리점에서 유심을 사요.",
+   "where": "t12"
+  },
+  {
+   "file": "audio/147a36b1a4c4ff.mp3",
+   "text": "유심",
+   "where": "t12"
+  },
+  {
+   "file": "audio/04db653b6c1e81.mp3",
+   "text": "유심을 사고 싶어요.",
+   "where": "t12"
+  },
+  {
+   "file": "audio/1f4b47ee4acaa3.mp3",
+   "text": "요금제",
+   "where": "t12"
+  },
+  {
+   "file": "audio/1e8ec7e66968fd.mp3",
+   "text": "어떤 요금제가 있어요?",
+   "where": "t12"
+  },
+  {
+   "file": "audio/0a8f1ea8b2bf3b.mp3",
+   "text": "데이터",
+   "where": "t12"
+  },
+  {
+   "file": "audio/0293cb66c12c46.mp3",
+   "text": "데이터가 없어요.",
+   "where": "t12"
+  },
+  {
+   "file": "audio/0c667ee2481136.mp3",
+   "text": "무제한",
+   "where": "t12"
+  },
+  {
+   "file": "audio/0453d882ff2283.mp3",
+   "text": "데이터 무제한이에요.",
+   "where": "t12"
+  },
+  {
+   "file": "audio/1565641af03379.mp3",
+   "text": "개통",
+   "where": "t12"
+  },
+  {
+   "file": "audio/0842a8e2c7abe1.mp3",
+   "text": "오늘 개통할 수 있어요?",
+   "where": "t12"
+  },
+  {
+   "file": "audio/06dedd5488854d.mp3",
+   "text": "통신사",
+   "where": "t12"
+  },
+  {
+   "file": "audio/1034c2277e8284.mp3",
+   "text": "통신사가 어디예요?",
+   "where": "t12"
+  },
+  {
+   "file": "audio/0f3fc42bbe215d.mp3",
+   "text": "선불",
+   "where": "t12"
+  },
+  {
+   "file": "audio/143f25f63c7e00.mp3",
+   "text": "선불 유심 있어요?",
+   "where": "t12"
+  },
+  {
+   "file": "audio/0a337219e228ea.mp3",
+   "text": "가입",
+   "where": "t12"
+  },
+  {
+   "file": "audio/1afbf217f37e4f.mp3",
+   "text": "가입하고 싶어요.",
+   "where": "t12"
+  },
+  {
+   "file": "audio/08570fb18d0c20.mp3",
+   "text": "한 달",
+   "where": "t12"
+  },
+  {
+   "file": "audio/08ad2b9fbddfd1.mp3",
+   "text": "한 달에 얼마예요?",
+   "where": "t12"
+  },
+  {
+   "file": "audio/066564059e8259.mp3",
+   "text": "약정",
+   "where": "t12"
+  },
+  {
+   "file": "audio/16d9734eea9123.mp3",
+   "text": "이 년 약정이에요.",
+   "where": "t12"
+  },
+  {
+   "file": "audio/0ee344def79bbb.mp3",
+   "text": "해지",
+   "where": "t12"
+  },
+  {
+   "file": "audio/09ecac01ff6e98.mp3",
+   "text": "해지하고 싶어요.",
+   "where": "t12"
+  },
+  {
+   "file": "audio/014f85a4413894.mp3",
+   "text": "인터넷",
+   "where": "t12"
+  },
+  {
+   "file": "audio/070fe4128c8284.mp3",
+   "text": "인터넷이 안 돼요.",
+   "where": "t12"
+  },
+  {
+   "file": "audio/1b749257c61f0f.mp3",
+   "text": "와이파이",
+   "where": "t12"
+  },
+  {
+   "file": "audio/0eb3e33c3e921e.mp3",
+   "text": "와이파이 비밀번호가 뭐예요?",
+   "where": "t12"
+  },
+  {
+   "file": "audio/063aa717251145.mp3",
+   "text": "연결",
+   "where": "t12"
+  },
+  {
+   "file": "audio/0fb6d174d96367.mp3",
+   "text": "연결이 안 돼요.",
+   "where": "t12"
+  },
+  {
+   "file": "audio/198d60fdb2070e.mp3",
+   "text": "느려요",
+   "where": "t12"
+  },
+  {
+   "file": "audio/1bb11e9e9c35dc.mp3",
+   "text": "인터넷이 느려요.",
+   "where": "t12"
+  },
+  {
+   "file": "audio/1794cef16a3194.mp3",
+   "text": "빨라요",
+   "where": "t12"
+  },
+  {
+   "file": "audio/196d2f66c0e7f3.mp3",
+   "text": "와이파이가 빨라요.",
+   "where": "t12"
+  },
+  {
+   "file": "audio/076ed8f0c760bb.mp3",
+   "text": "끊겨요",
+   "where": "t12"
+  },
+  {
+   "file": "audio/167489253c4e1d.mp3",
+   "text": "전화가 끊겨요.",
+   "where": "t12"
+  },
+  {
+   "file": "audio/1c0636e32d3e3e.mp3",
+   "text": "받아요",
+   "where": "t12"
+  },
+  {
+   "file": "audio/1bca00d50a5cc7.mp3",
+   "text": "전화를 받아요.",
+   "where": "t12"
+  },
+  {
+   "file": "audio/13f702ff788511.mp3",
+   "text": "보내요",
+   "where": "t12"
+  },
+  {
+   "file": "audio/161635620f6714.mp3",
+   "text": "문자를 보내요.",
+   "where": "t12"
+  },
+  {
+   "file": "audio/1c89fe06fcafd6.mp3",
+   "text": "써요",
+   "where": "t12"
+  },
+  {
+   "file": "audio/15b52c331f369e.mp3",
+   "text": "데이터를 많이 써요.",
+   "where": "t12"
+  },
+  {
+   "file": "audio/12cef1df1403c9.mp3",
+   "text": "바꿔요",
+   "where": "t12"
+  },
+  {
+   "file": "audio/16e8e1f42f5c4d.mp3",
+   "text": "번호를 바꿔요.",
+   "where": "t12"
+  },
+  {
+   "file": "audio/1d78d2eb02a527.mp3",
+   "text": "눌러요",
+   "where": "t12"
+  },
+  {
+   "file": "audio/1d0f98a8038eec.mp3",
+   "text": "일 번을 누르세요.",
+   "where": "t12"
+  },
+  {
+   "file": "audio/0742240067e880.mp3",
+   "text": "입력",
+   "where": "t12"
+  },
+  {
+   "file": "audio/061649349be5d0.mp3",
+   "text": "비밀번호를 입력하세요.",
+   "where": "t12"
+  },
+  {
+   "file": "audio/16790695417fa0.mp3",
+   "text": "앱",
+   "where": "t12"
+  },
+  {
+   "file": "audio/18573c1c47d666.mp3",
+   "text": "이 앱을 많이 써요.",
+   "where": "t12"
+  },
+  {
+   "file": "audio/17028df79bc157.mp3",
+   "text": "설치",
+   "where": "t12"
+  },
+  {
+   "file": "audio/05a1e7d7d692c1.mp3",
+   "text": "앱을 설치해요.",
+   "where": "t12"
+  },
+  {
+   "file": "audio/1926bd8f908b8f.mp3",
+   "text": "회원가입",
+   "where": "t12"
+  },
+  {
+   "file": "audio/0171f086c13980.mp3",
+   "text": "회원가입을 해야 돼요.",
+   "where": "t12"
+  },
+  {
+   "file": "audio/15ac566a545815.mp3",
+   "text": "로그인",
+   "where": "t12"
+  },
+  {
+   "file": "audio/07aa97187bc6a9.mp3",
+   "text": "로그인이 안 돼요.",
+   "where": "t12"
+  },
+  {
+   "file": "audio/12daebef9fe8b3.mp3",
+   "text": "아이디",
+   "where": "t12"
+  },
+  {
+   "file": "audio/11f7698f7db134.mp3",
+   "text": "아이디가 뭐예요?",
+   "where": "t12"
+  },
+  {
+   "file": "audio/0d88680cddbaf7.mp3",
+   "text": "인증번호",
+   "where": "t12"
+  },
+  {
+   "file": "audio/0eeb159b5cd468.mp3",
+   "text": "인증번호를 입력하세요.",
+   "where": "t12"
+  },
+  {
+   "file": "audio/1cade2033342b4.mp3",
+   "text": "화면",
+   "where": "t12"
+  },
+  {
+   "file": "audio/1768be8c21220d.mp3",
+   "text": "화면이 안 보여요.",
+   "where": "t12"
+  },
+  {
+   "file": "audio/06497c14d294af.mp3",
+   "text": "깨졌어요",
+   "where": "t12"
+  },
+  {
+   "file": "audio/0e2c7f638a2caf.mp3",
+   "text": "화면이 깨졌어요.",
+   "where": "t12"
+  },
+  {
+   "file": "audio/109f0f41792abc.mp3",
+   "text": "꺼졌어요",
+   "where": "t12"
+  },
+  {
+   "file": "audio/082a62a1a73500.mp3",
+   "text": "휴대폰이 꺼졌어요.",
+   "where": "t12"
+  },
+  {
+   "file": "audio/0a4770726e4d19.mp3",
+   "text": "통화",
+   "where": "t12"
+  },
+  {
+   "file": "audio/0f76abd16c1500.mp3",
+   "text": "지금 통화할 수 있어요?",
+   "where": "t12"
+  },
+  {
+   "file": "audio/01dff980f79c7a.mp3",
+   "text": "들려요",
+   "where": "t12"
+  },
+  {
+   "file": "audio/08a262fb02edf9.mp3",
+   "text": "잘 안 들려요.",
+   "where": "t12"
+  },
+  {
+   "file": "audio/071b6d8d14e619.mp3",
+   "text": "서비스 센터",
+   "where": "t12"
+  },
+  {
+   "file": "audio/0a72b7a0c2309d.mp3",
+   "text": "서비스 센터에 가야 돼요.",
+   "where": "t12"
+  },
+  {
+   "file": "audio/193820f14e5c02.mp3",
+   "text": "한국어를 조금 할 수 있어요.",
+   "where": "t12"
+  },
+  {
+   "file": "audio/09adb430fb5b9a.mp3",
+   "text": "여기에서 충전할 수 있어요.",
+   "where": "t12"
+  },
+  {
+   "file": "audio/133f9609d3c007.mp3",
+   "text": "지금은 갈 수 없어요.",
+   "where": "t12"
+  },
+  {
+   "file": "audio/1476ac6f71361f.mp3",
+   "text": "이 방은 넓고 깨끗해요.",
+   "where": "t12"
+  },
+  {
+   "file": "audio/03f8571ed4b607.mp3",
+   "text": "와이파이를 끄고 다시 켜세요.",
+   "where": "t12"
+  },
+  {
+   "file": "audio/02b074cfd6d5fb.mp3",
+   "text": "번호를 누르고 기다리세요.",
+   "where": "t12"
+  },
+  {
+   "file": "audio/062d290da22026.mp3",
+   "text": "저녁을 먹고 전화할게요.",
+   "where": "t12"
+  },
+  {
+   "file": "audio/0c3b23bbe5cf74.mp3",
+   "text": "한 달에 삼만 원이에요.",
+   "where": "t12"
+  },
+  {
+   "file": "audio/0cc261e808f576.mp3",
+   "text": "일주일에 두 번 운동해요.",
+   "where": "t12"
+  },
+  {
+   "file": "audio/0a5db751307b27.mp3",
+   "text": "하루에 세 번 약을 먹어요.",
+   "where": "t12"
+  },
+  {
+   "file": "audio/084bd2694c03eb.mp3",
+   "text": "안녕하세요. 유심을 사고 싶어요.",
+   "where": "t12 t12d1"
+  },
+  {
+   "file": "audio/16220c41c227ed.mp3",
+   "text": "네. 외국인등록증 있어요?",
+   "where": "t12 t12d1"
+  },
+  {
+   "file": "audio/12c8ecce4d7ab1.mp3",
+   "text": "네, 여기 있어요.",
+   "where": "t12 t12d1"
+  },
+  {
+   "file": "audio/18d1e4d1f1b7e2.mp3",
+   "text": "어떤 요금제를 찾으세요?",
+   "where": "t12 t12d1"
+  },
+  {
+   "file": "audio/11364e1b86992e.mp3",
+   "text": "데이터를 많이 써요. 무제한 요금제 있어요?",
+   "where": "t12 t12d1"
+  },
+  {
+   "file": "audio/050b600d72bc85.mp3",
+   "text": "네, 있어요. 한 달에 오만 원이에요.",
+   "where": "t12 t12d1"
+  },
+  {
+   "file": "audio/00ed3032ca8c31.mp3",
+   "text": "네, 삼십 분쯤 걸려요. 여기에 이름하고 주소를 써 주세요.",
+   "where": "t12 t12d1"
+  },
+  {
+   "file": "audio/1ec4752b84c3d1.mp3",
+   "text": "저기요, 여기 와이파이 있어요?",
+   "where": "t12 t12d2"
+  },
+  {
+   "file": "audio/06daad7d32a0d7.mp3",
+   "text": "비밀번호가 뭐예요?",
+   "where": "t12 t12d2"
+  },
+  {
+   "file": "audio/0bca7d00dc7451.mp3",
+   "text": "영수증에 있어요. 여기 보세요.",
+   "where": "t12 t12d2"
+  },
+  {
+   "file": "audio/1ef535c3646796.mp3",
+   "text": "감사합니다. 어, 연결이 안 돼요.",
+   "where": "t12 t12d2"
+  },
+  {
+   "file": "audio/0b1159b365982b.mp3",
+   "text": "그래요? 와이파이를 끄고 다시 켜세요.",
+   "where": "t12 t12d2"
+  },
+  {
+   "file": "audio/17e6580bc62ddd.mp3",
+   "text": "아, 됐어요! 여기에서 충전도 할 수 있어요?",
+   "where": "t12 t12d2"
+  },
+  {
+   "file": "audio/0df7f488537e7b.mp3",
+   "text": "네, 저기 자리에서 충전할 수 있어요.",
+   "where": "t12 t12d2"
+  },
+  {
+   "file": "audio/1e4b87ae3d44ea.mp3",
+   "text": "갈 수 있어요",
+   "where": "t12s4"
+  },
+  {
+   "file": "audio/0b4fa45cf37760.mp3",
+   "text": "먹을 수 있어요",
+   "where": "t12s4"
+  },
+  {
+   "file": "audio/0a3e7d141727b3.mp3",
+   "text": "여기에서 충전할 수 있어요?",
+   "where": "t12s4"
+  },
+  {
+   "file": "audio/022ba8cf5434a6.mp3",
+   "text": "할",
+   "where": "t12s4"
+  },
+  {
+   "file": "audio/07ca52f3f0ec90.mp3",
+   "text": "두 달",
+   "where": "t12s6"
+  },
+  {
+   "file": "audio/03f45c02430116.mp3",
+   "text": "한 달에 삼만 오천 원이에요.",
+   "where": "t12s6"
+  },
+  {
+   "file": "audio/02655a6d04da50.mp3",
+   "text": "일 년 약정",
+   "where": "t12s6"
+  },
+  {
+   "file": "audio/085624d35665c7.mp3",
+   "text": "이 요금제는 한 달에 사만 원이에요.",
+   "where": "t12s6"
+  },
+  {
+   "file": "audio/1005a54cd08732.mp3",
+   "text": "어서 오세요. 뭘 도와드릴까요?",
+   "where": "t12s7"
+  },
+  {
+   "file": "audio/0b0a104aadcd30.mp3",
+   "text": "신분증 있어요?",
+   "where": "t12s7"
+  },
+  {
+   "file": "audio/0bab87afaff33f.mp3",
+   "text": "네, 외국인등록증 여기 있어요.",
+   "where": "t12s7"
+  },
+  {
+   "file": "audio/0567bb5962c7d6.mp3",
+   "text": "무제한 요금제 있어요?",
+   "where": "t12s7"
+  },
+  {
+   "file": "audio/1e304e0aca64d9.mp3",
+   "text": "수",
+   "where": "t12s7"
+  },
+  {
+   "file": "audio/0d4c96fa9f2551.mp3",
+   "text": "약정은 이 년이에요. 괜찮아요?",
+   "where": "t12s7"
+  },
+  {
+   "file": "audio/09bc83e6247c70.mp3",
+   "text": "일 년 약정은 없어요?",
+   "where": "t12s7"
+  },
+  {
+   "file": "audio/1af2091ad180ee.mp3",
+   "text": "문자를 보냈어요.",
+   "where": "t12s10"
+  },
+  {
+   "file": "audio/0afb41316f55ef.mp3",
+   "text": "요금제를 바꾸고 싶어요",
+   "where": "t12s10"
+  },
+  {
+   "file": "audio/044e49a7343b98.mp3",
+   "text": "앱을 설치해야 돼요.",
+   "where": "t12s11"
+  },
+  {
+   "file": "audio/1fce0beda70e21.mp3",
+   "text": "싸고 빨라요",
+   "where": "t12s12"
+  },
+  {
+   "file": "audio/06d1f98a8d9e49.mp3",
+   "text": "앱을 설치하고 로그인하세요",
+   "where": "t12s12"
+  },
+  {
+   "file": "audio/07dbaf49bc6c6b.mp3",
+   "text": "끄고",
+   "where": "t12s12"
+  },
+  {
+   "file": "audio/03e4cab1f7487c.mp3",
+   "text": "이 요금제는 싸고 좋아요.",
+   "where": "t12s12"
+  },
+  {
+   "file": "audio/1a8d2f7722e2c6.mp3",
+   "text": "번호를 누르고 기다리세요",
+   "where": "t12s12"
+  },
+  {
+   "file": "audio/12ae2870190973.mp3",
+   "text": "아이디하고 비밀번호를 입력하고 로그인하세요.",
+   "where": "t12s12"
+  },
+  {
+   "file": "audio/022d4d9e2a310c.mp3",
+   "text": "잘 안 들려요",
+   "where": "t12s13"
+  },
+  {
+   "file": "audio/12dfd09b602fce.mp3",
+   "text": "와이파이 비밀번호는 영수증에 있어요.",
+   "where": "t12s15"
+  },
+  {
+   "file": "audio/17834a595d156d.mp3",
+   "text": "연결이 안 돼요",
+   "where": "t12s15"
+  },
+  {
+   "file": "audio/1b198322618431.mp3",
+   "text": "여보세요? 잘 안 들려요.",
+   "where": "t12s15"
+  },
+  {
+   "file": "audio/1521068028b637.mp3",
+   "text": "다시 전화할게요.",
+   "where": "t12s15"
+  },
+  {
+   "file": "audio/0e57feaf6facda.mp3",
+   "text": "화면이 깨졌어요. 서비스 센터에 가야 돼요.",
+   "where": "t12s15"
+  },
+  {
+   "file": "audio/09ab5527b940b1.mp3",
+   "text": "오늘은 고칠 수 없어요. 내일 오세요.",
+   "where": "t12s15"
+  },
+  {
+   "file": "audio/0e9bd6e898c5f7.mp3",
+   "text": "휴대폰이 꺼졌어요. 충전기 있어요?",
+   "where": "t12s15"
+  },
+  {
+   "file": "audio/1daa0b41568858.mp3",
+   "text": "이 요금제는 데이터 무제한이고 한 달에 오만 오천 원이에요.",
+   "where": "t12s16"
+  },
+  {
+   "file": "audio/05e3ad3c2fcb92.mp3",
+   "text": "인터넷이 느리고 끊겨요.",
+   "where": "t12s16"
+  },
+  {
+   "file": "audio/1972d5c4ee3ea4.mp3",
+   "text": "외국인등록증이 없어요? 그럼 선불 유심만 살 수 있어요.",
+   "where": "t12s16"
+  },
+  {
+   "file": "audio/0477594ab99010.mp3",
+   "text": "앱을 설치하고 회원가입을 하세요.",
+   "where": "t12s16"
+  },
+  {
+   "file": "audio/0c3891d3d21ed3.mp3",
+   "text": "지금 전화를 받을 수 없어요.",
+   "where": "t12s16"
+  },
+  {
+   "file": "audio/06996fd55e61f1.mp3",
+   "text": "문자 받았어요?",
+   "where": "t12s16"
+  },
+  {
+   "file": "audio/0b98dd3c501819.mp3",
+   "text": "아니요, 못 받았어요. 다시 보내 주세요.",
+   "where": "t12s16"
+  },
+  {
+   "file": "audio/11fc39817fec76.mp3",
+   "text": "유심을 사고 싶어요",
+   "where": "t12 шпаргалка"
+  },
+  {
+   "file": "audio/11e4a34dbcd3d6.mp3",
+   "text": "데이터 무제한 요금제 있어요?",
+   "where": "t12 шпаргалка"
+  },
+  {
+   "file": "audio/089670a4776369.mp3",
+   "text": "인터넷이 안 돼요",
+   "where": "t12 шпаргалка"
+  },
+  {
+   "file": "audio/1812076d8aebc1.mp3",
+   "text": "다시 전화할게요",
+   "where": "t12 шпаргалка"
+  },
+  {
+   "file": "audio/09ef5ed621da05.mp3",
+   "text": "문자로 보내 주세요",
+   "where": "t12 шпаргалка"
+  },
+  {
+   "file": "audio/1c144e167945ed.mp3",
+   "text": "화면이 깨졌어요",
+   "where": "t12 шпаргалка"
+  },
+  {
+   "file": "audio/139e44ab58a46d.mp3",
+   "text": "인증번호가 안 와요",
+   "where": "t12 шпаргалка"
   }
  ]
 }
