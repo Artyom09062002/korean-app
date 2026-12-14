@@ -262,6 +262,20 @@ const url = process.env.URL || 'http://127.0.0.1:4173/';
         await state('speaking');
         await state('waiting');
         assert.equal(await page.locator('.message.user').count(), i + 1);
+        const feed = page.getByRole('region', { name: 'История разговора' });
+        if (i === 2) {
+          await feed.evaluate((el) => (el.scrollTop = 0));
+          await button('К последней реплике').waitFor();
+        }
+        if (i === 3) {
+          assert.equal(await feed.evaluate((el) => el.scrollTop), 0);
+          await photo('history-' + n);
+          await click('К последней реплике');
+        }
+        if (i >= 3) {
+          await button('К последней реплике').waitFor({ state: 'hidden' });
+          assert(await feed.evaluate((el) => el.scrollHeight - el.scrollTop - el.clientHeight < 2));
+        }
       }
       assert.equal(sent.length, start + 10);
       await click('Остановить разговор');

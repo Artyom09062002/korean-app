@@ -83,7 +83,7 @@ h1, h2, h3, p { margin: 0; }
 .banner { background: #fff7e6; border: 2px solid var(--amber); border-radius: 18px; padding: 14px 16px; display: flex; gap: 10px; align-items: flex-start; font-size: 14px; line-height: 1.45; }
 
 /* Нижняя панель */
-.tabs { flex: none; background: var(--surface); border-top: 1px solid var(--line-soft); display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); padding-bottom: var(--safe-bottom); }
+.tabs { flex: none; background: var(--surface); border-top: 1px solid var(--line-soft); display: grid; grid-template-columns: 1fr .85fr 1.15fr 1.45fr 1fr .9fr; padding-bottom: var(--safe-bottom); }
 .tab { height: var(--tab-h); border: none; background: none; padding: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; color: var(--muted); font-size: 11px; font-weight: 800; }
 .tab.on { color: var(--primary); }
 
@@ -637,3 +637,42 @@ textarea.input { padding: 12px 14px; min-height: 96px; resize: vertical; }
 }
 @media (max-height:690px){.picnic .learn-body {gap:6px;} .picnic-grid {gap:8px;} .picnic-bag {padding:7px;} .picnic-grid button {height:19dvh;} .picnic-grid .art {height:15dvh;}}
 .picnic-grid .art {border-radius:16px;}
+
+/* Предыдущие реплики остаются в ленте. Управление находится вне прокрутки. */
+.role-progress {padding:5px 20px 2px;}
+.role-progress .sub {font-variant-numeric:tabular-nums;}
+.role-run .learn-body[role=region], .talk-history {overscroll-behavior:contain; overflow-anchor:none;}
+.role-stage .art {width:100%; object-fit:cover;}
+.role-stage .role-bubble {box-shadow:inset 0 0 0 1.5px var(--primary-mid);}
+.role-stage .role-bubble .eyebrow {color:var(--primary-ink);}
+.line-list {display:flex; flex-direction:column; gap:10px;}
+.past-line {align-self:flex-start; width:92%; padding:10px 10px 11px 14px; border-radius:4px 18px 18px; background:var(--surface);}
+.past-line.mine {align-self:flex-end; border-radius:18px 4px 18px 18px; background:var(--primary-soft);}
+.past-line .row {gap:6px;}
+.past-line .eyebrow {font-size:12px; font-weight:800; margin-bottom:3px;}
+.past-line.mine .eyebrow {color:var(--primary-ink);}
+.past-line .ko {font-size:18px; font-weight:650; line-height:1.35;}
+.past-line .icon-btn {background:transparent;color:var(--primary-ink);}
+.past-line .icon-btn:active {background:#2952e31a;}
+.past-line .sub {font-size:14px; line-height:1.4; color:var(--ink-2); margin-top:3px;}
+.past-line summary {min-height:44px; padding-block:12px; font-weight:700; color:var(--primary-ink);cursor:pointer;}
+.past-line details:not([open]) {margin-block:-2px -9px;}
+.recap-lines .save-line {align-self:flex-end; margin-top:-7px;}
+.scene-break {text-align:center;color:var(--muted);font-weight:750;font-size:13px; padding:3px 0;}
+.stories .line-list {gap:7px;}
+.stories .past-line:not(.mine) .eyebrow {color:#a34724;}
+.stories .past-line.mine {background:#ffebd2;}
+.stories .past-line.mine .eyebrow {color:#854522;}
+.jump-line {flex:none;align-self:stretch;min-height:44px;display:flex;align-items:center;justify-content:center;gap:7px;background:var(--surface);color:var(--primary-ink);font-size:14px;font-weight:800;border:0;border-top:1px solid var(--line-soft);}
+.jump-line:active {background:var(--primary-soft);}
+.jump-line svg {transform:rotate(90deg);}
+@media (max-width:355px),(max-height:680px) {
+ .role-progress {padding:2px 14px 0;}
+ .role-stage,.line-list {gap:9px;}
+ .past-line {padding:7px 6px 9px 11px;width:95%;}
+ .past-line .ko {font-size:16px;}
+ .past-line .sub {font-size:13px;}
+ .role-bubble {padding:13px;}
+ .role-bubble .ko,.role-cue {font-size:20px;}
+ .role-bubble .sub {font-size:15px;}
+}

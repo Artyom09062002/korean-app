@@ -105,8 +105,11 @@ const url = process.env.URL || 'http://127.0.0.1:4173/';
       await p.setViewportSize(story % 2 ? { width: 320, height: 568 } : { width: 375, height: 812 });
       for (let i = 0; i < 4; i++) {
         await p.locator('.story-scene img').evaluate((el) => el.decode());
+        const transcript = [];
+        assert.equal(await p.locator('.past-line').count(), 0);
         for (const answer of [Math.floor(i / 2), i % 2]) {
           const opt = p.locator('.story-option>.grow').nth(answer);
+          transcript.push(await p.locator('.story-ask .ko').textContent(), await opt.locator('.ko').textContent());
           const box = await opt.boundingBox();
           assert(box.height >= 44 && box.y + box.height <= (await p.evaluate(() => innerHeight)));
           assert(
@@ -115,6 +118,16 @@ const url = process.env.URL || 'http://127.0.0.1:4173/';
             )
           );
           await opt.click();
+          const region = p.getByRole('region', { name: transcript.length === 2 ? 'Предыдущие реплики' : 'Весь диалог' });
+          await region.waitFor();
+          assert.deepEqual(await region.locator('.past-line .ko').allTextContents(), transcript);
+          if (!story && !i && transcript.length === 2) {
+            await click('Скрыть перевод');
+            assert.equal(await region.locator('.sub').count(), 0);
+            await click('Показать перевод');
+            assert.equal(await region.locator('.sub').count(), 2);
+            await shot('story-history');
+          }
         }
         endings.add(await p.locator('.postcard h1').innerText());
         if (!i && !story) {
@@ -137,10 +150,39 @@ const url = process.env.URL || 'http://127.0.0.1:4173/';
     console.log('Шесть историй без сети. Проверены все 24 финала, альбом, озвучка и перевод.');
     await click(/^Все ситуации/);
     assert.equal(await p.locator('.role-option').count(), 44);
+    const topic = require('../../content/topics/01-greetings.json');
+    const feed = p.getByRole('region', { name: 'История репетиции' });
+    await p.locator('.role-option').first().click();
+    await click('Начать репетицию');
+    for (let i = 0; i < 3; i++) await click('Следующая реплика');
+    const firstLines = topic.dialogues[0].lines.slice(0, 3).map((l) => l.ko);
+    assert.deepEqual(await feed.locator('.past-line .ko').allTextContents(), firstLines);
+    await shot('dialogue-history');
+    const played = await p.evaluate(() => window.mp3);
+    await feed.locator('.past-line button').last().click();
+    await p.waitForFunction((n) => window.mp3 > n, played);
+    await p.getByRole('button', { name: 'Продолжить' }).waitFor();
+    await feed.evaluate((el) => (el.scrollTop = 0));
+    await p.locator('.jump-line').waitFor();
+    await shot('dialogue-return');
+    assert.equal(await feed.evaluate((el) => el.scrollTop), 0);
+    await click('К последней реплике');
+    await p.locator('.jump-line').waitFor({ state: 'hidden' });
+    assert(await feed.evaluate((el) => el.scrollHeight - el.scrollTop - el.clientHeight < 2));
+    await click('Продолжить');
+    await click('Пауза');
+    assert.deepEqual(await feed.locator('.past-line .ko').allTextContents(), firstLines);
+    await click('Все ситуации');
     await click(/^Заказать напиток/);
+    const beforeCheck = await p.evaluate(() => window.spoken);
     await click('Начать проверку');
     await p.locator('.role-cue').waitFor();
-    assert.equal(await p.evaluate(() => window.spoken), 1);
+    assert.equal((await p.evaluate(() => window.spoken)) - beforeCheck, 1);
+    assert.deepEqual(await feed.locator('.past-line .ko').allTextContents(), ['어서 오세요. 주문하시겠어요?']);
+    assert.equal(await feed.locator('.role-bubble .ko').count(), 0);
+    assert.equal(await feed.locator('.past-line details[open]').count(), 0);
+    await feed.locator('.past-line summary').click();
+    assert.equal(await feed.locator('.past-line details[open]').count(), 1);
     await click('Подсказка');
     await p.getByText('따뜻한 라떼 한 잔 주세요.').waitFor();
     await click('Пауза');
@@ -151,6 +193,9 @@ const url = process.env.URL || 'http://127.0.0.1:4173/';
     await click('С подсказкой');
     await p.getByText('Оценка сохранена на устройстве.').waitFor();
     assert.equal((await readKv(p, 'practice.skills.v1'))['check-t4d1'].rating, 'assisted');
+    assert.equal(await p.locator('.recap-lines .past-line').count(), 6);
+    assert.equal(await p.locator('.recap-lines .past-line.mine').count(), 3);
+    assert.equal(await p.locator('.recap-lines .save-tomorrow').count(), 3);
     await click('Повторить завтра');
     await p.getByText('В повторе на завтра').waitFor();
     await click('Ещё раз');
@@ -164,9 +209,13 @@ const url = process.env.URL || 'http://127.0.0.1:4173/';
     const before = await p.evaluate(() => window.spoken);
     await click('Начать репетицию');
     await p.getByText('Как получилось?').waitFor({ timeout: 15000 });
-    const topic = require('../../content/topics/01-greetings.json');
     const lines = topic.dialogues.reduce((sum, d) => sum + d.lines.length, 0);
     assert.equal((await p.evaluate(() => window.spoken)) - before, lines);
+    assert.deepEqual(
+      await p.locator('.recap-lines .past-line .ko').allTextContents(),
+      topic.dialogues.flatMap((d) => d.lines.map((l) => l.ko))
+    );
+    assert.equal(await p.locator('.recap-lines .scene-break').count(), 2);
     await click('Закрыть репетицию');
     assert.equal(await p.evaluate(() => window.mics), 0);
     console.log('Без ключа и микрофона. Два диалога в наушниках подряд, ' + lines + ' реальных MP3, пауза и две самооценки.');

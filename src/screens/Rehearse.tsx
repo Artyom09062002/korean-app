@@ -1,4 +1,5 @@
-import { useEffect, useRef, useState } from 'react';
+import { Fragment, useEffect, useRef, useState } from 'react';
+import { JumpToLine, PastLine, useDialogueScroll } from '../ui/DialogueHistory';
 import type { Go } from '../App';
 import { stopSpeaking } from '../audio';
 import { kvSet } from '../db';
@@ -6,7 +7,7 @@ import { useKv, useSettings } from '../hooks';
 import { sceneImage } from '../images';
 import { CHECKS, ROUNDS, SCENES, SKILLS, recordSkill, skillFor, type Mode, type Rating, type Round, type Skills } from '../rehearsal';
 import { playRound, type Position } from '../rolePlayer';
-import { Art, SpeakButton } from '../ui/common';
+import { Art } from '../ui/common';
 import { Icon } from '../ui/Icon';
 import { SaveLine } from './Repeat';
 
@@ -113,7 +114,7 @@ function Run({ round, go, choose }: { round: Round; go: Go; choose: (id?: string
   const [position, setPosition] = useState<Position>();
   const [running, setRunning] = useState(false);
   const [done, setDone] = useState(false);
-  const [shown, setShown] = useState(false);
+  const [revealed, setRevealed] = useState<Set<number>>(() => new Set());
   const [helped, setHelped] = useState(false);
   const [rating, setRating] = useState<Rating>();
   const [error, setError] = useState('');
@@ -128,7 +129,37 @@ function Run({ round, go, choose }: { round: Round; go: Go; choose: (id?: string
   const current = other && idx >= scene.lines.length ? other : round;
   const mine = line?.who === 'me';
   const before = position?.stage === 'your-turn';
-  const hidden = mode === 'memory' && !shown;
+  const hidden = mode === 'memory' && !revealed.has(idx);
+  const history = useDialogueScroll(body, position ? [idx, position.stage, hidden, running, error].join(':') : null);
+
+  function reveal(i: number) {
+    setRevealed((prev) => new Set(prev).add(i));
+    setHelped(true);
+  }
+
+  function previous(end: number, recap = false) {
+    return lines.slice(0, end).map((l, i) => {
+      const which = other && i >= scene.lines.length ? other : round;
+      const own = l.who === 'me';
+      const collapsed = !recap && !own && mode === 'memory' && !revealed.has(i);
+      return (
+        <Fragment key={i}>
+          {other && (i === 0 || i === scene.lines.length) && <div className="scene-break">{which.scene.title}</div>}
+          <PastLine
+            name={own ? 'Ваша роль' : (which.scene.cast[l.who] ?? 'Собеседник')}
+            mine={own}
+            ko={l.ko}
+            ru={l.ru}
+            rate={rate}
+            onReplay={recap ? undefined : stop}
+            translation={collapsed ? 'optional' : 'open'}
+            onHelp={() => setHelped(true)}
+          />
+          {recap && own && <SaveLine unit={which.unit.id} origin="scene" ko={l.ko} ru={l.ru} />}
+        </Fragment>
+      );
+    });
+  }
   const label = before
     ? 'Ваша очередь'
     : position?.stage === 'repeat'
@@ -149,6 +180,7 @@ function Run({ round, go, choose }: { round: Round; go: Go; choose: (id?: string
     stop();
     setError('');
     if (!position || done) {
+      setRevealed(new Set());
       setHelped(mode !== 'memory');
       setRating(undefined);
     }
@@ -160,10 +192,7 @@ function Run({ round, go, choose }: { round: Round; go: Go; choose: (id?: string
       mode,
       rate,
       at,
-      (next) => {
-        setPosition(next);
-        setShown(false);
-      },
+      setPosition,
       () => {
         setRunning(false);
         setDone(true);
@@ -206,9 +235,6 @@ function Run({ round, go, choose }: { round: Round; go: Go; choose: (id?: string
       void lock?.release().catch(() => {});
     };
   }, [running]);
-  useEffect(() => {
-    body.current?.scrollTo(0, 0);
-  }, [idx, done, !!position]);
   async function grade(r: Rating) {
     try {
       await recordSkill(scene.id, r);
@@ -220,7 +246,7 @@ function Run({ round, go, choose }: { round: Round; go: Go; choose: (id?: string
   function switchMode(m: Mode) {
     stop();
     setMode(m);
-    setShown(false);
+    setRevealed(new Set());
     setDone(false);
     setPosition(undefined);
     setRating(undefined);
@@ -240,7 +266,23 @@ function Run({ round, go, choose }: { round: Round; go: Go; choose: (id?: string
           <Icon name="close" />
         </button>
       </div>
-      <div className="learn-body" ref={body}>
+      {position && (
+        <div className="row role-progress">
+          <div className="bar light grow">
+            <i style={{ width: ((idx + 1) / lines.length) * 100 + '%' }} />
+          </div>
+          <b className="sub">
+            {idx + 1} / {lines.length}
+          </b>
+        </div>
+      )}
+      <div
+        className="learn-body"
+        ref={body}
+        onScroll={history.onScroll}
+        role={position ? 'region' : undefined}
+        aria-label={position ? 'История репетиции' : undefined}
+      >
         {!position && !done ? (
           <>
             <Art name={sceneImage(round.image)} alt={scene.place} />
@@ -327,36 +369,17 @@ function Run({ round, go, choose }: { round: Round; go: Go; choose: (id?: string
                 <Icon name="chevron" />
               </button>
             )}
-            <h2 className="h2">Что повторить завтра</h2>
-            {lines
-              .filter((l) => l.who === 'me')
-              .map((l, i) => (
-                <div className="card save-card" key={i}>
-                  <div className="row">
-                    <div className="ko grow" lang="ko">
-                      {l.ko}
-                    </div>
-                    <SpeakButton text={l.ko} speaker="me" />
-                  </div>
-                  <p className="sub">{l.ru}</p>
-                  <SaveLine unit={unit.id} origin="scene" ko={l.ko} ru={l.ru} />
-                </div>
-              ))}
+            <h2 className="h2">Диалог целиком</h2>
+            <div className="line-list recap-lines">{previous(lines.length, true)}</div>
           </>
         ) : (
           <>
-            <div className="row">
-              <div className="bar light grow">
-                <i style={{ width: ((idx + 1) / lines.length) * 100 + '%' }} />
-              </div>
-              <b className="sub">
-                {idx + 1} / {lines.length}
-              </b>
-            </div>
             <div className="role-stage">
-              <Art name={sceneImage(current.image)} alt={current.scene.place} />
+              <Art name={sceneImage(round.image)} alt={round.scene.place} />
+              {idx > 0 && <div className="line-list">{previous(idx)}</div>}
+              {other && idx === scene.lines.length && <div className="scene-break">{other.scene.title}</div>}
               <div className={'role-bubble ' + (mine ? 'mine' : '')} aria-live="polite">
-                <div className="eyebrow">{running ? label : 'Пауза'}</div>
+                <div className="eyebrow">{running ? label : label + ' · Пауза'}</div>
                 {!(before && hidden) && (
                   <div className="ko" lang="ko">
                     {line.ko}
@@ -364,14 +387,7 @@ function Run({ round, go, choose }: { round: Round; go: Go; choose: (id?: string
                 )}
                 {(mine || !hidden) && <p className={before && hidden ? 'role-cue' : 'sub'}>{line.ru}</p>}
                 {hidden && (!mine || before) && (
-                  <button
-                    type="button"
-                    className="btn quiet"
-                    onClick={() => {
-                      setShown(true);
-                      setHelped(true);
-                    }}
-                  >
+                  <button type="button" className="btn quiet" onClick={() => reveal(idx)}>
                     {mine ? 'Подсказка' : 'Показать перевод'}
                   </button>
                 )}
@@ -390,13 +406,33 @@ function Run({ round, go, choose }: { round: Round; go: Go; choose: (id?: string
           </p>
         )}
       </div>
+      {history.reading && <JumpToLine onClick={history.latest} />}
       <div className="learn-foot">
         {position ? (
           <div className="row role-deck">
-            <button type="button" aria-label="Повторить реплику" className="icon-btn" onClick={() => start(idx)}>
+            <button
+              type="button"
+              aria-label="Повторить реплику"
+              className="icon-btn"
+              onClick={() => {
+                history.latest();
+                start(idx);
+              }}
+            >
               <Icon name="replay" />
             </button>
-            <button type="button" className="btn grow" onClick={running ? stop : () => start(idx)}>
+            <button
+              type="button"
+              className="btn grow"
+              onClick={
+                running
+                  ? stop
+                  : () => {
+                      history.latest();
+                      start(idx);
+                    }
+              }
+            >
               <Icon name={running ? 'pause' : 'play'} />
               {running ? 'Пауза' : 'Продолжить'}
             </button>
@@ -406,6 +442,7 @@ function Run({ round, go, choose }: { round: Round; go: Go; choose: (id?: string
               aria-label={idx === lines.length - 1 ? 'Завершить сцену' : 'Следующая реплика'}
               onClick={() => {
                 setHelped(true);
+                history.latest();
                 start(idx + 1);
               }}
             >
