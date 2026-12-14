@@ -47,7 +47,7 @@ export default defineConfig({
         ]
       },
       workbox: {
-        globPatterns: ['**/*.{js,css,html,svg,png,webp,woff2,json}'],
+        globPatterns: ['**/*.{js,css,html,svg,png,webp,woff2,json}', 'solo/*.mp3'],
         // Рисунки всех сцен и пикника доступны сразу, слова и значки загружаются по мере показа.
         globIgnores: [`img/!(scene-*|${picnicSet.map(hashText).join('|')}).webp`, 'audio/*.mp3'],
         runtimeCaching: [

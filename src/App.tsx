@@ -1,3 +1,4 @@
+import { Solo } from './solo/Solo';
 import { Picnic } from './screens/Picnic';
 import { Stories } from './screens/Stories';
 import { Rehearse } from './screens/Rehearse';
@@ -21,7 +22,7 @@ import { setSfxEnabled } from './sfx';
 import { Icon } from './ui/Icon';
 
 export type Route =
-  | { name: 'today' | 'map' | 'cards' | 'phrases' | 'topik' | 'review' | 'awards' | 'games' | 'picnic' | 'recall' }
+  | { name: 'today' | 'map' | 'cards' | 'phrases' | 'solo' | 'topik' | 'review' | 'awards' | 'games' | 'picnic' | 'recall' }
   | { name: 'settings'; practiceUnit?: string }
   | { name:'story'; scene:string }
   | { name: 'rehearse'; id?:string }
@@ -30,16 +31,17 @@ export type Route =
 
 export type Go = (route: Route) => void;
 
-const TABS: { name: 'today' | 'map' | 'cards' | 'phrases' | 'topik'; label: string }[] = [
+const TABS: { name: 'today' | 'map' | 'cards' | 'phrases' | 'solo' | 'topik'; label: string }[] = [
   { name: 'today', label: 'Сегодня' },
   { name: 'map', label: 'Темы' },
   { name: 'cards', label: 'Карточки' },
   { name: 'phrases', label: 'Справочник' },
+  { name: 'solo', label: 'Аниме' },
   { name: 'topik', label: 'TOPIK' },
 ];
 
 export function App() {
-  const [route, setRoute] = useState<Route>(() => ({name: location.hash === '#openai' ? 'settings' : 'today'}));
+  const [route, setRoute] = useState<Route>(() => ({name: location.hash === '#openai' ? 'settings' : location.hash === '#solo' ? 'solo' : 'today'}));
   const settings = useSettings();
   useEffect(() => setUserRate(settings.rate), [settings.rate]);
   useEffect(() => setSfxEnabled(settings.sounds), [settings.sounds]);
@@ -48,15 +50,18 @@ export function App() {
   }, []);
   const go: Go = (r) => {
     stopSpeaking();
-    if (location.hash === '#openai') history.replaceState(null, '', location.pathname + location.search);
+    if (r.name === 'solo' || location.hash === '#openai' || location.hash === '#solo') {
+      history.replaceState(null, '', location.pathname + location.search + (r.name === 'solo' ? '#solo' : ''));
+    }
     setRoute(r);
   };
   useEffect(() => {
-    const openSettings = () => {
+    const openSection = () => {
+      if (location.hash === '#solo') { stopSpeaking(); setRoute({ name: 'solo' }); }
       if (location.hash === '#openai') { stopSpeaking(); setRoute({ name: 'settings' }); }
     };
-    window.addEventListener('hashchange', openSettings);
-    return () => window.removeEventListener('hashchange', openSettings);
+    window.addEventListener('hashchange', openSection);
+    return () => window.removeEventListener('hashchange', openSection);
   }, []);
 
   if (route.name === 'picnic') return <div className="app"><Picnic onExit={()=>go({name:'today'})}/></div>;
@@ -96,6 +101,7 @@ export function App() {
       {route.name === 'map' && <MapScreen go={go} />}
       {route.name === 'cards' && <Cards go={go} />}
       {route.name === 'phrases' && <Reference />}
+      {route.name === 'solo' && <Solo />}
       {route.name === 'topik' && <Topik />}
       {route.name === 'settings' && <SettingsScreen go={go} practiceUnit={route.practiceUnit} />}
       {route.name === 'awards' && <Awards go={go} />}

@@ -91,3 +91,14 @@ function restore() {
 
 if (process.argv.includes('--pack')) pack();
 else restore();
+
+// Standalone listening track, kept separate from the Korean flashcard catalog.
+const solo = join(root, 'public/solo');
+mkdirSync(solo, { recursive: true });
+const tracks = unzipSync(readFileSync(join(root, 'content/solo.zip')), {
+  filter: ({name, originalSize}) => {
+    if (!/^(ko|ja)-[a-z]+-[0-2]\.mp3$/.test(name) || originalSize > 150000) throw Error('Invalid Solo clip ' + name);
+    return true;
+  }
+});
+for (const [name, bytes] of Object.entries(tracks)) writeFileSync(join(solo, name), bytes);
