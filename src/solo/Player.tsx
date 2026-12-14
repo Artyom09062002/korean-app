@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { CueBar } from './CueBar';
+import { VideoStage } from './VideoStage';
 import { bounds, sceneSeconds, type Mode } from './segment';
 import { timestamp, type Cue } from './course';
 import { Icon } from '../ui/Icon';
@@ -10,6 +10,9 @@ interface Player {
   getPlayerState(): number;
   getCurrentTime(): number;
   pauseVideo(): void;
+  getOptions?(): string[];
+  unloadModule?(module:string): void;
+  setOption?(module:string, option:string, value:object): void;
   destroy(): void;
 }
 type Youtube = {
@@ -19,6 +22,7 @@ type Youtube = {
     events: {
       onReady: (event: {target: Player}) => void;
       onStateChange: (event: {data:number}) => void;
+      onApiChange: () => void;
       onAutoplayBlocked: () => void;
       onError: () => void;
     };
@@ -91,6 +95,9 @@ export function ClipPlayer({video, cue, autoplay, onHeard, onHelp, alternative}:
   const current = useRef({cue, autoplay, onHeard});
   current.current = {cue, autoplay, onHeard};
   const [mode,setMode] = useState<Mode>('scene');
+  const [loop,setLoop] = useState(false);
+  const looping = useRef(false);
+  looping.current = loop;
   const [time,setTime] = useState(-1);
   const [fallback,setFallback] = useState(false);
   const [external,setExternal] = useState(false);
@@ -101,6 +108,7 @@ export function ClipPlayer({video, cue, autoplay, onHeard, onHelp, alternative}:
   const seekUntil = useRef(0);
   const initialStart = useRef(Math.floor(bounds(cue).start));
   const watch = useRef<()=>void>(()=>{});
+  const disableCaptions = useRef<()=>void>(()=>{});
 
   // Keep the active YouTube stream. Only changing the source creates a player.
   function play(nextMode: Mode = 'scene', manual = true) {
@@ -121,9 +129,17 @@ export function ClipPlayer({video, cue, autoplay, onHeard, onHelp, alternative}:
     }
     pending.current = false;
     seekUntil.current = performance.now() + 1600;
+    disableCaptions.current();
     yt.seekTo(range.current.start, true);
     if (yt.getPlayerState() === 1) watch.current();
     else yt.playVideo();
+  }
+  function toggle() {
+    const yt = player.current;
+    if (!yt) return;
+    if (status==='playing') yt.pauseVideo();
+    else if (time>=range.current.start && time<range.current.end && !pending.current) yt.playVideo();
+    else play(mode);
   }
   useEffect(() => {
     const root = box.current!;
@@ -158,6 +174,21 @@ export function ClipPlayer({video, cue, autoplay, onHeard, onHelp, alternative}:
         player.current?.pauseVideo();
       }
     }
+    // YouTube may attach captions after onReady or after a seek. Some embeds
+    // expose no switch at all. Never let this affect audio or playback.
+    let changing = false;
+    disableCaptions.current = () => {
+      const yt = player.current;
+      if (disposed || !yt || changing) return;
+      changing = true;
+      try {
+        if (yt.getOptions?.()?.includes('captions')) {
+          if (yt.unloadModule) yt.unloadModule('captions');
+          else yt.setOption?.('captions','track',{});
+        }
+      } catch { /* optional YouTube extension */ }
+      finally { changing=false; }
+    };
     function tick() {
       const yt = player.current;
       if (!yt || disposed) return;
@@ -172,7 +203,13 @@ export function ClipPlayer({video, cue, autoplay, onHeard, onHelp, alternative}:
         current.current.onHeard();
       }
       if (t >= range.current.end) {
+        if (looping.current && !document.hidden) {
+          seekUntil.current=performance.now()+1600;
+          yt.seekTo(range.current.start,true);
+          return;
+        }
         clearInterval(poll.current);
+        pending.current=true;
         yt.pauseVideo();
       }
     }
@@ -186,16 +223,18 @@ export function ClipPlayer({video, cue, autoplay, onHeard, onHelp, alternative}:
       if (disposed) return;
       instance = new api.Player(node, {
         videoId:source,
-        playerVars:{playsinline:1,rel:0,origin:location.origin,start:initialStart.current},
+        playerVars:{playsinline:1,controls:0,cc_load_policy:0,rel:0,origin:location.origin,start:initialStart.current},
         events:{
           onReady: ({target}) => {
             if (disposed) return;
             clearTimeout(timeout);
             player.current = target;
+            disableCaptions.current();
             setStatus('ready');
             if (initialCue!==current.current.cue) play('scene',false);
             else if (current.current.autoplay && !document.hidden) target.playVideo();
           },
+          onApiChange: disableCaptions.current,
           onAutoplayBlocked: () => { if (!disposed && player.current) setStatus('blocked'); },
           onError: fail,
           onStateChange: ({data}) => {
@@ -206,6 +245,7 @@ export function ClipPlayer({video, cue, autoplay, onHeard, onHelp, alternative}:
               if (data === 0 || data === 2) setStatus('ready');
               return;
             }
+            disableCaptions.current();
             if (pending.current) {
               pending.current=false;
               seekUntil.current=performance.now()+1600;
@@ -246,11 +286,19 @@ export function ClipPlayer({video, cue, autoplay, onHeard, onHelp, alternative}:
   const disabled = failed || status === 'loading';
   const direct = 'https://www.youtube.com/watch?v=' + source + '&t=' + Math.floor(bounds(cue).start) + 's';
   return <div className="sl-media">
-    <div className="sl-frame" hidden={failed && fallback} ref={box}/>
-    {failed && fallback && <iframe key={source} className="sl-frame sl-alternate"
-      title="YouTube · корейская озвучка" referrerPolicy="strict-origin-when-cross-origin"
-      src={'https://www.youtube.com/embed/'+source+'?playsinline=1&start='+initialStart.current+'&rel=0'}
-      allow="encrypted-media; picture-in-picture" allowFullScreen/>}
+    <VideoStage controls={failed ? undefined : {
+      cue, span:bounds(cue,mode), time, playing:status==='playing', toggle,
+      disabled:disabled || speaking, loop, toggleLoop:()=>{
+        setLoop(!loop);
+        if (!loop && status!=='playing') play(mode);
+      },
+    }}>
+      <div className="sl-frame" hidden={failed && fallback} ref={box}/>
+      {failed && fallback && <iframe key={source} className="sl-frame sl-alternate"
+        title="YouTube · корейская озвучка" referrerPolicy="strict-origin-when-cross-origin"
+        src={'https://www.youtube.com/embed/'+source+'?playsinline=1&cc_load_policy=0&start='+initialStart.current+'&rel=0'}
+        allow="encrypted-media; picture-in-picture" allowFullScreen/>}
+    </VideoStage>
     {status === 'loading' && <p className="sub" role="status">Открываем видео…</p>}
     {status === 'blocked' && <p className="sub">Для запуска со звуком нажмите «Сцена».</p>}
     {failed && <div className="sl-fail">
@@ -258,7 +306,6 @@ export function ClipPlayer({video, cue, autoplay, onHeard, onHelp, alternative}:
       <button onClick={()=>setAttempt(a=>a+1)}>Попробовать снова</button>
     </div>}
     {!failed && <>
-    <CueBar cue={cue} span={bounds(cue,mode)} time={time}/>
     <div className="sl-controls">
       <button disabled={disabled} onClick={()=>play()}><Icon name="replay" size={19}/>Сцена · {sceneSeconds} с</button>
       <button disabled={disabled} onClick={()=>play('phrase')}>Только фраза</button>

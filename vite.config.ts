@@ -35,7 +35,7 @@ export default defineConfig({
         description: 'Корейский для жизни в Корее: ситуации, карточки, подготовка к TOPIK',
         lang: 'ru',
         display: 'standalone',
-        orientation: 'portrait',
+        orientation: 'any',
         start_url: './',
         scope: './',
         theme_color: '#F3F5F8',

@@ -1,11 +1,17 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { kvGet, kvSet } from '../db';
 import { Icon } from '../ui/Icon';
-import { CueBar } from './CueBar';
+import { VideoStage } from './VideoStage';
 import { bounds, sceneSeconds, type Mode } from './segment';
 import { timestamp } from './course';
 import { parseSubtitles, translationFor, type Subtitle } from './subtitles';
 import { sayTranslation } from './Player';
+
+function disableCaptions(video:HTMLVideoElement) {
+  for (const track of Array.from(video.textTracks)) {
+    if ((track.kind==='subtitles' || track.kind==='captions') && track.mode!=='disabled') track.mode='disabled';
+  }
+}
 
 function SubtitleFile({title, onLoad}: {title:string; onLoad:(rows:Subtitle[])=>void}) {
   const [message,setMessage] = useState('');
@@ -38,6 +44,7 @@ export function Episode({exit}:{exit:()=>void}) {
   const [offset,setOffset] = useState(0);
   const [mode,setMode] = useState<Mode>('scene');
   const [time,setTime] = useState(-1);
+  const [playing,setPlaying] = useState(false);
   const [loop,setLoop] = useState(false);
   const [message,setMessage] = useState('');
   const [duration,setDuration] = useState(0);
@@ -61,10 +68,13 @@ export function Episode({exit}:{exit:()=>void}) {
     const v = video.current;
     if (!file || !v) return;
     const url = URL.createObjectURL(file);
+    const hide = ()=>disableCaptions(v);
+    v.textTracks.addEventListener('addtrack',hide);
     v.src = url;
     return () => {
       cancel.current();
       v.pause();
+      v.textTracks.removeEventListener('addtrack',hide);
       v.removeAttribute('src');
       URL.revokeObjectURL(url);
     };
@@ -98,7 +108,18 @@ export function Episode({exit}:{exit:()=>void}) {
     setTime(-1);
     v.currentTime = span.start;
     stopAt.current = span.end;
-    void v.play().catch(e=>{ if(e.name!=='AbortError') setMessage('Нажмите воспроизведение на видео.'); });
+    startVideo(v);
+  }
+  function startVideo(v:HTMLVideoElement) {
+    disableCaptions(v);
+    void v.play().catch(e=>{ if(e.name!=='AbortError') setMessage('Нажмите кнопку воспроизведения под видео.'); });
+  }
+  function toggle() {
+    const v=video.current;
+    if (!v) return;
+    if (!v.paused) v.pause();
+    else if (stopAt.current!==null && !v.ended) startVideo(v);
+    else run(index,offset,mode);
   }
   useEffect(()=>{
     const timer=window.setInterval(()=>{
@@ -136,20 +157,24 @@ export function Episode({exit}:{exit:()=>void}) {
       <SubtitleFile title="Корейские субтитры · SRT или VTT" onLoad={setLines}/>
       <SubtitleFile title="Русские субтитры · по желанию" onLoad={setTranslations}/>
     </details>
-    {file && <video className="sl-local" playsInline controls preload="metadata" ref={video}
-      onLoadedMetadata={e=>setDuration(e.currentTarget.duration)}
-      onError={()=>setMessage('Формат не поддерживается. Попробуйте MP4 с видео H.264 и звуком AAC.')}/>}
+    {file && <VideoStage controls={cue && duration>0 ? {
+      cue:timing,span:bounds(timing,mode,duration),time,playing,toggle,loop,
+      toggleLoop:()=>{setLoop(!loop); if (!loop && !playing) run(index,offset,mode);},
+    } : undefined}>
+      <video className="sl-local" playsInline controls={!cue} preload="metadata" ref={video}
+      onPlay={e=>{disableCaptions(e.currentTarget); setPlaying(true);}} onPause={()=>setPlaying(false)}
+      onLoadedMetadata={e=>{disableCaptions(e.currentTarget); setDuration(e.currentTarget.duration);}}
+      onError={()=>setMessage('Формат не поддерживается. Попробуйте MP4 с видео H.264 и звуком AAC.')}/>
+    </VideoStage>}
     {message && <p className="banner" role="status">{message}</p>}
     {file && cue && duration>0 && <>
       <select className="sl-select" aria-label="Номер реплики" value={index} onChange={e=>move(Number(e.target.value))}>
         {lineOptions}
       </select>
-      <CueBar cue={timing} span={bounds(timing,mode,duration)} time={time}/>
       <div className="sl-controls">
         <button onClick={()=>run(index)}><Icon name="replay" size={18}/>Сцена · {Math.min(sceneSeconds,Math.floor(duration))} с</button>
         <button onClick={()=>run(index,offset,'phrase')}>Только фраза</button>
       </div>
-      <button className="sl-reveal" aria-pressed={loop} onClick={()=>{setLoop(!loop); if (!loop)run(index,offset,mode);}}>По кругу · {loop?'вкл':'выкл'}</button>
       {ru && <button className="sl-ru" onClick={()=>{
         stop();
         cancel.current=sayTranslation(ru,()=>run(index),()=>{setOpen(true);setMessage('Русский голос недоступен. Перевод показан ниже.');});

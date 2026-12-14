@@ -18,10 +18,21 @@ const url = process.env.URL || 'http://127.0.0.1:4173/';
         constructor(node, opts) {
           this.t = opts.playerVars.start;
           this.state = -1;
+          window.params = opts.playerVars;
+          window.captions = true;
+          window.enableCaptions = ()=>{window.captions=true;this.e.onApiChange();};
           window.log.push({videoId:opts.videoId,startSeconds:this.t});
           this.e = opts.events;
-          node.innerText = opts.videoId;
+          const iframe=document.createElement('iframe');
+          iframe.width='640';
+          iframe.height='390';
+          node.replaceWith(iframe);
           setTimeout(()=>this.e.onReady({target:this}),10);
+        }
+        getOptions(){return window.captions?['captions']:[];}
+        unloadModule(name){
+          if(name==='captions') window.captions=false;
+          this.e.onApiChange();
         }
         getPlayerState(){return this.state;}
         seekTo(seconds,ahead) {
@@ -49,11 +60,19 @@ const url = process.env.URL || 'http://127.0.0.1:4173/';
     const click = name => page.getByRole('button',{name,exact:true}).click();
     const log = () => page.evaluate(()=>window.log);
     await page.goto(url);
+    assert.equal(await page.evaluate(async()=> (await (await fetch(document.querySelector('link[rel=manifest]').href)).json()).orientation),'any');
     await click('Аниме');
     await page.waitForSelector('.sl-scene');
     assert.equal(await page.getByText('Японский').count(),0);
     await click('Начать с видео');
+    await page.getByRole('button',{name:'Показать корейский текст'}).waitFor();
     await click('Отойди оттуда!');
+    assert.deepEqual(await page.evaluate(()=>[window.params.controls,window.params.cc_load_policy,window.captions]),[0,0,false]);
+    assert.equal(await page.evaluate(()=>{window.enableCaptions();return window.captions;}),false);
+    const inline=await page.locator('.sl-frame iframe').boundingBox();
+    assert.equal(inline.width,page.viewportSize().width);
+    assert(Math.abs(inline.height-inline.width*9/16)<1);
+    assert(inline.y+inline.height<=(await page.locator('.sl-transport').boundingBox()).y);
     const first=(await log())[0];
     assert.equal(first.videoId,'ciQozebT1js');
     assert.equal(first.startSeconds,0);
@@ -104,7 +123,14 @@ const url = process.env.URL || 'http://127.0.0.1:4173/';
       await files.nth(0).setInputFiles(process.env.SOLO_VIDEO);
       await files.nth(2).setInputFiles(subs('1\n00:00:00,100 --> 00:00:01,000\nПривет'));
       await files.nth(1).setInputFiles(subs('1\n00:00:00,100 --> 00:00:01,000\n안녕\n\n2\n00:00:01,400 --> 00:00:02,300\n다음'));
+      await page.locator('video').evaluate(v=>{
+        v.addTextTrack('subtitles','Korean','ko').mode='showing';
+        v.addTextTrack('chapters','Chapters','ko').mode='hidden';
+      });
       await click('Сцена · 6 с');
+      await click('Пауза');
+      assert.deepEqual(await page.locator('video').evaluate(v=>[v.paused,...Array.from(v.textTracks,t=>t.mode)]),[true,'disabled','hidden']);
+      await click('Воспроизвести');
       await page.waitForFunction(()=>{const v=document.querySelector('video');return v.paused && v.currentTime>=6 && v.currentTime<6.35;},null,{timeout:10000});
       await click('Только фраза');
       await page.waitForFunction(()=>{const v=document.querySelector('video');return v.paused && v.currentTime>=1 && v.currentTime<1.35;});
@@ -135,7 +161,28 @@ const url = process.env.URL || 'http://127.0.0.1:4173/';
     await click('Сцена · 6 с');
     assert.equal(await page.evaluate(()=>window.plays),1);
     assert.equal((await log()).filter(e=>e.videoId).length,1);
+    await page.waitForTimeout(240);
+    await click('Пауза');
+    const startCount=(await log()).length;
+    await click('Развернуть видео');
+    await page.setViewportSize({width:844,height:390});
+    const frame=await page.locator('.sl-frame iframe').boundingBox();
+    const bar=await page.locator('.sl-transport').boundingBox();
+    assert(frame.width>=800 && frame.height>300 && frame.y+frame.height<=bar.y && bar.y+bar.height<=390);
+    await click('Воспроизвести');
+    assert.equal((await log()).length,startCount);
+    await click('По кругу');
+    await page.waitForFunction(n=>window.log.length>n,startCount);
+    assert.equal((await log()).at(-1).seek,(await log())[startCount-1].seek);
+    await click('По кругу');
+    await page.keyboard.press('Escape');
+    await page.getByRole('button',{name:'Развернуть видео'}).waitFor();
+    await page.setViewportSize({width:320,height:620});
+    await click('Развернуть видео');
+    await click('Свернуть видео');
+    await click('Следующая фраза');
+    assert.equal((await log()).filter(e=>e.videoId).length,1);
     assert.deepEqual(errors,[]);
-    console.log('Solo: single source, 6 second windows, phrase replay, Russian prompt, progress, review and navigation OK',process.env.SOLO_VIDEO?'including offline file':'');
+    console.log('Solo: captions, resize, pause/resume, loop, single source, 6 second windows, phrase replay, Russian prompt, progress, review and navigation OK',process.env.SOLO_VIDEO?'including offline file':'');
   } finally {await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

@@ -1,4 +1,4 @@
-.screen.solo {gap:14px; padding-inline:16px}
+.screen.solo {--sl-inset:16px; gap:14px; padding-inline:var(--sl-inset)}
 .solo button {border:0; font-weight:750}
 .solo-title {display:flex; align-items:baseline; flex-wrap:wrap; gap:3px 12px}
 .solo-title span {font-size:14px; font-weight:650; color:var(--muted)}
@@ -29,7 +29,7 @@
 .solo-script svg {color:var(--primary)}
 .solo .btn.ghost {border:2px solid var(--primary)}
 @media(max-height:740px),(max-width:355px){
-  .screen.solo {gap:10px; padding:calc(var(--safe-top) + 10px) 12px 16px}
+  .screen.solo {--sl-inset:12px; gap:10px; padding:calc(var(--safe-top) + 10px) var(--sl-inset) 16px}
   .solo-options button {padding:8px 12px; min-height:46px}
   .solo-hero {padding:14px}
   .solo-hero h2 {font-size:20px}
@@ -41,8 +41,29 @@
 .sl-scene small {font-size:13px; color:var(--muted)}
 .sl-scene svg,.sl-cite {color:var(--primary-ink)}
 .solo.sl-lesson {gap:10px; padding-top:calc(var(--safe-top) + 12px)}
-.sl-media {display:grid; gap:8px}
-.sl-frame,.sl-local {background:#10132f; border-radius:16px; width:100%; aspect-ratio:16/9; overflow:hidden; min-height:200px}
+.sl-media {display:grid; grid-template-columns:minmax(0,1fr); gap:8px}
+.sl-stage {min-width:0}
+.sl-picture {margin-inline:calc(-1 * var(--sl-inset)); background:#10132f}
+.sl-transport {display:flex; gap:8px; align-items:center; justify-content:flex-end; margin-top:6px}
+.sl-transport button {color:var(--primary-ink); background:white; min-height:44px}
+.sl-transport button:disabled {opacity:.5}
+.sl-transport .sl-loop {border-radius:14px; font-size:14px; padding-inline:10px; white-space:nowrap}
+.sl-transport button[aria-pressed=true] {background:var(--primary); color:white}
+.sl-transport .sl-cue {flex:1; min-width:0; gap:6px}
+.sl-stage[data-expanded=true] {position:fixed; inset:0; z-index:20; background:#060914; display:flex; flex-direction:column; justify-content:center; padding:var(--safe-top) env(safe-area-inset-right,0px) var(--safe-bottom) env(safe-area-inset-left,0px); overscroll-behavior:contain; overflow:auto}
+.sl-stage[data-expanded=true] .sl-picture {margin:0; min-height:200px; height:min(56.25vw,calc(100dvh - 56px - var(--safe-top) - var(--safe-bottom))); flex:none}
+.sl-stage[data-expanded=true] :is(.sl-frame,.sl-local) {height:100%; aspect-ratio:auto}
+.sl-stage[data-expanded=true] .sl-transport {width:min(100%,700px); margin:6px auto; padding-inline:12px}
+.sl-stage[data-expanded=true] .sl-transport button:not([aria-pressed=true]) {color:white; background:#242d49}
+.sl-rotate {display:none}
+@media(orientation:portrait) and (max-width:600px) and (min-height:480px) {
+  .sl-rotate {display:block; margin:12px; font-size:14px; text-align:center; color:#d5daeb}
+}
+@media(max-height:280px) {
+  .sl-stage[data-expanded=true] {justify-content:flex-start}
+}
+.sl-frame,.sl-local {display:block; background:#10132f; width:100%; aspect-ratio:16/9; overflow:hidden; min-height:200px}
+.sl-frame[hidden] {display:none}
 .sl-frame iframe {border:0; display:block; width:100%; height:100%}
 .sl-controls {display:grid; grid-template-columns:1fr 1fr; gap:8px}
 .sl-controls button,.sl-ru,.sl-reveal,.sl-direct button,.sl-fail button,.sl-shift button,.sl-nav button {display:flex; gap:6px; align-items:center; justify-content:center; background:white; border-radius:12px; min-height:44px; padding:8px; font-size:15px; color:var(--primary-ink)}
@@ -66,6 +87,9 @@
 .sl-files input {width:100%; min-width:0; font-size:14px}
 .sl-files input::file-selector-button {min-height:44px; border:0; border-radius:12px; color:var(--primary-ink); background:var(--primary-soft); padding:0 12px}
 @media(max-width:355px){
+  .sl-transport .sl-cue > span:last-child {min-width:54px; padding-inline:3px; font-size:12px}
+  .sl-transport {gap:5px}
+  .sl-transport .sl-loop {padding-inline:7px}
   .sl-controls button,.sl-ru,.sl-reveal {font-size:14px; padding-inline:5px}
 }
 
