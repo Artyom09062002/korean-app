@@ -1,11 +1,13 @@
 import { useEffect, useRef, useState } from 'react';
-import { bounds, timestamp, type Cue } from './course';
+import { CueBar } from './CueBar';
+import { bounds, sceneSeconds, type Mode } from './segment';
+import { timestamp, type Cue } from './course';
 import { Icon } from '../ui/Icon';
 
-type Segment = ReturnType<typeof bounds> & { videoId: string };
 interface Player {
-  cueVideoById(segment: Segment): void;
-  loadVideoById(segment: Segment): void;
+  seekTo(seconds:number, allowSeekAhead:boolean): void;
+  playVideo(): void;
+  getPlayerState(): number;
   getCurrentTime(): number;
   pauseVideo(): void;
   destroy(): void;
@@ -88,24 +90,40 @@ export function ClipPlayer({video, cue, autoplay, onHeard, onHelp, alternative}:
   const cancel = useRef<() => void>(()=>{});
   const current = useRef({cue, autoplay, onHeard});
   current.current = {cue, autoplay, onHeard};
-  const stopAt = useRef(0);
-  const played = useRef(false);
+  const [mode,setMode] = useState<Mode>('scene');
+  const [time,setTime] = useState(-1);
   const [fallback,setFallback] = useState(false);
   const [external,setExternal] = useState(false);
+  const range = useRef(bounds(cue));
+  const played = useRef(false);
   const poll = useRef(0);
+  const pending = useRef(false);
+  const seekUntil = useRef(0);
+  const initialStart = useRef(Math.floor(bounds(cue).start));
+  const watch = useRef<()=>void>(()=>{});
 
-  function play(context = false, manual = true) {
+  // Keep the active YouTube stream. Only changing the source creates a player.
+  function play(nextMode: Mode = 'scene', manual = true) {
     const yt = player.current;
     if (!yt) return;
     cancel.current();
     setSpeaking(false);
     clearInterval(poll.current);
-    const segment = { videoId: source, ...bounds(current.current.cue, context) };
-    stopAt.current = segment.endSeconds;
+    setTime(-1);
+    setMode(nextMode);
+    range.current = bounds(current.current.cue,nextMode);
     played.current = false;
     setStatus('ready');
-    if (manual || current.current.autoplay) yt.loadVideoById(segment);
-    else yt.cueVideoById(segment);
+    if (!manual && !current.current.autoplay) {
+      pending.current = true;
+      yt.pauseVideo();
+      return;
+    }
+    pending.current = false;
+    seekUntil.current = performance.now() + 1600;
+    yt.seekTo(range.current.start, true);
+    if (yt.getPlayerState() === 1) watch.current();
+    else yt.playVideo();
   }
   useEffect(() => {
     const root = box.current!;
@@ -113,9 +131,17 @@ export function ClipPlayer({video, cue, autoplay, onHeard, onHelp, alternative}:
     root.replaceChildren(node);
     let disposed = false;
     let instance: Player | undefined;
-
+    const initialCue = current.current.cue;
+    initialStart.current = Math.floor(bounds(initialCue).start);
     setFallback(false);
     setStatus('loading');
+    setMode('scene');
+    setTime(-1);
+    setSpeaking(false);
+    played.current = false;
+    pending.current = false;
+    seekUntil.current = 0;
+    range.current = bounds(initialCue);
     const timeout = window.setTimeout(fail, 25000);
     function fail() {
       if (disposed) return;
@@ -132,41 +158,60 @@ export function ClipPlayer({video, cue, autoplay, onHeard, onHelp, alternative}:
         player.current?.pauseVideo();
       }
     }
+    function tick() {
+      const yt = player.current;
+      if (!yt || disposed) return;
+      const t = yt.getCurrentTime();
+      const target = current.current.cue;
+      // A seek can briefly report the previous frame, particularly on iOS.
+      if (performance.now()<seekUntil.current && (t>=range.current.end || t>range.current.start+1)) return;
+      seekUntil.current=0;
+      setTime(t);
+      if (!played.current && t >= target.start && t < target.end + .08) {
+        played.current = true;
+        current.current.onHeard();
+      }
+      if (t >= range.current.end) {
+        clearInterval(poll.current);
+        yt.pauseVideo();
+      }
+    }
+    watch.current = () => {
+      clearInterval(poll.current);
+      setStatus('playing');
+      poll.current = window.setInterval(tick,60);
+    };
     document.addEventListener('visibilitychange', pause);
     void youtube().then(api => {
       if (disposed) return;
       instance = new api.Player(node, {
         videoId:source,
-        playerVars:{playsinline:1,rel:0,origin:location.origin, start:Math.floor(current.current.cue.start)},
+        playerVars:{playsinline:1,rel:0,origin:location.origin,start:initialStart.current},
         events:{
           onReady: ({target}) => {
             if (disposed) return;
             clearTimeout(timeout);
             player.current = target;
-            play(false,false);
+            setStatus('ready');
+            if (initialCue!==current.current.cue) play('scene',false);
+            else if (current.current.autoplay && !document.hidden) target.playVideo();
           },
           onAutoplayBlocked: () => { if (!disposed && player.current) setStatus('blocked'); },
           onError: fail,
           onStateChange: ({data}) => {
-            if (disposed || !player.current) return;
+            const yt = player.current;
+            if (disposed || !yt) return;
             clearInterval(poll.current);
             if (data !== 1) {
               if (data === 0 || data === 2) setStatus('ready');
               return;
             }
-            setStatus('playing');
-            const tick = () => {
-              const yt = player.current;
-              if (!yt) return;
-              const t = yt.getCurrentTime();
-              if (!played.current && t >= current.current.cue.start - .12 && t < current.current.cue.end + .15) {
-                played.current = true;
-                current.current.onHeard();
-              }
-              if (t >= stopAt.current) { clearInterval(poll.current); yt.pauseVideo(); }
-            };
-            poll.current = window.setInterval(tick,60);
-            tick();
+            if (pending.current) {
+              pending.current=false;
+              seekUntil.current=performance.now()+1600;
+              yt.seekTo(range.current.start,true);
+            }
+            watch.current();
           },
         },
       });
@@ -175,19 +220,18 @@ export function ClipPlayer({video, cue, autoplay, onHeard, onHelp, alternative}:
       disposed = true;
       clearTimeout(timeout);
       clearInterval(poll.current);
-      document.removeEventListener('visibilitychange',pause);
+      document.removeEventListener('visibilitychange', pause);
       player.current = null;
       cancel.current();
       instance?.destroy();
       root.replaceChildren();
     };
   },[source,attempt]);
-
   useEffect(() => {
     setRuError(false);
     setExternal(false);
     setSpeaking(false);
-    if (player.current) play(false,false);
+    if (player.current) play('scene',false);
     return () => cancel.current();
   },[cue]);
   function translate() {
@@ -200,22 +244,24 @@ export function ClipPlayer({video, cue, autoplay, onHeard, onHelp, alternative}:
   }
   const failed = status === 'failed';
   const disabled = failed || status === 'loading';
-  const direct = 'https://www.youtube.com/watch?v=' + source + '&t=' + Math.floor(cue.start) + 's';
+  const direct = 'https://www.youtube.com/watch?v=' + source + '&t=' + Math.floor(bounds(cue).start) + 's';
   return <div className="sl-media">
     <div className="sl-frame" hidden={failed && fallback} ref={box}/>
-    {failed && fallback && <iframe key={source+cue.start} className="sl-frame sl-alternate"
+    {failed && fallback && <iframe key={source} className="sl-frame sl-alternate"
       title="YouTube · корейская озвучка" referrerPolicy="strict-origin-when-cross-origin"
-      src={'https://www.youtube.com/embed/'+source+'?playsinline=1&start='+Math.floor(cue.start)+'&end='+Math.ceil(cue.end)+'&rel=0'}
+      src={'https://www.youtube.com/embed/'+source+'?playsinline=1&start='+initialStart.current+'&rel=0'}
       allow="encrypted-media; picture-in-picture" allowFullScreen/>}
     {status === 'loading' && <p className="sub" role="status">Открываем видео…</p>}
-    {status === 'blocked' && <p className="sub">Для запуска со звуком нажмите «Слушать».</p>}
+    {status === 'blocked' && <p className="sub">Для запуска со звуком нажмите «Сцена».</p>}
     {failed && <div className="sl-fail">
-      <p>Точный повтор недоступен. Откройте момент на YouTube. Ролики AniplusTV доступны только в Южной Корее.</p>
+      <p>Автопауза недоступна. Перемотайте к {timestamp(bounds(cue).start)} или откройте момент на YouTube. Ролики AniplusTV доступны только в Южной Корее.</p>
       <button onClick={()=>setAttempt(a=>a+1)}>Попробовать снова</button>
     </div>}
-    {!failed && <><div className="sl-controls">
-      <button disabled={disabled} onClick={()=>play()}><Icon name="replay" size={19}/>{played.current ? 'Повторить' : 'Слушать'}</button>
-      <button disabled={disabled} onClick={()=>play(true)}>С контекстом</button>
+    {!failed && <>
+    <CueBar cue={cue} span={bounds(cue,mode)} time={time}/>
+    <div className="sl-controls">
+      <button disabled={disabled} onClick={()=>play()}><Icon name="replay" size={19}/>Сцена · {sceneSeconds} с</button>
+      <button disabled={disabled} onClick={()=>play('phrase')}>Только фраза</button>
     </div>
     <button disabled={disabled || speaking} className="sl-ru" onClick={translate}>
       <Icon name="speaker" size={19}/>{speaking ? 'Звучит перевод…' : 'Сначала перевод, затем оригинал'}
@@ -223,7 +269,7 @@ export function ClipPlayer({video, cue, autoplay, onHeard, onHelp, alternative}:
     </>}
     {ruError && <p className="sub">Русский голос недоступен. Перевод показан ниже.</p>}
     <div className="sl-direct">
-      <a href={direct} onClick={()=>setExternal(true)} target="_blank" rel="noopener">YouTube · {timestamp(cue.start)}</a>
+      <a href={direct} onClick={()=>setExternal(true)} target="_blank" rel="noopener">YouTube · {timestamp(bounds(cue).start)}</a>
       {alternative && <button onClick={()=>setSource(source===video ? alternative : video)}>
         {source===video ? 'Версия D&C' : 'Версия AniplusTV'}
       </button>}

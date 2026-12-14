@@ -34,3 +34,9 @@ export function save(id:string, result: Result) {
     await kvSet(progressKey, p);
   });
 }
+
+// Keep a random round on one video instead of switching sources on every question.
+export function raid() {
+  const scene = choices(scenes)[0];
+  return choices(clips.filter(c=>c.scene===scene)).slice(0,6);
+}

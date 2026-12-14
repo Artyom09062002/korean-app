@@ -1,5 +1,5 @@
 // Run against the production build. The iframe API is mocked to avoid geo-locked requests.
-// Set SOLO_VIDEO to a local MP4/WebM at least 3 seconds long to exercise native playback too.
+// Set SOLO_VIDEO to a local MP4/WebM at least 8 seconds long to exercise native playback too.
 const assert = require('node:assert/strict');
 const { chromium, devices } = require('playwright');
 const { readKv } = require('./lib.cjs');
@@ -16,17 +16,29 @@ const url = process.env.URL || 'http://127.0.0.1:4173/';
       window.log = [];
       window.YT = {Player:class {
         constructor(node, opts) {
+          this.t = opts.playerVars.start;
+          this.state = -1;
+          window.log.push({videoId:opts.videoId,startSeconds:this.t});
           this.e = opts.events;
           node.innerText = opts.videoId;
           setTimeout(()=>this.e.onReady({target:this}),10);
         }
-        loadVideoById(arg) {
-          this.t = arg.startSeconds;
-          window.log.push(arg);
+        getPlayerState(){return this.state;}
+        seekTo(seconds,ahead) {
+          this.t=seconds;
+          window.log.push({seek:seconds,ahead});
+        }
+        playVideo(){
+          window.plays=(window.plays||0)+1;
+          this.state=1;
           this.e.onStateChange({data:1});
         }
-        getCurrentTime(){return this.t+=.1;}
-        pauseVideo(){this.e.onStateChange({data:2});}
+        getCurrentTime(){return this.t+=.16;}
+        pauseVideo(){
+          this.state=2;
+          window.pausedAt=this.t;
+          this.e.onStateChange({data:2});
+        }
         destroy(){}
       }};
       Object.defineProperty(window,'speechSynthesis',{value:{
@@ -45,18 +57,32 @@ const url = process.env.URL || 'http://127.0.0.1:4173/';
     const first=(await log())[0];
     assert.equal(first.videoId,'ciQozebT1js');
     assert.equal(first.startSeconds,0);
+    await page.waitForFunction(()=>window.pausedAt>=6);
+    assert((await page.evaluate(()=>window.pausedAt))<6.2);
     await click('Следующая реплика');
-    await click('С контекстом');
-    assert.equal((await log()).at(-1).startSeconds,16.52);
+    const clipStart=18.52-(6-(21.14-18.52))*.65;
+    assert(Math.abs((await log()).at(-1).seek-clipStart)<.01);
+    await click('Только фраза');
+    assert(Math.abs((await log()).at(-1).seek-18.37)<.01);
+    await click('Сцена · 6 с');
+    assert(Math.abs((await log()).at(-1).seek-clipStart)<.01);
     await click('Сначала перевод, затем оригинал');
-    await page.waitForFunction(()=>window.log.length>=5);
+    await page.waitForFunction(()=>window.log.length>=6);
     const events=await log();
     assert.deepEqual(events.at(-2),['ru-RU','Не может быть.']);
-    assert(Math.abs(events.at(-1).startSeconds-18.42)<.01);
+    assert(Math.abs(events.at(-1).seek-clipStart)<.01);
+    assert.equal(events.filter(e=>e.videoId).length,1);
     await click('Следующая реплика');
     await click('Оно остановилось.');
     await click('Следующая реплика');
     assert.deepEqual(Object.values(await readKv(page,'solo.video.v1')),['heard','hint','miss']);
+    for (const i of [5,6,7,2,0,7]) {
+      await page.getByLabel('Выбрать фразу').selectOption(String(i));
+      await click('Сцена · 6 с');
+      await click('Только фраза');
+    }
+    assert.equal((await log()).filter(e=>e.videoId).length,1);
+    if(process.env.SOLO_SHOT) await page.screenshot({path:process.env.SOLO_SHOT});
     await page.reload();
     await click('Повторить трудные фразы · 2');
     await click('Не может быть.');
@@ -78,7 +104,9 @@ const url = process.env.URL || 'http://127.0.0.1:4173/';
       await files.nth(0).setInputFiles(process.env.SOLO_VIDEO);
       await files.nth(2).setInputFiles(subs('1\n00:00:00,100 --> 00:00:01,000\nПривет'));
       await files.nth(1).setInputFiles(subs('1\n00:00:00,100 --> 00:00:01,000\n안녕\n\n2\n00:00:01,400 --> 00:00:02,300\n다음'));
-      await click('Слушать');
+      await click('Сцена · 6 с');
+      await page.waitForFunction(()=>{const v=document.querySelector('video');return v.paused && v.currentTime>=6 && v.currentTime<6.35;},null,{timeout:10000});
+      await click('Только фраза');
       await page.waitForFunction(()=>{const v=document.querySelector('video');return v.paused && v.currentTime>=1 && v.currentTime<1.35;});
       await click('Показать текст');
       await page.getByText('Привет',{exact:true}).waitFor();
@@ -88,7 +116,26 @@ const url = process.env.URL || 'http://127.0.0.1:4173/';
       await page.getByText('다음',{exact:true}).waitFor();
       await click('К подборкам');
     }
+    // Turning autoplay off must not start a stream on selecting a line.
+    await ctx.setOffline(false);
+    await page.evaluate(()=>new Promise((resolve,reject)=>{
+      const open=indexedDB.open('korean-app');
+      open.onsuccess=()=>{
+        const tx=open.result.transaction('kv','readwrite');
+        tx.objectStore('kv').put({k:'settings',v:{autoplay:false}});
+        tx.oncomplete=()=>{open.result.close();resolve();};
+        tx.onerror=()=>reject(tx.error);
+      };
+    }));
+    await page.reload();
+    await page.getByText('Второе правило',{exact:true}).click();
+    await page.waitForSelector('.sl-controls button:enabled');
+    await click('Следующая фраза');
+    assert.equal(await page.evaluate(()=>window.plays||0),0);
+    await click('Сцена · 6 с');
+    assert.equal(await page.evaluate(()=>window.plays),1);
+    assert.equal((await log()).filter(e=>e.videoId).length,1);
     assert.deepEqual(errors,[]);
-    console.log('Solo: segments, context, Russian prompt, progress, review and navigation OK',process.env.SOLO_VIDEO?'including offline file':'');
+    console.log('Solo: single source, 6 second windows, phrase replay, Russian prompt, progress, review and navigation OK',process.env.SOLO_VIDEO?'including offline file':'');
   } finally {await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

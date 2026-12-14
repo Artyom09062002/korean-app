@@ -1,6 +1,8 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { kvGet, kvSet } from '../db';
 import { Icon } from '../ui/Icon';
+import { CueBar } from './CueBar';
+import { bounds, sceneSeconds, type Mode } from './segment';
 import { timestamp } from './course';
 import { parseSubtitles, translationFor, type Subtitle } from './subtitles';
 import { sayTranslation } from './Player';
@@ -34,6 +36,8 @@ export function Episode({exit}:{exit:()=>void}) {
   const [index,setIndex] = useState(0);
   const [open,setOpen] = useState(false);
   const [offset,setOffset] = useState(0);
+  const [mode,setMode] = useState<Mode>('scene');
+  const [time,setTime] = useState(-1);
   const [loop,setLoop] = useState(false);
   const [message,setMessage] = useState('');
   const [duration,setDuration] = useState(0);
@@ -41,7 +45,11 @@ export function Episode({exit}:{exit:()=>void}) {
   const stopAt = useRef<number | null>(null);
   const cancel = useRef<()=>void>(()=>{});
   const cue = lines[index];
-  const ru = cue ? translationFor(cue,translations) : '';
+  const timing = cue && {start:cue.start+offset, end:cue.end+offset};
+  const ru = useMemo(()=>cue ? translationFor(cue,translations) : '',[cue,translations]);
+  const lineOptions = useMemo(()=>lines.map((l,i)=>
+    <option key={i} value={i}>Реплика {i+1} из {lines.length} · {timestamp(l.start)}</option>
+  ),[lines]);
   // Save just the position, never the file, its name, or the subtitle text.
   const key = file && lines.length ? 'solo.episode.' + file.size + '.' + lines.length + '.' + lines[0].start : '';
   function stop() {
@@ -64,7 +72,7 @@ export function Episode({exit}:{exit:()=>void}) {
   useEffect(()=>{
     let live = true;
     stop();
-    setIndex(0); setOpen(false); setOffset(0);
+    setIndex(0); setOpen(false); setOffset(0); setMode('scene'); setTime(-1);
     if (key) void kvGet(key, {index:0,offset:0}).then(saved=>{
       if (!live) return;
       if (Number.isInteger(saved?.index) && saved.index>=0 && saved.index<lines.length) setIndex(saved.index);
@@ -75,40 +83,45 @@ export function Episode({exit}:{exit:()=>void}) {
   function remember(pos:number,shift:number) {
     if (key) void kvSet(key,{index:pos,offset:shift}).catch(()=>setMessage('Не удалось запомнить позицию.'));
   }
-  function run(i:number, shift=offset) {
+  function run(i:number, shift=offset, nextMode:Mode='scene') {
     const v=video.current;
     if (!v || !lines[i]) return;
     stop();
     setMessage('');
-    const start = Math.max(0,lines[i].start + shift - .08);
-    if (start >= duration || lines[i].end+shift<=0) {
+    const target = {start:lines[i].start+shift, end:lines[i].end+shift};
+    if (target.start >= duration || target.end<=0) {
       setMessage('Реплика вне видео. Проверьте субтитры и сдвиг.');
       return;
     }
-    v.currentTime = start;
-    stopAt.current = Math.min(duration,lines[i].end+shift+.06);
+    const span = bounds(target,nextMode,duration);
+    setMode(nextMode);
+    setTime(-1);
+    v.currentTime = span.start;
+    stopAt.current = span.end;
     void v.play().catch(e=>{ if(e.name!=='AbortError') setMessage('Нажмите воспроизведение на видео.'); });
   }
   useEffect(()=>{
     const timer=window.setInterval(()=>{
       const v=video.current;
-      if (v && !v.seeking && stopAt.current!==null && (v.currentTime>=stopAt.current || v.ended)) {
+      if (v && !v.seeking && stopAt.current!==null) {
+        setTime(v.currentTime);
+        if (v.currentTime < stopAt.current && !v.ended) return;
         stopAt.current=null;
         v.pause();
-        if (loop && !document.hidden) run(index);
+        if (loop && !document.hidden) run(index,offset,mode);
       }
     },50);
     const pause=()=>{if(document.hidden)stop();};
     document.addEventListener('visibilitychange',pause);
     return ()=>{clearInterval(timer); document.removeEventListener('visibilitychange',pause);};
-  });
+  },[index,offset,mode,loop,lines,duration]);
   function move(i:number) {
     if (!lines[i]) return;
     setIndex(i); setOpen(false); remember(i,offset); run(i);
   }
   function shiftBy(amount:number) {
     const value=Math.round((offset+amount)*10)/10;
-    setOffset(value); remember(index,value); run(index,value);
+    setOffset(value); remember(index,value); run(index,value,mode);
   }
   return <main className="screen solo">
     <header className="row"><button className="icon-btn" aria-label="К подборкам" onClick={exit}><Icon name="back"/></button>
@@ -129,12 +142,14 @@ export function Episode({exit}:{exit:()=>void}) {
     {message && <p className="banner" role="status">{message}</p>}
     {file && cue && duration>0 && <>
       <select className="sl-select" aria-label="Номер реплики" value={index} onChange={e=>move(Number(e.target.value))}>
-        {lines.map((l,i)=><option key={i} value={i}>Реплика {i+1} из {lines.length} · {timestamp(l.start)}</option>)}
+        {lineOptions}
       </select>
+      <CueBar cue={timing} span={bounds(timing,mode,duration)} time={time}/>
       <div className="sl-controls">
-        <button onClick={()=>run(index)}><Icon name="replay" size={18}/>Слушать</button>
-        <button aria-pressed={loop} onClick={()=>{setLoop(!loop); if (!loop)run(index);}}>По кругу · {loop?'вкл':'выкл'}</button>
+        <button onClick={()=>run(index)}><Icon name="replay" size={18}/>Сцена · {Math.min(sceneSeconds,Math.floor(duration))} с</button>
+        <button onClick={()=>run(index,offset,'phrase')}>Только фраза</button>
       </div>
+      <button className="sl-reveal" aria-pressed={loop} onClick={()=>{setLoop(!loop); if (!loop)run(index,offset,mode);}}>По кругу · {loop?'вкл':'выкл'}</button>
       {ru && <button className="sl-ru" onClick={()=>{
         stop();
         cancel.current=sayTranslation(ru,()=>run(index),()=>{setOpen(true);setMessage('Русский голос недоступен. Перевод показан ниже.');});

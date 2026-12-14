@@ -3,7 +3,7 @@ import { useKv, useSettings } from '../hooks';
 import { Icon } from '../ui/Icon';
 import { Portal } from './Portal';
 import { scenes, timestamp } from './course';
-import { choices, clips, progressKey, readProgress, reviewFor, save, type Clip } from './progress';
+import { choices, clips, progressKey, readProgress, reviewFor, save, raid, type Clip } from './progress';
 import { ClipPlayer } from './Player';
 import { Episode } from './Episode';
 import './solo.css';
@@ -76,8 +76,8 @@ export function Solo() {
           <small>{done} / {list.length}</small><Icon name="play" size={18}/>
         </button>;
       })}
-      <button className="sl-scene" onClick={()=>begin(choices(clips).slice(0,6),0,'Ранг S')}>
-        <span className="solo-grade">S</span><span className="grow"><small>Вразброс · 6 фраз</small><b>Случайный рейд</b></span><Icon name="play" size={18}/>
+      <button className="sl-scene" onClick={()=>begin(raid(),0,'Ранг S')}>
+        <span className="solo-grade">S</span><span className="grow"><small>Одно видео · 6 фраз</small><b>Случайный рейд</b></span><Icon name="play" size={18}/>
       </button>
     </section>
     <button className="sl-scene" onClick={()=>setEpisode(true)}><Icon name="solo" size={28}/><span className="grow">
@@ -139,7 +139,7 @@ export function Solo() {
       else setRound({...round,finished:true});
     }}>{index+1===items.length?'К результату':'Следующая реплика'}</button>}
     <details><summary>Источник и таймкоды</summary>
-      <p className="sub">Корейский дубляж · AniplusTV. Если первое воспроизведение началось раньше, нажмите «Повторить».</p>
+      <p className="sub">Корейский дубляж · AniplusTV. Синяя полоса отмечает нужную реплику. Для короткого повтора нажмите «Только фраза».</p>
       <a className="sl-cite" href={'https://yourvoice.my/scene/sololeveling-ko-'+scene.id} target="_blank" rel="noopener noreferrer">Разметка · 너의 목소리는?</a>
     </details>
   </main>;

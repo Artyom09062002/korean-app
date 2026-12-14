@@ -61,6 +61,3 @@ export const scenes: Scene[] = [
 export function timestamp(t: number) {
   return Math.floor(t/60) + ':' + String(Math.floor(t%60)).padStart(2,'0');
 }
-export function bounds(cue: Cue, context = false) {
-  return { startSeconds: Math.max(0, cue.start - (context ? 2 : .1)), endSeconds: cue.end + (context ? 1.5 : .08) };
-}
