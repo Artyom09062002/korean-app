@@ -7,7 +7,7 @@ npm run build
 npx vite preview --port 4173 --host 127.0.0.1 &
 npm install --no-save playwright && npx playwright install chromium
 mkdir -p /tmp/e2e/shots
-node tests/e2e/solo.cjs       # вкладка Аниме, обе дорожки и повтор без сети
+node tests/e2e/solo.cjs       # Аниме, таймкоды и повтор. Для проверки локального видео задайте SOLO_VIDEO
 node tests/e2e/course.cjs     # хангыль и все темы, позиции в базе, ширина экрана
 node tests/e2e/conversation.cjs  # оба порядка реплик, чтение истории, пауза, отмена и сбои
 node tests/e2e/rehearsal.cjs  # 24 финала, история диалогов, пикник, репетиции, офлайн-повтор

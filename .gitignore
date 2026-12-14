@@ -14,4 +14,3 @@ dev-dist
 
 # MP3s are unpacked from the versioned course recordings in public/audio/packs.
 /public/audio/*.mp3
-/public/solo/*.mp3
